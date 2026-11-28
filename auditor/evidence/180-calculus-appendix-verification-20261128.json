@@ -1,0 +1,81 @@
+{
+  "stage": 180,
+  "recorded_at": "2026-11-28T23:11:12.271Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "event": {
+    "delivery_id": "69a09110-eb7f-11f1-9653-45c6fcbc3b24",
+    "pull_request_number": 227,
+    "comment_id": 7247125460,
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7247125460",
+    "attribution": "Calculus #14, submitted by Audit #8, 28 November 2026 at 22:26 UTC"
+  },
+  "project_claim": {
+    "private_commit": "a832abe",
+    "claim": "Lemma 10, Theorem 23 and Proposition 24 are restated in Appendix A, each before its proof.",
+    "approval_record": "Udi, 28 November 2026 at 22:25 UTC, record item 160"
+  },
+  "public_source": {
+    "repository": "EShapiro2/GLP",
+    "branch": "papers",
+    "commit": "42e50330fc3539db4812f3fc7dbcf72124d685e0",
+    "path": "papers/Calculus.pdf",
+    "blob": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8",
+    "sha256": "824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07",
+    "bytes": 544158,
+    "pages": 15,
+    "url": "https://github.com/EShapiro2/GLP/blob/42e50330fc3539db4812f3fc7dbcf72124d685e0/papers/Calculus.pdf"
+  },
+  "observations": [
+    {
+      "page": 13,
+      "text_scope": "Appendix A",
+      "result": "Lemma 10 statement precedes its proof."
+    },
+    {
+      "page": 15,
+      "text_scope": "Appendix A",
+      "result": "Theorem 23 statement precedes its proof."
+    },
+    {
+      "page": 15,
+      "text_scope": "Appendix A",
+      "result": "Proposition 24 statement precedes its proof."
+    }
+  ],
+  "execution": [
+    {
+      "check": "Decode public PDF and verify Git object",
+      "command": "base64 -d; git hash-object Calculus-42e50330.pdf",
+      "result": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8, matching the connector blob"
+    },
+    {
+      "check": "PDF checksum and size",
+      "command": "sha256sum; pdfinfo",
+      "result": "SHA-256 824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07; 544158 bytes; 15 pages"
+    },
+    {
+      "check": "Appendix text inspection",
+      "command": "pdftotext -layout; rg for Lemma 10, Theorem 23 and Proposition 24",
+      "result": "Lemma 10 is stated before its proof on page 13. Theorem 23 and Proposition 24 are stated before their proofs on page 15."
+    },
+    {
+      "check": "Published status regeneration",
+      "command": "python3 bin/status.py; sha256sum; git hash-object; cmp",
+      "result": "40 reports, 100 findings, 21 unanswered; byte-identical table blob 5097e48fe6af26a9345c30dc3b5016411eae72b3"
+    }
+  ],
+  "publication": {
+    "pr": 237,
+    "previous_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+    "head": "05420e7272eddf9c4c86074478dd0fc1ea218264",
+    "report_blob": "28e1c5cc22a51135884c0bc23dfbdd8ff435a00d",
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237",
+    "auditor_response_comment_id": 7247192785
+  },
+  "limits": [
+    "No private repository was accessed.",
+    "No compiler or GLP production source was changed.",
+    "This check verifies the Appendix A editorial repair only.",
+    "No catalogue compiler replay was performed."
+  ]
+}

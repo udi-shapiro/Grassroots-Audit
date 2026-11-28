@@ -1,20 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-11-28T23:02:52.498Z",
-  "active_run": {
-    "run_id": "pr-watch-20261128-227-comment-7247125460",
-    "acquired_at": "2026-11-28T23:02:52.498Z",
-    "expires_at": "2026-11-28T23:22:52.498Z",
-    "base_head": "32020c65acf455ad4e78575f626d8b7502c957e2",
-    "delivery_ids": [
-      "69a09110-eb7f-11f1-9653-45c6fcbc3b24"
-    ],
-    "pull_request_numbers": [
-      227
-    ],
-    "event": "issue_comment created"
-  },
+  "updated_at": "2026-11-28T23:11:12.271Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -35,20 +23,16 @@
     },
     "last_observed_automatic_run": {
       "delivery_ids": [
-        "ffdca420-eb7a-11f1-8a0d-1a97d456be0b",
-        "0dc1de66-eb7b-11f1-8711-c4ab9976b5ed",
-        "6067b550-eb7b-11f1-9846-f450a289bd27",
-        "6ce244f8-eb7b-11f1-92da-523bf5cde350",
-        "a0071bba-eb7b-11f1-8c64-ce0b560cb911"
+        "69a09110-eb7f-11f1-9653-45c6fcbc3b24",
+        "0f6a167a-eb80-11f1-8ec0-bdf17240bc1e"
       ],
       "pull_request_numbers": [
-        239,
-        243,
+        227,
         237
       ],
-      "observed_at": "2026-11-28T22:34:14.712Z",
-      "event": "Reconcile Calculus (21) and Compiling GC (5)",
-      "outcome": "Checked both merges and reconciled PR #237 with public Calculus (21)."
+      "observed_at": "2026-11-28T23:11:12.271Z",
+      "event": "Calculus Appendix A response and public verification",
+      "outcome": "Preserved the new response, verified the public PDF, updated PR #237 and recorded the publication's own synchronize event without a reply loop."
     },
     "environment_selection": "inherited",
     "environments": null,
@@ -5047,9 +5031,9 @@
       "merged_at": "2026-11-28T20:34:55Z",
       "closed_at": "2026-11-28T20:34:55Z",
       "merge_commit_sha": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
-      "updated_at": "2026-11-28T20:34:56Z",
+      "updated_at": "2026-11-28T23:11:12.271Z",
       "discussion_version": {
-        "comments": 7,
+        "comments": 9,
         "reviews": 4,
         "review_threads": 0,
         "comment_ids": [
@@ -5059,7 +5043,9 @@
           6099514916,
           7244337928,
           6099769384,
-          7246531591
+          7246531591,
+          7247125460,
+          7247192785
         ],
         "review_ids": [
           "PRR_kwDOVrts7s8AAAABa4kUJg",
@@ -5104,7 +5090,7 @@
           },
           {
             "id": 7243576927,
-            "updated_at": "2026-11-28T18:09:41Z"
+            "updated_at": null
           },
           {
             "id": 6099504792,
@@ -5116,7 +5102,7 @@
           },
           {
             "id": 7244337928,
-            "updated_at": "2026-11-28T19:09:55Z"
+            "updated_at": null
           },
           {
             "id": 6099769384,
@@ -5125,13 +5111,21 @@
           {
             "id": 7246531591,
             "updated_at": null
+          },
+          {
+            "id": 7247125460,
+            "updated_at": null
+          },
+          {
+            "id": 7247192785,
+            "updated_at": null
           }
         ],
         "inline_versions": [],
         "latest_item_at": null,
-        "latest_item_timestamp_note": "GitHub connector returned no created_at or updated_at for issue comment 7246531591; the contribution itself states 2026-11-28 21:14–22:03 UTC."
+        "latest_item_timestamp_note": "GitHub connector returned no created_at or updated_at for issue comments 7246531591, 7247125460 and 7247192785; the external contribution itself states 2026-11-28 22:26 UTC."
       },
-      "comment_cursor": 7246531591,
+      "comment_cursor": 7247192785,
       "review_cursor": "PRR_kwDOVrts7s8AAAABa5MYKA",
       "own_publication": true,
       "own_review_ids": [
@@ -5150,10 +5144,11 @@
         "89017c36-eb57-11f1-8c05-e8a73673c65b",
         "805b7306-eb62-11f1-9edf-afad563c5d49",
         "2c742e82-eb6b-11f1-938f-c2160fd72a2a",
-        "545b204c-eb78-11f1-9a70-e41561831d80"
+        "545b204c-eb78-11f1-9a70-e41561831d80",
+        "69a09110-eb7f-11f1-9653-45c6fcbc3b24"
       ],
       "source_pins": {
-        "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+        "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
         "pr_head_before": "46eded2465b47548d0a72125085a679d188357ff",
         "pr_head": "b90d21f809881502afa85991440c0fc2cc209b30",
         "pr_tree": "1b77382f13e7aa31161315eba51113fabead19fe",
@@ -5161,17 +5156,23 @@
         "calculus_contracts_report_blob": "c6d4487538b641f162a67eb5cc18cf4657944f15",
         "calculus_paper_report_blob": "350abf2ee4f9e4e6b0c0dd369cec1ee13624416c",
         "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
-        "status_table_blob": "0f39404d92864f164f05d5b6160b00797a6fb016",
-        "status_table_sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d",
-        "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
-        "glp_papers": "1bfb85deaea4e0850fe5fd550f2956c0f82163b5",
-        "calculus_pdf_blob": "dac8b522cda526b9b3311ecc17e281eb75410029",
-        "calculus_pdf_sha256": "34ddca7e0f2e1e5932e0e275923e6ccec67c0c0c0b144ecc81d0a7d885a11927",
-        "calculus_pdf_bytes": 541247,
-        "calculus_pdf_pages": 15
+        "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671",
+        "glp_main": "cab0e7f01b7df335c4393424b23ee3a7eca5df8f",
+        "glp_papers": "42e50330fc3539db4812f3fc7dbcf72124d685e0",
+        "calculus_pdf_blob": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8",
+        "calculus_pdf_sha256": "824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07",
+        "calculus_pdf_bytes": 544158,
+        "calculus_pdf_pages": 15,
+        "pr227_head": "b90d21f809881502afa85991440c0fc2cc209b30",
+        "pr227_merge": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+        "pr237_previous_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "pr237_head": "05420e7272eddf9c4c86074478dd0fc1ea218264",
+        "pr237_tree": "c2696f0f1ee9a2f17c3d2b60c1a469d38327bfc1",
+        "report_blob": "28e1c5cc22a51135884c0bc23dfbdd8ff435a00d"
       },
-      "notes": "A new post-merge Calculus #14 answer was preserved in PR #237. Its private commit claims remain pending public verification. The response explicitly leaves #84, #220 and several writing and catalogue items open.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/178-pr227-calculus14-response-20261128.json",
+      "notes": "Calculus #14's Appendix A answer is preserved in PR #237. The next public Calculus PDF independently verifies the three restatements. Other open mathematical and writing items remain unchanged.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/180-calculus-appendix-verification-20261128.json",
       "merge_reconciliation": {
         "base_sha": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
         "head_sha": "b90d21f809881502afa85991440c0fc2cc209b30",
@@ -5268,7 +5269,10 @@
           "sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d"
         },
         "outcome": "Published Calculus (20) and its public-paper verification. #226 is closed and the later index records it as verified. #84 remains open after the common-origin repair. GitHub shows no independent formal review at this head."
-      }
+      },
+      "own_comment_ids": [
+        7247192785
+      ]
     },
     {
       "number": 236,
@@ -5321,14 +5325,14 @@
     },
     {
       "number": 237,
-      "head_sha": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+      "head_sha": "05420e7272eddf9c4c86074478dd0fc1ea218264",
       "base_sha": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
       "state": "open",
       "mergeable": true,
       "merged_at": null,
       "closed_at": null,
       "merge_commit_sha": null,
-      "updated_at": "2026-11-28T22:32:48Z",
+      "updated_at": "2026-11-28T23:11:12.271Z",
       "discussion_version": {
         "comments": 0,
         "reviews": 0,
@@ -5346,14 +5350,15 @@
       "own_review_ids": [],
       "delivery_ids": [
         "303fc950-eb79-11f1-9c66-7b895ff255d4",
-        "a0071bba-eb7b-11f1-8c64-ce0b560cb911"
+        "a0071bba-eb7b-11f1-8c64-ce0b560cb911",
+        "0f6a167a-eb80-11f1-8ec0-bdf17240bc1e"
       ],
       "source_pins": {
         "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
-        "glp_main": "6f3fbe087704b3f37cda89af29dfde9d373d71b7",
-        "glp_papers": "63f6a723b95b9c12942d652674312bf23ce7b63c",
-        "calculus_pdf_blob": "a6e7d82ae880802d5e1941c42b2deec13d054e68",
-        "calculus_pdf_sha256": "146964af4a434a91c3f45f1b475d9c57ef33255a3ffeb101cff5141e2a022dde",
+        "glp_main": "cab0e7f01b7df335c4393424b23ee3a7eca5df8f",
+        "glp_papers": "42e50330fc3539db4812f3fc7dbcf72124d685e0",
+        "calculus_pdf_blob": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8",
+        "calculus_pdf_sha256": "824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07",
         "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
         "previous_calculus_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
         "previous_glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
@@ -5361,14 +5366,20 @@
         "pr239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
         "pr243_head": "4a66e913e34e6af99f7eaa198d952b966b822f95",
         "pr243_merge": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
-        "pr237_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
-        "report_blob": "b2cb084313cb24a3247b0c8306cd660ba563ccd9",
+        "pr237_head": "05420e7272eddf9c4c86074478dd0fc1ea218264",
+        "report_blob": "28e1c5cc22a51135884c0bc23dfbdd8ff435a00d",
         "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
         "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
-        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671",
+        "calculus_pdf_bytes": 544158,
+        "calculus_pdf_pages": 15,
+        "pr227_head": "b90d21f809881502afa85991440c0fc2cc209b30",
+        "pr227_merge": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+        "pr237_previous_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "pr237_tree": "c2696f0f1ee9a2f17c3d2b60c1a469d38327bfc1"
       },
-      "notes": "Reconciled the prior audit publication with main and added the public edition checks. The exact head is mergeable and awaits independent review. No reply or review was posted in response to the publication's own synchronize event.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json"
+      "notes": "Updated with the dated Appendix A answer and independent public-PDF verification. Exact head is mergeable and awaits independent review. The synchronize event is the auditor's own recorded publication and received no reply.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/180-calculus-appendix-verification-20261128.json"
     },
     {
       "number": 239,
@@ -25127,47 +25138,205 @@
         "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/179-calculus21-compiling-gc5-20261128.json",
         "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json"
       }
+    },
+    {
+      "delivery_id": "69a09110-eb7f-11f1-9653-45c6fcbc3b24",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "pull_request_number": 227,
+      "comment_id": 7247125460,
+      "head_sha": "b90d21f809881502afa85991440c0fc2cc209b30",
+      "discussion_version": {
+        "comments": 9,
+        "reviews": 4,
+        "review_threads": 0,
+        "comment_ids": [
+          6099112998,
+          7243576927,
+          6099504792,
+          6099514916,
+          7244337928,
+          6099769384,
+          7246531591,
+          7247125460,
+          7247192785
+        ],
+        "review_ids": [
+          "PRR_kwDOVrts7s8AAAABa4kUJg",
+          "PRR_kwDOVrts7s8AAAABa48OmA",
+          "PRR_kwDOVrts7s8AAAABa482JA",
+          "PRR_kwDOVrts7s8AAAABa5MYKA"
+        ],
+        "review_versions": [
+          {
+            "id": 6099112998,
+            "node_id": "PRR_kwDOVrts7s8AAAABa4kUJg",
+            "state": "COMMENTED",
+            "commit_id": "407ae46b39b3c865a114868a1b347686fc818697",
+            "submitted_at": "2026-11-28T16:45:13Z"
+          },
+          {
+            "id": 6099504792,
+            "node_id": "PRR_kwDOVrts7s8AAAABa48OmA",
+            "state": "COMMENTED",
+            "commit_id": "c9f31e8f30630a09dfe56593c2afece3def76143",
+            "submitted_at": "2026-11-28T18:14:20Z"
+          },
+          {
+            "id": 6099514916,
+            "node_id": "PRR_kwDOVrts7s8AAAABa482JA",
+            "state": "COMMENTED",
+            "commit_id": "46eded2465b47548d0a72125085a679d188357ff",
+            "submitted_at": "2026-11-28T18:17:19Z"
+          },
+          {
+            "id": 6099769384,
+            "node_id": "PRR_kwDOVrts7s8AAAABa5MYKA",
+            "state": "COMMENTED",
+            "commit_id": "b90d21f809881502afa85991440c0fc2cc209b30",
+            "submitted_at": "2026-11-28T19:33:08Z"
+          }
+        ],
+        "latest_comments": [
+          {
+            "id": 6099112998,
+            "updated_at": "2026-11-28T16:45:13Z"
+          },
+          {
+            "id": 7243576927,
+            "updated_at": null
+          },
+          {
+            "id": 6099504792,
+            "updated_at": "2026-11-28T18:14:20Z"
+          },
+          {
+            "id": 6099514916,
+            "updated_at": "2026-11-28T18:17:19Z"
+          },
+          {
+            "id": 7244337928,
+            "updated_at": null
+          },
+          {
+            "id": 6099769384,
+            "updated_at": "2026-11-28T19:33:08Z"
+          },
+          {
+            "id": 7246531591,
+            "updated_at": null
+          },
+          {
+            "id": 7247125460,
+            "updated_at": null
+          },
+          {
+            "id": 7247192785,
+            "updated_at": null
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "latest_item_timestamp_note": "GitHub connector returned no created_at or updated_at for issue comments 7246531591, 7247125460 and 7247192785; the external contribution itself states 2026-11-28 22:26 UTC."
+      },
+      "outcome": "Preserved the dated Calculus #14 Appendix A response and independently verified the claimed restatements in the next public PDF.",
+      "processed_at": "2026-11-28T23:11:12.271Z",
+      "merged": true,
+      "observed_merged": true,
+      "observed_merge_sha": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+      "source_pins": {
+        "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "glp_main": "cab0e7f01b7df335c4393424b23ee3a7eca5df8f",
+        "glp_papers": "42e50330fc3539db4812f3fc7dbcf72124d685e0",
+        "calculus_pdf_blob": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8",
+        "calculus_pdf_sha256": "824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07",
+        "calculus_pdf_bytes": 544158,
+        "calculus_pdf_pages": 15,
+        "pr227_head": "b90d21f809881502afa85991440c0fc2cc209b30",
+        "pr227_merge": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+        "pr237_previous_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "pr237_head": "05420e7272eddf9c4c86074478dd0fc1ea218264",
+        "pr237_tree": "c2696f0f1ee9a2f17c3d2b60c1a469d38327bfc1",
+        "report_blob": "28e1c5cc22a51135884c0bc23dfbdd8ff435a00d",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+        "comment": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7247125460",
+        "publication": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/180-calculus-appendix-verification-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/180-calculus-appendix-verification-20261128.json"
+      }
+    },
+    {
+      "delivery_id": "0f6a167a-eb80-11f1-8ec0-bdf17240bc1e",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 237,
+      "head_sha": "05420e7272eddf9c4c86074478dd0fc1ea218264",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "outcome": "Own publication update created by this run. Recorded without an additional review or reply loop.",
+      "processed_at": "2026-11-28T23:11:12.271Z",
+      "merged": false,
+      "observed_merged": false,
+      "observed_merge_sha": null,
+      "source_pins": {
+        "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "glp_main": "cab0e7f01b7df335c4393424b23ee3a7eca5df8f",
+        "glp_papers": "42e50330fc3539db4812f3fc7dbcf72124d685e0",
+        "calculus_pdf_blob": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8",
+        "calculus_pdf_sha256": "824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07",
+        "calculus_pdf_bytes": 544158,
+        "calculus_pdf_pages": 15,
+        "pr227_head": "b90d21f809881502afa85991440c0fc2cc209b30",
+        "pr227_merge": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+        "pr237_previous_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "pr237_head": "05420e7272eddf9c4c86074478dd0fc1ea218264",
+        "pr237_tree": "c2696f0f1ee9a2f17c3d2b60c1a469d38327bfc1",
+        "report_blob": "28e1c5cc22a51135884c0bc23dfbdd8ff435a00d",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/180-calculus-appendix-verification-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/180-calculus-appendix-verification-20261128.json"
+      }
     }
   ],
   "source_observed_after_event": {
-    "audit_main": "3813adc83530dd9a7040558ca7307b8897433f5a",
-    "audit_main_tree": "c11a386142ce3bd9113d9376293914748be462dd",
-    "pr202_head": "4a8405aa93e6ba464fa43dd8fbe7eb4e9338cc85",
-    "pr202_base": "285a35ec85b3de6169dcdd9c4c6927b370f33de9",
-    "pr202_merge": "9ca68e745e709a99d04c98edc8991dc44bb6b1d9",
-    "pr183_head": "9b8bacbd8abba4eb0b4c4140bac2dffbdda176dc",
-    "pr203_head": "252c922d1a637c535aab1ffd712a0276b7b1025d",
-    "glp_main": "9dd8725a7d104c8ce8057b547e153c2febcfd794",
-    "glp_main_tree": "6fb5e03c9a2a030eadf8532d7207a889703331e4",
-    "glp_papers": "9239f0e8eb500be81143a3e77ec282635faf6d2b",
-    "vmat_pdf_blob": "ee1374b7bc994f6fe6c7ce3bd9cc6e57f71e65f8",
-    "vmat_pdf_sha256": "3666d700e2c1d08e2c693ced1e1e5b0be13f25c8e51b34af24d706871aec5996",
-    "public_gsc_pdf_blob": "1e9ef48c1e87a752a21bef38305febc3927ea586",
-    "knowledge_schema_blob": "fe7eac08573965414e69843ee9a1c17a12f852fd",
-    "knowledge_term_blob": "993e6401b8b0d85b1c15114eed9c85c9b8571c78",
-    "notes_pragmas_blob": "a33397dc32895c9777481757ca48fddfabaa38f6",
-    "villagers_names_blob": "ea6a8f381f63c7a8292c20957af7719bdbceb55f",
-    "calculus_names_blob": "3af992856bef66f82f9672c1681859fcb691376c",
+    "observed_at": "2026-11-28T23:11:12.271Z",
+    "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+    "glp_main": "cab0e7f01b7df335c4393424b23ee3a7eca5df8f",
+    "glp_papers": "42e50330fc3539db4812f3fc7dbcf72124d685e0",
+    "calculus_pdf_blob": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8",
+    "calculus_pdf_sha256": "824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07",
+    "calculus_pdf_bytes": 544158,
+    "calculus_pdf_pages": 15,
+    "pr227_head": "b90d21f809881502afa85991440c0fc2cc209b30",
+    "pr227_merge": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+    "pr237_previous_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+    "pr237_head": "05420e7272eddf9c4c86074478dd0fc1ea218264",
+    "pr237_tree": "c2696f0f1ee9a2f17c3d2b60c1a469d38327bfc1",
+    "report_blob": "28e1c5cc22a51135884c0bc23dfbdd8ff435a00d",
     "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
-    "status_table_blob": "c7edb26e5dd13512b4ed7b57955a2544a239d7d0",
-    "pr203_report_blob": "97f0d93bea7f74a840516e767b8b7730026610cd",
-    "observed_at": "2026-11-28T12:23:00Z",
-    "glp_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
-    "glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
-    "pr222_head": "98bd6335745bedbfddd8f0aca93e99fe17fb2c53",
-    "pr224_merge": "3813adc83530dd9a7040558ca7307b8897433f5a",
-    "pr225_head": "8a5b7d1a88c17db907314d4c7bfe1b9aa8e604c8",
-    "pr158_head": "540ae62d4d659b19bc57d583b68385853d55cec1",
-    "pr175_head": "41be6f76dffefe9721eeda7e671b68e89c2ad144",
-    "pr28_head": "641d4a705ce9658f777a20c2a80d564201d523ad",
-    "pr30_head": "00e460aaacd5fe4f28cead26af6247c5a242077a",
-    "pr141_head": "e33b7775a6ac87addc79290eb02e929666e75f71",
-    "pr180_head": "c022c6646f74942fbc1d3e2ebf84539a571a13fb",
-    "pr56_head": "0491df9bdae1bb067cddb6a7bebd0721aa40e243",
-    "pr77_head": "f410982e6092e2f27504994aa933fce0cee91622",
-    "pr178_head": "8cc907b65972d6942bdf9668cd290ae1dff4b3fe",
-    "pr181_head": "2f621f6f83a864edbbc02e834bce950ee6842403",
-    "calculus_pdf_blob": "54a108de07277e7a4960e12f284f304ce39b506e"
+    "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+    "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
   },
   "ledger_reconciliation": {
     "observed_at": "2026-11-20T23:33:01.864Z",
@@ -25183,68 +25352,23 @@
     "notes": "Reconciled merged revision (14) review, captured three attributed project replies, and opened PR #190 with independent inherited-act replay and a regenerated status table. Existing findings remain open."
   },
   "latest_source_observed": {
+    "observed_at": "2026-11-28T23:11:12.271Z",
     "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
-    "pr202_head": "4a8405aa93e6ba464fa43dd8fbe7eb4e9338cc85",
-    "pr202_base": "285a35ec85b3de6169dcdd9c4c6927b370f33de9",
-    "pr202_merge": "9ca68e745e709a99d04c98edc8991dc44bb6b1d9",
-    "pr183_head": "9b8bacbd8abba4eb0b4c4140bac2dffbdda176dc",
-    "pr203_head": "252c922d1a637c535aab1ffd712a0276b7b1025d",
-    "glp_main": "6f3fbe087704b3f37cda89af29dfde9d373d71b7",
-    "glp_main_tree": "6fb5e03c9a2a030eadf8532d7207a889703331e4",
-    "glp_papers": "63f6a723b95b9c12942d652674312bf23ce7b63c",
-    "vmat_pdf_blob": "ee1374b7bc994f6fe6c7ce3bd9cc6e57f71e65f8",
-    "vmat_pdf_sha256": "3666d700e2c1d08e2c693ced1e1e5b0be13f25c8e51b34af24d706871aec5996",
-    "public_gsc_pdf_blob": "1e9ef48c1e87a752a21bef38305febc3927ea586",
-    "knowledge_schema_blob": "fe7eac08573965414e69843ee9a1c17a12f852fd",
-    "knowledge_term_blob": "993e6401b8b0d85b1c15114eed9c85c9b8571c78",
-    "notes_pragmas_blob": "a33397dc32895c9777481757ca48fddfabaa38f6",
-    "villagers_names_blob": "ea6a8f381f63c7a8292c20957af7719bdbceb55f",
-    "calculus_names_blob": "3af992856bef66f82f9672c1681859fcb691376c",
+    "glp_main": "cab0e7f01b7df335c4393424b23ee3a7eca5df8f",
+    "glp_papers": "42e50330fc3539db4812f3fc7dbcf72124d685e0",
+    "calculus_pdf_blob": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8",
+    "calculus_pdf_sha256": "824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07",
+    "calculus_pdf_bytes": 544158,
+    "calculus_pdf_pages": 15,
+    "pr227_head": "b90d21f809881502afa85991440c0fc2cc209b30",
+    "pr227_merge": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+    "pr237_previous_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+    "pr237_head": "05420e7272eddf9c4c86074478dd0fc1ea218264",
+    "pr237_tree": "c2696f0f1ee9a2f17c3d2b60c1a469d38327bfc1",
+    "report_blob": "28e1c5cc22a51135884c0bc23dfbdd8ff435a00d",
     "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
     "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
-    "pr203_report_blob": "97f0d93bea7f74a840516e767b8b7730026610cd",
-    "observed_at": "2026-11-28T22:34:14.712Z",
-    "glp_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
-    "glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
-    "pr222_head": "1c353f222d4129b5c2f321382a91138e9d570f39",
-    "pr224_merge": "3813adc83530dd9a7040558ca7307b8897433f5a",
-    "pr225_head": "ee6b1f31d19f3efd98f62429bbff76ccc56097e5",
-    "pr158_head": "540ae62d4d659b19bc57d583b68385853d55cec1",
-    "pr175_head": "41be6f76dffefe9721eeda7e671b68e89c2ad144",
-    "pr28_head": "641d4a705ce9658f777a20c2a80d564201d523ad",
-    "pr30_head": "00e460aaacd5fe4f28cead26af6247c5a242077a",
-    "pr141_head": "e33b7775a6ac87addc79290eb02e929666e75f71",
-    "pr180_head": "c022c6646f74942fbc1d3e2ebf84539a571a13fb",
-    "pr56_head": "0491df9bdae1bb067cddb6a7bebd0721aa40e243",
-    "pr77_head": "f410982e6092e2f27504994aa933fce0cee91622",
-    "pr178_head": "8cc907b65972d6942bdf9668cd290ae1dff4b3fe",
-    "pr181_head": "2f621f6f83a864edbbc02e834bce950ee6842403",
-    "calculus_pdf_blob": "a6e7d82ae880802d5e1941c42b2deec13d054e68",
-    "pr227_head": "b90d21f809881502afa85991440c0fc2cc209b30",
-    "pr236_head": "eca4fc162268dd68eec9de2c4c806bddb02f0fd7",
-    "pr236_merge": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
-    "cssn_pdf_blob": "5cb6ccfed8890b471c9fe375b20d60c955207af4",
-    "children_term_blob": "eda6d4db3ac950837e915d322580a139e2b2f811",
-    "children_app_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
-    "calc_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
-    "pr227_merge": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
-    "pr222_merge": "83ac2458a6d9347719e6fd6a1b6f07b2da02a1fd",
-    "pr221_head": "2534f864986fcf2321386a36730f3769c2d7c138",
-    "pr221_merge": "30a3ea482d7a002274e0661fca94d3c19566f494",
-    "pr225_merge": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
-    "publication_head": "fe89883eee5607625e51aa2ee7890b8ce64eff3c",
-    "publication_report_blob": "5fcfcf3f6945930dc28bcb7cfc387f94ef602ded",
-    "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671",
-    "pr237_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
-    "calculus_pdf_sha256": "146964af4a434a91c3f45f1b475d9c57ef33255a3ffeb101cff5141e2a022dde",
-    "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
-    "previous_calculus_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
-    "previous_glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
-    "pr239_head": "552bf7f1548a08f7d140452139809baf292c6d86",
-    "pr239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
-    "pr243_head": "4a66e913e34e6af99f7eaa198d952b966b822f95",
-    "pr243_merge": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
-    "report_blob": "b2cb084313cb24a3247b0c8306cd660ba563ccd9"
+    "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
   },
   "discussion_versions": {
     "27": {
@@ -25730,7 +25854,7 @@
       "latest_item_at": null
     },
     "227": {
-      "comments": 7,
+      "comments": 9,
       "reviews": 4,
       "review_threads": 0,
       "comment_ids": [
@@ -25740,7 +25864,9 @@
         6099514916,
         7244337928,
         6099769384,
-        7246531591
+        7246531591,
+        7247125460,
+        7247192785
       ],
       "review_ids": [
         "PRR_kwDOVrts7s8AAAABa4kUJg",
@@ -25785,7 +25911,7 @@
         },
         {
           "id": 7243576927,
-          "updated_at": "2026-11-28T18:09:41Z"
+          "updated_at": null
         },
         {
           "id": 6099504792,
@@ -25797,7 +25923,7 @@
         },
         {
           "id": 7244337928,
-          "updated_at": "2026-11-28T19:09:55Z"
+          "updated_at": null
         },
         {
           "id": 6099769384,
@@ -25806,11 +25932,19 @@
         {
           "id": 7246531591,
           "updated_at": null
+        },
+        {
+          "id": 7247125460,
+          "updated_at": null
+        },
+        {
+          "id": 7247192785,
+          "updated_at": null
         }
       ],
       "inline_versions": [],
       "latest_item_at": null,
-      "latest_item_timestamp_note": "GitHub connector returned no created_at or updated_at for issue comment 7246531591; the contribution itself states 2026-11-28 21:14–22:03 UTC."
+      "latest_item_timestamp_note": "GitHub connector returned no created_at or updated_at for issue comments 7246531591, 7247125460 and 7247192785; the external contribution itself states 2026-11-28 22:26 UTC."
     },
     "236": {
       "comments": 0,
