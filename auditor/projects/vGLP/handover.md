@@ -1,3 +1,7 @@
+## Stage 179 — Calculus (21) and Compiling GC (5) — 28 November 2026 UTC
+
+[PR #243](https://github.com/udi-shapiro/Grassroots-Audit/pull/243) merged at `5336c0604fd0b8eecacb995c41967a8b1ee79207`. The reported Stand, Cancel and source-semantics checks refer to the supplied Compiling GC (5) manuscript. Verify them and the received approval, request-key and finite generation findings #240–#242 against the matching public edition. The lower theorem at #208 and paired-delivery runtime still require their own checks. The published Calculus Figure 2 names Volition Elicitation as reference [9]. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json)
+
 ## Stage 177 — Reconcile audit publications — 28 November 2026 UTC
 
 [PR #221](https://github.com/udi-shapiro/Grassroots-Audit/pull/221) merged at `30a3ea48`. Its mathematical report and vGLP report match the earlier checked blobs. The index cross-references #216 and #220. Compare a matching public Compiling GC edition, verify #208's lower theorem, #215's locked Stand case, #216's correspondence and the paired-delivery runtime case. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/177-calculus-vglp-villagers-merge-20261128.json)

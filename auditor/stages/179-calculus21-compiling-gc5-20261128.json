@@ -1,0 +1,364 @@
+{
+  "stage": 179,
+  "recorded_at": "2026-11-28T22:34:14.712Z",
+  "title": "Reconcile Calculus (21) and Compiling GC (5)",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "processed_events": [
+    {
+      "delivery_id": "ffdca420-eb7a-11f1-8a0d-1a97d456be0b",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "comment_id": null,
+      "pull_request_number": 239,
+      "head_sha": "552bf7f1548a08f7d140452139809baf292c6d86",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "merged": false,
+      "observed_merged": true,
+      "observed_merge_sha": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+      "processed_at": "2026-11-28T22:34:14.712Z",
+      "outcome": "Already merged. Matched all six final-head blobs. Public Calculus (21) corroborates selected #14 wording changes and retains the Recover repair. Two finite paper-rule controls agree with the binder and datatype witnesses. #84, #212 and #238 remain open.",
+      "source_pins": {
+        "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "glp_main": "6f3fbe087704b3f37cda89af29dfde9d373d71b7",
+        "glp_papers": "63f6a723b95b9c12942d652674312bf23ce7b63c",
+        "calculus_pdf_blob": "a6e7d82ae880802d5e1941c42b2deec13d054e68",
+        "calculus_pdf_sha256": "146964af4a434a91c3f45f1b475d9c57ef33255a3ffeb101cff5141e2a022dde",
+        "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "previous_calculus_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+        "previous_glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+        "pr239_head": "552bf7f1548a08f7d140452139809baf292c6d86",
+        "pr239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+        "pr243_head": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+        "pr243_merge": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "pr237_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "report_blob": "b2cb084313cb24a3247b0c8306cd660ba563ccd9",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/239",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/179-calculus21-compiling-gc5-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json"
+      }
+    },
+    {
+      "delivery_id": "0dc1de66-eb7b-11f1-8711-c4ab9976b5ed",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "comment_id": null,
+      "pull_request_number": 239,
+      "head_sha": "552bf7f1548a08f7d140452139809baf292c6d86",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "merged": true,
+      "observed_merged": true,
+      "observed_merge_sha": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+      "processed_at": "2026-11-28T22:34:14.712Z",
+      "outcome": "Already merged. Matched all six final-head blobs. Public Calculus (21) corroborates selected #14 wording changes and retains the Recover repair. Two finite paper-rule controls agree with the binder and datatype witnesses. #84, #212 and #238 remain open.",
+      "source_pins": {
+        "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "glp_main": "6f3fbe087704b3f37cda89af29dfde9d373d71b7",
+        "glp_papers": "63f6a723b95b9c12942d652674312bf23ce7b63c",
+        "calculus_pdf_blob": "a6e7d82ae880802d5e1941c42b2deec13d054e68",
+        "calculus_pdf_sha256": "146964af4a434a91c3f45f1b475d9c57ef33255a3ffeb101cff5141e2a022dde",
+        "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "previous_calculus_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+        "previous_glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+        "pr239_head": "552bf7f1548a08f7d140452139809baf292c6d86",
+        "pr239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+        "pr243_head": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+        "pr243_merge": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "pr237_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "report_blob": "b2cb084313cb24a3247b0c8306cd660ba563ccd9",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/239",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/179-calculus21-compiling-gc5-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json"
+      }
+    },
+    {
+      "delivery_id": "6067b550-eb7b-11f1-9846-f450a289bd27",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "comment_id": null,
+      "pull_request_number": 243,
+      "head_sha": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "merged": false,
+      "observed_merged": true,
+      "observed_merge_sha": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+      "processed_at": "2026-11-28T22:34:14.712Z",
+      "outcome": "Already merged. Matched all four final-head blobs. The report's Compiling GC (5) verifications and new findings are scoped to its supplied manuscript. The matching edition was not located on public GLP papers. The lower theorem and paired-delivery runtime remain pending.",
+      "source_pins": {
+        "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "glp_main": "6f3fbe087704b3f37cda89af29dfde9d373d71b7",
+        "glp_papers": "63f6a723b95b9c12942d652674312bf23ce7b63c",
+        "calculus_pdf_blob": "a6e7d82ae880802d5e1941c42b2deec13d054e68",
+        "calculus_pdf_sha256": "146964af4a434a91c3f45f1b475d9c57ef33255a3ffeb101cff5141e2a022dde",
+        "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "previous_calculus_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+        "previous_glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+        "pr239_head": "552bf7f1548a08f7d140452139809baf292c6d86",
+        "pr239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+        "pr243_head": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+        "pr243_merge": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "pr237_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "report_blob": "b2cb084313cb24a3247b0c8306cd660ba563ccd9",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/243",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/179-calculus21-compiling-gc5-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json"
+      }
+    },
+    {
+      "delivery_id": "6ce244f8-eb7b-11f1-92da-523bf5cde350",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "comment_id": null,
+      "pull_request_number": 243,
+      "head_sha": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "merged": true,
+      "observed_merged": true,
+      "observed_merge_sha": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+      "processed_at": "2026-11-28T22:34:14.712Z",
+      "outcome": "Already merged. Matched all four final-head blobs. The report's Compiling GC (5) verifications and new findings are scoped to its supplied manuscript. The matching edition was not located on public GLP papers. The lower theorem and paired-delivery runtime remain pending.",
+      "source_pins": {
+        "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "glp_main": "6f3fbe087704b3f37cda89af29dfde9d373d71b7",
+        "glp_papers": "63f6a723b95b9c12942d652674312bf23ce7b63c",
+        "calculus_pdf_blob": "a6e7d82ae880802d5e1941c42b2deec13d054e68",
+        "calculus_pdf_sha256": "146964af4a434a91c3f45f1b475d9c57ef33255a3ffeb101cff5141e2a022dde",
+        "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "previous_calculus_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+        "previous_glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+        "pr239_head": "552bf7f1548a08f7d140452139809baf292c6d86",
+        "pr239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+        "pr243_head": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+        "pr243_merge": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "pr237_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "report_blob": "b2cb084313cb24a3247b0c8306cd660ba563ccd9",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/243",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/179-calculus21-compiling-gc5-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json"
+      }
+    },
+    {
+      "delivery_id": "a0071bba-eb7b-11f1-8c64-ce0b560cb911",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "comment_id": null,
+      "pull_request_number": 237,
+      "head_sha": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "merged": false,
+      "observed_merged": false,
+      "observed_merge_sha": null,
+      "processed_at": "2026-11-28T22:34:14.712Z",
+      "outcome": "Reconciled the prior audit publication with main and added the public edition checks. The exact head is mergeable and awaits independent review. No reply or review was posted in response to the publication's own synchronize event.",
+      "source_pins": {
+        "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "glp_main": "6f3fbe087704b3f37cda89af29dfde9d373d71b7",
+        "glp_papers": "63f6a723b95b9c12942d652674312bf23ce7b63c",
+        "calculus_pdf_blob": "a6e7d82ae880802d5e1941c42b2deec13d054e68",
+        "calculus_pdf_sha256": "146964af4a434a91c3f45f1b475d9c57ef33255a3ffeb101cff5141e2a022dde",
+        "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "previous_calculus_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+        "previous_glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+        "pr239_head": "552bf7f1548a08f7d140452139809baf292c6d86",
+        "pr239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+        "pr243_head": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+        "pr243_merge": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+        "pr237_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+        "report_blob": "b2cb084313cb24a3247b0c8306cd660ba563ccd9",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+        "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/179-calculus21-compiling-gc5-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json"
+      }
+    }
+  ],
+  "source_pins": {
+    "audit_main": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+    "glp_main": "6f3fbe087704b3f37cda89af29dfde9d373d71b7",
+    "glp_papers": "63f6a723b95b9c12942d652674312bf23ce7b63c",
+    "calculus_pdf_blob": "a6e7d82ae880802d5e1941c42b2deec13d054e68",
+    "calculus_pdf_sha256": "146964af4a434a91c3f45f1b475d9c57ef33255a3ffeb101cff5141e2a022dde",
+    "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+    "previous_calculus_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+    "previous_glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+    "pr239_head": "552bf7f1548a08f7d140452139809baf292c6d86",
+    "pr239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+    "pr243_head": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+    "pr243_merge": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+    "pr237_head": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+    "report_blob": "b2cb084313cb24a3247b0c8306cd660ba563ccd9",
+    "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "status_table_blob": "5097e48fe6af26a9345c30dc3b5016411eae72b3",
+    "status_table_sha256": "dd572ca4f82b419727a44ace30fe5d2edc5846acc4f9edc3f9f5413020386671"
+  },
+  "pull_requests": {
+    "237": {
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237",
+      "head_sha": "ff8ef06f2324792fd769ec652d02d61fbfd25bba",
+      "base_sha": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+      "state": "open",
+      "merged_at": null,
+      "merge_sha": null,
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "independent_github_review_observed": false,
+      "outcome": "Reconciled the prior audit publication with main and added the public edition checks. The exact head is mergeable and awaits independent review. No reply or review was posted in response to the publication's own synchronize event."
+    },
+    "239": {
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/239",
+      "head_sha": "552bf7f1548a08f7d140452139809baf292c6d86",
+      "base_sha": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+      "state": "closed",
+      "merged_at": "2026-11-28T22:28:36Z",
+      "merge_sha": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "independent_github_review_observed": false,
+      "outcome": "Already merged. Matched all six final-head blobs. Public Calculus (21) corroborates selected #14 wording changes and retains the Recover repair. Two finite paper-rule controls agree with the binder and datatype witnesses. #84, #212 and #238 remain open."
+    },
+    "243": {
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/243",
+      "head_sha": "4a66e913e34e6af99f7eaa198d952b966b822f95",
+      "base_sha": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+      "state": "closed",
+      "merged_at": "2026-11-28T22:31:15Z",
+      "merge_sha": "5336c0604fd0b8eecacb995c41967a8b1ee79207",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "independent_github_review_observed": false,
+      "outcome": "Already merged. Matched all four final-head blobs. The report's Compiling GC (5) verifications and new findings are scoped to its supplied manuscript. The matching edition was not located on public GLP papers. The lower theorem and paired-delivery runtime remain pending."
+    }
+  },
+  "findings": {
+    "closed": [
+      226
+    ],
+    "open": [
+      84,
+      212,
+      238,
+      240,
+      241,
+      242
+    ]
+  },
+  "executed_checks": [
+    "Git blob and SHA-256 of public Calculus PDF, pdfinfo and pdftotext -layout, 15 pages and 543627 bytes.",
+    "Two finite Python rule models for binder capture and datatype equality.",
+    "python3 bin/status.py at both merge pins and the reconciled PR #237, each byte-identical to its published table."
+  ],
+  "verification_scope": {
+    "calculus": "Inspected public PDF wording and rules, and executed two bounded rule models. The 106-contract compiler results in review (21) were read as the earlier audit's results and no compiler replay was executed in this run.",
+    "compiling_gc": "Inspected the merged review, issue index and source registry. The report gives supplied manuscript SHA-256 a89666ff9cc1f406e73bf158f0849ea75b58f6579dcf043b6015dea3de5233c6, 27 pages. No matching public compiler PDF located. The vGLP PDF blob was identified, but its binary rendering and theorem-level comparisons were not re-executed."
+  },
+  "next_work": [
+    "Review PR #237 at its current head before merge.",
+    "Check the public Compiling GC (5) text when published, including Stand, Cancel, source correspondence and the three new findings.",
+    "Retain the separate lower theorem and paired-delivery runtime scope. Verify public Calculus repairs for binder capture and datatype symmetry as published."
+  ]
+}
