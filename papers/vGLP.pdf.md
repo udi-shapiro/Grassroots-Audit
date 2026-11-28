@@ -1,5 +1,9 @@
 # Audit report: papers/vGLP.pdf
 
+## Compiling GC revision (5), 28 November 2026
+
+The [updated mathematical review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md) compares the current 27-page compiler paper with Calculus (21) and the 82-page OSPM. The revised manuscripts agree on induced transactions and their classes. The empty-lock and class-specific cancellation changes repair the previous Stand and Cancel examples. Three findings concern received approval, the existence of a requested class, and finite generation of implications for set-valued input. The update also identifies the exact OSPM arrows and the related change to Calculus Figure 2.
+
 ## Compiling GC revision (4), 28 November 2026
 
 Date: 2026-11-28
@@ -217,6 +221,8 @@ The repository is private; the change becomes public with the next published Com
 
 27 November 2026, supplied revision (3). The two-map theorem ends at vGLP. The lower companion result remains outstanding. [Full verification](.review-files/revision-3/CompilingGC_1_OSPM_Review.md)
 
+28 November 2026, revision (5). Theorem 7.1 still ends at vGLP. Figure 2 of Calculus (21) cites OSPM for a third arrow and composition. The report identifies the separate theorem needed for the new interface and traces the source-role restrictions. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md)
+
 ## Finding 7: Protocol preconditions need uniform decidability
 
 Severity: high
@@ -235,6 +241,8 @@ Corrected: the project cites its commit `be590e1`, moving the effective-contract
 
 28 November 2026 — Partly verified on revision (4). Definition 4.4(7) excludes the reported halting-membership witness and 4.4(5) makes the alternative-act test finite. At a locked agent, however, Stand requires the whole request to be empty. Membership and local enumeration do not decide emptiness. The new review gives an effective singleton-or-empty family and the one-guard repair. Specify a computable identifier order as well. [Verification](.review-files/revision-4/CompilingGC_4_Mathematical_Review_2026-11-28.md#2-stand-still-needs-an-emptiness-test-when-the-initiator-is-locked)
 
+28 November 2026, revision (5). The locked empty-request witness is excluded by 4.9(3), and §4 fixes a decidable total order. Finding 11 concerns a distinct semantic-class test for ordinary requests. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md)
+
 ## Finding 8: Compiling GC and Calculus disagree on source transitions and classes
 
 Severity: high
@@ -249,6 +257,8 @@ Awaiting a project response.
 
 28 November 2026 — Checked both supplied manuscripts, including Compiling GC 2.4, 2.6 and 4.1–4.2, and Calculus 7 and 9. The earlier computable-head issue is tracked separately in [#211](https://github.com/udi-shapiro/Grassroots-Audit/issues/211).
 
+28 November 2026, revision (5). Verified on the supplied editions. Compiling GC 2.7, 2.9 and 4.1 agree with Calculus 9 and 11 on the two reported witnesses. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md)
+
 ## Finding 9: Cancel can end a standing approval for a different class
 
 Severity: medium
@@ -262,3 +272,53 @@ Awaiting a project response.
 ### Verification
 
 28 November 2026 — Checked the cancellation while the initiating guard held an undecided two-person U attempt. V lost its standing approval without any V attempt being cancelled or committed.
+
+28 November 2026, revision (5). Verified on the supplied edition. Rule 4.12(16) ends the ordinary request and answers, while 4.7 consumes the standing approval for the cancelled class alone. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md)
+
+<a id="compiling-gc-10"></a>
+
+## Finding 10: A received approval can violate the platform mapping’s acquaintance condition
+
+Severity: high
+
+Compiling GC (5), Definitions 4.1, 4.11(7), 4.13 and 6.2, Theorem 6.4. Let p and q guard an act adding seen(r) at p, with p:peer(q), q:peer(p) and q:listed(r) as its body. Let q initiate. The received question at p can be answered yes before p knows r. As a possible initiator p names r, so 4.13 forbids the approval class that 6.2 adds on reading that yes. Distinguish naming an agent when originating a request from approving the received attempt, and verify the platform map on this prefix. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md) · [Issue #240](https://github.com/udi-shapiro/Grassroots-Audit/issues/240)
+
+### Answer
+
+Awaiting a project response.
+
+### Verification
+
+28 November 2026. Checked against Compiling GC (5) and Calculus (21). The report gives the source implication, proof obligation and proposed repair.
+
+<a id="compiling-gc-11"></a>
+
+## Finding 11: Request dispatch needs a class for keys with no induced transaction
+
+Severity: high
+
+Compiling GC (5), Definitions 2.6–2.9, 4.3–4.4 and §6. A proper ground instance may induce no transaction. Let a guarded act add done(e) at p, with peer(q) and seed(n) at p and a bounded first-halt test on (e,n) at q. The key (name,participants,head) omits n. It names a genuine transaction class exactly if the machine e halts, even though the local instance with seed(0) is ready for every e. Specify an operational semantics for syntactic keys with no induced transaction or restrict admissible keys with a uniform validity test. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md) · [Issue #241](https://github.com/udi-shapiro/Grassroots-Audit/issues/241)
+
+### Answer
+
+Awaiting a project response.
+
+### Verification
+
+28 November 2026. Checked against Compiling GC (5) and Calculus (21). The report gives the source implication, proof obligation and proposed repair.
+
+<a id="compiling-gc-12"></a>
+
+## Finding 12: Give a finite Request rule for set-valued agent identifiers
+
+Severity: high
+
+Compiling GC (5), Appendix A pp. 13–14, Lemma 4.14. A person may supply a value of type Set(Key) named from the head, with provenance in another participant’s positive primitive body. The printed construction uses one variable and an acquaintance input for every agent in it, and one implication per shape. Cardinality is unbounded across populations. Give a finite set-valued rule with provenance, including the empty-set case, or qualify the theorem’s input language. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md) · [Issue #242](https://github.com/udi-shapiro/Grassroots-Audit/issues/242)
+
+### Answer
+
+Awaiting a project response.
+
+### Verification
+
+28 November 2026. Checked against Compiling GC (5) and Calculus (21). The report gives the source implication, proof obligation and proposed repair.
