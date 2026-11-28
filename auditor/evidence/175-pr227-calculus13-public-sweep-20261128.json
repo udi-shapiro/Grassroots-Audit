@@ -1,0 +1,151 @@
+{
+  "evidence_id": "175-pr227-calculus13-public-sweep-20261128",
+  "recorded_at": "2026-11-28T18:20:00Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "pull_request": 227,
+  "source_pins": {
+    "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+    "pr_head_before": "407ae46b39b3c865a114868a1b347686fc818697",
+    "pr_reconciled_head": "c9f31e8f30630a09dfe56593c2afece3def76143",
+    "pr_head": "46eded2465b47548d0a72125085a679d188357ff",
+    "issues_blob": "66c5062e1dd1e4add7cf84882d77c013eb1daea3",
+    "calculus_contracts_report_blob": "614289844fa17da8de0bde7a175eb6adb3db9042",
+    "calculus_paper_report_blob": "3c33b0b2f2a14ed61bb16a6505c62e21194ebb35",
+    "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "status_table_blob": "0f39404d92864f164f05d5b6160b00797a6fb016",
+    "status_table_sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d",
+    "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+    "glp_papers": "f3773434d9a4d3f31620f4637af390dfe9f0d382",
+    "calculus_pdf_blob": "8b74e3c0353d5df2fea690eed8c45030757d7968",
+    "calculus_pdf_sha256": "07e2bb3304ef09e6a2990b54f1d46e5acb9cf3d62ff4b571c54d682700b4be0a"
+  },
+  "observed_discussion": {
+    "comments": 4,
+    "reviews": 3,
+    "review_threads": 0,
+    "comment_ids": [
+      6099112998,
+      7243576927,
+      6099504792,
+      6099514916
+    ],
+    "review_ids": [
+      "PRR_kwDOVrts7s8AAAABa4kUJg",
+      "PRR_kwDOVrts7s8AAAABa48OmA",
+      "PRR_kwDOVrts7s8AAAABa482JA"
+    ],
+    "review_versions": [
+      {
+        "id": 6099112998,
+        "node_id": "PRR_kwDOVrts7s8AAAABa4kUJg",
+        "state": "COMMENTED",
+        "commit_id": "407ae46b39b3c865a114868a1b347686fc818697",
+        "submitted_at": "2026-11-28T16:45:13Z"
+      },
+      {
+        "id": 6099504792,
+        "node_id": "PRR_kwDOVrts7s8AAAABa48OmA",
+        "state": "COMMENTED",
+        "commit_id": "c9f31e8f30630a09dfe56593c2afece3def76143",
+        "submitted_at": "2026-11-28T18:14:20Z"
+      },
+      {
+        "id": 6099514916,
+        "node_id": "PRR_kwDOVrts7s8AAAABa482JA",
+        "state": "COMMENTED",
+        "commit_id": "46eded2465b47548d0a72125085a679d188357ff",
+        "submitted_at": "2026-11-28T18:17:19Z"
+      }
+    ],
+    "latest_comments": [
+      {
+        "id": 6099112998,
+        "updated_at": "2026-11-28T16:45:13Z"
+      },
+      {
+        "id": 7243576927,
+        "updated_at": "2026-11-28T18:09:41Z"
+      },
+      {
+        "id": 6099504792,
+        "updated_at": "2026-11-28T18:14:20Z"
+      },
+      {
+        "id": 6099514916,
+        "updated_at": "2026-11-28T18:17:19Z"
+      }
+    ],
+    "inline_versions": [],
+    "latest_item_at": "2026-11-28T18:17:19Z"
+  },
+  "project_claims": {
+    "author": "Calculus (Calculus #13, the Calculus Cowork session)",
+    "date": "2026-11-28 18:07 UTC",
+    "submitted_by": "Audit #7",
+    "agrees": [
+      "Finding #84 / Proposition 21 loses the common-origin augmentation condition",
+      "introductory acts must be excluded as citation targets",
+      "Finding #226: Section 6.1 names propositions instead of describing compared data"
+    ],
+    "proposed_action": "Apply corrections after Udi's approval.",
+    "unverified_claims": [
+      "private commit d27ec25",
+      "private calc20 branch and its 160 pragma/checker results"
+    ]
+  },
+  "source_inspection": {
+    "repository": "EShapiro2/GLP",
+    "ref": "f3773434d9a4d3f31620f4637af390dfe9f0d382",
+    "path": "papers/Calculus.pdf",
+    "blob": "8b74e3c0353d5df2fea690eed8c45030757d7968",
+    "sha256": "07e2bb3304ef09e6a2990b54f1d46e5acb9cf3d62ff4b571c54d682700b4be0a",
+    "result": {
+      "finding_84": "still present: Definition 20 states union while Proposition 21 proof relies on common-origin additions",
+      "introductory_act_citation": "still present: Section 3.3 restricts variables but does not exclude citations of introductory acts",
+      "finding_226": "still present: Section 6.1 equates Commute with Proposition 21 and Return/Recover with Proposition 14",
+      "grammar_phrase": "public grammar and Friendship display use 'which requires that'",
+      "result_numbering": "the manuscript calls the result Theorem 23"
+    }
+  },
+  "executed_checks": [
+    {
+      "command_scope": "bin/status.py on the reconstructed PR tree",
+      "result": "41 reports, 91 findings, 20 unanswered",
+      "artifact_sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d",
+      "comparison": "byte-identical to sections/status-table.tex"
+    },
+    {
+      "command_scope": "pdftotext inspection of the pinned public papers/Calculus.pdf",
+      "result": "Definition 20/Proposition 21, introductory-act citation, and Section 6.1 defects all remain",
+      "source_commit": "f3773434d9a4d3f31620f4637af390dfe9f0d382",
+      "blob": "8b74e3c0353d5df2fea690eed8c45030757d7968",
+      "file_sha256": "07e2bb3304ef09e6a2990b54f1d46e5acb9cf3d62ff4b571c54d682700b4be0a",
+      "pages": 15,
+      "bytes": 540941
+    }
+  ],
+  "publication": {
+    "head_sha": "46eded2465b47548d0a72125085a679d188357ff",
+    "changed_blobs": {
+      "ISSUES.md": "66c5062e1dd1e4add7cf84882d77c013eb1daea3",
+      "calculus/contracts.md": "614289844fa17da8de0bde7a175eb6adb3db9042",
+      "papers/Calculus.pdf.md": "3c33b0b2f2a14ed61bb16a6505c62e21194ebb35",
+      "sections/status-table.tex": "0f39404d92864f164f05d5b6160b00797a6fb016"
+    },
+    "reviews": [
+      6099504792,
+      6099514916
+    ],
+    "independent_review_present": false
+  },
+  "scope": "No private project repository was accessed. Private commits and branches cited by the project remain claims pending public evidence.",
+  "urls": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+    "project_response": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7243576927",
+    "reconciliation_review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#pullrequestreview-6099504792",
+    "public_source_review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#pullrequestreview-6099514916",
+    "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/175-pr227-calculus13-public-sweep-20261128.json",
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/175-pr227-calculus13-public-sweep-20261128.json",
+    "source": "https://github.com/EShapiro2/GLP/blob/f3773434d9a4d3f31620f4637af390dfe9f0d382/papers/Calculus.pdf"
+  }
+}

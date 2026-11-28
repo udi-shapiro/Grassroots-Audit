@@ -1,3 +1,7 @@
+## Stage 175 — PR #227 Calculus response and public sweep — 28 November 2026 UTC
+
+[PR #227](https://github.com/udi-shapiro/Grassroots-Audit/pull/227) now preserves Calculus #13’s dated agreement with #84, the introductory-act citation defect and #226. The latest public PDF at `f3773434` still exhibits all three defects. The branch is reconciled with main and mergeable at `46eded24`; its 41/91/20 table reproduced byte for byte. Udi’s decision on the proposed fixes and independent exact-head review remain pending. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/175-pr227-calculus13-public-sweep-20261128.json)
+
 ## Stage 174 — CSSN (19) publication and public finite controls — 28 November 2026 UTC
 
 [PR #236](https://github.com/udi-shapiro/Grassroots-Audit/pull/236) merged the CSSN (19) audit as `6af5fde6`, publishing eight open findings [#228–#235](https://github.com/udi-shapiro/Grassroots-Audit/blob/6af5fde6b9ca26d52ec4b8261303c627282bff33/papers/CSSN.pdf.md). The post-merge public rerun parsed 43 Children schemas and passed every bounded control. The status table reproduced **40 reports, 90 findings and 20 unanswered** byte for byte. PR #236 had no PR discussion or independent GitHub review before merge, so the rerun verifies the finite control and table while the broader village, phone and simulation observations retain the report's scope. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/174-pr236-cssn-publication-20261128.json)

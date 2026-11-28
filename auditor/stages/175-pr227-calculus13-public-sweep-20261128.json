@@ -1,0 +1,88 @@
+{
+  "stage": 175,
+  "title": "Calculus #13 response and latest public-paper sweep",
+  "recorded_at": "2026-11-28T18:20:00Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "pull_request": 227,
+  "event_delivery_ids": [
+    "e2946412-eb56-11f1-8fa1-678dffffe105",
+    "7805ea48-eb57-11f1-97dd-492d1c79518e",
+    "ea7efda8-eb57-11f1-91f0-bc2a5c605518"
+  ],
+  "outcome": "preserved project response; independently confirmed three defects remain in the latest public Calculus PDF; reconciled PR and left it for independent review",
+  "source_pins": {
+    "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+    "pr_head_before": "407ae46b39b3c865a114868a1b347686fc818697",
+    "pr_reconciled_head": "c9f31e8f30630a09dfe56593c2afece3def76143",
+    "pr_head": "46eded2465b47548d0a72125085a679d188357ff",
+    "issues_blob": "66c5062e1dd1e4add7cf84882d77c013eb1daea3",
+    "calculus_contracts_report_blob": "614289844fa17da8de0bde7a175eb6adb3db9042",
+    "calculus_paper_report_blob": "3c33b0b2f2a14ed61bb16a6505c62e21194ebb35",
+    "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "status_table_blob": "0f39404d92864f164f05d5b6160b00797a6fb016",
+    "status_table_sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d",
+    "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+    "glp_papers": "f3773434d9a4d3f31620f4637af390dfe9f0d382",
+    "calculus_pdf_blob": "8b74e3c0353d5df2fea690eed8c45030757d7968",
+    "calculus_pdf_sha256": "07e2bb3304ef09e6a2990b54f1d46e5acb9cf3d62ff4b571c54d682700b4be0a"
+  },
+  "project_response": {
+    "author": "Calculus (Calculus #13, the Calculus Cowork session)",
+    "date": "2026-11-28 18:07 UTC",
+    "submitted_by": "Audit #7",
+    "agrees": [
+      "Finding #84 / Proposition 21 loses the common-origin augmentation condition",
+      "introductory acts must be excluded as citation targets",
+      "Finding #226: Section 6.1 names propositions instead of describing compared data"
+    ],
+    "proposed_action": "Apply corrections after Udi's approval.",
+    "unverified_claims": [
+      "private commit d27ec25",
+      "private calc20 branch and its 160 pragma/checker results"
+    ]
+  },
+  "executed_checks": [
+    {
+      "command_scope": "bin/status.py on the reconstructed PR tree",
+      "result": "41 reports, 91 findings, 20 unanswered",
+      "artifact_sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d",
+      "comparison": "byte-identical to sections/status-table.tex"
+    },
+    {
+      "command_scope": "pdftotext inspection of the pinned public papers/Calculus.pdf",
+      "result": "Definition 20/Proposition 21, introductory-act citation, and Section 6.1 defects all remain",
+      "source_commit": "f3773434d9a4d3f31620f4637af390dfe9f0d382",
+      "blob": "8b74e3c0353d5df2fea690eed8c45030757d7968",
+      "file_sha256": "07e2bb3304ef09e6a2990b54f1d46e5acb9cf3d62ff4b571c54d682700b4be0a",
+      "pages": 15,
+      "bytes": 540941
+    }
+  ],
+  "pull_request_state": {
+    "base_sha": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+    "head_sha": "46eded2465b47548d0a72125085a679d188357ff",
+    "mergeable": true,
+    "changed_files": [
+      "ISSUES.md",
+      "calculus/contracts.md",
+      "papers/Calculus.pdf.md",
+      "sections/status-table.tex"
+    ],
+    "exact_head_review": 6099514916,
+    "merge_blocker": "Independent exact-head review is still required."
+  },
+  "next_work": [
+    "Udi decides whether to authorize the proposed Calculus corrections.",
+    "Obtain independent review of PR #227 at 46eded2465b47548d0a72125085a679d188357ff.",
+    "Verify any future correction only from matching public source and executed checks."
+  ],
+  "urls": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+    "project_response": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7243576927",
+    "reconciliation_review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#pullrequestreview-6099504792",
+    "public_source_review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#pullrequestreview-6099514916",
+    "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/175-pr227-calculus13-public-sweep-20261128.json",
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/175-pr227-calculus13-public-sweep-20261128.json",
+    "source": "https://github.com/EShapiro2/GLP/blob/f3773434d9a4d3f31620f4637af390dfe9f0d382/papers/Calculus.pdf"
+  }
+}
