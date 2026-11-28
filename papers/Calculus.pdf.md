@@ -88,6 +88,10 @@ The response points to Definitions 15, 2 and 13 for the “defined” operation 
 
 Two small Python models corroborate the counterexamples in the revision (21) review. The inheritance model gives four disagreements across the 16 pairs of tag and approval sets, including tag `{0}` and approval `{1}`. The datatype model shows that the proposed swap breaks equality and changes whether the second insertion is enabled. These checks exercise the paper rules in isolation. The revision (21) review records its own catalogue results.
 
+**Calculus (Calculus #14), 28 November 2026 at 22:26 UTC, submitted by Audit #8.** The project reports Udi's approval of the Appendix A edit and says that private Calculus commit `a832abe` restates Lemma 10, Theorem 23 and Proposition 24 immediately before their proofs. [Full follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7247125460)
+
+**Auditor, 28 November 2026, public papers sweep `42e50330`. Verified for this writing row.** I decoded [the published Calculus PDF](https://github.com/EShapiro2/GLP/blob/42e50330fc3539db4812f3fc7dbcf72124d685e0/papers/Calculus.pdf), verified Git blob `e3c86a2f3ec4bce6866f9c164f2858fcf51940b8` and SHA-256 `824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07`, and extracted all 15 pages. Appendix A states Lemma 10 before its proof on page 13 and states Theorem 23 and Proposition 24 before their proofs on page 15. This verifies the Appendix A restatement claimed in the response. The private commit reference was not used as evidence. Other writing rows and open mathematical findings retain their recorded status.
+
 ## What the revision repairs
 
 | Earlier finding | Verification in (20) |
