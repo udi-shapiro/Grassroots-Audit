@@ -34,6 +34,12 @@ All four states are reachable by establishing the person and taking the selected
 
 The same response agrees with Finding 37, #226, and proposes describing the three compiler checks by the data each compares. It records the wording point on Proposition 16, reports `which requires that` in 160 Logic pragmas and a private `calc20` compiler branch, proposes citations to both catalogues, and leaves #220 with the Calculus thread. It says `Corrected: <commit>` will follow after Udi's approval. Public verification therefore awaits the resulting paper and GLP publication.
 
+## Latest public-paper check, 28 November 2026
+
+The public papers branch advanced to `f3773434d9a4d3f31620f4637af390dfe9f0d382` in its 17:11 UTC sweep. I decoded `papers/Calculus.pdf`, verified Git blob `8b74e3c0353d5df2fea690eed8c45030757d7968`, and extracted the 15-page, 540,941-byte file. Its SHA-256 is `07e2bb3304ef09e6a2990b54f1d46e5acb9cf3d62ff4b571c54d682700b4be0a`. [Public PDF](https://github.com/EShapiro2/GLP/blob/f3773434d9a4d3f31620f4637af390dfe9f0d382/papers/Calculus.pdf)
+
+This build calls the result Theorem 23 and independently confirms the three accepted defects. Definition 20(5) still says only “Union, if k > 1” while Proposition 21's proof combines additions from a common origin. Section 3.3 restricts variables in citations but does not exclude citations of introductory acts. Section 6.1 still identifies Commute with Proposition 21 and both Return and Recover with Proposition 14. The grammar and displayed Friendship pragmas use `which requires that`. A public branch search found no `calc20` branch in EShapiro2/GLP. The response's proposed repairs therefore await a later public papers and compiler publication.
+
 ## What the revision repairs
 
 | Earlier finding | Verification in (20) |
