@@ -1,0 +1,400 @@
+{
+  "stage": 177,
+  "recorded_at": "2026-11-28T20:41:33.000Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "title": "Reconcile Calculus, Compiling GC and Villagers publications",
+  "processed_events": [
+    {
+      "number": 227,
+      "action": "closed",
+      "delivery_id": "2c742e82-eb6b-11f1-938f-c2160fd72a2a"
+    },
+    {
+      "number": 222,
+      "action": "synchronize",
+      "delivery_id": "71a6a3a4-eb6b-11f1-9f56-4d4bc7971844"
+    },
+    {
+      "number": 222,
+      "action": "closed",
+      "delivery_id": "7dc0e870-eb6b-11f1-8cf5-832a1d34287a"
+    },
+    {
+      "number": 221,
+      "action": "synchronize",
+      "delivery_id": "8e3405b6-eb6b-11f1-99c7-1a9178fa351f"
+    },
+    {
+      "number": 221,
+      "action": "closed",
+      "delivery_id": "9163305e-eb6b-11f1-9caa-0ae338940fef"
+    },
+    {
+      "number": 225,
+      "action": "synchronize",
+      "delivery_id": "a610f144-eb6b-11f1-9992-d3c2df055014"
+    },
+    {
+      "number": 225,
+      "action": "closed",
+      "delivery_id": "aaedcc14-eb6b-11f1-8b35-958361c2b784"
+    }
+  ],
+  "source_pins": {
+    "audit_main": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+    "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+    "glp_papers": "1bfb85deaea4e0850fe5fd550f2956c0f82163b5",
+    "calculus_pdf_blob": "dac8b522cda526b9b3311ecc17e281eb75410029",
+    "calc_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+    "glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd"
+  },
+  "publications": {
+    "221": {
+      "base_sha": "83ac2458a6d9347719e6fd6a1b6f07b2da02a1fd",
+      "head_sha": "2534f864986fcf2321386a36730f3769c2d7c138",
+      "merge_sha": "30a3ea482d7a002274e0661fca94d3c19566f494",
+      "merged_at": "2026-11-28T20:37:45Z",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/221",
+      "discussion_version": {
+        "comments": 1,
+        "reviews": 1,
+        "review_threads": 0,
+        "comment_ids": [
+          6094554196
+        ],
+        "review_ids": [
+          "PRR_kwDOVrts7s8AAAABa0OEVA"
+        ],
+        "review_versions": [
+          {
+            "id": 6094554196,
+            "node_id": "PRR_kwDOVrts7s8AAAABa0OEVA",
+            "submitted_at": "2026-11-28T00:16:29Z",
+            "commit_id": "e8e2efe2aa72e78bbb0f1806edccc5d0fa887b13",
+            "state": "COMMENTED"
+          }
+        ],
+        "latest_comments": [
+          {
+            "id": 6094554196,
+            "updated_at": "2026-11-28T00:16:29Z"
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-11-28T00:16:29Z"
+      },
+      "independent_github_review_observed": false,
+      "verified_changed_blobs": {
+        "ISSUES.md": {
+          "head": "cf8c274793ad5b39dd55a3c4def4eaadde02dd2e",
+          "merged": "cf8c274793ad5b39dd55a3c4def4eaadde02dd2e"
+        },
+        "papers/.review-files/revision-4/CompilingGC_4_Mathematical_Review_2026-11-28.md": {
+          "head": "bc4a5ba3a9a64cd84a855c80b97b595113dba637",
+          "merged": "bc4a5ba3a9a64cd84a855c80b97b595113dba637"
+        },
+        "papers/vGLP.pdf.md": {
+          "head": "02061142e97280b0ee916bbfc4bdc629b4e6141e",
+          "merged": "02061142e97280b0ee916bbfc4bdc629b4e6141e"
+        },
+        "sections/status-table.tex": {
+          "head": "2949a62cd8b57c31562caab618364fa6cdf760d8",
+          "merged": "2949a62cd8b57c31562caab618364fa6cdf760d8"
+        }
+      },
+      "status_regeneration": {
+        "summary": "41 reports, 96 findings, 17 unanswered",
+        "blob": "2949a62cd8b57c31562caab618364fa6cdf760d8",
+        "sha256": "285e194b0f35bb06ae4c8de74e76d5512256f87e56795f5c9e4fe2f23f91a06f"
+      },
+      "outcome": "Published Compiling GC (4) and cross-referenced #216 and #220. The mathematical report and vGLP report match the previously checked blobs; the paper comparison, lower theorem and paired-delivery runtime work remain queued. GitHub shows no independent formal review at this head."
+    },
+    "222": {
+      "base_sha": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+      "head_sha": "1c353f222d4129b5c2f321382a91138e9d570f39",
+      "merge_sha": "83ac2458a6d9347719e6fd6a1b6f07b2da02a1fd",
+      "merged_at": "2026-11-28T20:37:11Z",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/222",
+      "discussion_version": {
+        "comments": 4,
+        "reviews": 2,
+        "review_threads": 0,
+        "comment_ids": [
+          6094563369,
+          7239038777,
+          6097747161,
+          7242431162
+        ],
+        "review_ids": [
+          "PRR_kwDOVrts7s8AAAABa0OoKQ",
+          "PRR_kwDOVrts7s8AAAABa3Q82Q"
+        ],
+        "review_versions": [
+          {
+            "id": 6094563369,
+            "node_id": "PRR_kwDOVrts7s8AAAABa0OoKQ",
+            "submitted_at": "2026-11-28T00:18:57Z",
+            "commit_id": "cbc972efffeb0658cead96c6337b048b157bd363",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 6097747161,
+            "node_id": "PRR_kwDOVrts7s8AAAABa3Q82Q",
+            "submitted_at": "2026-11-28T12:21:17Z",
+            "commit_id": "98bd6335745bedbfddd8f0aca93e99fe17fb2c53",
+            "state": "COMMENTED"
+          }
+        ],
+        "latest_comments": [
+          {
+            "id": 6094563369,
+            "updated_at": "2026-11-28T00:18:57Z"
+          },
+          {
+            "id": 7239038777,
+            "updated_at": "2026-11-28T12:10:01Z"
+          },
+          {
+            "id": 6097747161,
+            "updated_at": "2026-11-28T12:21:17Z"
+          },
+          {
+            "id": 7242431162,
+            "updated_at": "2026-11-28T16:41:00Z"
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-11-28T16:41:00Z"
+      },
+      "independent_github_review_observed": false,
+      "verified_changed_blobs": {
+        "ISSUES.md": "a5717e67e43ba8c4b19f5094c4e9505d34f3cd1d",
+        "calculus/.review-files/Calculus_19_GSC_19_Review.md": "de7b21cb4d6eff726ab965813457523736a78d20",
+        "calculus/.review-files/revision19_controls.py": "8e71189e1c0377a96b98158acd82ae20046c4aaf",
+        "calculus/contracts.md": "ae7a669e7369a08fe59df4bf3866b5c9956fe2c2",
+        "papers/Calculus.pdf.md": "74fe69672a8be6ec82daf12d65fd4418cd037211",
+        "sections/status-table.tex": "c0f5a8ac718110074b71cde59ce2db8a5f35eb0c"
+      },
+      "status_regeneration": {
+        "summary": "41 reports, 94 findings, 16 unanswered",
+        "blob": "c0f5a8ac718110074b71cde59ce2db8a5f35eb0c",
+        "sha256": "57bd7a217ea18471a6560ca2443d7e86d551ec58dbe460fb7c9e996fecdec79b"
+      },
+      "outcome": "Published Calculus (19) alongside (20), retaining the dated answers and Findings 34–36. #98 and #200 remain open. Exact merged finite controls passed. GitHub shows no independent formal review at this head."
+    },
+    "225": {
+      "base_sha": "30a3ea482d7a002274e0661fca94d3c19566f494",
+      "head_sha": "ee6b1f31d19f3efd98f62429bbff76ccc56097e5",
+      "merge_sha": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+      "merged_at": "2026-11-28T20:38:27Z",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/225",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "independent_github_review_observed": false,
+      "verified_changed_blobs": {
+        "ISSUES.md": {
+          "head": "9c4a883a9bac54a501dc7f8b38f3e95b01bc1d2e",
+          "merged": "9c4a883a9bac54a501dc7f8b38f3e95b01bc1d2e"
+        },
+        "README.md": {
+          "head": "1d0e68c7188d7dc0e1d9f320b3e4c7e9702653d1",
+          "merged": "1d0e68c7188d7dc0e1d9f320b3e4c7e9702653d1"
+        },
+        "papers/.review-files/Villagers-review-2026-11-28.md": {
+          "head": "a8c2a45d3bfabc957ee69eda926eb4d7600635c6",
+          "merged": "a8c2a45d3bfabc957ee69eda926eb4d7600635c6"
+        },
+        "papers/Villagers.pdf.md": {
+          "head": "c0287922f0a8889c83590f97ac14bdb419a3c7fd",
+          "merged": "c0287922f0a8889c83590f97ac14bdb419a3c7fd"
+        },
+        "papers/Villagers__Village_Life_Grassroots_Contract.pdf.md": {
+          "head": "791a147dae8e3664f7468d1f01e7b61741aa0418",
+          "merged": "791a147dae8e3664f7468d1f01e7b61741aa0418"
+        },
+        "sections/status-table.tex": {
+          "head": "3f0111dae2000922801937336ae7045b9c960706",
+          "merged": "3f0111dae2000922801937336ae7045b9c960706"
+        }
+      },
+      "status_regeneration": {
+        "summary": "40 reports, 96 findings, 17 unanswered",
+        "blob": "3f0111dae2000922801937336ae7045b9c960706",
+        "sha256": "842a5f453856f4bcca51474546ef119e34aca276a529a26a6d8431f1fa04960b"
+      },
+      "outcome": "Published the Villagers public-archive composition evidence and relocated the dated review under the existing project reports. Keep #115 and #223 open. No formal reviews appear in the PR."
+    },
+    "227": {
+      "base_sha": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+      "head_sha": "b90d21f809881502afa85991440c0fc2cc209b30",
+      "merge_sha": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+      "merged_at": "2026-11-28T20:34:55Z",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+      "discussion_version": {
+        "comments": 6,
+        "reviews": 4,
+        "review_threads": 0,
+        "comment_ids": [
+          6099112998,
+          7243576927,
+          6099504792,
+          6099514916,
+          7244337928,
+          6099769384
+        ],
+        "review_ids": [
+          "PRR_kwDOVrts7s8AAAABa4kUJg",
+          "PRR_kwDOVrts7s8AAAABa48OmA",
+          "PRR_kwDOVrts7s8AAAABa482JA",
+          "PRR_kwDOVrts7s8AAAABa5MYKA"
+        ],
+        "review_versions": [
+          {
+            "id": 6099112998,
+            "node_id": "PRR_kwDOVrts7s8AAAABa4kUJg",
+            "state": "COMMENTED",
+            "commit_id": "407ae46b39b3c865a114868a1b347686fc818697",
+            "submitted_at": "2026-11-28T16:45:13Z"
+          },
+          {
+            "id": 6099504792,
+            "node_id": "PRR_kwDOVrts7s8AAAABa48OmA",
+            "state": "COMMENTED",
+            "commit_id": "c9f31e8f30630a09dfe56593c2afece3def76143",
+            "submitted_at": "2026-11-28T18:14:20Z"
+          },
+          {
+            "id": 6099514916,
+            "node_id": "PRR_kwDOVrts7s8AAAABa482JA",
+            "state": "COMMENTED",
+            "commit_id": "46eded2465b47548d0a72125085a679d188357ff",
+            "submitted_at": "2026-11-28T18:17:19Z"
+          },
+          {
+            "id": 6099769384,
+            "node_id": "PRR_kwDOVrts7s8AAAABa5MYKA",
+            "state": "COMMENTED",
+            "commit_id": "b90d21f809881502afa85991440c0fc2cc209b30",
+            "submitted_at": "2026-11-28T19:33:08Z"
+          }
+        ],
+        "latest_comments": [
+          {
+            "id": 6099112998,
+            "updated_at": "2026-11-28T16:45:13Z"
+          },
+          {
+            "id": 7243576927,
+            "updated_at": "2026-11-28T18:09:41Z"
+          },
+          {
+            "id": 6099504792,
+            "updated_at": "2026-11-28T18:14:20Z"
+          },
+          {
+            "id": 6099514916,
+            "updated_at": "2026-11-28T18:17:19Z"
+          },
+          {
+            "id": 7244337928,
+            "updated_at": "2026-11-28T19:09:55Z"
+          },
+          {
+            "id": 6099769384,
+            "updated_at": "2026-11-28T19:33:08Z"
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-11-28T19:33:08Z"
+      },
+      "independent_github_review_observed": false,
+      "verified_changed_blobs": {
+        "ISSUES.md": "46cd2a1028a2833faed21668e35c328f8c6b2314",
+        "calculus/contracts.md": "c6d4487538b641f162a67eb5cc18cf4657944f15",
+        "papers/Calculus.pdf.md": "350abf2ee4f9e4e6b0c0dd369cec1ee13624416c",
+        "sections/status-table.tex": "0f39404d92864f164f05d5b6160b00797a6fb016"
+      },
+      "status_regeneration": {
+        "summary": "41 reports, 91 findings, 20 unanswered",
+        "blob": "0f39404d92864f164f05d5b6160b00797a6fb016",
+        "sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d"
+      },
+      "outcome": "Published Calculus (20) and its public-paper verification. #226 is closed and the later index records it as verified. #84 remains open after the common-origin repair. GitHub shows no independent formal review at this head."
+    }
+  },
+  "executed_checks": [
+    {
+      "command": "python3 bin/status.py",
+      "input_scope": "Pinned report files reconstructed from the published report inventory and intervening merge diffs",
+      "merge_sha": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+      "exit_code": 0,
+      "output": "41 reports, 91 findings, 20 unanswered",
+      "table_matches_published_blob": true,
+      "sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d"
+    },
+    {
+      "command": "python3 bin/status.py",
+      "input_scope": "Pinned report files reconstructed from the published report inventory and intervening merge diffs",
+      "merge_sha": "83ac2458a6d9347719e6fd6a1b6f07b2da02a1fd",
+      "exit_code": 0,
+      "output": "41 reports, 94 findings, 16 unanswered",
+      "table_matches_published_blob": true,
+      "sha256": "57bd7a217ea18471a6560ca2443d7e86d551ec58dbe460fb7c9e996fecdec79b"
+    },
+    {
+      "command": "python3 bin/status.py",
+      "input_scope": "Pinned report files reconstructed from the published report inventory and intervening merge diffs",
+      "merge_sha": "30a3ea482d7a002274e0661fca94d3c19566f494",
+      "exit_code": 0,
+      "output": "41 reports, 96 findings, 17 unanswered",
+      "table_matches_published_blob": true,
+      "sha256": "285e194b0f35bb06ae4c8de74e76d5512256f87e56795f5c9e4fe2f23f91a06f"
+    },
+    {
+      "command": "python3 bin/status.py",
+      "input_scope": "Pinned report files reconstructed from the published report inventory and intervening merge diffs",
+      "merge_sha": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+      "exit_code": 0,
+      "output": "40 reports, 96 findings, 17 unanswered",
+      "table_matches_published_blob": true,
+      "sha256": "842a5f453856f4bcca51474546ef119e34aca276a529a26a6d8431f1fa04960b"
+    },
+    {
+      "command": "python3 calculus/.review-files/revision19_controls.py",
+      "merge_sha": "83ac2458a6d9347719e6fd6a1b6f07b2da02a1fd",
+      "blob": "8e71189e1c0377a96b98158acd82ae20046c4aaf",
+      "exit_code": 0,
+      "output": "Introduction, asymmetric Acquaint, local binding and ground-head checks passed."
+    }
+  ],
+  "source_inspection": [
+    "Issue #226 is closed as completed. Its verified index row survived the later merges.",
+    "Stage 170 records the 106-contract run against the public archive, including the seven aggregate files written in compiler syntax."
+  ],
+  "inherited_evidence": {
+    "stage169": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/169-pr221-pr222-compilinggc4-calculus19-20261128.json",
+    "stage170": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/170-pr222-pr224-villagers-public-corpus-20261128.json",
+    "stage176": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/176-pr227-calculus13-corrections-20261128.json"
+  },
+  "project_claims": "The merged reports preserve the dated project answers. No discussion version added a new project claim during this batch.",
+  "scope": "This run checked the published Git blobs, regenerated the tables, and executed the merged Calculus (19) controls. It did not rerun the 106-contract compiler, the native runtime, or manuscript proof checks.",
+  "pending": {
+    "calculus": "Correct the compiler replay citation in papers/Calculus.pdf.md Finding 37. Stage 170 records the 106-contract replay at public archive 2a00a26e51a1460455a0b4d1378c1ab0fecec49e. The report currently attributes it to GLP main 154fae8c. Keep the results and #226 disposition. Continue #84 declaration identity and Coins, #98/#200 equality cases, and #220 source semantics.",
+    "vglp": "Compare a matching public Compiling GC edition, verify #208's lower theorem, #215's locked Stand case, #216's correspondence and the paired-delivery runtime case.",
+    "villagers": "Keep #115 and #223 open. Check Care and Tools and aggregate interface/runtime scope, Tennis quota accounting, and Warnings request behavior under #151.",
+    "core": "All six original Answer sections are populated. Keep the core verification queue active with its prior dispositions."
+  },
+  "urls": {
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/177-calculus-vglp-villagers-merge-20261128.json",
+    "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/177-calculus-vglp-villagers-merge-20261128.json"
+  }
+}

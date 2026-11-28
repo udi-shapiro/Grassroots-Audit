@@ -1,3 +1,7 @@
+## Stage 177 — Reconcile audit publications — 28 November 2026 UTC
+
+[PR #221](https://github.com/udi-shapiro/Grassroots-Audit/pull/221) merged at `30a3ea48`. Its mathematical report and vGLP report match the earlier checked blobs. The index cross-references #216 and #220. Compare a matching public Compiling GC edition, verify #208's lower theorem, #215's locked Stand case, #216's correspondence and the paired-delivery runtime case. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/177-calculus-vglp-villagers-merge-20261128.json)
+
 ## Stage 169 — Compiling GC (4) publication review — 28 November 2026 UTC
 
 [PR #221](https://github.com/udi-shapiro/Grassroots-Audit/pull/221) at `e8e2efe2aa72e78bbb0f1806edccc5d0fa887b13` retains vGLP’s #215 answer. The finite controls support the stated source-rule mismatch, locked Stand emptiness condition and Cancel overlap. Cross-reference #216 and #220. Public edition comparison, the lower theorem and the paired-delivery runtime check remain pending. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/169-pr221-pr222-compilinggc4-calculus19-20261128.json)

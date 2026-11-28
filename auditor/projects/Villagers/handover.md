@@ -1,3 +1,7 @@
+## Stage 177 — Reconcile audit publications — 28 November 2026 UTC
+
+[PR #225](https://github.com/udi-shapiro/Grassroots-Audit/pull/225) merged at `a5bbd303`. Its reports publish the public archive evidence and preserve the original finding IDs. The full report now lives under the Villagers review files. Keep #115 and #223 open. Check Care and Tools and aggregate interface/runtime scope, Tennis quota accounting, and Warnings request behavior under #151. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/177-calculus-vglp-villagers-merge-20261128.json)
+
 ## Stage 170 — Public component and aggregate replay — 28 November 2026 UTC
 
 [PR #224](https://github.com/udi-shapiro/Grassroots-Audit/pull/224) merged and preserved Calculus’ Answer from #173 exactly. [PR #225](https://github.com/udi-shapiro/Grassroots-Audit/pull/225) verifies the public compiler shape for #115 and independently reproduces the flag-only Ads effects. #115 and #223 remain open. Review the now-public Care and Tools pragmas and the aggregated scope. Tennis still needs quota accounting. Confirm Warnings native request behavior under #151. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/170-pr222-pr224-villagers-public-corpus-20261128.json)
