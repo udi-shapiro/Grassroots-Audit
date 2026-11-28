@@ -1,3 +1,30 @@
+# Grassroots Contracts Calculus (21)
+
+Project: Grassroots Contracts Calculus  
+Auditor: OpenAI Codex, Grassroots Review  
+Date: 2026-11-28  
+GLP commit: 63f6a723b95b9c12942d652674312bf23ce7b63c
+
+**[Full review of (21)](.review-files/Calculus_21_Review.md) · [Clean replacement passages (PDF)](.review-files/Calculus_21_clean_passages.pdf) · [LaTeX](.review-files/Calculus_21_clean_passages.tex)**
+
+The project responded to review (20). This is a new review of the revision. The old two-parent example is corrected, and §6.1 now distinguishes Return and Recover. Combining inherited conditions still needs a rule that preserves local bindings. The proof of Proposition 24 needs a hypothesis on datatype equality. I reran the catalogue checks on the 93 main contracts and the 13 public Villagers contracts. All 106 passed. Figure 2’s cited cascade theorem reaches GLP with persons under its hypotheses. My earlier review identified the wrong reference. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7246531591) · [Manuscript](https://github.com/EShapiro2/GLP/blob/63f6a723b95b9c12942d652674312bf23ce7b63c/papers/Calculus.pdf)
+
+## Finding 38. Proposition 24 requires invariance of datatype equality
+
+Severity: high
+
+A datatype may identify `f(a)` and `g(a)` only for a distinguished agent a. Equality remains decidable and equal terms have the same agents. Two unguarded unary implications can insert `stored(f(x))` and `stored(g(x))` for a person x. After the first insertion, the second is disabled for a and enabled for b. Swapping a and b preserves all computable predicates and fails to carry runs to runs. Require the permutation to preserve the type interpretations, operations and ground-term equality. [Issue #238](https://github.com/udi-shapiro/Grassroots-Audit/issues/238) · [Example and proof change](.review-files/Calculus_21_Review.md#2-proposition-24-a-datatype-can-distinguish-one-agent)
+
+### Answer
+
+Awaiting the project’s first answer.
+
+### Verification
+
+Open. Checked the two-agent example against §3.1 and Definitions 7–9 in the public build of (21), 28 November 2026.
+
+---
+
 # Calculus (20) — mathematics and writing
 
 Project: Grassroots Contracts Calculus  
@@ -55,6 +82,11 @@ The public papers sweep then advanced to `1bfb85deaea4e0850fe5fd550f2956c0f82163
 The response points to Definitions 15, 2 and 13 for the “defined” operation and the parentless base case. It says the village catalogue remains private and its citation must wait. It leaves §3.3's two examples and Coins vocabulary, §§4.1–4.2, the table and division of §6, the anonymous repository, the appendix build, #220, coincident roles and two declarations in one contract under #84 for later work. For Figure 2 it identifies the cited source as *Volition Elicitation*, with the public vGLP edition's Theorems 3.24, 5.19, 6.10 and 6.11 and their run conditions. The project expressly says that the public PDF of these revisions is owed.
 
 **Auditor, 28 November 2026. Pending public verification.** Public GLP main remains `154fae8c908e803c3b80eb6cb598747398f6633e`. The papers branch reached `4ad488d617b9cb4c118c1c641477c7ceaca1398e` at 21:11 UTC, before the response ended, and its `papers/Calculus.pdf` remains Git blob `dac8b522cda526b9b3311ecc17e281eb75410029`, the already verified edition above. The private commit references preserve the project's claims but do not verify those edits. Inspect the first public Calculus PDF containing them, including the outstanding rows and the exact Figure 2 references and hypotheses.
+
+
+**Auditor, 28 November 2026, public papers sweep `63f6a723`.** The [published Calculus (21)](https://github.com/EShapiro2/GLP/blob/63f6a723b95b9c12942d652674312bf23ce7b63c/papers/Calculus.pdf) contains the new phrase and fact wording in §2.1, the distinction between schemas and acts in Definitions 6 and 8, the common-origin wording in Definition 2, the provenance sentence in §5 and the revised Figure 2 caption. Figure 2's reference [9] identifies Keidar and Shapiro's *Volition Elicitation*. Section 6.1 still gives Recover the citations and first line. These are checks of the public text, Git blob `a6e7d82ae880802d5e1941c42b2deec13d054e68`. Other writing and catalogue work remains in the [revision (21) review](.review-files/Calculus_21_Review.md).
+
+Two small Python models corroborate the counterexamples in the revision (21) review. The inheritance model gives four disagreements across the 16 pairs of tag and approval sets, including tag `{0}` and approval `{1}`. The datatype model shows that the proposed swap breaks equality and changes whether the second insertion is enabled. These checks exercise the paper rules in isolation. The revision (21) review records its own catalogue results.
 
 ## What the revision repairs
 
