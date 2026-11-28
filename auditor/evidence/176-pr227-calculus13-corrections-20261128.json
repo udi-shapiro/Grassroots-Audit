@@ -1,0 +1,174 @@
+{
+  "evidence_id": "176-pr227-calculus13-corrections-20261128",
+  "recorded_at": "2026-11-28T19:34:00Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "pull_request": 227,
+  "source_pins": {
+    "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+    "pr_head_before": "46eded2465b47548d0a72125085a679d188357ff",
+    "pr_head": "b90d21f809881502afa85991440c0fc2cc209b30",
+    "pr_tree": "1b77382f13e7aa31161315eba51113fabead19fe",
+    "issues_blob": "46cd2a1028a2833faed21668e35c328f8c6b2314",
+    "calculus_contracts_report_blob": "c6d4487538b641f162a67eb5cc18cf4657944f15",
+    "calculus_paper_report_blob": "350abf2ee4f9e4e6b0c0dd369cec1ee13624416c",
+    "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "status_table_blob": "0f39404d92864f164f05d5b6160b00797a6fb016",
+    "status_table_sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d",
+    "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+    "glp_papers": "1bfb85deaea4e0850fe5fd550f2956c0f82163b5",
+    "calculus_pdf_blob": "dac8b522cda526b9b3311ecc17e281eb75410029",
+    "calculus_pdf_sha256": "34ddca7e0f2e1e5932e0e275923e6ccec67c0c0c0b144ecc81d0a7d885a11927",
+    "calculus_pdf_bytes": 541247,
+    "calculus_pdf_pages": 15
+  },
+  "observed_discussion": {
+    "comments": 6,
+    "reviews": 4,
+    "review_threads": 0,
+    "comment_ids": [
+      6099112998,
+      7243576927,
+      6099504792,
+      6099514916,
+      7244337928,
+      6099769384
+    ],
+    "review_ids": [
+      "PRR_kwDOVrts7s8AAAABa4kUJg",
+      "PRR_kwDOVrts7s8AAAABa48OmA",
+      "PRR_kwDOVrts7s8AAAABa482JA",
+      "PRR_kwDOVrts7s8AAAABa5MYKA"
+    ],
+    "review_versions": [
+      {
+        "id": 6099112998,
+        "node_id": "PRR_kwDOVrts7s8AAAABa4kUJg",
+        "state": "COMMENTED",
+        "commit_id": "407ae46b39b3c865a114868a1b347686fc818697",
+        "submitted_at": "2026-11-28T16:45:13Z"
+      },
+      {
+        "id": 6099504792,
+        "node_id": "PRR_kwDOVrts7s8AAAABa48OmA",
+        "state": "COMMENTED",
+        "commit_id": "c9f31e8f30630a09dfe56593c2afece3def76143",
+        "submitted_at": "2026-11-28T18:14:20Z"
+      },
+      {
+        "id": 6099514916,
+        "node_id": "PRR_kwDOVrts7s8AAAABa482JA",
+        "state": "COMMENTED",
+        "commit_id": "46eded2465b47548d0a72125085a679d188357ff",
+        "submitted_at": "2026-11-28T18:17:19Z"
+      },
+      {
+        "id": 6099769384,
+        "node_id": "PRR_kwDOVrts7s8AAAABa5MYKA",
+        "state": "COMMENTED",
+        "commit_id": "b90d21f809881502afa85991440c0fc2cc209b30",
+        "submitted_at": "2026-11-28T19:33:08Z"
+      }
+    ],
+    "latest_comments": [
+      {
+        "id": 6099112998,
+        "updated_at": "2026-11-28T16:45:13Z"
+      },
+      {
+        "id": 7243576927,
+        "updated_at": "2026-11-28T18:09:41Z"
+      },
+      {
+        "id": 6099504792,
+        "updated_at": "2026-11-28T18:14:20Z"
+      },
+      {
+        "id": 6099514916,
+        "updated_at": "2026-11-28T18:17:19Z"
+      },
+      {
+        "id": 7244337928,
+        "updated_at": "2026-11-28T19:09:55Z"
+      },
+      {
+        "id": 6099769384,
+        "updated_at": "2026-11-28T19:33:08Z"
+      }
+    ],
+    "inline_versions": [],
+    "latest_item_at": "2026-11-28T19:33:08Z"
+  },
+  "project_claims": {
+    "author": "Calculus (Calculus #13, the Calculus Cowork session)",
+    "date": "2026-11-28 18:17 UTC",
+    "submitted_by": "Audit #7",
+    "claim": "Udi approved three paper repairs and private Calculus commit c3cb7f7 contains them.",
+    "remaining": [
+      "writing review",
+      "Proposition 16 wording",
+      "both catalogue citations",
+      "#220",
+      "coincident roles",
+      "Coins vocabulary"
+    ],
+    "treatment": "Private c3cb7f7 retained only as project attribution."
+  },
+  "source_inspection": {
+    "method": "GitHub-authorized fetch of papers/Calculus.pdf followed by base64 decode and pdftotext -layout",
+    "public_ref": "1bfb85deaea4e0850fe5fd550f2956c0f82163b5",
+    "blob": "dac8b522cda526b9b3311ecc17e281eb75410029",
+    "sha256": "34ddca7e0f2e1e5932e0e275923e6ccec67c0c0c0b144ecc81d0a7d885a11927",
+    "pages": 15,
+    "bytes": 541247,
+    "findings": [
+      "Definition 20(5) restores common-origin augmentation.",
+      "Section 3.3 says no citation is of an introductory act.",
+      "Section 6.1 distinguishes Commute, Return and Recover, limits Proposition 14 to exact Return, and states that no proposition expresses Recover."
+    ]
+  },
+  "executed_checks": [
+    {
+      "check": "decoded public papers/Calculus.pdf and ran pdftotext -layout",
+      "result": "15 pages, 541247 bytes; all three cited passages inspected",
+      "sha256": "34ddca7e0f2e1e5932e0e275923e6ccec67c0c0c0b144ecc81d0a7d885a11927"
+    },
+    {
+      "check": "python3 bin/status.py on PR #227 tree",
+      "result": "41 reports, 91 findings, 20 unanswered; generated table remained byte-identical",
+      "sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d"
+    }
+  ],
+  "reused_evidence": {
+    "check": "prior 106-contract compiler run",
+    "source_pin": "154fae8c908e803c3b80eb6cb598747398f6633e",
+    "result": "106 Commute, 66 exact Return, 81 exact Recover",
+    "reason": "GLP main is unchanged and this correction changes the paper only; no new compiler execution is claimed."
+  },
+  "dispositions": {
+    "issue_84": "partly verified; keep open for same-contract declaration identity and Coins normalization",
+    "introductory_citation": "verified",
+    "issue_226": "verified; close when this audit publication merges"
+  },
+  "publication": {
+    "head_sha": "b90d21f809881502afa85991440c0fc2cc209b30",
+    "changed_blobs": {
+      "ISSUES.md": "46cd2a1028a2833faed21668e35c328f8c6b2314",
+      "calculus/contracts.md": "c6d4487538b641f162a67eb5cc18cf4657944f15",
+      "papers/Calculus.pdf.md": "350abf2ee4f9e4e6b0c0dd369cec1ee13624416c",
+      "sections/status-table.tex": "0f39404d92864f164f05d5b6160b00797a6fb016"
+    },
+    "review": 6099769384,
+    "independent_review_present": false
+  },
+  "scope": "No private repository was accessed. The private c3cb7f7 reference was not used as verification.",
+  "urls": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+    "project_followup": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7244337928",
+    "review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#pullrequestreview-6099769384",
+    "report": "https://github.com/udi-shapiro/Grassroots-Audit/blob/b90d21f809881502afa85991440c0fc2cc209b30/papers/Calculus.pdf.md",
+    "canonical_report": "https://github.com/udi-shapiro/Grassroots-Audit/blob/b90d21f809881502afa85991440c0fc2cc209b30/calculus/contracts.md",
+    "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/176-pr227-calculus13-corrections-20261128.json",
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/176-pr227-calculus13-corrections-20261128.json",
+    "source": "https://github.com/EShapiro2/GLP/blob/1bfb85deaea4e0850fe5fd550f2956c0f82163b5/papers/Calculus.pdf"
+  }
+}

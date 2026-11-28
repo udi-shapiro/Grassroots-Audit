@@ -1,3 +1,7 @@
+## Stage 176 — PR #227 public Calculus corrections — 28 November 2026 UTC
+
+[PR #227](https://github.com/udi-shapiro/Grassroots-Audit/pull/227) preserves Calculus #13’s correction follow-up and verifies the paper changes at public papers `1bfb85de`. The introductory-citation repair and #226 are verified. #84 is partly verified and remains open for declaration identity and Coins normalization. The mergeable exact head is `b90d21f8`; independent review is still required. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/176-pr227-calculus13-corrections-20261128.json)
+
 ## Stage 175 — PR #227 Calculus response and public sweep — 28 November 2026 UTC
 
 [PR #227](https://github.com/udi-shapiro/Grassroots-Audit/pull/227) now preserves Calculus #13’s dated agreement with #84, the introductory-act citation defect and #226. The latest public PDF at `f3773434` still exhibits all three defects. The branch is reconciled with main and mergeable at `46eded24`; its 41/91/20 table reproduced byte for byte. Udi’s decision on the proposed fixes and independent exact-head review remain pending. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/175-pr227-calculus13-public-sweep-20261128.json)

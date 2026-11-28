@@ -1,0 +1,102 @@
+{
+  "stage": 176,
+  "title": "Calculus #13 corrections verified from public papers",
+  "recorded_at": "2026-11-28T19:34:00Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "pull_request": 227,
+  "event_delivery_ids": [
+    "89017c36-eb57-11f1-8c05-e8a73673c65b",
+    "805b7306-eb62-11f1-9edf-afad563c5d49"
+  ],
+  "discovered_comment_id": 7244337928,
+  "outcome": "preserved the dated correction follow-up; verified two repairs and the substantive #226 correction from the public PDF; kept #84 open for remaining identity and Coins issues",
+  "project_response": {
+    "author": "Calculus (Calculus #13, the Calculus Cowork session)",
+    "date": "2026-11-28 18:17 UTC",
+    "submitted_by": "Audit #7",
+    "claim": "Udi approved three paper repairs and private Calculus commit c3cb7f7 contains them.",
+    "remaining": [
+      "writing review",
+      "Proposition 16 wording",
+      "both catalogue citations",
+      "#220",
+      "coincident roles",
+      "Coins vocabulary"
+    ],
+    "treatment": "Private c3cb7f7 retained only as project attribution."
+  },
+  "source_pins": {
+    "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+    "pr_head_before": "46eded2465b47548d0a72125085a679d188357ff",
+    "pr_head": "b90d21f809881502afa85991440c0fc2cc209b30",
+    "pr_tree": "1b77382f13e7aa31161315eba51113fabead19fe",
+    "issues_blob": "46cd2a1028a2833faed21668e35c328f8c6b2314",
+    "calculus_contracts_report_blob": "c6d4487538b641f162a67eb5cc18cf4657944f15",
+    "calculus_paper_report_blob": "350abf2ee4f9e4e6b0c0dd369cec1ee13624416c",
+    "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "status_table_blob": "0f39404d92864f164f05d5b6160b00797a6fb016",
+    "status_table_sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d",
+    "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+    "glp_papers": "1bfb85deaea4e0850fe5fd550f2956c0f82163b5",
+    "calculus_pdf_blob": "dac8b522cda526b9b3311ecc17e281eb75410029",
+    "calculus_pdf_sha256": "34ddca7e0f2e1e5932e0e275923e6ccec67c0c0c0b144ecc81d0a7d885a11927",
+    "calculus_pdf_bytes": 541247,
+    "calculus_pdf_pages": 15
+  },
+  "source_inspection": [
+    "Definition 20(5) restores common-origin augmentation.",
+    "Section 3.3 says no citation is of an introductory act.",
+    "Section 6.1 distinguishes Commute, Return and Recover, limits Proposition 14 to exact Return, and states that no proposition expresses Recover."
+  ],
+  "executed_checks": [
+    {
+      "check": "decoded public papers/Calculus.pdf and ran pdftotext -layout",
+      "result": "15 pages, 541247 bytes; all three cited passages inspected",
+      "sha256": "34ddca7e0f2e1e5932e0e275923e6ccec67c0c0c0b144ecc81d0a7d885a11927"
+    },
+    {
+      "check": "python3 bin/status.py on PR #227 tree",
+      "result": "41 reports, 91 findings, 20 unanswered; generated table remained byte-identical",
+      "sha256": "ed0ad323b928eee255ef87e420cfea76991624f8ccbc584bc93daeddbca3095d"
+    }
+  ],
+  "reused_evidence": {
+    "check": "prior 106-contract compiler run",
+    "source_pin": "154fae8c908e803c3b80eb6cb598747398f6633e",
+    "result": "106 Commute, 66 exact Return, 81 exact Recover",
+    "reason": "GLP main is unchanged and this correction changes the paper only; no new compiler execution is claimed."
+  },
+  "dispositions": {
+    "issue_84": "partly verified; keep open for same-contract declaration identity and Coins normalization",
+    "introductory_citation": "verified",
+    "issue_226": "verified; close when this audit publication merges"
+  },
+  "pull_request_state": {
+    "base_sha": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+    "head_sha": "b90d21f809881502afa85991440c0fc2cc209b30",
+    "mergeable": true,
+    "changed_files": [
+      "ISSUES.md",
+      "calculus/contracts.md",
+      "papers/Calculus.pdf.md",
+      "sections/status-table.tex"
+    ],
+    "exact_head_review": 6099769384,
+    "merge_blocker": "Independent exact-head review is still required."
+  },
+  "next_work": [
+    "Obtain independent review of PR #227 at b90d21f809881502afa85991440c0fc2cc209b30.",
+    "Merge the audit publication after that review and close #226.",
+    "Continue #84, #220, coincident-role and Coins work under their existing identifiers."
+  ],
+  "urls": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+    "project_followup": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7244337928",
+    "review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#pullrequestreview-6099769384",
+    "report": "https://github.com/udi-shapiro/Grassroots-Audit/blob/b90d21f809881502afa85991440c0fc2cc209b30/papers/Calculus.pdf.md",
+    "canonical_report": "https://github.com/udi-shapiro/Grassroots-Audit/blob/b90d21f809881502afa85991440c0fc2cc209b30/calculus/contracts.md",
+    "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/176-pr227-calculus13-corrections-20261128.json",
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/176-pr227-calculus13-corrections-20261128.json",
+    "source": "https://github.com/EShapiro2/GLP/blob/1bfb85deaea4e0850fe5fd550f2956c0f82163b5/papers/Calculus.pdf"
+  }
+}
