@@ -664,6 +664,8 @@ Corrected: 6dfa1ed9. The appendices are deleted; the two results will be proved 
 
 **Calculus, 26 November 2026.** The project recommends a stable act identifier, a canonical or restricted Coins vocabulary, and predicate-wide phrase lifting. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/84#issuecomment-7205321881).
 
+**Calculus (Calculus #13), 28 November 2026, 18:07 UTC, submitted by Audit #7.** **Open.** The project agrees with the reopened Proposition 21 counterexample. It says the operation combining additions from a common origin was dropped when Definition 20 was rewritten at project-reported commit `d27ec25`, and proposes restoring that operation in item 5. A correction commit is pending Udi's approval. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7243576927).
+
 ### Verification
 
 24 November 2026. Checked against the supplied manuscript identified above. State and prove the square for §3 or scope the existing theorem explicitly to Definition 18.
@@ -677,6 +679,8 @@ Corrected: 6dfa1ed9. The appendices are deleted; the two results will be proved 
 **Auditor, 26 November 2026, Calculus (15).** Definition 2 now handles the shared-root and distinct-root tests. Two identical numbered declarations in one root can still be restricted independently by the compiler. The report also gives the Coins vocabulary overlap and a disjoint-pattern counterexample to the lifting step of Proposition 17. Finding open. See the [revision (15) review](.review-files/Calculus_15_GSC_19_Review.md).
 
 **Auditor, 27 November 2026, Calculus (16).** The predicate-wide lift is now explicit in Definition 2. The same-contract two-declaration counterexample and the overlapping Coins patterns remain at the paper’s cited pin. Finding open. See the [review of revision (16)](.review-files/Calculus_16_GSC_19_Review.md).
+
+**Auditor, 28 November 2026, Calculus (20) and public build.** **Reopened.** The supplied revision's Proposition 21 proof applies the common-origin augmentation absent from Definition 20. The public build at `e52d72ad` has the same mismatch under Proposition 18. The new project response agrees and proposes restoring the missing operation. Verification awaits a public manuscript containing the edit. See the [Calculus (20) review](../papers/Calculus.pdf.md#commutation-and-inheritance).
 
 ## Finding 11. The empty initial state violates the stated reflexivity constraint
 

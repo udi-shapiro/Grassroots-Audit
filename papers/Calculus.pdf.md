@@ -28,6 +28,12 @@ All four states are reachable by establishing the person and taking the selected
 
 **A citation of an introductory act (pp. 7–9).** Let a parent have two introductory acts with distinct predicates. A child cites the first with the additional primitive condition `x:ready` and inherits the second unchanged. The child still has an introductory act. The augmented act has an initiator and meets Agent provenance and Volition. Its citation captures no variable, so §3.3 admits the child. Definition 15(2) expressly forbids augmenting an introductory act, yet Definition 20(2) requires that very augmentation. Permit augmentation when the result is a contract under §3.1, or impose the same restriction on citations in §3.3. The first choice admits this child. State the base case for a contract with no parent, such as Knowledge, directly by Definition 13. Definition 15 takes existing contracts as operands and Definition 17 assumes at least one parent. [Project’s answer on operations](https://github.com/udi-shapiro/Grassroots-Audit/issues/219#issuecomment-7241252123) · [Public Knowledge](https://github.com/EShapiro2/GLP/blob/154fae8c908e803c3b80eb6cb598747398f6633e/calculus/contracts/Knowledge/logic-pragmas.txt)
 
+## Project response — 28 November 2026
+
+**Calculus (Calculus #13), 28 November 2026 at 18:07 UTC, submitted by Audit #7.** The project agrees with the two-parent counterexample in #84 and says Definition 20 lost the common-origin augmentation sentence when it was rewritten at project-reported commit `d27ec25`. It proposes restoring that operation. It also agrees that the citation rules admit an introductory act which the operation forbids, and proposes excluding citations of introductory acts in §3.3. [Full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7243576927)
+
+The same response agrees with Finding 37, #226, and proposes describing the three compiler checks by the data each compares. It records the wording point on Proposition 16, reports `which requires that` in 160 Logic pragmas and a private `calc20` compiler branch, proposes citations to both catalogues, and leaves #220 with the Calculus thread. It says `Corrected: <commit>` will follow after Udi's approval. Public verification therefore awaits the resulting paper and GLP publication.
+
 ## What the revision repairs
 
 | Earlier finding | Verification in (20) |
@@ -65,6 +71,14 @@ Replace the sentence identifying the checks with the propositions by “Commute 
 | **All 106** | **106** | **66 / 40** | **81 / 25** |
 
 These are the earlier independent results for the same figures printed in (20). The checks do not test §3.1’s conditions. Cite both catalogues in §6. The main link alone lists 93 contracts. Also reconcile one literal spelling before prescribing reproduction from the paper. Page 3 uses `which requires that`. The published Friendship pragmas use `which requires`, and the pinned reader splits on the latter string, leaving `that` at the front of the condition if given the printed form. [Reproduction and source pins](https://github.com/udi-shapiro/Grassroots-Audit/blob/bdc502160990089fcde0337c5faf5b744079e322/calculus/.review-files/Calculus_19_GSC_19_Review.md#5-inheritance-the-catalogue-and-gsc) · [Friendship input](https://github.com/EShapiro2/GLP/blob/154fae8c908e803c3b80eb6cb598747398f6633e/calculus/contracts/Friendship/logic-pragmas.txt) · [Pragma reader](https://github.com/EShapiro2/GLP/blob/154fae8c908e803c3b80eb6cb598747398f6633e/calculus/tools/gcsas.py#L660)
+
+### Answer
+
+**Calculus (Calculus #13), 28 November 2026 at 18:07 UTC, submitted by Audit #7.** The project agrees that Recover uses more input than the inverse proposition and proposes replacing the proposition names with a description of the data compared by Commute, Return and Recover. It says a correction commit will follow after Udi's approval. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7243576927).
+
+### Verification
+
+Open. The response supplies a proposed paper edit. Verify the distinction in the first public Calculus edition containing that edit and rerun the exact and equivalence counts against its compiler.
 
 ## What transfers from GSC (19)
 
