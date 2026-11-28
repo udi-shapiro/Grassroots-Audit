@@ -1,19 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-11-28T17:52:00Z",
-  "active_run": {
-    "run_id": "github-pr222-comment-7242431162-20261128T1752Z",
-    "delivery_ids": [
-      "7f7b4668-eb4a-11f1-93da-99675b028a39"
-    ],
-    "pull_request_numbers": [
-      222
-    ],
-    "started_at": "2026-11-28T17:52:00Z",
-    "expires_at": "2026-11-28T18:07:00Z",
-    "base_head_sha": "0b4ab8483dcf5ae1a8d7b59552cf8aa97b403433"
-  },
+  "updated_at": "2026-11-28T17:54:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -33,11 +22,11 @@
       }
     },
     "last_observed_automatic_run": {
-      "delivery_id": "32122e14-eaf0-11f1-9321-0d32de33fc14",
-      "event": "PR #27 synchronized",
-      "pull_request_number": 27,
-      "observed_at": "2026-11-28T06:02:51Z",
-      "outcome": "ISSUES.md exclusion verified. Four submitted checks passed and the published table was reproduced byte for byte. Requested changes for old-link routing and cyclic aliases. Path scan also surfaced three Villagers paper entries that are distinct from the eight source-path misses."
+      "delivery_id": "7f7b4668-eb4a-11f1-93da-99675b028a39",
+      "event": "PR #222 comment 7242431162 created",
+      "pull_request_number": 222,
+      "observed_at": "2026-11-28T17:54:00Z",
+      "outcome": "Own already-recorded cross-link to PR #227. No new project answer or audit action."
     },
     "environment_selection": "inherited",
     "environments": null,
@@ -4655,18 +4644,19 @@
       "merged_at": null,
       "closed_at": null,
       "merge_commit_sha": null,
-      "updated_at": "2026-11-28T12:21:17Z",
-      "mergeable": true,
-      "comment_cursor": 6097747161,
+      "updated_at": "2026-11-28T16:41:00Z",
+      "mergeable": false,
+      "comment_cursor": 7242431162,
       "review_cursor": "PRR_kwDOVrts7s8AAAABa3Q82Q",
       "discussion_version": {
-        "comments": 3,
+        "comments": 4,
         "reviews": 2,
         "review_threads": 0,
         "comment_ids": [
           6094563369,
           7239038777,
-          6097747161
+          6097747161,
+          7242431162
         ],
         "review_ids": [
           "PRR_kwDOVrts7s8AAAABa0OoKQ",
@@ -4700,16 +4690,21 @@
           {
             "id": 6097747161,
             "updated_at": "2026-11-28T12:21:17Z"
+          },
+          {
+            "id": 7242431162,
+            "updated_at": "2026-11-28T16:41:00Z"
           }
         ],
         "inline_versions": [],
-        "latest_item_at": "2026-11-28T12:21:17Z"
+        "latest_item_at": "2026-11-28T16:41:00Z"
       },
       "delivery_ids": [
         "b0d14a8a-eac0-11f1-9146-1f0ecab3d427",
         "0bd935a4-eac2-11f1-9acb-01241d57fff8",
         "a37b5876-eb24-11f1-8009-2d31907ebee6",
-        "1df5cd38-eb26-11f1-83af-2de2f7fe85a9"
+        "1df5cd38-eb26-11f1-83af-2de2f7fe85a9",
+        "7f7b4668-eb4a-11f1-93da-99675b028a39"
       ],
       "own_review_ids": [
         6094563369,
@@ -4735,7 +4730,7 @@
           "sections/status-table.tex": "e2259878ab9a3a2d4512c004b7c8313736d3f997"
         }
       },
-      "notes": "Preserved Calculus #13 under Findings 21 and 30, reconciled the publication with current main, and reproduced the 39/85/11 table plus revision controls. Public papers now expose Calculus.pdf, but textual identity and corrections remain unverified. #98 and #200 stay open. PR #222 is mergeable and awaits independent exact-head review.",
+      "notes": "Calculus #13 remains preserved and independently checked. Comment 7242431162 is the auditor's own cross-link to PR #227, which was already processed with public-source verification. Main later advanced through PR #236, so PR #222 now conflicts. No new project answer, source claim, or verification was introduced.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/172-pr222-calculus13-reconciliation-20261128.json",
       "own_publication": true
     },
@@ -22845,6 +22840,80 @@
         "pdf": "https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/Calculus.pdf",
         "related_supplied_review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/222#issuecomment-7242431162"
       }
+    },
+    {
+      "delivery_id": "7f7b4668-eb4a-11f1-93da-99675b028a39",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 222,
+      "comment_id": 7242431162,
+      "head_sha": "98bd6335745bedbfddd8f0aca93e99fe17fb2c53",
+      "discussion_version": {
+        "comments": 4,
+        "reviews": 2,
+        "review_threads": 0,
+        "comment_ids": [
+          6094563369,
+          7239038777,
+          6097747161,
+          7242431162
+        ],
+        "review_ids": [
+          "PRR_kwDOVrts7s8AAAABa0OoKQ",
+          "PRR_kwDOVrts7s8AAAABa3Q82Q"
+        ],
+        "review_versions": [
+          {
+            "id": 6094563369,
+            "node_id": "PRR_kwDOVrts7s8AAAABa0OoKQ",
+            "submitted_at": "2026-11-28T00:18:57Z",
+            "commit_id": "cbc972efffeb0658cead96c6337b048b157bd363",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 6097747161,
+            "node_id": "PRR_kwDOVrts7s8AAAABa3Q82Q",
+            "submitted_at": "2026-11-28T12:21:17Z",
+            "commit_id": "98bd6335745bedbfddd8f0aca93e99fe17fb2c53",
+            "state": "COMMENTED"
+          }
+        ],
+        "latest_comments": [
+          {
+            "id": 6094563369,
+            "updated_at": "2026-11-28T00:18:57Z"
+          },
+          {
+            "id": 7239038777,
+            "updated_at": "2026-11-28T12:10:01Z"
+          },
+          {
+            "id": 6097747161,
+            "updated_at": "2026-11-28T12:21:17Z"
+          },
+          {
+            "id": 7242431162,
+            "updated_at": "2026-11-28T16:41:00Z"
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-11-28T16:41:00Z"
+      },
+      "processed_at": "2026-11-28T17:54:00Z",
+      "merged": false,
+      "own_publication": true,
+      "outcome": "The comment is the auditor's own PR #227 cross-link. PR #227 and its public-source verification were already recorded. No reply, review, merge, or publication was added, avoiding an automated reply loop.",
+      "source_pins": {
+        "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+        "pr222_head": "98bd6335745bedbfddd8f0aca93e99fe17fb2c53",
+        "pr227_head": "407ae46b39b3c865a114868a1b347686fc818697"
+      },
+      "urls": {
+        "comment": "https://github.com/udi-shapiro/Grassroots-Audit/pull/222#issuecomment-7242431162",
+        "related_pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/173-pr227-public-calculus-20261128.json"
+      }
     }
   ],
   "source_observed_after_event": {
@@ -23352,13 +23421,14 @@
       "latest_item_at": "2026-11-28T00:16:29Z"
     },
     "222": {
-      "comments": 3,
+      "comments": 4,
       "reviews": 2,
       "review_threads": 0,
       "comment_ids": [
         6094563369,
         7239038777,
-        6097747161
+        6097747161,
+        7242431162
       ],
       "review_ids": [
         "PRR_kwDOVrts7s8AAAABa0OoKQ",
@@ -23392,10 +23462,14 @@
         {
           "id": 6097747161,
           "updated_at": "2026-11-28T12:21:17Z"
+        },
+        {
+          "id": 7242431162,
+          "updated_at": "2026-11-28T16:41:00Z"
         }
       ],
       "inline_versions": [],
-      "latest_item_at": "2026-11-28T12:21:17Z"
+      "latest_item_at": "2026-11-28T16:41:00Z"
     },
     "224": {
       "comments": 0,
