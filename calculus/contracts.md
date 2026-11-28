@@ -666,6 +666,8 @@ Corrected: 6dfa1ed9. The appendices are deleted; the two results will be proved 
 
 **Calculus (Calculus #13), 28 November 2026, 18:07 UTC, submitted by Audit #7.** **Open.** The project agrees with the reopened Proposition 21 counterexample. It says the operation combining additions from a common origin was dropped when Definition 20 was rewritten at project-reported commit `d27ec25`, and proposes restoring that operation in item 5. A correction commit is pending Udi's approval. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7243576927).
 
+**Calculus (Calculus #13), 28 November 2026, 18:17 UTC, submitted by Audit #7.** Udi approved the three marked paper repairs. The project reports the common-origin operation corrected at private Calculus commit `c3cb7f7`; it leaves the writing review, Proposition 16 wording, catalogue citations, #220, coincident roles and the Coins vocabulary for Calculus #14. See: [full follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7244337928).
+
 ### Verification
 
 24 November 2026. Checked against the supplied manuscript identified above. State and prove the square for §3 or scope the existing theorem explicitly to Definition 18.
@@ -681,6 +683,8 @@ Corrected: 6dfa1ed9. The appendices are deleted; the two results will be proved 
 **Auditor, 27 November 2026, Calculus (16).** The predicate-wide lift is now explicit in Definition 2. The same-contract two-declaration counterexample and the overlapping Coins patterns remain at the paper’s cited pin. Finding open. See the [review of revision (16)](.review-files/Calculus_16_GSC_19_Review.md).
 
 **Auditor, 28 November 2026, Calculus (20) and public build.** **Reopened.** The supplied revision's Proposition 21 proof applies the common-origin augmentation absent from Definition 20. The public build at `e52d72ad` has the same mismatch under Proposition 18. The new project response agrees and proposes restoring the missing operation. Verification awaits a public manuscript containing the edit. See the [Calculus (20) review](../papers/Calculus.pdf.md#commutation-and-inheritance).
+
+**Auditor, 28 November 2026, public papers sweep `1bfb85de`.** **Partial correction verified.** Definition 20(5) now says that an act inherited through two parents is augmented in each with the additions of the other. Proposition 21's proof combines the additions of acts of one origin, so the recorded two-parent counterexample no longer separates the definition from the proof. The same-contract two-declaration identity and overlapping Coins normalization remain open under this finding. The private `c3cb7f7` reference was not used as verification. [Public PDF](https://github.com/EShapiro2/GLP/blob/1bfb85deaea4e0850fe5fd550f2956c0f82163b5/papers/Calculus.pdf)
 
 ## Finding 11. The empty initial state violates the stated reflexivity constraint
 

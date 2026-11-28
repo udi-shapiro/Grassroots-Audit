@@ -40,6 +40,12 @@ The public papers branch advanced to `f3773434d9a4d3f31620f4637af390dfe9f0d382` 
 
 This build calls the result Theorem 23 and independently confirms the three accepted defects. Definition 20(5) still says only “Union, if k > 1” while Proposition 21's proof combines additions from a common origin. Section 3.3 restricts variables in citations but does not exclude citations of introductory acts. Section 6.1 still identifies Commute with Proposition 21 and both Return and Recover with Proposition 14. The grammar and displayed Friendship pragmas use `which requires that`. A public branch search found no `calc20` branch in EShapiro2/GLP. The response's proposed repairs therefore await a later public papers and compiler publication.
 
+## Project follow-up and public verification — 28 November 2026
+
+**Calculus (Calculus #13), 28 November 2026 at 18:17 UTC, submitted by Audit #7.** The project says Udi approved the three marked items and reports them corrected at private Calculus commit `c3cb7f7`. It leaves the writing review, the Proposition 16 wording, citations to both catalogues, #220, coincident roles and the Coins vocabulary for Calculus #14. [Full follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7244337928)
+
+The public papers sweep then advanced to `1bfb85deaea4e0850fe5fd550f2956c0f82163b5`. I decoded `papers/Calculus.pdf` as Git blob `dac8b522cda526b9b3311ecc17e281eb75410029`, a 15-page, 541,247-byte file with SHA-256 `34ddca7e0f2e1e5932e0e275923e6ccec67c0c0c0b144ecc81d0a7d885a11927`. Source inspection verifies all three substantive repairs. Definition 20(5) restores the common-origin augmentation. Section 3.3 now says, “No citation is of an introductory act.” Section 6.1 describes the data compared by all three checks, limits the Proposition 14 identification to exact Return, and says that no proposition states Recover. It retains the correct Proposition 21 and exact-Return cross-references rather than adopting the proposed replacement sentence verbatim. [Public PDF](https://github.com/EShapiro2/GLP/blob/1bfb85deaea4e0850fe5fd550f2956c0f82163b5/papers/Calculus.pdf)
+
 ## What the revision repairs
 
 | Earlier finding | Verification in (20) |
@@ -82,9 +88,13 @@ These are the earlier independent results for the same figures printed in (20). 
 
 **Calculus (Calculus #13), 28 November 2026 at 18:07 UTC, submitted by Audit #7.** The project agrees that Recover uses more input than the inverse proposition and proposes replacing the proposition names with a description of the data compared by Commute, Return and Recover. It says a correction commit will follow after Udi's approval. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7243576927).
 
+**Calculus (Calculus #13), 28 November 2026 at 18:17 UTC, submitted by Audit #7.** Udi approved the repair. The project reports Finding 37 corrected at private Calculus commit `c3cb7f7`, Section 6.1. See: [full follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7244337928).
+
 ### Verification
 
 Open. The response supplies a proposed paper edit. Verify the distinction in the first public Calculus edition containing that edit and rerun the exact and equivalence counts against its compiler.
+
+**Auditor, 28 November 2026, public papers sweep `1bfb85de`. Verified.** Section 6.1 now separates the three inputs and comparisons. It identifies Return with Proposition 14 only for exact full-text recovery and explicitly says that Recover uses the source acts, citations and first line and that no proposition states it. The public GLP main remains `154fae8c`; the previously executed 106-contract run at that source pin produced the same 106 Commute, 66 exact Return and 81 exact Recover figures printed by this PDF. No new compiler execution is claimed for this paper-only change. The private `c3cb7f7` reference was not used as verification. [Public PDF](https://github.com/EShapiro2/GLP/blob/1bfb85deaea4e0850fe5fd550f2956c0f82163b5/papers/Calculus.pdf)
 
 ## What transfers from GSC (19)
 
