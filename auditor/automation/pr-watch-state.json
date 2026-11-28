@@ -1,19 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-11-28T22:12:22.121Z",
-  "active_run": {
-    "run_id": "pr227-comment-545b204c-eb78-11f1-9a70-e41561831d80",
-    "delivery_ids": [
-      "545b204c-eb78-11f1-9a70-e41561831d80"
-    ],
-    "pull_request_numbers": [
-      227
-    ],
-    "started_at": "2026-11-28T22:12:22.121Z",
-    "expires_at": "2026-11-28T22:32:22.121Z",
-    "base_head_sha": "ccdc0337c09a1d33fc0b811723afa499e7a206e3"
-  },
+  "updated_at": "2026-11-28T22:17:25.361Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -33,16 +22,17 @@
       }
     },
     "last_observed_automatic_run": {
-      "delivery_id": "aaedcc14-eb6b-11f1-8b35-958361c2b784",
-      "event": "Reconciled four audit publications on main",
+      "delivery_ids": [
+        "545b204c-eb78-11f1-9a70-e41561831d80",
+        "303fc950-eb79-11f1-9c66-7b895ff255d4"
+      ],
+      "event": "Preserved Calculus #14 response and opened the audit publication",
       "pull_request_numbers": [
         227,
-        222,
-        221,
-        225
+        237
       ],
-      "observed_at": "2026-11-28T20:41:33.000Z",
-      "outcome": "Recorded post-merge file and table checks, Calculus finite control results, and remaining verification scope."
+      "observed_at": "2026-11-28T22:17:25.361Z",
+      "outcome": "Opened PR #237 with the attributed response and corrected run provenance. The resulting own PR-open event was recorded without reply."
     },
     "environment_selection": "inherited",
     "environments": null,
@@ -5043,7 +5033,7 @@
       "merge_commit_sha": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
       "updated_at": "2026-11-28T20:34:56Z",
       "discussion_version": {
-        "comments": 6,
+        "comments": 7,
         "reviews": 4,
         "review_threads": 0,
         "comment_ids": [
@@ -5052,7 +5042,8 @@
           6099504792,
           6099514916,
           7244337928,
-          6099769384
+          6099769384,
+          7246531591
         ],
         "review_ids": [
           "PRR_kwDOVrts7s8AAAABa4kUJg",
@@ -5114,12 +5105,17 @@
           {
             "id": 6099769384,
             "updated_at": "2026-11-28T19:33:08Z"
+          },
+          {
+            "id": 7246531591,
+            "updated_at": null
           }
         ],
         "inline_versions": [],
-        "latest_item_at": "2026-11-28T19:33:08Z"
+        "latest_item_at": null,
+        "latest_item_timestamp_note": "GitHub connector returned no created_at or updated_at for issue comment 7246531591; the contribution itself states 2026-11-28 21:14–22:03 UTC."
       },
-      "comment_cursor": 6099769384,
+      "comment_cursor": 7246531591,
       "review_cursor": "PRR_kwDOVrts7s8AAAABa5MYKA",
       "own_publication": true,
       "own_review_ids": [
@@ -5137,7 +5133,8 @@
         "ea7efda8-eb57-11f1-91f0-bc2a5c605518",
         "89017c36-eb57-11f1-8c05-e8a73673c65b",
         "805b7306-eb62-11f1-9edf-afad563c5d49",
-        "2c742e82-eb6b-11f1-938f-c2160fd72a2a"
+        "2c742e82-eb6b-11f1-938f-c2160fd72a2a",
+        "545b204c-eb78-11f1-9a70-e41561831d80"
       ],
       "source_pins": {
         "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
@@ -5157,8 +5154,8 @@
         "calculus_pdf_bytes": 541247,
         "calculus_pdf_pages": 15
       },
-      "notes": "Published Calculus (20) and its public-paper verification. #226 is closed and the later index records it as verified. #84 remains open after the common-origin repair. GitHub shows no independent formal review at this head.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/177-calculus-vglp-villagers-merge-20261128.json",
+      "notes": "A new post-merge Calculus #14 answer was preserved in PR #237. Its private commit claims remain pending public verification. The response explicitly leaves #84, #220 and several writing and catalogue items open.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/178-pr227-calculus14-response-20261128.json",
       "merge_reconciliation": {
         "base_sha": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
         "head_sha": "b90d21f809881502afa85991440c0fc2cc209b30",
@@ -5305,6 +5302,49 @@
       },
       "notes": "Merged CSSN (19) audit publication with eight open findings. No PR comments or reviews were present. Post-merge finite control and status-table reproduction passed; broader paper, village and simulation observations remain scoped as recorded in the report.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/174-pr236-cssn-publication-20261128.json"
+    },
+    {
+      "number": 237,
+      "head_sha": "fe89883eee5607625e51aa2ee7890b8ce64eff3c",
+      "base_sha": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+      "state": "open",
+      "mergeable": false,
+      "merged_at": null,
+      "closed_at": null,
+      "merge_commit_sha": null,
+      "updated_at": "2026-11-28T22:15:14Z",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "own_publication": true,
+      "own_review_ids": [],
+      "delivery_ids": [
+        "303fc950-eb79-11f1-9c66-7b895ff255d4"
+      ],
+      "source_pins": {
+        "audit_main": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+        "publication_head": "fe89883eee5607625e51aa2ee7890b8ce64eff3c",
+        "publication_report_blob": "5fcfcf3f6945930dc28bcb7cfc387f94ef602ded",
+        "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+        "glp_papers": "4ad488d617b9cb4c118c1c641477c7ceaca1398e",
+        "calculus_pdf_blob": "dac8b522cda526b9b3311ecc17e281eb75410029",
+        "calc_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+        "glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+        "status_table_blob": "3f0111dae2000922801937336ae7045b9c960706",
+        "status_table_sha256": "842a5f453856f4bcca51474546ef119e34aca276a529a26a6d8431f1fa04960b"
+      },
+      "notes": "Main-based audit publication created by this run. The open event was recorded and skipped to prevent a publication loop. Await exact-head review before merge.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/178-pr227-calculus14-response-20261128.json"
     }
   ],
   "source_observed_after_tests": {
@@ -24476,6 +24516,164 @@
         "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/177-calculus-vglp-villagers-merge-20261128.json",
         "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/177-calculus-vglp-villagers-merge-20261128.json"
       }
+    },
+    {
+      "delivery_id": "545b204c-eb78-11f1-9a70-e41561831d80",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "pull_request_number": 227,
+      "comment_id": 7246531591,
+      "head_sha": "b90d21f809881502afa85991440c0fc2cc209b30",
+      "discussion_version": {
+        "comments": 7,
+        "reviews": 4,
+        "review_threads": 0,
+        "comment_ids": [
+          6099112998,
+          7243576927,
+          6099504792,
+          6099514916,
+          7244337928,
+          6099769384,
+          7246531591
+        ],
+        "review_ids": [
+          "PRR_kwDOVrts7s8AAAABa4kUJg",
+          "PRR_kwDOVrts7s8AAAABa48OmA",
+          "PRR_kwDOVrts7s8AAAABa482JA",
+          "PRR_kwDOVrts7s8AAAABa5MYKA"
+        ],
+        "review_versions": [
+          {
+            "id": 6099112998,
+            "node_id": "PRR_kwDOVrts7s8AAAABa4kUJg",
+            "state": "COMMENTED",
+            "commit_id": "407ae46b39b3c865a114868a1b347686fc818697",
+            "submitted_at": "2026-11-28T16:45:13Z"
+          },
+          {
+            "id": 6099504792,
+            "node_id": "PRR_kwDOVrts7s8AAAABa48OmA",
+            "state": "COMMENTED",
+            "commit_id": "c9f31e8f30630a09dfe56593c2afece3def76143",
+            "submitted_at": "2026-11-28T18:14:20Z"
+          },
+          {
+            "id": 6099514916,
+            "node_id": "PRR_kwDOVrts7s8AAAABa482JA",
+            "state": "COMMENTED",
+            "commit_id": "46eded2465b47548d0a72125085a679d188357ff",
+            "submitted_at": "2026-11-28T18:17:19Z"
+          },
+          {
+            "id": 6099769384,
+            "node_id": "PRR_kwDOVrts7s8AAAABa5MYKA",
+            "state": "COMMENTED",
+            "commit_id": "b90d21f809881502afa85991440c0fc2cc209b30",
+            "submitted_at": "2026-11-28T19:33:08Z"
+          }
+        ],
+        "latest_comments": [
+          {
+            "id": 6099112998,
+            "updated_at": "2026-11-28T16:45:13Z"
+          },
+          {
+            "id": 7243576927,
+            "updated_at": "2026-11-28T18:09:41Z"
+          },
+          {
+            "id": 6099504792,
+            "updated_at": "2026-11-28T18:14:20Z"
+          },
+          {
+            "id": 6099514916,
+            "updated_at": "2026-11-28T18:17:19Z"
+          },
+          {
+            "id": 7244337928,
+            "updated_at": "2026-11-28T19:09:55Z"
+          },
+          {
+            "id": 6099769384,
+            "updated_at": "2026-11-28T19:33:08Z"
+          },
+          {
+            "id": 7246531591,
+            "updated_at": null
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "latest_item_timestamp_note": "GitHub connector returned no created_at or updated_at for issue comment 7246531591; the contribution itself states 2026-11-28 21:14–22:03 UTC."
+      },
+      "processed_at": "2026-11-28T22:17:25.361Z",
+      "merged": true,
+      "observed_merged": true,
+      "observed_merge_sha": "1eeb06f8ebd4bb4dbbf5c1688db765e9544bdf7a",
+      "outcome": "Preserved the substantive post-merge Calculus #14 answer in PR #237. Private paper commits remain unverified; the latest public Calculus PDF blob is unchanged.",
+      "source_pins": {
+        "audit_main": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+        "publication_head": "fe89883eee5607625e51aa2ee7890b8ce64eff3c",
+        "publication_report_blob": "5fcfcf3f6945930dc28bcb7cfc387f94ef602ded",
+        "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+        "glp_papers": "4ad488d617b9cb4c118c1c641477c7ceaca1398e",
+        "calculus_pdf_blob": "dac8b522cda526b9b3311ecc17e281eb75410029",
+        "calc_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+        "glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+        "status_table_blob": "3f0111dae2000922801937336ae7045b9c960706",
+        "status_table_sha256": "842a5f453856f4bcca51474546ef119e34aca276a529a26a6d8431f1fa04960b"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+        "comment": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7246531591",
+        "publication": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/178-pr227-calculus14-response-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/178-pr227-calculus14-response-20261128.json"
+      }
+    },
+    {
+      "delivery_id": "303fc950-eb79-11f1-9c66-7b895ff255d4",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 237,
+      "comment_id": null,
+      "head_sha": "fe89883eee5607625e51aa2ee7890b8ce64eff3c",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "processed_at": "2026-11-28T22:17:25.361Z",
+      "merged": false,
+      "observed_merged": false,
+      "observed_merge_sha": null,
+      "outcome": "Own publication event created by the already-recorded audit action; recorded without comment, review or additional publication.",
+      "source_pins": {
+        "audit_main": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+        "publication_head": "fe89883eee5607625e51aa2ee7890b8ce64eff3c",
+        "publication_report_blob": "5fcfcf3f6945930dc28bcb7cfc387f94ef602ded",
+        "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+        "glp_papers": "4ad488d617b9cb4c118c1c641477c7ceaca1398e",
+        "calculus_pdf_blob": "dac8b522cda526b9b3311ecc17e281eb75410029",
+        "calc_corpus_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
+        "glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
+        "status_table_blob": "3f0111dae2000922801937336ae7045b9c960706",
+        "status_table_sha256": "842a5f453856f4bcca51474546ef119e34aca276a529a26a6d8431f1fa04960b"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/178-pr227-calculus14-response-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/178-pr227-calculus14-response-20261128.json"
+      }
     }
   ],
   "source_observed_after_event": {
@@ -24540,7 +24738,7 @@
     "pr203_head": "252c922d1a637c535aab1ffd712a0276b7b1025d",
     "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
     "glp_main_tree": "6fb5e03c9a2a030eadf8532d7207a889703331e4",
-    "glp_papers": "1bfb85deaea4e0850fe5fd550f2956c0f82163b5",
+    "glp_papers": "4ad488d617b9cb4c118c1c641477c7ceaca1398e",
     "vmat_pdf_blob": "ee1374b7bc994f6fe6c7ce3bd9cc6e57f71e65f8",
     "vmat_pdf_sha256": "3666d700e2c1d08e2c693ced1e1e5b0be13f25c8e51b34af24d706871aec5996",
     "public_gsc_pdf_blob": "1e9ef48c1e87a752a21bef38305febc3927ea586",
@@ -24552,7 +24750,7 @@
     "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
     "status_table_blob": "3f0111dae2000922801937336ae7045b9c960706",
     "pr203_report_blob": "97f0d93bea7f74a840516e767b8b7730026610cd",
-    "observed_at": "2026-11-28T20:41:33.000Z",
+    "observed_at": "2026-11-28T22:17:25.361Z",
     "glp_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
     "glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
     "pr222_head": "1c353f222d4129b5c2f321382a91138e9d570f39",
@@ -24580,7 +24778,11 @@
     "pr222_merge": "83ac2458a6d9347719e6fd6a1b6f07b2da02a1fd",
     "pr221_head": "2534f864986fcf2321386a36730f3769c2d7c138",
     "pr221_merge": "30a3ea482d7a002274e0661fca94d3c19566f494",
-    "pr225_merge": "a5bbd303043ff2391730df3e071cc0bfcbc2af66"
+    "pr225_merge": "a5bbd303043ff2391730df3e071cc0bfcbc2af66",
+    "publication_head": "fe89883eee5607625e51aa2ee7890b8ce64eff3c",
+    "publication_report_blob": "5fcfcf3f6945930dc28bcb7cfc387f94ef602ded",
+    "status_table_sha256": "842a5f453856f4bcca51474546ef119e34aca276a529a26a6d8431f1fa04960b",
+    "pr237_head": "fe89883eee5607625e51aa2ee7890b8ce64eff3c"
   },
   "discussion_versions": {
     "27": {
@@ -25066,7 +25268,7 @@
       "latest_item_at": null
     },
     "227": {
-      "comments": 6,
+      "comments": 7,
       "reviews": 4,
       "review_threads": 0,
       "comment_ids": [
@@ -25075,7 +25277,8 @@
         6099504792,
         6099514916,
         7244337928,
-        6099769384
+        6099769384,
+        7246531591
       ],
       "review_ids": [
         "PRR_kwDOVrts7s8AAAABa4kUJg",
@@ -25137,12 +25340,28 @@
         {
           "id": 6099769384,
           "updated_at": "2026-11-28T19:33:08Z"
+        },
+        {
+          "id": 7246531591,
+          "updated_at": null
         }
       ],
       "inline_versions": [],
-      "latest_item_at": "2026-11-28T19:33:08Z"
+      "latest_item_at": null,
+      "latest_item_timestamp_note": "GitHub connector returned no created_at or updated_at for issue comment 7246531591; the contribution itself states 2026-11-28 21:14–22:03 UTC."
     },
     "236": {
+      "comments": 0,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [],
+      "review_versions": [],
+      "latest_comments": [],
+      "inline_versions": [],
+      "latest_item_at": null
+    },
+    "237": {
       "comments": 0,
       "reviews": 0,
       "review_threads": 0,
