@@ -1,3 +1,7 @@
+## Stage 181 — Compiling GC answers — 28 November 2026 UTC
+
+The [vGLP #32 response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828) reports #215–#217 corrected at private commit `a577f97` and agrees that #240–#242 hold at private main `07a4ca4`. The revision (5) review already verifies the first three on the supplied manuscript. The last three remain open with proposed repairs. Public `papers/vGLP.pdf` remains blob `b081debf38dd97fa8de4509f3006937116770fd4`, and the connector returned no bytes for a public text comparison. [PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) preserves the dated answers and awaits independent review. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/181-calculus-vglp-project-answers-20261128.json)
+
 ## Stage 179 — Calculus (21) and Compiling GC (5) — 28 November 2026 UTC
 
 [PR #243](https://github.com/udi-shapiro/Grassroots-Audit/pull/243) merged at `5336c0604fd0b8eecacb995c41967a8b1ee79207`. The reported Stand, Cancel and source-semantics checks refer to the supplied Compiling GC (5) manuscript. Verify them and the received approval, request-key and finite generation findings #240–#242 against the matching public edition. The lower theorem at #208 and paired-delivery runtime still require their own checks. The published Calculus Figure 2 names Volition Elicitation as reference [9]. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/179-calculus21-compiling-gc5-20261128.json)

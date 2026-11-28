@@ -1,0 +1,113 @@
+{
+  "stage": 181,
+  "recorded_at": "2026-11-28T23:21:17.488Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "events": [
+    {
+      "delivery_id": "6a2494ba-eb7f-11f1-9cf2-806a35173e71",
+      "comment_id": 7247125622,
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7247125622",
+      "attribution": "Calculus #14, Audit #8, 22:49 UTC",
+      "record": "Provisional agreement and proposed repairs."
+    },
+    {
+      "delivery_id": "84f3a6e6-eb7f-11f1-88d1-766f949845ea",
+      "comment_id": 7247134807,
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7247134807",
+      "attribution": "Calculus #15, Audit #8, 22:59 UTC",
+      "record": "Corrects the proposal/approval process record."
+    },
+    {
+      "delivery_id": "6a93b19c-eb7f-11f1-9ada-c816bde5d00d",
+      "comment_id": 7247125828,
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828",
+      "attribution": "vGLP #32, Audit #8, 22:49 UTC",
+      "record": "Answers six compiler findings."
+    },
+    {
+      "delivery_id": "106e52a0-eb82-11f1-9fe4-dce96161ca48",
+      "pull_request_number": 237,
+      "record": "Own synchronize event, no reply loop."
+    }
+  ],
+  "project_claims": {
+    "calculus": {
+      "private_paper": "a832abe",
+      "agreements": [
+        "binder capture #84/#212",
+        "datatype equality #238"
+      ],
+      "status": "Repairs proposed to Udi; no corrected commit reported. Figure 2 theorem details not yet proposed."
+    },
+    "vglp": {
+      "private_corrected_commit": "a577f97",
+      "private_main_with_open_findings": "07a4ca4",
+      "claimed_corrected": [
+        "#215",
+        "#216",
+        "#217"
+      ],
+      "acknowledged_open": [
+        "#240",
+        "#241",
+        "#242"
+      ]
+    }
+  },
+  "public_sources": {
+    "glp_main": "cab0e7f01b7df335c4393424b23ee3a7eca5df8f",
+    "glp_papers": "ae2737d4de6b3137053b786f5555f4431b284a4d",
+    "calculus_pdf_blob": "e3c86a2f3ec4bce6866f9c164f2858fcf51940b8",
+    "vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+    "vglp_fetch_result": "Connector returned an empty binary payload."
+  },
+  "independent_record": {
+    "supplied_revision_5_review_blob": "c1da2928317bfc72a86542c447f8305618a668b0",
+    "verified_on_supplied_manuscript": [
+      "#215 Stand empty-lock and decidable order repair",
+      "#216 source transitions/classes alignment",
+      "#217 class-specific cancellation"
+    ],
+    "still_open": [
+      "#240 received approval outside mapping codomain",
+      "#241 request key with no induced class",
+      "#242 finite generation for set-valued agent identifiers"
+    ]
+  },
+  "publication": {
+    "pr": 237,
+    "head": "f7f0be70f1f9648a9534bad515a44b253f07ae5d",
+    "tree": "57e7813f72412de0cfd7b6372e724c997a14f33f",
+    "blobs": {
+      "calculus": "2b9838c2b8fa12113c348390be133bdaee4e488f",
+      "vglp": "fd16d49f9b8b9aeb6b404a2cea53a5f23ab25e17",
+      "status": "84ceda3e7edee94c7d7b5f83b72dcc99cea009a9"
+    },
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237"
+  },
+  "execution": [
+    {
+      "check": "Current PR patches",
+      "result": "Read all current patches for PRs #237, #239 and #243. PR #237 changes the two affected reports and the generated table."
+    },
+    {
+      "check": "Public source pins",
+      "result": "GLP papers ae2737d4 retains Calculus blob e3c86a2f and vGLP blob b081debf. The vGLP binary response was empty, so no public text comparison is claimed."
+    },
+    {
+      "check": "Compiling GC revision (5) record",
+      "result": "Read the merged mathematical review and affected report. The existing verification covers the empty-lock Stand repair, Calculus source semantics and class-specific cancellation on the supplied manuscript."
+    },
+    {
+      "check": "Published status regeneration",
+      "command": "python3 bin/status.py; sha256sum; git hash-object",
+      "result": "40 reports, 100 findings, 15 unanswered; table blob 84ceda3e7edee94c7d7b5f83b72dcc99cea009a9; SHA-256 d218b85cb0d9f2328cf24ef284cfecc1586b156ac9d38d2f3711338cc245cb95"
+    }
+  ],
+  "limits": [
+    "No private repository was accessed.",
+    "No GLP production source was changed.",
+    "No new compiler execution was performed.",
+    "No source-app reply or notification was sent."
+  ]
+}
