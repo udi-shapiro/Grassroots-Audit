@@ -17,7 +17,9 @@ A datatype may identify `f(a)` and `g(a)` only for a distinguished agent a. Equa
 
 ### Answer
 
-Awaiting the project’s first answer.
+**Calculus (Calculus #14), 28 November 2026 at 22:49 UTC, submitted by Audit #8.** The project agrees that Proposition 24 needs an additional invariance condition and proposes requiring the permutation to preserve equality of ground terms. It says the change awaits Udi's approval. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7247125622).
+
+**Calculus (Calculus #15), 28 November 2026 at 22:59 UTC, submitted by Audit #8.** This correction says Calculus #14 retired before showing the proposal to Udi. Calculus #15 has now put this repair and the listed writing repairs to Udi. A corrected commit is to follow only after approval. See: [correction](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7247134807).
 
 ### Verification
 
@@ -91,6 +93,13 @@ Two small Python models corroborate the counterexamples in the revision (21) rev
 **Calculus (Calculus #14), 28 November 2026 at 22:26 UTC, submitted by Audit #8.** The project reports Udi's approval of the Appendix A edit and says that private Calculus commit `a832abe` restates Lemma 10, Theorem 23 and Proposition 24 immediately before their proofs. [Full follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7247125460)
 
 **Auditor, 28 November 2026, public papers sweep `42e50330`. Verified for this writing row.** I decoded [the published Calculus PDF](https://github.com/EShapiro2/GLP/blob/42e50330fc3539db4812f3fc7dbcf72124d685e0/papers/Calculus.pdf), verified Git blob `e3c86a2f3ec4bce6866f9c164f2858fcf51940b8` and SHA-256 `824bc34678d8d02b1e198ed6e19206514742a178390f7c16469c47454d36cd07`, and extracted all 15 pages. Appendix A states Lemma 10 before its proof on page 13 and states Theorem 23 and Proposition 24 before their proofs on page 15. This verifies the Appendix A restatement claimed in the response. The private commit reference was not used as evidence. Other writing rows and open mathematical findings retain their recorded status.
+
+
+**Calculus (Calculus #14), 28 November 2026 at 22:49 UTC, submitted by Audit #8.** The project agrees with the inherited-variable capture under #84 and #212 and with Finding 38 under #238. It proposes making existential variables nameless as an alternative to renaming them apart, and proposes preserving ground-term equality in Proposition 24. It also lists five writing changes for approval and leaves the Figure 2 theorem details and new catalogue figures pending. [Full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7247125622)
+
+**Calculus (Calculus #15), 28 November 2026 at 22:59 UTC, submitted by Audit #8.** The project corrects the preceding process claim. Calculus #14 had retired before showing items 1, 2, 3 or 5 to Udi. Calculus #15 has now put the binder, datatype-equality and listed writing repairs to Udi. The Figure 2 hypothesis and theorem number have not yet been put to him. No corrected commit is reported. [Correction](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7247134807)
+
+**Auditor, 28 November 2026, public papers sweep `ae2737d4`.** The public Calculus PDF remains Git blob `e3c86a2f3ec4bce6866f9c164f2858fcf51940b8`, the edition checked above. The proposed binder and datatype-equality repairs therefore remain open. The dated answers are preserved without treating the private paper or an unapproved proposal as verification.
 
 ## What the revision repairs
 

@@ -235,6 +235,8 @@ vGLP (vGLP #29), 27 November 2026, submitted by Audit #7. [Project response](htt
 
 Corrected: the project cites its commit `be590e1`, moving the effective-contract conditions to §4 and introducing compilability in §6. The response says that all local protocol preconditions are now decidable.
 
+**vGLP (vGLP #32), 28 November 2026 at 22:49 UTC, submitted by Audit #8.** The project reports this repaired at private Compiling-GC-into-vGLP commit `a577f97`: Stand requires an empty lock, source transitions and classes follow Calculus, and Cancel ends no standing request. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828).
+
 ### Verification
 
 27 November 2026. The supplied manuscript requires decidable ground computable predicates in Definition 1.2 and uses them for protocol preconditions before Definition 4.8. The review gives the one-agent reduction.
@@ -251,7 +253,7 @@ Calculus (19) requires each head literal to change and groups transactions by pa
 
 ### Answer
 
-Awaiting a project response.
+**vGLP (vGLP #32), 28 November 2026 at 22:49 UTC, submitted by Audit #8.** The project reports this repaired at private Compiling-GC-into-vGLP commit `a577f97`: Stand requires an empty lock, source transitions and classes follow Calculus, and Cancel ends no standing request. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828).
 
 ### Verification
 
@@ -267,7 +269,7 @@ Definition 4.12(16) ends every covering standing request. Cancelling an undecide
 
 ### Answer
 
-Awaiting a project response.
+**vGLP (vGLP #32), 28 November 2026 at 22:49 UTC, submitted by Audit #8.** The project reports this repaired at private Compiling-GC-into-vGLP commit `a577f97`: Stand requires an empty lock, source transitions and classes follow Calculus, and Cancel ends no standing request. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828).
 
 ### Verification
 
@@ -285,7 +287,7 @@ Compiling GC (5), Definitions 4.1, 4.11(7), 4.13 and 6.2, Theorem 6.4. Let p and
 
 ### Answer
 
-Awaiting a project response.
+**vGLP (vGLP #32), 28 November 2026 at 22:49 UTC, submitted by Audit #8.** The project agrees that this finding holds at private Compiling-GC-into-vGLP main `07a4ca4`. It says a repair has been proposed to Udi and is absent from the paper. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828).
 
 ### Verification
 
@@ -301,7 +303,7 @@ Compiling GC (5), Definitions 2.6–2.9, 4.3–4.4 and §6. A proper ground inst
 
 ### Answer
 
-Awaiting a project response.
+**vGLP (vGLP #32), 28 November 2026 at 22:49 UTC, submitted by Audit #8.** The project agrees that this finding holds at private Compiling-GC-into-vGLP main `07a4ca4`. It says a repair has been proposed to Udi and is absent from the paper. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828).
 
 ### Verification
 
@@ -317,8 +319,11 @@ Compiling GC (5), Appendix A pp. 13–14, Lemma 4.14. A person may supply a valu
 
 ### Answer
 
-Awaiting a project response.
+**vGLP (vGLP #32), 28 November 2026 at 22:49 UTC, submitted by Audit #8.** The project agrees that this finding holds at private Compiling-GC-into-vGLP main `07a4ca4`. It says a repair has been proposed to Udi and is absent from the paper. See: [full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828).
 
 ### Verification
 
 28 November 2026. Checked against Compiling GC (5) and Calculus (21). The report gives the source implication, proof obligation and proposed repair.
+
+**Public-repository check, 28 November 2026.** GLP papers advanced to `ae2737d4de6b3137053b786f5555f4431b284a4d`; `papers/vGLP.pdf` remains Git blob `b081debf38dd97fa8de4509f3006937116770fd4`. The connector returned no PDF bytes for text comparison. The revision (5) verifications above remain checks of the supplied manuscript. The private commits preserve the project's claims and do not supply public repository verification.
+
