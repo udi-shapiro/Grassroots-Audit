@@ -1,3 +1,9 @@
+## Stage 174 — CSSN (19) publication and public finite controls — 28 November 2026 UTC
+
+[PR #236](https://github.com/udi-shapiro/Grassroots-Audit/pull/236) merged the CSSN (19) audit as `6af5fde6`, publishing eight open findings [#228–#235](https://github.com/udi-shapiro/Grassroots-Audit/blob/6af5fde6b9ca26d52ec4b8261303c627282bff33/papers/CSSN.pdf.md). The post-merge public rerun parsed 43 Children schemas and passed every bounded control. The status table reproduced **40 reports, 90 findings and 20 unanswered** byte for byte. PR #236 had no PR discussion or independent GitHub review before merge, so the rerun verifies the finite control and table while the broader village, phone and simulation observations retain the report's scope. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/174-pr236-cssn-publication-20261128.json)
+
+The supplied PR #227 review event was the auditor's already-recorded review and received no reply. Main's CSSN publication leaves PR #227 conflicted at unchanged head `407ae46b`; reconcile and rerun its table before a fresh exact-head review.
+
 ## Stage 173 — Public Calculus checks for PR #227 — 28 November 2026 UTC
 
 [PR #227](https://github.com/udi-shapiro/Grassroots-Audit/pull/227) is mergeable and awaits independent review at `407ae46b`. Public Calculus corroborates the specified paper repairs in #201, #211, #212 and #218. The inherited-act mismatch in #84 and Recover distinction in #226 persist. Five pinned compiler fixtures passed and the table reproduced 40 reports, 83 findings and 13 unanswered. The introductory-act citation conflict awaits a matching (20) edition. [Review](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#pullrequestreview-6099112998) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/173-pr227-public-calculus-20261128.json)

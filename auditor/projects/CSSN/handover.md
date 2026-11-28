@@ -1,5 +1,15 @@
-# CSSN auditor assignment
+# CSSN auditor handover
 
-Source: GLP `f68fbcbc3ef91b9707037ef7e5dfdb302acd1458`. Published name: Child-Safe Social Networking. Paper keys: CSSN.
+Source pins: GLP main `154fae8c908e803c3b80eb6cb598747398f6633e`; papers `e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3`; public CSSN PDF blob `5cb6ccfed8890b471c9fe375b20d60c955207af4`. Published name: Child-Safe Social Networking. Paper key: CSSN.
 
-Status: queued; no substantive coverage claimed and no active dedicated session. Begin with auditor/roster.md, project-structure.json, coordination.md and current main rules. Pin current papers and relevant code before review. Preserve source paths and review the project's papers and code together. Do not infer an unpresented paper's key or version. Record exact scope and a handover after each bounded work unit.
+Status: [PR #236](https://github.com/udi-shapiro/Grassroots-Audit/pull/236) merged the CSSN (19) audit as `6af5fde6b9ca26d52ec4b8261303c627282bff33`. The report records eight open findings, CSSN #1-#8, linked to issues #228-#235. No project answer is recorded for them.
+
+Post-merge checks on 28 November 2026 used only public EShapiro2/GLP material. The pinned `cssn-19-controls.mjs` run parsed all 43 Children schemas and passed the creator, parent, unfriend, Of age, common-parent, retirement and delivery cases. The status generator reproduced 40 reports, 90 findings and 20 unanswered byte for byte. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/174-pr236-cssn-publication-20261128.json)
+
+Scope: the merged report says it reviewed supplied CSSN (19) and Calculus (20) and did not establish binary identity with the public PDFs. This event pass did not rerun the physical-phone demonstration, four simulated years, the seven-person Section K play or archived simulation analysis. PR #236 had no PR discussion or independent GitHub review before merge. Preserve that distinction when citing the findings.
+
+Next work:
+- Preserve dated project replies under CSSN #1-#8 and verify fixes independently.
+- Reproduce and diagnose the first failed seven-person village assertion before changing #233.
+- Keep #234 tied to exact program and rate pins and #235 tied to an applicable outstanding willingness.
+- Reconcile the CSSN index and generated table into PR #227 before a fresh exact-head review.

@@ -1,22 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-11-28T18:03:00Z",
-  "active_run": {
-    "run_id": "github-pr227-review-pr236-merge-20261128T1803Z",
-    "delivery_ids": [
-      "15a24ec0-eb4b-11f1-8e5f-139595ebb7e1",
-      "260c102a-eb4b-11f1-879d-3953100ef051",
-      "336d358c-eb4b-11f1-9e09-1baf274cbebc"
-    ],
-    "pull_request_numbers": [
-      227,
-      236
-    ],
-    "started_at": "2026-11-28T18:03:00Z",
-    "expires_at": "2026-11-28T18:18:00Z",
-    "base_head_sha": "48d60257a3b37bbe60169e9409ee07ec19e9a3fc"
-  },
+  "updated_at": "2026-11-28T18:10:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -36,11 +22,11 @@
       }
     },
     "last_observed_automatic_run": {
-      "delivery_id": "7f7b4668-eb4a-11f1-93da-99675b028a39",
-      "event": "PR #222 comment 7242431162 created",
-      "pull_request_number": 222,
-      "observed_at": "2026-11-28T17:54:00Z",
-      "outcome": "Own already-recorded cross-link to PR #227. No new project answer or audit action."
+      "delivery_id": "336d358c-eb4b-11f1-9e09-1baf274cbebc",
+      "event": "PR #236 merged after PR #227 review",
+      "pull_request_number": 236,
+      "observed_at": "2026-11-28T18:10:00Z",
+      "outcome": "Recorded the CSSN publication. Post-merge 43-schema controls passed and the published 40/90/20 table reproduced byte for byte."
     },
     "environment_selection": "inherited",
     "environments": null,
@@ -4886,7 +4872,8 @@
       ],
       "delivery_ids": [
         "6df2ba16-eb4a-11f1-8eaf-ec1af5999532",
-        "02fa63e8-eb4b-11f1-87b9-b45136c89901"
+        "02fa63e8-eb4b-11f1-87b9-b45136c89901",
+        "15a24ec0-eb4b-11f1-8e5f-139595ebb7e1"
       ],
       "source_pins": {
         "audit_main": "3813adc83530dd9a7040558ca7307b8897433f5a",
@@ -4905,8 +4892,57 @@
         "compiler_blob": "86d0f70f275641971aeec6d017449eb2aadb879d",
         "friendship_blob": "6fd5ed66abc9f321370d9492fdf2901d17c374d2"
       },
-      "notes": "PR #227 records the dated project replies and independently corroborates #201, #211, #212 and #218 at public paper scope. #84 and #226 persist. The (20)-specific citation conflict awaits exact-manuscript review. PR #227 is open and mergeable. Later main update #236 made the branch conflict. Reconcile shared publication metadata.",
+      "notes": "PR #227 retains the recorded exact-head review and remains open at 407ae46b. Its review webhook was self-generated and required no reply. PR #236 advanced main to 6af5fde6 and made #227 conflict; reconcile the CSSN issue index and generated table before a new exact-head review.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/173-pr227-public-calculus-20261128.json"
+    },
+    {
+      "number": 236,
+      "head_sha": "eca4fc162268dd68eec9de2c4c806bddb02f0fd7",
+      "base_sha": "3813adc83530dd9a7040558ca7307b8897433f5a",
+      "state": "closed",
+      "merged_at": "2026-11-28T16:46:03Z",
+      "closed_at": "2026-11-28T16:46:03Z",
+      "merge_commit_sha": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+      "updated_at": "2026-11-28T16:46:03Z",
+      "mergeable": false,
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "delivery_ids": [
+        "260c102a-eb4b-11f1-879d-3953100ef051",
+        "336d358c-eb4b-11f1-9e09-1baf274cbebc"
+      ],
+      "own_publication": true,
+      "source_pins": {
+        "audit_main_before": "3813adc83530dd9a7040558ca7307b8897433f5a",
+        "pr236_head": "eca4fc162268dd68eec9de2c4c806bddb02f0fd7",
+        "audit_main_after": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+        "audit_main_tree": "cfd719aa0f6624cf46fa26d678d1069a12486031",
+        "issues_blob": "327400dc1ab50d8ebe7293b16d78d62307f1e7b9",
+        "cssn_report_blob": "67339de790547f8d2467199bddfc529b4611576d",
+        "cssn_control_blob": "1f455448e7069d547c2c978b31d36bbe29ff9d01",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "7a20f95a746177130d1d782f90a469ebcc77236f",
+        "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+        "glp_papers": "e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3",
+        "cssn_pdf_blob": "5cb6ccfed8890b471c9fe375b20d60c955207af4",
+        "children_term_blob": "eda6d4db3ac950837e915d322580a139e2b2f811",
+        "children_app_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
+        "children_source_blob": "70f840bf1f6a8b1a2f64d25198b15f87a8ba3bc2",
+        "children_full_schemas_blob": "9cb30da870ae12ba3aa1487cf6232d95a02b85df"
+      },
+      "notes": "Merged CSSN (19) audit publication with eight open findings. No PR comments or reviews were present. Post-merge finite control and status-table reproduction passed; broader paper, village and simulation observations remain scoped as recorded in the report.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/174-pr236-cssn-publication-20261128.json"
     }
   ],
   "source_observed_after_tests": {
@@ -22928,6 +22964,152 @@
         "related_pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
         "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/173-pr227-public-calculus-20261128.json"
       }
+    },
+    {
+      "delivery_id": "15a24ec0-eb4b-11f1-8e5f-139595ebb7e1",
+      "event_type": "pull_request_review",
+      "action": "submitted",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 227,
+      "head_sha": "407ae46b39b3c865a114868a1b347686fc818697",
+      "discussion_version": {
+        "comments": 1,
+        "reviews": 1,
+        "review_threads": 0,
+        "comment_ids": [
+          6099112998
+        ],
+        "review_ids": [
+          "PRR_kwDOVrts7s8AAAABa4kUJg"
+        ],
+        "review_versions": [
+          {
+            "id": 6099112998,
+            "node_id": "PRR_kwDOVrts7s8AAAABa4kUJg",
+            "state": "COMMENTED",
+            "commit_id": "407ae46b39b3c865a114868a1b347686fc818697",
+            "submitted_at": "2026-11-28T16:45:13Z"
+          }
+        ],
+        "latest_comments": [
+          {
+            "id": 6099112998,
+            "updated_at": "2026-11-28T16:45:13Z"
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-11-28T16:45:13Z"
+      },
+      "processed_at": "2026-11-28T18:10:00Z",
+      "merged": false,
+      "own_publication": true,
+      "outcome": "The submitted review is the auditor's already-recorded exact-head review 6099112998. No second response or review was posted.",
+      "source_pins": {
+        "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+        "pr227_head": "407ae46b39b3c865a114868a1b347686fc818697"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227",
+        "review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/227#pullrequestreview-6099112998"
+      }
+    },
+    {
+      "delivery_id": "260c102a-eb4b-11f1-879d-3953100ef051",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 236,
+      "head_sha": "eca4fc162268dd68eec9de2c4c806bddb02f0fd7",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "processed_at": "2026-11-28T18:10:00Z",
+      "merged": false,
+      "own_publication": true,
+      "outcome": "The CSSN (19) publication opened at the main-based head and was merged 22 seconds later without PR discussion or an independent GitHub review.",
+      "source_pins": {
+        "audit_main_before": "3813adc83530dd9a7040558ca7307b8897433f5a",
+        "pr236_head": "eca4fc162268dd68eec9de2c4c806bddb02f0fd7",
+        "audit_main_after": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+        "audit_main_tree": "cfd719aa0f6624cf46fa26d678d1069a12486031",
+        "issues_blob": "327400dc1ab50d8ebe7293b16d78d62307f1e7b9",
+        "cssn_report_blob": "67339de790547f8d2467199bddfc529b4611576d",
+        "cssn_control_blob": "1f455448e7069d547c2c978b31d36bbe29ff9d01",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "7a20f95a746177130d1d782f90a469ebcc77236f",
+        "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+        "glp_papers": "e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3",
+        "cssn_pdf_blob": "5cb6ccfed8890b471c9fe375b20d60c955207af4",
+        "children_term_blob": "eda6d4db3ac950837e915d322580a139e2b2f811",
+        "children_app_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
+        "children_source_blob": "70f840bf1f6a8b1a2f64d25198b15f87a8ba3bc2",
+        "children_full_schemas_blob": "9cb30da870ae12ba3aa1487cf6232d95a02b85df"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/236",
+        "report": "https://github.com/udi-shapiro/Grassroots-Audit/blob/6af5fde6b9ca26d52ec4b8261303c627282bff33/papers/CSSN.pdf.md",
+        "controls": "https://github.com/udi-shapiro/Grassroots-Audit/blob/6af5fde6b9ca26d52ec4b8261303c627282bff33/papers/cssn-19-controls.mjs",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/174-pr236-cssn-publication-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/174-pr236-cssn-publication-20261128.json",
+        "source": "https://github.com/EShapiro2/GLP/tree/154fae8c908e803c3b80eb6cb598747398f6633e/programs/cssn"
+      }
+    },
+    {
+      "delivery_id": "336d358c-eb4b-11f1-9e09-1baf274cbebc",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 236,
+      "head_sha": "eca4fc162268dd68eec9de2c4c806bddb02f0fd7",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "processed_at": "2026-11-28T18:10:00Z",
+      "merged": true,
+      "own_publication": true,
+      "outcome": "PR #236 merged as 6af5fde6. Post-merge rerun passed the pinned 43-schema CSSN control and reproduced the 40-report, 90-finding, 20-unanswered table byte for byte. Eight CSSN findings #228-#235 are published and await project answers.",
+      "source_pins": {
+        "audit_main_before": "3813adc83530dd9a7040558ca7307b8897433f5a",
+        "pr236_head": "eca4fc162268dd68eec9de2c4c806bddb02f0fd7",
+        "audit_main_after": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+        "audit_main_tree": "cfd719aa0f6624cf46fa26d678d1069a12486031",
+        "issues_blob": "327400dc1ab50d8ebe7293b16d78d62307f1e7b9",
+        "cssn_report_blob": "67339de790547f8d2467199bddfc529b4611576d",
+        "cssn_control_blob": "1f455448e7069d547c2c978b31d36bbe29ff9d01",
+        "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table_blob": "7a20f95a746177130d1d782f90a469ebcc77236f",
+        "glp_main": "154fae8c908e803c3b80eb6cb598747398f6633e",
+        "glp_papers": "e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3",
+        "cssn_pdf_blob": "5cb6ccfed8890b471c9fe375b20d60c955207af4",
+        "children_term_blob": "eda6d4db3ac950837e915d322580a139e2b2f811",
+        "children_app_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
+        "children_source_blob": "70f840bf1f6a8b1a2f64d25198b15f87a8ba3bc2",
+        "children_full_schemas_blob": "9cb30da870ae12ba3aa1487cf6232d95a02b85df"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/236",
+        "report": "https://github.com/udi-shapiro/Grassroots-Audit/blob/6af5fde6b9ca26d52ec4b8261303c627282bff33/papers/CSSN.pdf.md",
+        "controls": "https://github.com/udi-shapiro/Grassroots-Audit/blob/6af5fde6b9ca26d52ec4b8261303c627282bff33/papers/cssn-19-controls.mjs",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/174-pr236-cssn-publication-20261128.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/174-pr236-cssn-publication-20261128.json",
+        "source": "https://github.com/EShapiro2/GLP/tree/154fae8c908e803c3b80eb6cb598747398f6633e/programs/cssn"
+      }
     }
   ],
   "source_observed_after_event": {
@@ -22985,7 +23167,7 @@
   },
   "latest_source_observed": {
     "audit_main": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
-    "audit_main_tree": "c11a386142ce3bd9113d9376293914748be462dd",
+    "audit_main_tree": "cfd719aa0f6624cf46fa26d678d1069a12486031",
     "pr202_head": "4a8405aa93e6ba464fa43dd8fbe7eb4e9338cc85",
     "pr202_base": "285a35ec85b3de6169dcdd9c4c6927b370f33de9",
     "pr202_merge": "9ca68e745e709a99d04c98edc8991dc44bb6b1d9",
@@ -23003,9 +23185,9 @@
     "villagers_names_blob": "ea6a8f381f63c7a8292c20957af7719bdbceb55f",
     "calculus_names_blob": "3af992856bef66f82f9672c1681859fcb691376c",
     "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
-    "status_table_blob": "c7edb26e5dd13512b4ed7b57955a2544a239d7d0",
+    "status_table_blob": "7a20f95a746177130d1d782f90a469ebcc77236f",
     "pr203_report_blob": "97f0d93bea7f74a840516e767b8b7730026610cd",
-    "observed_at": "2026-11-28T17:48:53Z",
+    "observed_at": "2026-11-28T18:10:00Z",
     "glp_archive": "2a00a26e51a1460455a0b4d1378c1ab0fecec49e",
     "glp_villagers": "b3d2eea18f055f5d7f76ed0568e7a82e9c9d46dd",
     "pr222_head": "98bd6335745bedbfddd8f0aca93e99fe17fb2c53",
@@ -23022,7 +23204,12 @@
     "pr178_head": "8cc907b65972d6942bdf9668cd290ae1dff4b3fe",
     "pr181_head": "2f621f6f83a864edbbc02e834bce950ee6842403",
     "calculus_pdf_blob": "724cf86c438a26dd89dfc995d9ce406d56bd57f1",
-    "pr227_head": "407ae46b39b3c865a114868a1b347686fc818697"
+    "pr227_head": "407ae46b39b3c865a114868a1b347686fc818697",
+    "pr236_head": "eca4fc162268dd68eec9de2c4c806bddb02f0fd7",
+    "pr236_merge": "6af5fde6b9ca26d52ec4b8261303c627282bff33",
+    "cssn_pdf_blob": "5cb6ccfed8890b471c9fe375b20d60c955207af4",
+    "children_term_blob": "eda6d4db3ac950837e915d322580a139e2b2f811",
+    "children_app_blob": "453b261e4b953c777da56c4ed40372923526cbb4"
   },
   "discussion_versions": {
     "27": {
@@ -23534,6 +23721,17 @@
       ],
       "inline_versions": [],
       "latest_item_at": "2026-11-28T16:45:13Z"
+    },
+    "236": {
+      "comments": 0,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [],
+      "review_versions": [],
+      "latest_comments": [],
+      "inline_versions": [],
+      "latest_item_at": null
     }
   }
 }
