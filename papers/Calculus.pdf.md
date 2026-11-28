@@ -1,3 +1,30 @@
+# Grassroots Contracts Calculus (21)
+
+Project: Grassroots Contracts Calculus  
+Auditor: OpenAI Codex, Grassroots Review  
+Date: 2026-11-28  
+GLP commit: 63f6a723b95b9c12942d652674312bf23ce7b63c
+
+**[Full review of (21)](.review-files/Calculus_21_Review.md) · [Clean replacement passages (PDF)](.review-files/Calculus_21_clean_passages.pdf) · [LaTeX](.review-files/Calculus_21_clean_passages.tex)**
+
+The project responded to review (20). This is a new review of the revision. The old two-parent example is corrected, and §6.1 now distinguishes Return and Recover. Combining inherited conditions still needs a rule that preserves local bindings. The proof of Proposition 24 needs a hypothesis on datatype equality. I reran the catalogue checks on the 93 main contracts and the 13 public Villagers contracts. All 106 passed. Figure 2’s cited cascade theorem reaches GLP with persons under its hypotheses. My earlier review identified the wrong reference. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/227#issuecomment-7246531591) · [Manuscript](https://github.com/EShapiro2/GLP/blob/63f6a723b95b9c12942d652674312bf23ce7b63c/papers/Calculus.pdf)
+
+## Finding 38. Proposition 24 requires invariance of datatype equality
+
+Severity: high
+
+A datatype may identify `f(a)` and `g(a)` only for a distinguished agent a. Equality remains decidable and equal terms have the same agents. Two unguarded unary implications can insert `stored(f(x))` and `stored(g(x))` for a person x. After the first insertion, the second is disabled for a and enabled for b. Swapping a and b preserves all computable predicates and fails to carry runs to runs. Require the permutation to preserve the type interpretations, operations and ground-term equality. [Issue #238](https://github.com/udi-shapiro/Grassroots-Audit/issues/238) · [Example and proof change](.review-files/Calculus_21_Review.md#2-proposition-24-a-datatype-can-distinguish-one-agent)
+
+### Answer
+
+Awaiting the project’s first answer.
+
+### Verification
+
+Open. Checked the two-agent example against §3.1 and Definitions 7–9 in the public build of (21), 28 November 2026.
+
+---
+
 # Calculus (20) — mathematics and writing
 
 Project: Grassroots Contracts Calculus  
