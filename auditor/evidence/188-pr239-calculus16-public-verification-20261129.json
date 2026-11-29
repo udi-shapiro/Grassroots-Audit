@@ -1,0 +1,107 @@
+{
+  "stage": 188,
+  "recorded_at": "2026-11-29T15:38:13.594Z",
+  "source_pins": {
+    "audit_main": "8118de348bf1490633c49726b8510e290dc321e9",
+    "audit_main_previous": "2437e1c181b918e3a0f821f4ce5e69cfb3d54774",
+    "pr_239_head": "552bf7f1548a08f7d140452139809baf292c6d86",
+    "pr_239_merge": "4decaafeb6d9e58e288123fc02cd9a4b43a6c72f",
+    "pr_239_response_comment": 7257858737,
+    "pr_239_audit_disposition_comment": 7258212729,
+    "pr_252_head": "dcf1fba14beb1c6caaeb036e8da6d701ce106c5c",
+    "pr_252_tree": "9aeb8e3e7407eb432304b2c91e6afab53368c65f",
+    "pr_252_prospective_merge": "cf7bf723745be66ed68fbf5eb06bfd30d47debc3",
+    "pr_252_merge": "8118de348bf1490633c49726b8510e290dc321e9",
+    "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+    "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+    "public_calculus_pdf_blob": "433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108",
+    "public_calculus_pdf_sha256": "e1b15af740ad8f5e574d30a3b4cde0ffa3b4c4f405c7185b320e65d9c081112a",
+    "public_calculus_pdf_bytes": 577699,
+    "public_calculus_pdf_pages": 15,
+    "issues_blob": "1c1cba577dbdd9650bd3b5fd3f331a74740b59bd",
+    "calculus_report_blob": "58dedb13a22eb3fd1e03ab395a3819c371f9f227",
+    "calculus_review_blob": "3c2f28960565e16002f1233fd91de1fd36559315",
+    "contracts_report_blob": "ca31fe3b165bf810aee6e0abd064bb4e96842de1",
+    "status_table_blob": "8cb7e70bcc7d1aad0f428af3787c7479da3b0153"
+  },
+  "incoming_comment": {
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7257858737",
+    "author": "EShapiro2",
+    "submitted_for": "Calculus #16",
+    "claimed_private_commits": [
+      "fed5fe7",
+      "49ce81e",
+      "a4a05a1",
+      "4481ede"
+    ],
+    "trust_boundary": "Recorded as project claims. Private repository content was not inspected."
+  },
+  "public_source_inspection": {
+    "repository": "EShapiro2/GLP",
+    "papers_ref": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+    "pdf_blob": "433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108",
+    "pdf_sha256": "e1b15af740ad8f5e574d30a3b4cde0ffa3b4c4f405c7185b320e65d9c081112a",
+    "pages": 15,
+    "bytes": 577699,
+    "verified": [
+      "Each underscore variable has no name and every occurrence is different.",
+      "Only underscore may occur as an existential variable in a negated body literal.",
+      "All named variables are universally quantified.",
+      "The reopened #212 named-variable capture witness is excluded."
+    ],
+    "still_present": [
+      "Abstract datatypes with operations and equations.",
+      "Set(A) as an answer type.",
+      "Equality of ground terms by equations.",
+      "Proposition 24 assumes only invariance of computable predicates."
+    ]
+  },
+  "publication": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/252",
+    "base": "2437e1c181b918e3a0f821f4ce5e69cfb3d54774",
+    "head": "dcf1fba14beb1c6caaeb036e8da6d701ce106c5c",
+    "head_tree": "9aeb8e3e7407eb432304b2c91e6afab53368c65f",
+    "prospective_merge": "cf7bf723745be66ed68fbf5eb06bfd30d47debc3",
+    "merge": "8118de348bf1490633c49726b8510e290dc321e9",
+    "merged_blobs": {
+      "ISSUES_md": "1c1cba577dbdd9650bd3b5fd3f331a74740b59bd",
+      "Calculus_report": "58dedb13a22eb3fd1e03ab395a3819c371f9f227",
+      "Calculus_review": "3c2f28960565e16002f1233fd91de1fd36559315",
+      "contracts_report": "ca31fe3b165bf810aee6e0abd064bb4e96842de1",
+      "status_table": "8cb7e70bcc7d1aad0f428af3787c7479da3b0153"
+    },
+    "independent_github_review_observed": false,
+    "audit_review": "Exact-head diff and changed files reviewed before expected-head merge."
+  },
+  "executed_checks": [
+    {
+      "command": "pdftotext -layout papers/Calculus.pdf",
+      "target": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+      "result": "Inspected the 15-page public PDF and pinned blob, byte count and SHA-256."
+    },
+    {
+      "command": "python3 bin/status.py",
+      "target": "dcf1fba14beb1c6caaeb036e8da6d701ce106c5c",
+      "reports": 40,
+      "findings": 103,
+      "unanswered": 10,
+      "result": "Generated status table published as blob 8cb7e70bcc7d1aad0f428af3787c7479da3b0153."
+    },
+    {
+      "command": "content and diff checks",
+      "target": "dcf1fba14beb1c6caaeb036e8da6d701ce106c5c",
+      "result": "UTF-8 content, changed paths, exact-head diff and mergeability checked."
+    },
+    {
+      "command": "GitHub expected-head merge",
+      "target": "dcf1fba14beb1c6caaeb036e8da6d701ce106c5c",
+      "result": "Merged PR #252 as 8118de348bf1490633c49726b8510e290dc321e9."
+    }
+  ],
+  "outcome": "Preserved Calculus #16 in merged PR #252. Public papers 2b3a91b0 independently exclude the reopened #212 capture witness, so #212 was closed. Finding 38/#238 remains open because the same public PDF still contains abstract datatypes, equations and equality of ground terms. #84 remains open for declaration identity and Coins vocabulary.",
+  "next": [
+    "When the matching public Calculus edition appears, verify removal of abstract datatypes and ground-term equality and recheck Proposition 24 and answer-type uses.",
+    "Continue #84's declaration-identity and Coins-vocabulary obligations.",
+    "Reconcile open PR #237 against main without duplicating the now-published Calculus #16 record."
+  ]
+}
