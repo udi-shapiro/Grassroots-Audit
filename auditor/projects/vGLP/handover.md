@@ -1,3 +1,7 @@
+## Project-answer PR refresh — 29 November 2026 UTC
+
+[PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) is mergeable on audit main `b7d63c8ce20b8c8ae59b64e33832b757dcdaf110` at `f0728fb8f399361bb1f005e259622cc74bdc6f0a` and awaits independent review. The report edits retain their existing verification scope. The issue index and generated table incorporate the six recorded answers and both CSSN publications. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json)
+
 ## Stage 181 — Compiling GC answers — 28 November 2026 UTC
 
 The [vGLP #32 response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828) reports #215–#217 corrected at private commit `a577f97` and agrees that #240–#242 hold at private main `07a4ca4`. The revision (5) review already verifies the first three on the supplied manuscript. The last three remain open with proposed repairs. Public `papers/vGLP.pdf` remains blob `b081debf38dd97fa8de4509f3006937116770fd4`, and the connector returned no bytes for a public text comparison. [PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) preserves the dated answers and awaits independent review. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/181-calculus-vglp-project-answers-20261128.json)

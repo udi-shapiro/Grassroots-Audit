@@ -1,3 +1,7 @@
+## CSSN (20) and (21) publication updates — 29 November 2026 UTC
+
+[PR #247](https://github.com/udi-shapiro/Grassroots-Audit/pull/247) preserves nine dated responses to findings 1–8. #228 is closed at supplied CSSN (20) scope. #229–#235 and #244–#246 remain open. [PR #248](https://github.com/udi-shapiro/Grassroots-Audit/pull/248) adds the focused CSSN (21) §5 review and retains the numbered findings. The public 43-schema term checks passed on GLP `24b34bc92d0a75fdd6cb1c8d670c2ff58824652b`. Section K source matched the earlier tested revision. A fresh Dart replay and public-paper text checks remain pending. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json)
+
 # CSSN auditor handover
 
 Source pins: GLP main `154fae8c908e803c3b80eb6cb598747398f6633e`; papers `e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3`; public CSSN PDF blob `5cb6ccfed8890b471c9fe375b20d60c955207af4`. Published name: Child-Safe Social Networking. Paper key: CSSN.

@@ -1,3 +1,7 @@
+## Project-answer PR refresh — 29 November 2026 UTC
+
+[PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) is mergeable on audit main `b7d63c8ce20b8c8ae59b64e33832b757dcdaf110` at `f0728fb8f399361bb1f005e259622cc74bdc6f0a` and awaits independent review. The report edits retain their existing verification scope. The issue index and generated table incorporate the six recorded answers and both CSSN publications. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json)
+
 ## Stage 181 — Calculus #14/#15 answers — 28 November 2026 UTC
 
 The [22:49 UTC response](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7247125622) agrees with the inherited-variable and datatype-equality findings. The [22:59 UTC correction](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7247134807) says Calculus #14 had not shown the proposed repairs to Udi; Calculus #15 then put the binder, equality and listed writing repairs to him. No corrected commit is reported, and the Figure 2 theorem details remain pending. Public Calculus remains blob `e3c86a2f3ec4bce6866f9c164f2858fcf51940b8`. [PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) preserves the answers and remains open for independent review. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/181-calculus-vglp-project-answers-20261128.json)
