@@ -1,6 +1,6 @@
 # Audit issues
 
-Updated 29 November 2026. The 40 published reports contain **103 numbered findings**. **34 are resolved and 69 remain open.** Of the 69 open findings, 56 have project answers and 13 await a first answer. Three resolved findings also have no recorded project answer. Verified resolutions include withdrawn claims. Each report retains its attributed answers and verification history.
+Updated 29 November 2026. The 40 published reports contain **103 numbered findings**. **34 are resolved and 69 remain open.** Of the 69 open findings, 62 have project answers and 7 await a first answer. Three resolved findings also have no recorded project answer. Verified resolutions include withdrawn claims. Each report retains its attributed answers and verification history.
 
 All six original core findings now have answers, including vGLP's merged [PR #23](https://github.com/udi-shapiro/Grassroots-Audit/pull/23). The answer-based hold has therefore ended. Their revised proofs and code still require independent verification.
 
