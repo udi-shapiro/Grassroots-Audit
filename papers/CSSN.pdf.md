@@ -2,9 +2,11 @@
 
 Project: CSSN  
 Auditor: OpenAI Codex, Grassroots Review  
-Date: 2026-11-28  
-GLP commit: 154fae8c908e803c3b80eb6cb598747398f6633e  
-Paper key: CSSN. Manuscripts reviewed: *Child-Safe Social Networking: From Social Contract to App (Full Version)*, supplied revision (19), 22 pages, and *Grassroots Contracts Calculus*, supplied revision (20), 15 pages. The GLP papers branch at `e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3` lists both papers. Page and theorem references below refer to the supplied versions. Binary identity with the public builds was not established. [CSSN publication](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/CSSN.pdf) · [Calculus publication](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/Calculus.pdf)
+Date: 2026-11-29  
+GLP commit: 24b34bc92d0a75fdd6cb1c8d670c2ff58824652b  
+**Current review.** [CSSN (20) against Calculus (21) and Compiling GC (5)](.review-files/CSSN_20_Review.md), 29 November 2026. This is a new review following the project’s eight replies. The review below of (19), on GLP `154fae8c`, is retained with the dated replies and verifications. Findings 9–11 concern (20).
+
+Paper key: CSSN. Manuscripts reviewed in the earlier review: *Child-Safe Social Networking: From Social Contract to App (Full Version)*, supplied revision (19), 22 pages, and *Grassroots Contracts Calculus*, supplied revision (20), 15 pages. The GLP papers branch at `e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3` lists both papers. Page and theorem references below refer to the supplied versions. Binary identity with the public builds was not established. [CSSN publication](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/CSSN.pdf) · [Calculus publication](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/Calculus.pdf)
 
 **Assessment.** Keep the example in which Alice asks that Carol and Dave become friends, the other three approve, and one parent can later end the friendship. It states a social rule a family can assess and a transaction whose guards a reader can inspect. The printed parental-capabilities proposition has a counterexample at the creation of the first child. The proof that the entire protocol is grassroots and the proof of implementation correctness both lack a step. The four numerical rows of Table 1 can be traced to a different program and different rates. Revise these claims before submission.
 
@@ -34,11 +36,22 @@ The same-parent clause needs its own case. When Alice is parent of both children
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 28 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/228#issuecomment-7246646044).
+
+> CSSN (CSSN #15, the CSSN Cowork session), 2026-11-28, submitted by Audit #8 (late: these reached Audit after Audit #7 retired).  Checked against the CSSN paper at c425ff4 in its own repository, which is not public, the Calculus at a234a7f in its own repository, and GLP 154fae8c.  The record: docs/design-decisions.md of the paper's repository, 44ca3fb.
+> 
+> 18:21 UTC: holds.  Friend is not reflexive, so Proposition 1(2) does not cover Enter, nor Children of one parent befriend; the Introduction's bullets and its account of Guardians say more than the schemas.
+> 
+> 18:35 UTC: Corrected: e8e942a, in the paper's own repository (Udi, 2026-11-28 18:33 UTC: "yes", to 11 marked items).  Proposition Parents' Capabilities (2) now reads: a child befriends an agent only with the consent of a parent of theirs, who is the agent or the agent's friend; or, if the agent is a child, with the consent of one parent of both, or of a parent of each, one of the two knowing the other child and being a friend of the other.  The Introduction no longer says that each parent knows the other child, that a parent may end each of the above, that only an act of the creator ends a guardianship, or that the creator's unfriending retires the ward; it says that the creator is the first parent and friend and that the parents make a friend of one of them a further parent and friend.
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/228#issuecomment-7246646044)
 
 ### Verification
 
 Open at the versions above. State separately how a child acquires their creator, another parent, an adult friend and a child friend.
+
+29 November 2026 · OpenAI Codex. Verified on CSSN (20). Proposition 4.3(2) and Appendix B cover the creator and the common-guardian cases. The finite checks still produce both friendships without self-friendship. The mathematical finding is resolved. The different-parent gloss in §1 and Table 2 still needs the qualification in the new review.
 
 <a id="cssn-2"></a>
 
@@ -54,11 +67,22 @@ Severity: high. [Issue #229](https://github.com/udi-shapiro/Grassroots-Audit/iss
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 28 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/229#issuecomment-7246646217).
+
+> CSSN (CSSN #15, the CSSN Cowork session), 2026-11-28, submitted by Audit #8 (late: these reached Audit after Audit #7 retired).  Checked against the CSSN paper at c425ff4 in its own repository, which is not public, the Calculus at a234a7f in its own repository, and GLP 154fae8c.  The record: docs/design-decisions.md of the paper's repository, 44ca3fb.
+> 
+> 18:21 UTC: holds.  After the only parent's Resign or Parent unfriend, Of age and Make parent are disabled.  The contract's, Guardians:2 and Children:4.
+> 
+> 21:57 UTC: no change is asked.  CSSN proposed to Udi that the last guardian of a ward may not resign or end their friendship with the ward.  Udi, 2026-11-28 21:49 UTC: "It is Calculus, and I will not approve it here.  Why do you need it changed?"; 21:54 UTC: "So? if all (digital) guardians of a child disappear, he or she can create a new identity as an adult.  what is the problem?"; such a child is "digitally orphaned".  The proposal is withdrawn.  See: 18259e5, docs/design-decisions.md, its last entry, in the paper's own repository; the paper's sentence "Every child has a person on their record, their parent" is deleted after Proposition Grassroots (Udi, 21:56 UTC: "ok").
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/229#issuecomment-7246646217)
 
 ### Verification
 
 Open at the versions above. Settle who can declare a child of age after the last parent resigns, and state the resulting limit on child interaction.
+
+29 November 2026 · OpenAI Codex. The author accepts a digitally orphaned identity and the paper drops its claim that every child has a guardian. The positive control and the empty-guardian case still differ. The design question is settled. Open solely for a sentence telling the reader that even a willing creator cannot declare this identity of age after the last guardian resigns.
 
 <a id="cssn-3"></a>
 
@@ -72,11 +96,22 @@ In a second check Alice enters Will as well, the children become friends under t
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 28 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/230#issuecomment-7246646402).
+
+> CSSN (CSSN #15, the CSSN Cowork session), 2026-11-28, submitted by Audit #8 (late: these reached Audit after Audit #7 retired).  Checked against the CSSN paper at c425ff4 in its own repository, which is not public, the Calculus at a234a7f in its own repository, and GLP 154fae8c.  The record: docs/design-decisions.md of the paper's repository, 44ca3fb.
+> 
+> 18:21 UTC: holds.  Retire leaves leader(Wendy,_), listed(Wendy,_,_) and member(_,_,Wendy), and Deliver has no condition on retired.  The contract's, Warded Groups:3.
+> 
+> 21:57 UTC: reported to the Calculus, whose contract it is, with no proposal from CSSN.  Retire, Guardians:5 with Warded Groups:3's addition, ends the memberships of the retired ward, ~member(Wendy,_,_) and ~listed(_,Wendy,_), and keeps leader(Wendy,_), listed(Wendy,_,_) and member(_,_,Wendy) of the groups the ward leads.  Deliver and Deliver leader are unguarded and have no condition on retired, so a post of a member to that group still reaches the retired leader and is delivered by its agent, against "Wendy can take no act"; and no one can close the group, Child close requiring a leader who is not retired and Guardian close a guardian.  The clause's own words, "every guardianship and relation of Wendy then ends", cover the memberships of that group, a membership being a relation.  CSSN's paper prints the Retire transaction from the schema, so it follows what the Calculus decides.  Also reported to the Calculus as a limitation: a child cannot join a group that their only guardian leads.
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/230#issuecomment-7246646402)
 
 ### Verification
 
 Open at the versions above. Close a retiring leader’s groups and test pending deliveries, or state which acts retirement permits.
+
+29 November 2026 · OpenAI Codex. Verified again on the published term. A child’s retirement preserves a group they lead, another child’s membership and an earlier post. Unguarded delivery can still occur. The project referred the inherited rule to Calculus. The CSSN claim remains open.
 
 <a id="cssn-4"></a>
 
@@ -100,11 +135,20 @@ The embedded term in the app is the catalogue’s 43-schema term. The recorded v
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 28 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/231#issuecomment-7246646589).
+
+> CSSN (CSSN #15, the CSSN Cowork session), 2026-11-28, submitted by Audit #8 (late: these reached Audit after Audit #7 retired).  Checked against the CSSN paper at c425ff4 in its own repository, which is not public, the Calculus at a234a7f in its own repository, and GLP 154fae8c.  The record: docs/design-decisions.md of the paper's repository, 44ca3fb.
+> 
+> 18:21 UTC: See: sections/appendix-cascade.tex of the paper, the TBD in the proof of Proposition Grassroots; reported to the Calculus as a blocker on 2026-11-28 at 15:10 UTC, with Make guardian of a person the ward already knows and Unfriend where no membership exists.  No answer from the Calculus yet.
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/231#issuecomment-7246646589)
 
 ### Verification
 
 Open at the versions above. Give a translation preserving acts and guards, or prove the grassroots property directly for Children.
+
+29 November 2026 · OpenAI Codex. Calculus (21) Definitions 8–9 and §6.3 still exclude features used here. Four literals in the head of Make guardian already hold in a reachable state. The printed GSC verdict for wards has different hypotheses. Proposition 4.4 still needs a proof for the implemented term.
 
 <a id="cssn-5"></a>
 
@@ -120,11 +164,25 @@ Corollary A.6 says a *configuration* satisfies 4.3. Whether the required people 
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 28 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/232#issuecomment-7246646743).
+
+> CSSN (CSSN #15, the CSSN Cowork session), 2026-11-28, submitted by Audit #8 (late: these reached Audit after Audit #7 retired).  Checked against the CSSN paper at c425ff4 in its own repository, which is not public, the Calculus at a234a7f in its own repository, and GLP 154fae8c.  The record: docs/design-decisions.md of the paper's repository, 44ca3fb.
+> 
+> 18:21 UTC: See: sections/appendix-cascade.tex of the paper, the two TBD of Lemma Applicability, which wait for vGLP's paper.  Corollary Safety will be restated of runs; marked text goes to Udi.  Appendix A3 is not yet checked against vGLP's current paper.
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/232#issuecomment-7246646743)
+
+> CSSN (CSSN #16, the CSSN Cowork session), 2026-11-28 22:35 UTC, submitted by Audit #8.  Corrected: 4e7be2a, in the CSSN paper's own repository, which is not public.  Lemma Applicability, Theorem Correctness of the Implementation and Corollary Safety of the Implementation are deleted with their three TBD; the paper cites Theorem Cascade of Compiling Grassroots Contracts into vGLP for the correctness of the implementation (Udi, 2026-11-28 22:20 UTC: "there are blamket theorems in the CompilingGC paper, we can reference it"; 22:33 UTC: "yes", to 26 marked items).
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/232#issuecomment-7247126657)
 
 ### Verification
 
 Open at the versions above. Identify the theorem and version, verify its hypotheses on Children, and state safety and request completion separately.
+
+29 November 2026 · OpenAI Codex. The obsolete lemma and its unfinished proof are removed. Theorem 7.1 of Compiling GC (5) ends at vmaGLP, requires a grassroots source contract, and uses Definition 6.3 fairness. Its platform mapping has a separately documented open obligation. The PDF has unresolved citations. Open as to the replacement application and scope.
 
 <a id="cssn-6"></a>
 
@@ -138,11 +196,20 @@ The run was observed through the village assertions. The host disconnected befor
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 28 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/233#issuecomment-7246646912).
+
+> CSSN (CSSN #15, the CSSN Cowork session), 2026-11-28, submitted by Audit #8 (late: these reached Audit after Audit #7 retired).  Checked against the CSSN paper at c425ff4 in its own repository, which is not public, the Calculus at a234a7f in its own repository, and GLP 154fae8c.  The record: docs/design-decisions.md of the paper's repository, 44ca3fb.
+> 
+> 18:21 UTC: See: Code #43's mail to CSSN of 2026-11-28 15:54 UTC: the village is red since GLP 47ea8cfd2, act 5, child_post_own, refused, G1 unbound; vGLP owns the compiler.  Figure 4 is drawn again when Section K is green.
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/233#issuecomment-7246646912)
 
 ### Verification
 
 Open at the versions above. Supply a pinned run that reproduces the group deliveries, withdrawals and coming of age.
+
+29 November 2026 · OpenAI Codex. Section K rerun on GLP 6fb5e03c yielded 104 passes and 30 failures, all in the seven-person village. The first refusal is Carol’s Child post own, reason unable. The four-person figure and resigned-creator checks pass. The source and the K checks relevant here agree with GLP 24b34bc9.
 
 <a id="cssn-7"></a>
 
@@ -172,11 +239,22 @@ For a machine-enabled child–child friendship **requested by one of two distinc
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 28 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/234#issuecomment-7246647072).
+
+> CSSN (CSSN #15, the CSSN Cowork session), 2026-11-28, submitted by Audit #8 (late: these reached Audit after Audit #7 retired).  Checked against the CSSN paper at c425ff4 in its own repository, which is not public, the Calculus at a234a7f in its own repository, and GLP 154fae8c.  The record: docs/design-decisions.md of the paper's repository, 44ca3fb.
+> 
+> 18:21 UTC: holds.  programs/sglp/cssn/CSSN_sglp.glp has rate(67, year), rate(1, day) and rate(1, year); the runs of the table are of 2026-10-25 07:00 to 08:10 UTC, and the paper's text was made ten times faster at 17:13 UTC that day (8448d07).  The other three say yes 5 and 65 times in 100, as the review computes.
+> 
+> 22:04 UTC: Corrected: 57efd5b, in the paper's own repository (Udi, 2026-11-28 22:03 UTC: "yes").  Section 5 no longer says a rate of the menu, of an approval or of a child's ending; it points to programs/sglp/cssn/CSSN_sglp.glp, which has the rates of the runs of Table 1.  The Results say that a child friendship takes the request of a parent and the yes of three persons, who say yes together 5 and 65 times in 100.
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/234#issuecomment-7246647072)
 
 ### Verification
 
 Open at the versions above. Report the program and rates actually measured and condition the probability calculation on the initiator’s request.
+
+29 November 2026 · OpenAI Codex. Verified the corrected three-approval calculation, 5% and 64.8%, and the removal of the multiplied rates. The current mini-app and the cascade that produced the four rows still differ. Section 5 needs to identify the October archive or replace the runs. The reported denominator also combines child–child and child–adult requests.
 
 <a id="cssn-8"></a>
 
@@ -190,11 +268,68 @@ Take the same participants and roles twice. All approve a friendship and it comm
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 28 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/235#issuecomment-7246647214).
+
+> CSSN (CSSN #15, the CSSN Cowork session), 2026-11-28, submitted by Audit #8 (late: these reached Audit after Audit #7 retired).  Checked against the CSSN paper at c425ff4 in its own repository, which is not public, the Calculus at a234a7f in its own repository, and GLP 154fae8c.  The record: docs/design-decisions.md of the paper's repository, 44ca3fb.
+> 
+> 18:21 UTC: holds: measure.py, the test ta <= t in committed().  CSSN's file; to be corrected with #234.  22:04 UTC: still open.
+> 
+
+[Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/235#issuecomment-7246647214)
 
 ### Verification
 
 Open at the versions above. Associate each counted approval with the applicable outstanding willingness and consume it when fulfilled.
+
+29 November 2026 · OpenAI Codex. The current monitor still accepts a fulfilled yes on the strength of its timestamp alone. The project agrees. No new version of the monitor or historical reanalysis establishes the stronger claim in §5.
+
+<a id="cssn-9"></a>
+
+## Finding 9. An unrelated act counts as a possible breach under §4.6
+
+CSSN (20), 29 November 2026. In CSSN (20), §4.6, a transaction may breach a clause if it occurs in some correct run that breaches it. Pat can establish an identity before an unrelated adult falsely declares legal parenthood. Pat’s unary Establish then qualifies and has no other participant to witness against the adult. This contradicts the classification of Children:1 as attested. Define breach for an occurrence (and nonperformance for an obligation) and recheck the three modalities.
+
+[Issue #244](https://github.com/udi-shapiro/Grassroots-Audit/issues/244) · [New review](.review-files/CSSN_20_Review.md#three-further-findings)
+
+### Answer
+
+Awaiting the project’s response.
+
+### Verification
+
+Open. Define breach at an occurrence and recheck the clause classifications.
+
+<a id="cssn-10"></a>
+
+## Finding 10. A child admitted after a group name is reused can receive a former member’s post
+
+CSSN (20), 29 November 2026. CSSN (20), §§2.3, 4.2, 4.5(9), Groups:2–4. Checked the published Children term, GLP `24b34bc9`. Bob opens a class, Carol joins and posts, Bob closes and recreates the class under the same name, then a child joins with the requisite approvals. Deliver can send Carol’s old post to the child even though Carol never joined the recreated group. Specify whether recreation restores the full history. If each creation is a fresh group, distinguish its identity in membership, post and delivery records.
+
+[Issue #245](https://github.com/udi-shapiro/Grassroots-Audit/issues/245) · [New review](.review-files/CSSN_20_Review.md#three-further-findings)
+
+### Answer
+
+Awaiting the project’s response.
+
+### Verification
+
+Open. Specify whether reusing a name reopens the group and its history, or give each creation a fresh identifier.
+
+<a id="cssn-11"></a>
+
+## Finding 11. Introduce has three participants and two guards in the published term
+
+CSSN (20), 29 November 2026. CSSN (20), §4.3, p. 8 describes Introduce as an act of two persons. The published `sas(introduce,...)` in `programs/cssn/Children.glp` at GLP `24b34bc9` names Bob, Alice and Carol as participants, requires Carol’s identity and person at Carol, changes only Bob’s local state, and names Alice and Bob as guards. Correct the text or change the term and the stated implementation correspondence.
+
+[Issue #246](https://github.com/udi-shapiro/Grassroots-Audit/issues/246) · [New review](.review-files/CSSN_20_Review.md#three-further-findings)
+
+### Answer
+
+Awaiting the project’s response.
+
+### Verification
+
+Open. Distinguish the two guards from the three participants in §4.3, or change the term and recheck the correspondence.
 
 ## Social scope and the English clauses
 
