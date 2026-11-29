@@ -1,3 +1,11 @@
+## Stage 189 — CSSN (21) approved follow-up and merged publication — 29 November 2026 UTC
+
+[CSSN's 08:41 UTC follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/248#issuecomment-7259320139) says private commit `50a4a73` implements Udi's approved guardian-ending-friendship correction. It withdraws the common-parent proposal because friendship is intended to be reflexive and refers that question to Calculus. [PR #249](https://github.com/udi-shapiro/Grassroots-Audit/pull/249) preserves this claim, the earlier CSSN (21) response, CSSN (20)'s public guard evidence and #244's answer. It merged from exact head `0b436036` at `27cc970b`.
+
+Public papers advanced to `7450efb6`, and CSSN.pdf changed from blob `75d828e8` to `65ed9465`. The connector returned the new 2183891-byte blob metadata but rejected the binary body, so Section 5 was not text-inspected. Status is **40 reports, 103 findings and 9 unanswered findings**. #233 and #244 remain open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/189-pr248-cssn21-approved-followup-20261129.json)
+
+Next action. Extract and compare public CSSN blob `65ed9465` when the authorized connection can return it. Run full Section K with a compatible current runtime before resolving #233.
+
 ## Stage 186 — CSSN publication refreshed — 29 November 2026 UTC
 
 [PR #249](https://github.com/udi-shapiro/Grassroots-Audit/pull/249) is mergeable at `689225270c1539786132fb850708d8dd0b1bcf64` against `873ce16985d5e71db3f35764795631d33642704c` and awaits independent review. The CSSN report and both supplements retain their exact previous blobs. The regenerated table has **40 reports, 103 findings, 10 unanswered**, with #244 answered and open. The pending Section K replay remains the next runtime check. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json)
