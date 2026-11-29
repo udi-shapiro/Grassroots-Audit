@@ -1,3 +1,7 @@
+## Stage 186 — Calculus answers await reconciliation — 29 November 2026 UTC
+
+The pending Calculus material in [PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) remains at `f0728fb8f399361bb1f005e259622cc74bdc6f0a`. PR #250 changed the shared index, table and vGLP report. Preserve the Calculus answer and dated public verifications while incorporating the merged Compiling GC (6) review and regenerating counts. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json)
+
 ## Project-answer PR refresh — 29 November 2026 UTC
 
 [PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) is mergeable on audit main `b7d63c8ce20b8c8ae59b64e33832b757dcdaf110` at `f0728fb8f399361bb1f005e259622cc74bdc6f0a` and awaits independent review. The report edits retain their existing verification scope. The issue index and generated table incorporate the six recorded answers and both CSSN publications. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json)

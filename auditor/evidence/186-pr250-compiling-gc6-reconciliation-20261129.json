@@ -1,0 +1,149 @@
+{
+  "stage": 186,
+  "recorded_at": "2026-11-29T13:55:44.823Z",
+  "source_pins": {
+    "audit_main": "873ce16985d5e71db3f35764795631d33642704c",
+    "audit_main_previous": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+    "pr_250_head": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+    "pr_250_merge": "873ce16985d5e71db3f35764795631d33642704c",
+    "pr_249_previous_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+    "pr_249_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+    "pr_249_tree": "f9617b42463d68da5a03bcc78849a39cbd867b37",
+    "pr_249_prospective_merge": "e75fc1ca80d88e7ab22a24e6091497609f34e83c",
+    "pr_237_head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+    "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+    "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+    "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+    "supplied_compiling_gc_6_sha256": "f96b1e0f23c82f80570154602b17f995234b6a47b860681036eef8adfae578a1",
+    "main_status_table_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+    "cssn_status_table_blob": "2372890fa8e4751e203cb7a39bc69d1dfa154828"
+  },
+  "changed_blobs": {
+    "ISSUES.md": {
+      "head": "3c6d250c4b196a16d0be2ca576b12c939f137414",
+      "merged": "3c6d250c4b196a16d0be2ca576b12c939f137414"
+    },
+    "papers/.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md": {
+      "head": "7655813a2cd258922fc95dc64fbf7bf5fe90fa03",
+      "merged": "7655813a2cd258922fc95dc64fbf7bf5fe90fa03"
+    },
+    "papers/vGLP.pdf.md": {
+      "head": "a71ddd8c3c2a04eaad08820e7a752363f517c7df",
+      "merged": "a71ddd8c3c2a04eaad08820e7a752363f517c7df"
+    },
+    "sections/status-table.tex": {
+      "head": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+      "merged": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304"
+    }
+  },
+  "observed_merge": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/250",
+    "at": "2026-11-29T13:51:13Z",
+    "sha": "873ce16985d5e71db3f35764795631d33642704c",
+    "discussion_version": {
+      "comments": 0,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [],
+      "review_versions": [],
+      "latest_comments": [],
+      "inline_versions": [],
+      "latest_item_at": null
+    }
+  },
+  "read_only_inspection": {
+    "core_findings_answered": [
+      "GLP-Spec #1",
+      "IGLP #1",
+      "IGLP #2",
+      "vGLP #1",
+      "sGLP #1",
+      "sGLP #2"
+    ],
+    "public_vglp_pdf": {
+      "url": "https://github.com/EShapiro2/GLP/blob/2b3a91b01d39ad3a95b7d71943bc69bdda287d3d/papers/vGLP.pdf",
+      "blob_sha": "b081debf38dd97fa8de4509f3006937116770fd4",
+      "bytes": 2694999,
+      "scope": "Unchanged published predecessor blob. Public inventory showed no separate Compiling GC entry."
+    },
+    "recorded_project_answers": {
+      "issues_240_242": [
+        7247126845,
+        7247911294,
+        7247127053,
+        7247911466,
+        7247127246,
+        7247911677
+      ],
+      "private_commit": "21619e1",
+      "earlier_private_commit": "a577f97"
+    },
+    "scope": "Reviewed audit publication, issue discussion and public paper inventory. The supplied manuscript itself is absent from the PR. Its review and build hash identify the previous review's scope; the manuscript result was not independently rerun here."
+  },
+  "executed_checks": [
+    {
+      "command": "python3 bin/status.py",
+      "target": "873ce16985d5e71db3f35764795631d33642704c",
+      "reports": 40,
+      "findings": 103,
+      "unanswered": 11,
+      "byte_identical": true,
+      "sha256": "76fd09e203d1c2f8ba19cde09c4e87e2f46050e63d35b8f5f3e94290b33e5c99"
+    },
+    {
+      "command": "python3 bin/status.py",
+      "target": "689225270c1539786132fb850708d8dd0b1bcf64",
+      "reports": 40,
+      "findings": 103,
+      "unanswered": 10,
+      "generated_git_blob": "2372890fa8e4751e203cb7a39bc69d1dfa154828",
+      "sha256": "afd4faeabfd008f1e1a99f1bc61d862d76cb8a4b2c010d58becb7329001d9c98"
+    }
+  ],
+  "reconciliation": {
+    "cssn": {
+      "old_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+      "new_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+      "preserved_report_blobs": [
+        {
+          "path": "papers/.review-files/CSSN_20_Review.md",
+          "sha": "54abb7e6716b76522695f28b598b5decf775f549",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "papers/.review-files/CSSN_21_Child_Rights_by_Design.md",
+          "sha": "15dac726d102408aa0ca26a48d3a8d113ab3da9e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "papers/CSSN.pdf.md",
+          "sha": "38c3a8b2320e977fe773c0052ee5beb71abb29ed",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ],
+      "index_blob": "2fe40cbdd30a59e9a706a84d4439478188e252c8",
+      "clean": true,
+      "exact_head_review_observed": false,
+      "check_only": "Status regeneration; no compiler or Section K execution."
+    },
+    "calculuscvg": {
+      "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/237",
+      "head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+      "overlap": [
+        "papers/vGLP.pdf.md",
+        "ISSUES.md",
+        "sections/status-table.tex"
+      ],
+      "outcome": "Left open and intact for reconciliation and review. Later revision (6) and earlier draft response history must be retained."
+    }
+  },
+  "next": [
+    "Obtain independent review of CSSN PR #249 at 689225270c1539786132fb850708d8dd0b1bcf64. Merge only with the expected reviewed head. CSSN #233 still needs a compatible runtime and a pinned Section K replay.",
+    "Preserve the pending Calculus responses and richer vGLP response history in conflicted PR #237 at f0728fb8f399361bb1f005e259622cc74bdc6f0a. Reconcile its overlapping edits with the later revision (6) report, retain the dated acknowledgements and correction replies, and regenerate its publication table before review.",
+    "Compare a matching public Compiling GC edition when available. #240 and #241 are checked in the supplied revision only, #242 remains open for composite set elements, and the public compiler and paired-delivery runtime checks remain pending. Continue the already-open core verification queue."
+  ]
+}

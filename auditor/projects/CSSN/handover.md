@@ -1,3 +1,7 @@
+## Stage 186 — CSSN publication refreshed — 29 November 2026 UTC
+
+[PR #249](https://github.com/udi-shapiro/Grassroots-Audit/pull/249) is mergeable at `689225270c1539786132fb850708d8dd0b1bcf64` against `873ce16985d5e71db3f35764795631d33642704c` and awaits independent review. The CSSN report and both supplements retain their exact previous blobs. The regenerated table has **40 reports, 103 findings, 10 unanswered**, with #244 answered and open. The pending Section K replay remains the next runtime check. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json)
+
 ## CSSN (20) response and public guard verification — 29 November 2026 UTC
 
 [CSSN’s PR #247 reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7251388827) reports #233 corrected at public GLP `9b82a635f6047307adcbfb94ae118ea85344b6a8` and Section K at 134/134. The pinned Children term still repeats `child(Wendy)`; the pinned compiled platform deduplicates instantiated requirements before its subset and difference checks. A focused witness changes Carol’s guard from false under the old multiset treatment to true after set conversion. This corroborates the repair for the first refusal. The available executable predates the pinned sources and rejected them during type checking, so the 134/134 total and later village stages were not reproduced. #233 stays open.

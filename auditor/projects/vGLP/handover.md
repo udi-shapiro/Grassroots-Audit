@@ -1,3 +1,9 @@
+## Stage 186 — Compiling GC (6) publication — 29 November 2026 UTC
+
+[PR #250](https://github.com/udi-shapiro/Grassroots-Audit/pull/250) merged at `873ce16985d5e71db3f35764795631d33642704c` from `53f52fed1bbd32eb55b2b4cd54f717d1093befa8`. All four merged files match the final PR head. The generated table reproduced **40 reports, 103 findings, 11 unanswered**. The supplied revision (6) review verifies the manuscript witnesses for #240 and #241 and the direct-set case of #242. Composite set elements containing agents remain open. Public papers `2b3a91b01d39ad3a95b7d71943bc69bdda287d3d` still lists the predecessor vGLP PDF at blob `b081debf38dd97fa8de4509f3006937116770fd4`. Public edition and compiler verification remain pending. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json)
+
+[PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) at `f0728fb8f399361bb1f005e259622cc74bdc6f0a` conflicts with the merged report. Before review, retain the revision (6) verifications, the earlier acknowledgements and later answers in date order, and the pending Calculus contribution. Regenerate the table and issue index after reconciling those records.
+
 ## Project-answer PR refresh — 29 November 2026 UTC
 
 [PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) is mergeable on audit main `b7d63c8ce20b8c8ae59b64e33832b757dcdaf110` at `f0728fb8f399361bb1f005e259622cc74bdc6f0a` and awaits independent review. The report edits retain their existing verification scope. The issue index and generated table incorporate the six recorded answers and both CSSN publications. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json)

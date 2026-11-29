@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-11-29T13:52:02.136Z",
-  "active_run": {
-    "run_id": "github-pr250-open-d62cd48e",
-    "delivery_id": "d62cd48e-ebfb-11f1-8b36-de4d3e0544b9",
-    "event": "pull_request opened on PR #250",
-    "owner": "OpenAI Codex",
-    "started_at": "2026-11-29T13:52:02.136Z",
-    "expires_at": "2026-11-29T14:12:02.136Z",
-    "expected_gpt_auditor_head": "c0de7ea77b84d476810325ba58de920c6d0210a1"
-  },
+  "updated_at": "2026-11-29T13:55:44.823Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -31,17 +23,17 @@
     },
     "last_observed_automatic_run": {
       "delivery_ids": [
-        "55c73f76-ebb7-11f1-9ea2-712a6611ca83",
-        "e72030c4-ebba-11f1-8a07-171980641eaf",
-        "42d40d78-ebbb-11f1-8993-de0ae2d9ec89"
+        "d62cd48e-ebfb-11f1-8b36-de4d3e0544b9",
+        "f14ac064-ebfb-11f1-9974-c6f0351b44cf",
+        "5e4dc436-ebfc-11f1-9e94-dac4fddbad74"
       ],
       "pull_request_numbers": [
-        247,
+        250,
         249
       ],
-      "observed_at": "2026-11-29T06:11:12.493Z",
-      "event": "CSSN (20) project response, public guard verification and audit publication",
-      "outcome": "Preserved #233 and #244 answers, corroborated the public source-level repeated-guard repair, kept both findings open where verification or justification remains incomplete, and updated PR #249. Own synchronize events received no reply."
+      "observed_at": "2026-11-29T13:55:44.823Z",
+      "event": "Compiling GC revision (6) publication and CSSN reconciliation",
+      "outcome": "Observed the completed squash merge. All four changed files matched PR #250's exact head, and the merged audit table reproduced byte for byte. Manuscript conclusions remain scoped to the supplied revision (6)."
     },
     "environment_selection": "inherited",
     "environments": null,
@@ -5357,7 +5349,7 @@
       "head_sha": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
       "base_sha": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
       "state": "open",
-      "mergeable": true,
+      "mergeable": false,
       "merged_at": null,
       "closed_at": null,
       "merge_commit_sha": null,
@@ -5420,7 +5412,13 @@
         "village_play_blob": "7e05ab3a6c2fbf43f8faa13dcfb52992a3cb1987"
       },
       "notes": "Preserved both report blobs and reconciled both CSSN publications. Exact head awaits independent review.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json"
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json",
+      "followup": {
+        "main_head": "873ce16985d5e71db3f35764795631d33642704c",
+        "head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json",
+        "outcome": "Merge conflict following #250. Branch and its cursor retained."
+      }
     },
     {
       "number": 239,
@@ -5781,12 +5779,12 @@
     },
     {
       "number": 249,
-      "head_sha": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
-      "base_sha": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+      "head_sha": "689225270c1539786132fb850708d8dd0b1bcf64",
+      "base_sha": "873ce16985d5e71db3f35764795631d33642704c",
       "state": "open",
-      "updated_at": "2026-11-29T06:11:12.493Z",
+      "updated_at": "2026-11-29T13:54:49Z",
       "merged_at": null,
-      "merge_commit_sha": "3d1078924c349c2175c0f388a53298f52822e409",
+      "merge_commit_sha": "e75fc1ca80d88e7ab22a24e6091497609f34e83c",
       "discussion_version": {
         "comments": 0,
         "reviews": 0,
@@ -5805,36 +5803,95 @@
       "delivery_ids": [
         "3d35e0a6-ebb8-11f1-93b0-0ba71e315f6f",
         "e72030c4-ebba-11f1-8a07-171980641eaf",
-        "42d40d78-ebbb-11f1-8993-de0ae2d9ec89"
+        "42d40d78-ebbb-11f1-8993-de0ae2d9ec89",
+        "5e4dc436-ebfc-11f1-9e94-dac4fddbad74"
       ],
-      "notes": "Own main-based CSSN publication now preserves the CSSN (20) and (21) responses, the partial public #233 verification, and #244's answer. No automated replies to its synchronize events. Exact head awaits independent review.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/185-pr247-cssn20-public-guard-verification-20261129.json",
+      "notes": "Reconciled with Compiling GC revision (6) on main. CSSN report bytes preserved; #244 counted as answered and open. Awaits exact-head independent review.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json",
       "source_pins": {
-        "audit_main": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
-        "pr_247_head": "1ed6cef4bc37afcacb569b0044c7657efd1cbb28",
-        "pr_247_merge": "9af80c6c92b78ec76032d3f82fdd4b6fdbf45615",
-        "project_comment_id": 7251388827,
-        "issue_233_comment_id": 7251388500,
-        "issue_244_comment_id": 7248692423,
-        "audit_response_comment_id": 7251652752,
-        "glp_claim_commit": "9b82a635f6047307adcbfb94ae118ea85344b6a8",
-        "glp_claim_parent": "025b9b43ed63dd6c030388d9458009b8eec3eba0",
-        "glp_claim_tree": "f80f0feb5df569f7407bba4ca75b5bccea952417",
-        "glp_main": "915bfbb1048284f2c4222e86fbbb2f7c0891123f",
-        "glp_papers": "d9ba1692cc1c387cbc55aacf788aa9420b92edcc",
-        "children_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
-        "compiled_platform_blob": "2afd09092e9cd277b46b4cb640ce1eb85ea07bc2",
-        "village_play_blob": "7e05ab3a6c2fbf43f8faa13dcfb52992a3cb1987",
-        "test_script_blob": "19c764180c691740f8a3d8d9eff1b810e2b7da76",
-        "publication_pr": 249,
-        "publication_previous_head": "99896d7a565bf10cf24934107adb3d8a88ef153c",
-        "publication_event_head": "b4822763122fc8c73165086bfa15c1b159cb116c",
-        "publication_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
-        "publication_tree": "1c7b2d6035584d9c61aab20f0ac2fd3c0283d1c6",
-        "publication_report_blob": "38c3a8b2320e977fe773c0052ee5beb71abb29ed",
-        "publication_review_blob": "54abb7e6716b76522695f28b598b5decf775f549",
-        "publication_status_table_blob": "e6fc1c4cfb982de3fe26a78651a4fd8f7cced11e",
-        "status_table_sha256": "2fbd367a4775d430284eac5b92c17eb7fc74ef3151a1118d55aae8778bc4bcfc"
+        "audit_main": "873ce16985d5e71db3f35764795631d33642704c",
+        "audit_main_previous": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "pr_250_head": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+        "pr_250_merge": "873ce16985d5e71db3f35764795631d33642704c",
+        "pr_249_previous_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+        "pr_249_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+        "pr_249_tree": "f9617b42463d68da5a03bcc78849a39cbd867b37",
+        "pr_249_prospective_merge": "e75fc1ca80d88e7ab22a24e6091497609f34e83c",
+        "pr_237_head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+        "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+        "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+        "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "supplied_compiling_gc_6_sha256": "f96b1e0f23c82f80570154602b17f995234b6a47b860681036eef8adfae578a1",
+        "main_status_table_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+        "cssn_status_table_blob": "2372890fa8e4751e203cb7a39bc69d1dfa154828"
+      }
+    },
+    {
+      "number": 250,
+      "head_sha": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+      "base_sha": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+      "state": "closed",
+      "mergeable": false,
+      "merged_at": "2026-11-29T13:51:13Z",
+      "closed_at": "2026-11-29T13:51:13Z",
+      "merge_commit_sha": "873ce16985d5e71db3f35764795631d33642704c",
+      "updated_at": "2026-11-29T13:51:13Z",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "d62cd48e-ebfb-11f1-8b36-de4d3e0544b9",
+        "f14ac064-ebfb-11f1-9974-c6f0351b44cf"
+      ],
+      "source_pins": {
+        "audit_main": "873ce16985d5e71db3f35764795631d33642704c",
+        "audit_main_previous": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "pr_250_head": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+        "pr_250_merge": "873ce16985d5e71db3f35764795631d33642704c",
+        "pr_249_previous_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+        "pr_249_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+        "pr_249_tree": "f9617b42463d68da5a03bcc78849a39cbd867b37",
+        "pr_249_prospective_merge": "e75fc1ca80d88e7ab22a24e6091497609f34e83c",
+        "pr_237_head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+        "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+        "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+        "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "supplied_compiling_gc_6_sha256": "f96b1e0f23c82f80570154602b17f995234b6a47b860681036eef8adfae578a1",
+        "main_status_table_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+        "cssn_status_table_blob": "2372890fa8e4751e203cb7a39bc69d1dfa154828"
+      },
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json",
+      "notes": "Observed the completed squash merge. All four changed files matched PR #250's exact head, and the merged audit table reproduced byte for byte. Manuscript conclusions remain scoped to the supplied revision (6).",
+      "merge_reconciliation": {
+        "verified_changed_blobs": {
+          "ISSUES.md": {
+            "head": "3c6d250c4b196a16d0be2ca576b12c939f137414",
+            "merged": "3c6d250c4b196a16d0be2ca576b12c939f137414"
+          },
+          "papers/.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md": {
+            "head": "7655813a2cd258922fc95dc64fbf7bf5fe90fa03",
+            "merged": "7655813a2cd258922fc95dc64fbf7bf5fe90fa03"
+          },
+          "papers/vGLP.pdf.md": {
+            "head": "a71ddd8c3c2a04eaad08820e7a752363f517c7df",
+            "merged": "a71ddd8c3c2a04eaad08820e7a752363f517c7df"
+          },
+          "sections/status-table.tex": {
+            "head": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+            "merged": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304"
+          }
+        },
+        "independent_github_review_observed": false
       }
     }
   ],
@@ -26349,6 +26406,150 @@
         "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/185-pr247-cssn20-public-guard-verification-20261129.json",
         "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/185-pr247-cssn20-public-guard-verification-20261129.json"
       }
+    },
+    {
+      "delivery_id": "d62cd48e-ebfb-11f1-8b36-de4d3e0544b9",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 250,
+      "comment_id": null,
+      "head_sha": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "processed_at": "2026-11-29T13:55:44.823Z",
+      "merged": false,
+      "observed_merged": true,
+      "observed_merge_sha": "873ce16985d5e71db3f35764795631d33642704c",
+      "own_publication": false,
+      "outcome": "Observed the completed squash merge. All four changed files matched PR #250's exact head, and the merged audit table reproduced byte for byte. Manuscript conclusions remain scoped to the supplied revision (6).",
+      "source_pins": {
+        "audit_main": "873ce16985d5e71db3f35764795631d33642704c",
+        "audit_main_previous": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "pr_250_head": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+        "pr_250_merge": "873ce16985d5e71db3f35764795631d33642704c",
+        "pr_249_previous_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+        "pr_249_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+        "pr_249_tree": "f9617b42463d68da5a03bcc78849a39cbd867b37",
+        "pr_249_prospective_merge": "e75fc1ca80d88e7ab22a24e6091497609f34e83c",
+        "pr_237_head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+        "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+        "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+        "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "supplied_compiling_gc_6_sha256": "f96b1e0f23c82f80570154602b17f995234b6a47b860681036eef8adfae578a1",
+        "main_status_table_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+        "cssn_status_table_blob": "2372890fa8e4751e203cb7a39bc69d1dfa154828"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/250",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/186-pr250-compiling-gc6-reconciliation-20261129.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json"
+      }
+    },
+    {
+      "delivery_id": "f14ac064-ebfb-11f1-9974-c6f0351b44cf",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 250,
+      "comment_id": null,
+      "head_sha": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "processed_at": "2026-11-29T13:55:44.823Z",
+      "merged": true,
+      "observed_merged": true,
+      "observed_merge_sha": "873ce16985d5e71db3f35764795631d33642704c",
+      "own_publication": false,
+      "outcome": "Observed the completed squash merge. All four changed files matched PR #250's exact head, and the merged audit table reproduced byte for byte. Manuscript conclusions remain scoped to the supplied revision (6).",
+      "source_pins": {
+        "audit_main": "873ce16985d5e71db3f35764795631d33642704c",
+        "audit_main_previous": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "pr_250_head": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+        "pr_250_merge": "873ce16985d5e71db3f35764795631d33642704c",
+        "pr_249_previous_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+        "pr_249_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+        "pr_249_tree": "f9617b42463d68da5a03bcc78849a39cbd867b37",
+        "pr_249_prospective_merge": "e75fc1ca80d88e7ab22a24e6091497609f34e83c",
+        "pr_237_head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+        "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+        "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+        "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "supplied_compiling_gc_6_sha256": "f96b1e0f23c82f80570154602b17f995234b6a47b860681036eef8adfae578a1",
+        "main_status_table_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+        "cssn_status_table_blob": "2372890fa8e4751e203cb7a39bc69d1dfa154828"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/250",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/186-pr250-compiling-gc6-reconciliation-20261129.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json"
+      }
+    },
+    {
+      "delivery_id": "5e4dc436-ebfc-11f1-9e94-dac4fddbad74",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 249,
+      "comment_id": null,
+      "head_sha": "689225270c1539786132fb850708d8dd0b1bcf64",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [],
+        "inline_versions": [],
+        "latest_item_at": null
+      },
+      "processed_at": "2026-11-29T13:55:44.823Z",
+      "merged": false,
+      "observed_merged": false,
+      "observed_merge_sha": null,
+      "own_publication": true,
+      "outcome": "Synchronization from this run's CSSN publication reconciliation. Exact head is clean against current main. No reply.",
+      "source_pins": {
+        "audit_main": "873ce16985d5e71db3f35764795631d33642704c",
+        "audit_main_previous": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "pr_250_head": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+        "pr_250_merge": "873ce16985d5e71db3f35764795631d33642704c",
+        "pr_249_previous_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+        "pr_249_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+        "pr_249_tree": "f9617b42463d68da5a03bcc78849a39cbd867b37",
+        "pr_249_prospective_merge": "e75fc1ca80d88e7ab22a24e6091497609f34e83c",
+        "pr_237_head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+        "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+        "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+        "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+        "supplied_compiling_gc_6_sha256": "f96b1e0f23c82f80570154602b17f995234b6a47b860681036eef8adfae578a1",
+        "main_status_table_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+        "cssn_status_table_blob": "2372890fa8e4751e203cb7a39bc69d1dfa154828"
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/249",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/186-pr250-compiling-gc6-reconciliation-20261129.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json"
+      }
     }
   ],
   "source_observed_after_event": {
@@ -26382,21 +26583,22 @@
     "notes": "Reconciled merged revision (14) review, captured three attributed project replies, and opened PR #190 with independent inherited-act replay and a regenerated status table. Existing findings remain open."
   },
   "latest_source_observed": {
-    "observed_at": "2026-11-29T06:11:12.493Z",
-    "audit_main": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
-    "glp_main": "915bfbb1048284f2c4222e86fbbb2f7c0891123f",
-    "glp_papers": "d9ba1692cc1c387cbc55aacf788aa9420b92edcc",
-    "glp_claim_commit": "9b82a635f6047307adcbfb94ae118ea85344b6a8",
-    "children_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
-    "compiled_platform_blob": "2afd09092e9cd277b46b4cb640ce1eb85ea07bc2",
-    "village_play_blob": "7e05ab3a6c2fbf43f8faa13dcfb52992a3cb1987",
-    "test_script_blob": "19c764180c691740f8a3d8d9eff1b810e2b7da76",
-    "publication_pr": 249,
-    "publication_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
-    "publication_report_blob": "38c3a8b2320e977fe773c0052ee5beb71abb29ed",
-    "publication_review_blob": "54abb7e6716b76522695f28b598b5decf775f549",
-    "publication_status_table_blob": "e6fc1c4cfb982de3fe26a78651a4fd8f7cced11e",
-    "status_table_sha256": "2fbd367a4775d430284eac5b92c17eb7fc74ef3151a1118d55aae8778bc4bcfc"
+    "observed_at": "2026-11-29T13:55:44.823Z",
+    "audit_main": "873ce16985d5e71db3f35764795631d33642704c",
+    "audit_main_previous": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+    "pr_250_head": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+    "pr_250_merge": "873ce16985d5e71db3f35764795631d33642704c",
+    "pr_249_previous_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+    "pr_249_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+    "pr_249_tree": "f9617b42463d68da5a03bcc78849a39cbd867b37",
+    "pr_249_prospective_merge": "e75fc1ca80d88e7ab22a24e6091497609f34e83c",
+    "pr_237_head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+    "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+    "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+    "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+    "supplied_compiling_gc_6_sha256": "f96b1e0f23c82f80570154602b17f995234b6a47b860681036eef8adfae578a1",
+    "main_status_table_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+    "cssn_status_table_blob": "2372890fa8e4751e203cb7a39bc69d1dfa154828"
   },
   "discussion_versions": {
     "27": {
@@ -27087,6 +27289,17 @@
       "latest_item_at": null
     },
     "249": {
+      "comments": 0,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [],
+      "review_versions": [],
+      "latest_comments": [],
+      "inline_versions": [],
+      "latest_item_at": null
+    },
+    "250": {
       "comments": 0,
       "reviews": 0,
       "review_threads": 0,
