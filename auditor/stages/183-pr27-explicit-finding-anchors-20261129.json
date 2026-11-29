@@ -1,0 +1,107 @@
+{
+  "stage": 183,
+  "recorded_at": "2026-11-29T05:15:17.772Z",
+  "title": "Check report migration against existing finding anchors",
+  "events": [
+    {
+      "delivery_id": "632970de-ebb3-11f1-80b6-e102e596050f",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "nimrodtalmon",
+      "pull_request_number": 27,
+      "comment_id": null,
+      "head_sha": "d3b5fd2103e93bb33c632843187430bf468eeeba",
+      "discussion_version": {
+        "comments": 3,
+        "reviews": 3,
+        "review_threads": 0,
+        "comment_ids": [
+          7053098368,
+          7234961940,
+          7251110591
+        ],
+        "review_ids": [
+          "PRR_kwDOVrts7s8AAAABYgYptQ",
+          "PRR_kwDOVrts7s8AAAABa1xMnQ",
+          "PRR_kwDOVrts7s8AAAABa64dLQ"
+        ],
+        "review_versions": [
+          {
+            "id": 5939538357,
+            "node_id": "PRR_kwDOVrts7s8AAAABYgYptQ",
+            "commit_id": "da764b4829d4e0b7210d11469097e03891cb5903",
+            "state": "CHANGES_REQUESTED",
+            "submitted_at": "2026-11-17T13:42:36Z"
+          },
+          {
+            "id": 6096178333,
+            "node_id": "PRR_kwDOVrts7s8AAAABa1xMnQ",
+            "commit_id": "06675688ed7902e7b5e226fb5c0863756bb4a002",
+            "state": "CHANGES_REQUESTED",
+            "submitted_at": "2026-11-28T05:57:35Z"
+          },
+          {
+            "id": 6101540141,
+            "node_id": "PRR_kwDOVrts7s8AAAABa64dLQ",
+            "commit_id": "d3b5fd2103e93bb33c632843187430bf468eeeba",
+            "state": "CHANGES_REQUESTED",
+            "submitted_at": "2026-11-29T05:14:37Z"
+          }
+        ],
+        "latest_comments": [
+          {
+            "id": 7053098368,
+            "updated_at": "2026-11-20T23:23:58Z"
+          },
+          {
+            "id": 7234961940,
+            "updated_at": "2026-11-28T05:54:45Z"
+          },
+          {
+            "id": 7251110591,
+            "updated_at": null
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-11-29T05:14:37Z"
+      },
+      "processed_at": "2026-11-29T05:15:17.772Z",
+      "merged": false,
+      "outcome": "Eight submitted tests pass, main's table reproduces byte for byte, and the GLP scan distinguishes confirmed renames. Requested changes because generated aliases omit explicit finding anchors already linked from ISSUES.md. No reports were moved.",
+      "source_pins": {
+        "audit_main": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "pr_head": "d3b5fd2103e93bb33c632843187430bf468eeeba",
+        "pr_previous_head": "06675688ed7902e7b5e226fb5c0863756bb4a002",
+        "prospective_merge": "ff276783613cf8f7affcd2bfd7712d36edfbed45",
+        "prospective_merge_tree": "1a85ec257ec1a03928205992750b18ea6a1cb198",
+        "glp_main": "39985b93fb2456c27132a8a4626ba9309df7e2b2",
+        "glp_papers": "d9ba1692cc1c387cbc55aacf788aa9420b92edcc",
+        "glp_main_tree": "39985b93fb2456c27132a8a4626ba9309df7e2b2",
+        "glp_papers_tree": "d9ba1692cc1c387cbc55aacf788aa9420b92edcc",
+        "names_blob": "3af992856bef66f82f9672c1681859fcb691376c",
+        "cssn_report_blob": "ca33e0322fc117fef2cc40946f82343ae2654172",
+        "vglp_report_blob": "ca397523dad210139f19f13a76a5663133e39408",
+        "issues_blob": "0e38969b99fe2e38b532df76af1dea051638917e",
+        "status_table_blob": "374d0a43a5d8ec72a7765f6cb87d052ed5522dc1",
+        "changed_blobs": {
+          "CONTRIBUTING.md": "8253d93a83be0151125442551d2bb4899d246a09",
+          "bin/stale.py": "f894af4a571d4c2e46f757199efc3a85117d64d1",
+          "bin/status.py": "6d354bf1f8787b503f3ac80394d3b60faf89806f",
+          "bin/test_stale.py": "a61b4c69ee3b35df9a765220a80357a299996d8a"
+        }
+      },
+      "urls": {
+        "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/27",
+        "review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6101540141",
+        "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/183-pr27-explicit-finding-anchors-20261129.json",
+        "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/183-pr27-explicit-finding-anchors-20261129.json"
+      }
+    }
+  ],
+  "review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6101540141",
+  "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/183-pr27-explicit-finding-anchors-20261129.json",
+  "next": [
+    "Ask the contributor to retain existing explicit finding anchors and verify their target links when a report moves again.",
+    "Rerun the candidate tests, generated status table and a rendered fragment check on the updated head before merge. No rendered GitHub page was exercised by this run."
+  ]
+}
