@@ -5,8 +5,8 @@
 # still needs its pull request.  It never reads the posts' text.
 set -u
 GLP=${GLP_URL:-https://github.com/EShapiro2/GLP}
-AUD=/home/user/grassroots-audit
-REC=/home/user/audit-tools/feedback-opened.txt
+AUD=${AUD:-$(cd "$(dirname "$0")/.." && pwd)}
+REC=${REC:-$AUD/docs/feedback-opened.txt}
 W=$(mktemp -d)
 touch "$REC"
 if ! git ls-remote --exit-code "$GLP" refs/heads/feedback >/dev/null 2>&1; then echo "NONE: no branch feedback in GLP"; exit 0; fi
