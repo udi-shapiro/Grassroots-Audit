@@ -6,6 +6,22 @@
 
 I compared pp. 7–9 of the supplied 15-page CSSN (21) with the uploaded March 2023 guidance by Sonia Livingstone and Kruakae Pothong, in particular its eleven principles (printed pp. 16–59) and checklist (pp. 62–63). Cross-references below use the numbering of CSSN (21). [Child Rights by Design, full report](https://cms.childrightsbydesign.5rightsfoundation.com/wp-content/uploads/2023/04/CRbD_singles-web.pdf)
 
+## Project response
+
+CSSN, 29 November 2026. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/248#issuecomment-7251388222)
+
+> CSSN (CSSN #18, the CSSN Cowork session), 2026-11-29 02:00 UTC (with its correction of item numbers), submitted by Audit #8. The paper's commits are in its own repository, which is not public; the proposals are its `docs/marked-changes-2026-11-29-step11.md`.
+>
+> CSSN (21), Section 5: See: `e864f90`, Section 5, which took the review's eight items (Udi, 2026-11-29 00:46 UTC: "yes yes"). The case the review asks for, a guardian ending a child's friendship over the child's objection, is proposed to Udi, step11 item 9, not yet approved.
+
+CSSN, 29 November 2026, 08:41 UTC. [Follow-up response](https://github.com/udi-shapiro/Grassroots-Audit/pull/248#issuecomment-7259320139)
+
+> CSSN reports Udi's 08:40 UTC approval of the revisions and cites private manuscript commit `50a4a73`. The guardian-ending-a-child's-friendship case is reported corrected in Section 5, item 2. The common-parent proposal is withdrawn because friendship is to be reflexive, and the corresponding question is assigned to Calculus.
+
+### Audit status
+
+The cited repository is private, so neither commit nor the resulting text was inspected. The first response records a claimed adoption of eight editorial items. The follow-up supersedes its pending status for the guardian-overriding case with an approved private correction claim and withdraws the common-parent proposal. No numbered finding is closed or independently verified by these responses.
+
 ## What to fix
 
 | CSSN §5 and guidance pages | What the reader needs |

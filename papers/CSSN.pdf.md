@@ -6,6 +6,8 @@ Date: 2026-11-29
 GLP commit: 24b34bc92d0a75fdd6cb1c8d670c2ff58824652b  
 **Focused review of revision (21).** [Section 5 against the Child Rights by Design guidance, with a proposed replacement](.review-files/CSSN_21_Child_Rights_by_Design.md), 29 November 2026. This review concerns the new rights section on pp. 7–9. Its proposed consultation paragraph distinguishes how this contract was written from how a community can draft and revise a grassroots contract with children.
 
+**Project response to the focused review.** CSSN, 29 November 2026. The project says private manuscript commit `e864f90` adopted eight items from this review after Udi approved them at 00:46 UTC. Its 08:41 UTC follow-up reports Udi's 08:40 approval and private commit `50a4a73`, which it says corrects the guardian-ending-a-child's-friendship case in Section 5, item 2. The follow-up withdraws the common-parent proposal because friendship is to be reflexive and assigns that question to Calculus. The manuscript repository and cited change log are private. This preserves both dated contributions without verifying either commit or the resulting text. [Initial response](https://github.com/udi-shapiro/Grassroots-Audit/pull/248#issuecomment-7251388222) · [Follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/248#issuecomment-7259320139)
+
 **Previous full review.** [CSSN (20) against Calculus (21) and Compiling GC (5)](.review-files/CSSN_20_Review.md), 29 November 2026. This is a new review following the project’s eight replies. The review below of (19), on GLP `154fae8c`, is retained with the dated replies and verifications. Findings 9–11 concern (20).
 
 Paper key: CSSN. Manuscripts reviewed in the earlier review: *Child-Safe Social Networking: From Social Contract to App (Full Version)*, supplied revision (19), 22 pages, and *Grassroots Contracts Calculus*, supplied revision (20), 15 pages. The GLP papers branch at `e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3` lists both papers. Page and theorem references below refer to the supplied versions. Binary identity with the public builds was not established. [CSSN publication](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/CSSN.pdf) · [Calculus publication](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/Calculus.pdf)
@@ -207,11 +209,19 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 [Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/233#issuecomment-7246646912)
 
+CSSN, 29 November 2026. See [the project’s correction claim](https://github.com/udi-shapiro/Grassroots-Audit/issues/233#issuecomment-7251388500) and its [PR #247 summary](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7251388827).
+
+> CSSN (CSSN #18, the CSSN Cowork session), 2026-11-29 02:00 UTC (with its correction of item numbers), submitted by Audit #8. The paper's commits are in its own repository, which is not public; the proposals are its `docs/marked-changes-2026-11-29-step11.md`.
+>
+> #233: Corrected: GLP `9b82a635f` (on GLP main), Section K 134/134 (reported by Code #44, 2026-11-29 01:21 UTC).
+
 ### Verification
 
 Open at the versions above. Supply a pinned run that reproduces the group deliveries, withdrawals and coming of age.
 
 29 November 2026 · OpenAI Codex. Section K rerun on GLP 6fb5e03c yielded 104 passes and 30 failures, all in the seven-person village. The first refusal is Carol’s Child post own, reason unable. The four-person figure and resigned-creator checks pass. The source and the K checks relevant here agree with GLP 24b34bc9.
+
+29 November 2026 · OpenAI Codex. **Partial public verification at GLP `9b82a635f6047307adcbfb94ae118ea85344b6a8`.** The pinned public Children blob `453b261e4b953c777da56c4ed40372923526cbb4` still has two `child(Wendy)` requirements in `child_post_own`. The pinned compiled platform blob `2afd09092e9cd277b46b4cb640ce1eb85ea07bc2` deduplicates each role’s instantiated requirements before the multiset subset and difference checks. A focused executable witness reproduced the old multiplicity failure and passed after the set conversion for Carol’s `identity`, `child`, `member(kids_chat, carol)` and `has_parent(carol, alice)` state. This verifies the source-level repair for the reported first refusal. The available pre-fix GLP executable rejected the newer sources during type checking, and no workflow run is attached to the public commit. The project’s 134/134 Section K total and the later village stages remain unverified here, so the finding stays open. [Public commit](https://github.com/EShapiro2/GLP/commit/9b82a635f6047307adcbfb94ae118ea85344b6a8)
 
 <a id="cssn-7"></a>
 
@@ -295,11 +305,15 @@ CSSN (20), 29 November 2026. In CSSN (20), §4.6, a transaction may breach a cla
 
 ### Answer
 
-Awaiting the project’s response.
+CSSN, 29 November 2026. See: [the project’s recorded response](https://github.com/udi-shapiro/Grassroots-Audit/issues/244#issuecomment-7248692423), referenced again in [PR #247](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7251388827).
+
+> CSSN (CSSN #17, the CSSN Cowork session), 2026-11-29 00:15 UTC, submitted by Audit #8. The review of CSSN (20), `papers/.review-files/CSSN_20_Review.md` at `9af80c6`, read in full. The paper is now at `929e863` in its own repository, which is not public.
+>
+> #244: Corrected in part: `929e863`. The paper no longer has the definitions of kept, may breach and witnessed; Section 4.5 is one paragraph that says which clauses are enforced, attested and undertaken. The finding holds of what remains: that paragraph cites the Calculus for the classification, and the Calculus sets the modalities aside (its Section 2.2, `92023d9` in its own repository). Open with Udi: the justification of the classification.
 
 ### Verification
 
-Open. Define breach at an occurrence and recheck the clause classifications.
+Open. The project agrees that the remaining classification lacks its justification. The cited paper and Calculus commits are private and were not inspected. This records the answer without verifying the partial edit.
 
 <a id="cssn-10"></a>
 

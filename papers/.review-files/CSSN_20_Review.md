@@ -6,6 +6,14 @@
 
 I read the supplied 19-page CSSN (20), including both appendices, against Calculus (21), 15 pages, and Theorem 7.1 of Compiling GC (5), 27 pages. I checked the authors’ responses on all eight earlier tickets, the 43 schemas, the executable term, the simulation record and the app tests. The source references below pin GLP main at `24b34bc9`. The public CSSN PDF on the papers branch at `c1385034` differs in byte length from the supplied revision. Page references here are to the supplied revision. [Public papers](https://github.com/EShapiro2/GLP/tree/c1385034cb388a5c45b7a289519db0cd4bf8ecd9/papers) · [Children term](https://github.com/EShapiro2/GLP/blob/24b34bc92d0a75fdd6cb1c8d670c2ff58824652b/programs/cssn/Children.glp) · [Earlier review and replies](../CSSN.pdf.md)
 
+## Project response of 29 November 2026
+
+CSSN’s [PR #247 response](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7251388827) records the project’s disposition of this review. It reports #228 resolved, #229 and #234 as proposed private edits, #230 and #231 referred to Calculus, and #232, #235 and #244 open. It also proposes private manuscript edits for the common-parent case, the two identity-condition exceptions, guardian powers, Table 2’s common-parent friendship and the description of the three approvals. Those private files were not inspected.
+
+For #233, the project cites public GLP commit `9b82a635f6047307adcbfb94ae118ea85344b6a8` and reports Section K at 134/134. The public compiled platform deduplicates repeated required atoms before its multiset checks. A focused executable witness confirms that this changes Carol’s repeated-`child` guard from failing to passing. The available GLP executable predates the source change and rejected the pinned sources during type checking, so the full Section K total was not reproduced and #233 stays open. [Finding 6 record](../CSSN.pdf.md#cssn-6)
+
+For #244, the separately recorded [00:15 UTC response](https://github.com/udi-shapiro/Grassroots-Audit/issues/244#issuecomment-7248692423) says the private paper removed three modality definitions while leaving the classification justification open. The answer is preserved in Finding 9. The private commits were not inspected.
+
 ## The eight replies
 
 | Finding | Verification on (20) |
