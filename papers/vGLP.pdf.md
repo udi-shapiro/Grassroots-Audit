@@ -1,5 +1,11 @@
 # Audit report: papers/vGLP.pdf
 
+Date: 2026-11-29
+
+## Compiling GC revision (6), 29 November 2026
+
+The [pre-circulation review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md) verifies the three project replies to revision (5) and identifies exact mathematical cuts. A pending answer cannot enable Propose, Request tests freedom twice, and the first implementation map can reuse the existing definition of support for a class. The liveness proof can be stated as one progress lemma, and unobstructedness can be confined to the initiators for which the proof uses it. The earlier approval and empty-class counterexamples are repaired in the supplied edition. Direct sets of agents are covered, while sets of structured values containing identifiers still require a rule or a restriction on the theorem.
+
 ## Compiling GC revision (5), 28 November 2026
 
 The [updated mathematical review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md) compares the current 27-page compiler paper with Calculus (21) and the 82-page OSPM. The revised manuscripts agree on induced transactions and their classes. The empty-lock and class-specific cancellation changes repair the previous Stand and Cancel examples. Three findings concern received approval, the existence of a requested class, and finite generation of implications for set-valued input. The update also identifies the exact OSPM arrows and the related change to Calculus Figure 2.
@@ -235,6 +241,8 @@ vGLP (vGLP #29), 27 November 2026, submitted by Audit #7. [Project response](htt
 
 Corrected: the project cites its commit `be590e1`, moving the effective-contract conditions to §4 and introducing compilability in §6. The response says that all local protocol preconditions are now decidable.
 
+vGLP #32, submitted by Audit #8 on 28 November 2026. Corrected: the project cites `a577f97` for Stand, the Calculus definitions and class-specific cancellation. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828)
+
 ### Verification
 
 27 November 2026. The supplied manuscript requires decidable ground computable predicates in Definition 1.2 and uses them for protocol preconditions before Definition 4.8. The review gives the one-agent reduction.
@@ -242,6 +250,8 @@ Corrected: the project cites its commit `be590e1`, moving the effective-contract
 28 November 2026 — Partly verified on revision (4). Definition 4.4(7) excludes the reported halting-membership witness and 4.4(5) makes the alternative-act test finite. At a locked agent, however, Stand requires the whole request to be empty. Membership and local enumeration do not decide emptiness. The new review gives an effective singleton-or-empty family and the one-guard repair. Specify a computable identifier order as well. [Verification](.review-files/revision-4/CompilingGC_4_Mathematical_Review_2026-11-28.md#2-stand-still-needs-an-emptiness-test-when-the-initiator-is-locked)
 
 28 November 2026, revision (5). The locked empty-request witness is excluded by 4.9(3), and §4 fixes a decidable total order. Finding 11 concerns a distinct semantic-class test for ordinary requests. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md)
+
+29 November 2026, review of supplied revision (6). The earlier Stand emptiness example remains excluded. The compiler project confirmed this change in its response to revision (5). [Full review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md)
 
 ## Finding 8: Compiling GC and Calculus disagree on source transitions and classes
 
@@ -251,13 +261,15 @@ Calculus (19) requires each head literal to change and groups transactions by pa
 
 ### Answer
 
-Awaiting a project response.
+vGLP #32, submitted by Audit #8 on 28 November 2026. Corrected: the project cites `a577f97` for Stand, the Calculus definitions and class-specific cancellation. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828)
 
 ### Verification
 
 28 November 2026 — Checked both supplied manuscripts, including Compiling GC 2.4, 2.6 and 4.1–4.2, and Calculus 7 and 9. The earlier computable-head issue is tracked separately in [#211](https://github.com/udi-shapiro/Grassroots-Audit/issues/211).
 
 28 November 2026, revision (5). Verified on the supplied editions. Compiling GC 2.7, 2.9 and 4.1 agree with Calculus 9 and 11 on the two reported witnesses. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md)
+
+29 November 2026, review of supplied revision (6). The project confirmed the import of the Calculus transition and class definitions. The source agreement verified in revision (5) remains. [Full review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md)
 
 ## Finding 9: Cancel can end a standing approval for a different class
 
@@ -267,13 +279,15 @@ Definition 4.12(16) ends every covering standing request. Cancelling an undecide
 
 ### Answer
 
-Awaiting a project response.
+vGLP #32, submitted by Audit #8 on 28 November 2026. Corrected: the project cites `a577f97` for Stand, the Calculus definitions and class-specific cancellation. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/243#issuecomment-7247125828)
 
 ### Verification
 
 28 November 2026 — Checked the cancellation while the initiating guard held an undecided two-person U attempt. V lost its standing approval without any V attempt being cancelled or committed.
 
 28 November 2026, revision (5). Verified on the supplied edition. Rule 4.12(16) ends the ordinary request and answers, while 4.7 consumes the standing approval for the cancelled class alone. [Review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md)
+
+29 November 2026, review of supplied revision (6). The project confirmed that cancelling an attempt leaves the covering standing request in place. Class-specific consumption remains in revision (6). [Full review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md)
 
 <a id="compiling-gc-10"></a>
 
@@ -285,11 +299,13 @@ Compiling GC (5), Definitions 4.1, 4.11(7), 4.13 and 6.2, Theorem 6.4. Let p and
 
 ### Answer
 
-Awaiting a project response.
+vGLP #32, submitted by Audit #8 on 28 November 2026. Corrected: the project cites its private commit `21619e1`. Receiving a question admits the approval class even without acquaintance. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/240#issuecomment-7247911294)
 
 ### Verification
 
 28 November 2026. Checked against Compiling GC (5) and Calculus (21). The report gives the source implication, proof obligation and proposed repair.
+
+29 November 2026, review of supplied revision (6). Replayed the three-person approval example. The recorded question admits the projected approval class under 4.13. The manuscript witness is resolved. [Full review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md)
 
 <a id="compiling-gc-11"></a>
 
@@ -301,11 +317,13 @@ Compiling GC (5), Definitions 2.6–2.9, 4.3–4.4 and §6. A proper ground inst
 
 ### Answer
 
-Awaiting a project response.
+vGLP #32, submitted by Audit #8 on 28 November 2026. Corrected: the project cites its private commit `21619e1`. Acts with the same head and participants form a class even if no transaction is induced. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/241#issuecomment-7247911466)
 
 ### Verification
 
 28 November 2026. Checked against Compiling GC (5) and Calculus (21). The report gives the source implication, proof obligation and proposed repair.
+
+29 November 2026, review of supplied revision (6). 4.3 now defines act classes before any transaction is known to exist. A.9 shows that decision supplies an inducing configuration. The ordinary Request witness is resolved. Make the idle-schedule convention explicit for classes with no transactions. [Full review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md)
 
 <a id="compiling-gc-12"></a>
 
@@ -317,8 +335,10 @@ Compiling GC (5), Appendix A pp. 13–14, Lemma 4.14. A person may supply a valu
 
 ### Answer
 
-Awaiting a project response.
+vGLP #32, submitted by Audit #8 on 28 November 2026. Partly corrected: the project cites its private commit `21619e1`. Sets of agents use one variable and knows(S). The project reports that sets of terms containing agents have no rule yet. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/242#issuecomment-7247911677)
 
 ### Verification
 
 28 November 2026. Checked against Compiling GC (5) and Calculus (21). The report gives the source implication, proof obligation and proposed repair.
+
+29 November 2026, review of supplied revision (6). The input knows(S) covers a direct set of agents, including the empty case. A set of note(Key,Integer) still has no finite input pattern in the paper. The universal theorem needs a restriction or a proof for structured elements. [Full review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md)
