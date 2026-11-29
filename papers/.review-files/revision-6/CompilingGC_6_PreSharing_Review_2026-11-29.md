@@ -4,6 +4,12 @@
 
 **I would make one change to the theorem’s scope before sharing this draft.** The construction now handles a person naming a set of agents. It still lacks a rule for a person naming a set of records that contain agents. The first case is enough to repair the example in the previous review. The second is allowed by the same type definition. After stating the supported fragment, I would shorten the source-language recap, remove an unreachable branch of Propose, and present the liveness proof as one argument. The protocol can retain all sixteen named operations.
 
+## Project response of 29 November 2026
+
+vGLP #32 and #33, submitted by Audit #8 at 14:23–14:50 UTC, report the following private-paper changes. Compiling GC commits `0881f54` and `33e1a3e`, with Calculus commits `49ce81e` and `a4a05a1`, remove sets from the source language and state that answer types have no recursion or parameters. The project therefore treats the structured-set case below as excluded while retaining every current grassroots contract. It reports that `0881f54` also adopts the Propose, Request, Stand, Approve/Decline, Cancel, projected-volition, Progress, Stages, Section 5 and platform-mapping edits. It reports `fa60fd7` shortens A.18 and states that each agent set is finite and nonempty, and `f79391a` weakens Unobstructed as proposed. The response retains the existing wording for permanent records, the idle schedule and locality, and declines the optional prose and section merger. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/250#issuecomment-7257858219)
+
+These commits are in private manuscript repositories and were not inspected. This response record does not verify the scope restriction, proof edits or their interaction. The public verification target remains a matching compiler edition and companion Calculus source.
+
 ## 1. What revision (6) fixes
 
 | Finding from revision (5) | Result on the new manuscript |

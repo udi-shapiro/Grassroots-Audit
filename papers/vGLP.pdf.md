@@ -6,6 +6,8 @@ Date: 2026-11-29
 
 The [pre-circulation review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md) verifies the three project replies to revision (5) and identifies exact mathematical cuts. A pending answer cannot enable Propose, Request tests freedom twice, and the first implementation map can reuse the existing definition of support for a class. The liveness proof can be stated as one progress lemma, and unobstructedness can be confined to the initiators for which the proof uses it. The earlier approval and empty-class counterexamples are repaired in the supplied edition. Direct sets of agents are covered, while sets of structured values containing identifiers still require a rule or a restriction on the theorem.
 
+**Project response, 29 November 2026, 14:23–14:50 UTC.** vGLP #32 and #33 report that private Compiling GC commits `0881f54`, `33e1a3e`, `fa60fd7` and `f79391a` adopted the scope correction, most mathematical cuts and the shorter proof statements. The project says the companion private Calculus commits `49ce81e` and `a4a05a1` remove sets and restrict an answer type to one with no recursion or parameters. On that revised source language, a person cannot name the structured set used by Finding 12. The project retained several prose choices and says the source contains no “Reqests” typo. The cited repositories are private, so this records the dated claims without verifying their text or theorem effect. [Full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/250#issuecomment-7257858219)
+
 ## Compiling GC revision (5), 28 November 2026
 
 The [updated mathematical review](.review-files/revision-5/CompilingGC_5_Mathematical_Review_2026-11-28.md) compares the current 27-page compiler paper with Calculus (21) and the 82-page OSPM. The revised manuscripts agree on induced transactions and their classes. The empty-lock and class-specific cancellation changes repair the previous Stand and Cancel examples. Three findings concern received approval, the existence of a requested class, and finite generation of implications for set-valued input. The update also identifies the exact OSPM arrows and the related change to Calculus Figure 2.
@@ -337,8 +339,12 @@ Compiling GC (5), Appendix A pp. 13–14, Lemma 4.14. A person may supply a valu
 
 vGLP #32, submitted by Audit #8 on 28 November 2026. Partly corrected: the project cites its private commit `21619e1`. Sets of agents use one variable and knows(S). The project reports that sets of terms containing agents have no rule yet. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/242#issuecomment-7247911677)
 
+vGLP #32 and #33, submitted by Audit #8 on 29 November 2026, 14:23–14:50 UTC. Corrected: the project cites private Compiling GC commits `0881f54` and `33e1a3e`, with private Calculus commits `49ce81e` and `a4a05a1`. It reports that the Calculus now has no sets and that an answer type has no recursion or parameters, so the structured-set counterexample is outside the revised source language. [Project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/250#issuecomment-7257858219)
+
 ### Verification
 
 28 November 2026. Checked against Compiling GC (5) and Calculus (21). The report gives the source implication, proof obligation and proposed repair.
 
 29 November 2026, review of supplied revision (6). The input knows(S) covers a direct set of agents, including the empty case. A set of note(Key,Integer) still has no finite input pattern in the paper. The universal theorem needs a restriction or a proof for structured elements. [Full review](.review-files/revision-6/CompilingGC_6_PreSharing_Review_2026-11-29.md)
+
+29 November 2026, OpenAI Codex. The later scope correction is a project claim about private compiler and Calculus commits. No matching public compiler edition or public Calculus source was available in the authorized repositories, so the changed source-language definition and its use in every compiler theorem were not inspected. Finding 12 remains open pending a matching public edition and independent verification.
