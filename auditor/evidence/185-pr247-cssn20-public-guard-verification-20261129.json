@@ -1,0 +1,149 @@
+{
+  "stage": 185,
+  "recorded_at": "2026-11-29T06:11:12.493Z",
+  "title": "PR #247 CSSN (20) response and public guard verification",
+  "source_event": {
+    "delivery_id": "55c73f76-ebb7-11f1-9ea2-712a6611ca83",
+    "event_type": "issue_comment",
+    "action": "created",
+    "actor_login": "EShapiro2",
+    "pull_request_number": 247,
+    "comment_id": 7251388827,
+    "head_sha": "1ed6cef4bc37afcacb569b0044c7657efd1cbb28",
+    "merged": true,
+    "discussion_version": {
+      "comments": 2,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [
+        7251388827,
+        7251652752
+      ],
+      "review_ids": [],
+      "review_versions": [],
+      "latest_comments": [
+        {
+          "id": 7251388827,
+          "updated_at": "2026-11-29T05:40:07Z"
+        },
+        {
+          "id": 7251652752,
+          "updated_at": "2026-11-29T06:06:31Z"
+        }
+      ],
+      "inline_versions": [],
+      "latest_item_at": "2026-11-29T06:06:31Z"
+    }
+  },
+  "own_publication_events": [
+    {
+      "delivery_id": "e72030c4-ebba-11f1-8a07-171980641eaf",
+      "action": "synchronize",
+      "pull_request_number": 249,
+      "head_sha": "b4822763122fc8c73165086bfa15c1b159cb116c",
+      "outcome": "Own publication update. Recorded without an automated reply."
+    },
+    {
+      "delivery_id": "42d40d78-ebbb-11f1-8993-de0ae2d9ec89",
+      "action": "synchronize",
+      "pull_request_number": 249,
+      "head_sha": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+      "outcome": "Own status-generator compatibility update. Recorded without an automated reply."
+    }
+  ],
+  "repository_read": {
+    "main_readme": true,
+    "contributing": true,
+    "canonical_report": "papers/CSSN.pdf.md",
+    "review_supplement": "papers/.review-files/CSSN_20_Review.md",
+    "pull_request_diff": true,
+    "pull_request_comments": true,
+    "pull_request_reviews": true,
+    "pull_request_review_threads": true
+  },
+  "project_claims": [
+    "#233 is corrected at public GLP 9b82a635f and Section K is reported as 134/134.",
+    "#244 was corrected in part in private CSSN commit 929e863; the remaining modality-classification justification is open.",
+    "The other referenced manuscript edits are proposals or private changes and were not independently inspected."
+  ],
+  "source_inspection": [
+    "Pinned Children.glp still contains two child(Wendy) requirements in child_post_own and a has_parent(Wendy, G1) requirement.",
+    "Pinned compiled platform deduplicates instantiated required atoms before cand_ok's multiset subset check.",
+    "Pinned compiled platform also deduplicates instantiated required atoms before lacks_of's multiset difference check.",
+    "No GitHub Actions workflow run is attached to the claimed public commit."
+  ],
+  "executed_checks": [
+    {
+      "name": "Focused repeated-requirement witness",
+      "command": "Python Counter/set witness over the pinned child_post_own requirements and Carol state",
+      "result": "PASS",
+      "observations": {
+        "repeated_child_literals": 2,
+        "pre_dedup_multiset_guard": false,
+        "post_dedup_set_guard": true,
+        "source_assertions": "PASS"
+      }
+    },
+    {
+      "name": "Pinned program load with available GLP executable",
+      "command": "Archived glp_repl_exe loaded the seven exact public CSSN .glp blobs at the claimed commit",
+      "result": "BLOCKED",
+      "observations": "The executable predates the pinned source format and rejected the newer modules during type checking. play_village was therefore not executed."
+    },
+    {
+      "name": "Published status table regeneration",
+      "command": "python3 bin/status.py over the exact 40 report blobs at publication head",
+      "result": "PASS",
+      "observations": {
+        "reports": 40,
+        "findings": 103,
+        "unanswered": 15,
+        "generated_table_sha256": "2fbd367a4775d430284eac5b92c17eb7fc74ef3151a1118d55aae8778bc4bcfc",
+        "committed_table_byte_identical": true
+      }
+    }
+  ],
+  "conclusions": [
+    "The public source-level repair for the previously reported first refusal is independently corroborated.",
+    "The project-reported 134/134 Section K result and later village stages were not independently reproduced. Finding #233 remains open.",
+    "Finding #244 now has a recorded project answer and remains open.",
+    "Private paper changes and proposals remain project claims."
+  ],
+  "source_pins": {
+    "audit_main": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+    "pr_247_head": "1ed6cef4bc37afcacb569b0044c7657efd1cbb28",
+    "pr_247_merge": "9af80c6c92b78ec76032d3f82fdd4b6fdbf45615",
+    "project_comment_id": 7251388827,
+    "issue_233_comment_id": 7251388500,
+    "issue_244_comment_id": 7248692423,
+    "audit_response_comment_id": 7251652752,
+    "glp_claim_commit": "9b82a635f6047307adcbfb94ae118ea85344b6a8",
+    "glp_claim_parent": "025b9b43ed63dd6c030388d9458009b8eec3eba0",
+    "glp_claim_tree": "f80f0feb5df569f7407bba4ca75b5bccea952417",
+    "glp_main": "915bfbb1048284f2c4222e86fbbb2f7c0891123f",
+    "glp_papers": "d9ba1692cc1c387cbc55aacf788aa9420b92edcc",
+    "children_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
+    "compiled_platform_blob": "2afd09092e9cd277b46b4cb640ce1eb85ea07bc2",
+    "village_play_blob": "7e05ab3a6c2fbf43f8faa13dcfb52992a3cb1987",
+    "test_script_blob": "19c764180c691740f8a3d8d9eff1b810e2b7da76",
+    "publication_pr": 249,
+    "publication_previous_head": "99896d7a565bf10cf24934107adb3d8a88ef153c",
+    "publication_event_head": "b4822763122fc8c73165086bfa15c1b159cb116c",
+    "publication_head": "5ac0e167b4263d135bd16e9e34a5aa8543e73183",
+    "publication_tree": "1c7b2d6035584d9c61aab20f0ac2fd3c0283d1c6",
+    "publication_report_blob": "38c3a8b2320e977fe773c0052ee5beb71abb29ed",
+    "publication_review_blob": "54abb7e6716b76522695f28b598b5decf775f549",
+    "publication_status_table_blob": "e6fc1c4cfb982de3fe26a78651a4fd8f7cced11e",
+    "status_table_sha256": "2fbd367a4775d430284eac5b92c17eb7fc74ef3151a1118d55aae8778bc4bcfc"
+  },
+  "urls": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/247",
+    "comment": "https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7251388827",
+    "audit_response": "https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7251652752",
+    "issue_233": "https://github.com/udi-shapiro/Grassroots-Audit/issues/233#issuecomment-7251388500",
+    "issue_244": "https://github.com/udi-shapiro/Grassroots-Audit/issues/244#issuecomment-7248692423",
+    "publication": "https://github.com/udi-shapiro/Grassroots-Audit/pull/249",
+    "stage": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/185-pr247-cssn20-public-guard-verification-20261129.json",
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/185-pr247-cssn20-public-guard-verification-20261129.json"
+  }
+}
