@@ -1,0 +1,94 @@
+{
+  "stage": 187,
+  "recorded_at": "2026-11-29T15:21:30.416Z",
+  "source_pins": {
+    "audit_main": "2437e1c181b918e3a0f821f4ce5e69cfb3d54774",
+    "audit_main_previous": "873ce16985d5e71db3f35764795631d33642704c",
+    "pr_250_head": "53f52fed1bbd32eb55b2b4cd54f717d1093befa8",
+    "pr_250_merge": "873ce16985d5e71db3f35764795631d33642704c",
+    "pr_250_response_comment": 7257858219,
+    "pr_250_audit_disposition_comment": 7257996800,
+    "pr_251_head": "555a9469ef3d0b418f3940251fbc64ec4b22ca28",
+    "pr_251_tree": "9b83820413f455125a6144ddccfa1e468a3a49db",
+    "pr_251_prospective_merge": "e34b449cfa87bd0010012d4296c1e95d9d72568e",
+    "pr_251_merge": "2437e1c181b918e3a0f821f4ce5e69cfb3d54774",
+    "pr_237_head": "f0728fb8f399361bb1f005e259622cc74bdc6f0a",
+    "pr_249_head": "689225270c1539786132fb850708d8dd0b1bcf64",
+    "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+    "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+    "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+    "issues_blob": "97fcb240d7174141bd669b5716ee5b527c95a22b",
+    "report_blob": "6a1ad9800b0df3fe1ec8d5d72a682ed3326d6317",
+    "review_blob": "53cef34074c34a7efb3fa2bc57fca97971046f05",
+    "status_table_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304"
+  },
+  "incoming_comment": {
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/250#issuecomment-7257858219",
+    "author": "EShapiro2",
+    "submitted_for": "vGLP #32 and #33",
+    "claimed_private_commits": {
+      "compiler": [
+        "0881f54",
+        "33e1a3e",
+        "fa60fd7",
+        "f79391a"
+      ],
+      "calculus": [
+        "49ce81e",
+        "a4a05a1"
+      ]
+    },
+    "claimed_scope": "Calculus deletes sets and answer types have neither recursion nor parameters.",
+    "trust_boundary": "Recorded as a project claim. Private repositories were not requested or inspected."
+  },
+  "publication": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/251",
+    "base": "873ce16985d5e71db3f35764795631d33642704c",
+    "head": "555a9469ef3d0b418f3940251fbc64ec4b22ca28",
+    "head_tree": "9b83820413f455125a6144ddccfa1e468a3a49db",
+    "prospective_merge": "e34b449cfa87bd0010012d4296c1e95d9d72568e",
+    "prospective_merge_tree": "9b83820413f455125a6144ddccfa1e468a3a49db",
+    "merge": "2437e1c181b918e3a0f821f4ce5e69cfb3d54774",
+    "merged_blobs": {
+      "ISSUES_md": "97fcb240d7174141bd669b5716ee5b527c95a22b",
+      "vGLP_report": "6a1ad9800b0df3fe1ec8d5d72a682ed3326d6317",
+      "revision_6_review": "53cef34074c34a7efb3fa2bc57fca97971046f05"
+    },
+    "independent_github_review_observed": false,
+    "audit_review": "Exact-head diff, merged blobs, status regeneration and prospective merge tree checked in this run."
+  },
+  "executed_checks": [
+    {
+      "command": "python3 bin/status.py",
+      "target": "555a9469ef3d0b418f3940251fbc64ec4b22ca28",
+      "reports": 40,
+      "findings": 103,
+      "unanswered": 11,
+      "byte_identical": true,
+      "generated_git_blob": "1e7aa1ff3ad59aa6cb71c685a60227c2ddf59304",
+      "sha256": "76fd09e203d1c2f8ba19cde09c4e87e2f46050e63d35b8f5f3e94290b33e5c99"
+    },
+    {
+      "command": "python3 -m py_compile bin/status.py",
+      "target": "555a9469ef3d0b418f3940251fbc64ec4b22ca28",
+      "result": "passed"
+    },
+    {
+      "command": "GitHub exact-head and prospective-merge tree comparison",
+      "target": "555a9469ef3d0b418f3940251fbc64ec4b22ca28",
+      "result": "PR head tree and prospective merge tree both 9b83820413f455125a6144ddccfa1e468a3a49db"
+    }
+  ],
+  "public_source_inspection": {
+    "glp_main": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+    "glp_papers": "2b3a91b01d39ad3a95b7d71943bc69bdda287d3d",
+    "public_vglp_pdf_blob": "b081debf38dd97fa8de4509f3006937116770fd4",
+    "result": "Pins unchanged from Stage 186. No matching public Compiling GC edition or companion Calculus source was found."
+  },
+  "outcome": "Preserved the dated vGLP #32/#33 response in merged PR #251. The private compiler and Calculus commits remain project claims; Finding 12 stays open pending matching public editions and independent theorem verification.",
+  "next": [
+    "When matching public Compiling GC and Calculus editions appear, verify the no-sets and nonrecursive-answer-type restriction and every theorem that invokes Request generation.",
+    "Reconcile PR #237 with main while retaining this response, the revision (6) verification and all earlier dated contributions.",
+    "Refresh PR #249 on the new main before exact-head review and merge."
+  ]
+}

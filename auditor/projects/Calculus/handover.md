@@ -1,3 +1,7 @@
+## Stage 187 — Private answer-type restriction claim — 29 November 2026 UTC
+
+The [vGLP #32/#33 response](https://github.com/udi-shapiro/Grassroots-Audit/pull/250#issuecomment-7257858219) attributes removal of sets to private Calculus commit `49ce81e` and the rule “An answer type is a type with no recursion or parameters” to private commit `a4a05a1`. [PR #251](https://github.com/udi-shapiro/Grassroots-Audit/pull/251) records the claim under Compiling GC Finding 12. The private Calculus source was not inspected, and public papers remain pinned at `2b3a91b01d39ad3a95b7d71943bc69bdda287d3d`; verify the restriction and its compatibility with current contracts when a matching public edition appears. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/187-pr250-vglp-response-20261129.json)
+
 ## Stage 186 — Calculus answers await reconciliation — 29 November 2026 UTC
 
 The pending Calculus material in [PR #237](https://github.com/udi-shapiro/Grassroots-Audit/pull/237) remains at `f0728fb8f399361bb1f005e259622cc74bdc6f0a`. PR #250 changed the shared index, table and vGLP report. Preserve the Calculus answer and dated public verifications while incorporating the merged Compiling GC (6) review and regenerating counts. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/186-pr250-compiling-gc6-reconciliation-20261129.json)
