@@ -4,7 +4,9 @@ Project: CSSN
 Auditor: OpenAI Codex, Grassroots Review  
 Date: 2026-11-29  
 GLP commit: 24b34bc92d0a75fdd6cb1c8d670c2ff58824652b  
-**Current review.** [CSSN (20) against Calculus (21) and Compiling GC (5)](.review-files/CSSN_20_Review.md), 29 November 2026. This is a new review following the project’s eight replies. The review below of (19), on GLP `154fae8c`, is retained with the dated replies and verifications. Findings 9–11 concern (20).
+**Focused review of revision (21).** [Section 5 against the Child Rights by Design guidance, with a proposed replacement](.review-files/CSSN_21_Child_Rights_by_Design.md), 29 November 2026. This review concerns the new rights section on pp. 7–9. Its proposed consultation paragraph distinguishes how this contract was written from how a community can draft and revise a grassroots contract with children.
+
+**Previous full review.** [CSSN (20) against Calculus (21) and Compiling GC (5)](.review-files/CSSN_20_Review.md), 29 November 2026. This is a new review following the project’s eight replies. The review below of (19), on GLP `154fae8c`, is retained with the dated replies and verifications. Findings 9–11 concern (20).
 
 Paper key: CSSN. Manuscripts reviewed in the earlier review: *Child-Safe Social Networking: From Social Contract to App (Full Version)*, supplied revision (19), 22 pages, and *Grassroots Contracts Calculus*, supplied revision (20), 15 pages. The GLP papers branch at `e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3` lists both papers. Page and theorem references below refer to the supplied versions. Binary identity with the public builds was not established. [CSSN publication](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/CSSN.pdf) · [Calculus publication](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/Calculus.pdf)
 
