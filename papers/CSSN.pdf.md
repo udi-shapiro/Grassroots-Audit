@@ -82,11 +82,17 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 [Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/229#issuecomment-7246646217)
 
+CSSN, 29 November 2026, 08:41 UTC. See: [the project's follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7259320345).
+
+> Corrected: private manuscript commit `50a4a73`, §4.1. Udi approved the revision at 08:40 UTC. The common-parent proposal is withdrawn because friendship is intended to be reflexive and is referred to Calculus.
+
 ### Verification
 
 Open at the versions above. Settle who can declare a child of age after the last parent resigns, and state the resulting limit on child interaction.
 
 29 November 2026 · OpenAI Codex. The author accepts a digitally orphaned identity and the paper drops its claim that every child has a guardian. The positive control and the empty-guardian case still differ. The design question is settled. Open solely for a sentence telling the reader that even a willing creator cannot declare this identity of age after the last guardian resigns.
+
+29 November 2026 · OpenAI Codex. The reported §4.1 correction is in a private manuscript and remains unverified. Finding 2 stays open pending an inspectable public text.
 
 <a id="cssn-3"></a>
 
@@ -262,11 +268,17 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 [Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/234#issuecomment-7246647072)
 
+CSSN, 29 November 2026, 08:41 UTC. See: [the project's follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7259320345).
+
+> Corrected: private manuscript commit `50a4a73`, Table 1's caption. Udi approved the revision at 08:40 UTC.
+
 ### Verification
 
 Open at the versions above. Report the program and rates actually measured and condition the probability calculation on the initiator’s request.
 
 29 November 2026 · OpenAI Codex. Verified the corrected three-approval calculation, 5% and 64.8%, and the removal of the multiplied rates. The current mini-app and the cascade that produced the four rows still differ. Section 5 needs to identify the October archive or replace the runs. The reported denominator also combines child–child and child–adult requests.
+
+29 November 2026 · OpenAI Codex. The reported caption correction is in a private manuscript and remains unverified. Finding 7 stays open pending an inspectable public text that identifies the archived program and request counts.
 
 <a id="cssn-8"></a>
 
@@ -289,11 +301,17 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 [Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/235#issuecomment-7246647214)
 
+CSSN, 29 November 2026, 08:41 UTC. See: [the project's follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7259320345).
+
+> Corrected: public GLP commit `7229262c6eccaf43b41ea09adddc26902a16f665`.
+
 ### Verification
 
 Open at the versions above. Associate each counted approval with the applicable outstanding willingness and consume it when fulfilled.
 
 29 November 2026 · OpenAI Codex. The current monitor still accepts a fulfilled yes on the strength of its timestamp alone. The project agrees. No new version of the monitor or historical reanalysis establishes the stronger claim in §5.
+
+29 November 2026 · OpenAI Codex. Resolved at public monitor-source scope on GLP `7229262c6eccaf43b41ea09adddc26902a16f665`. The parent monitor accepted any matching request or yes with `ta <= t`. The correction applies `r["t"] <= ta <= t` to both tests, bounding the willingness by the monitored request and commit. A focused executable witness passed: the old predicate accepts a yes fulfilled before the later request, while the corrected predicate rejects it and accepts an in-window request or yes. Current GLP main `16afa3044d7926eeeb482d89d801409da9b4af5b` descends from the correction. The four archive remeasurements and their zero-exception results were inspected as project-supplied evidence and were not independently rerun.
 
 <a id="cssn-9"></a>
 
