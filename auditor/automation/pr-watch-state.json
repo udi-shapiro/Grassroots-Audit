@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-11-29T05:42:05.720Z",
-  "active_run": {
-    "run_id": "github-pr248-comment-7251388222",
-    "delivery_id": "53a79d12-ebb7-11f1-8903-64588cbf2970",
-    "event": "issue_comment created on PR #248",
-    "owner": "OpenAI Codex",
-    "started_at": "2026-11-29T05:42:05.720Z",
-    "expires_at": "2026-11-29T06:02:05.720Z",
-    "expected_gpt_auditor_head": "4a8c626bfa43b64cf1799ffa5a071d9bcfef2cd7"
-  },
+  "updated_at": "2026-11-29T05:50:05.505Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -31,14 +23,16 @@
     },
     "last_observed_automatic_run": {
       "delivery_ids": [
-        "632970de-ebb3-11f1-80b6-e102e596050f"
+        "53a79d12-ebb7-11f1-8903-64588cbf2970",
+        "3d35e0a6-ebb8-11f1-93b0-0ba71e315f6f"
       ],
       "pull_request_numbers": [
-        27
+        248,
+        249
       ],
-      "observed_at": "2026-11-29T05:15:17.772Z",
-      "event": "Report migration alias review",
-      "outcome": "Eight submitted tests pass, main's table reproduces byte for byte, and the GLP scan distinguishes confirmed renames. Requested changes because generated aliases omit explicit finding anchors already linked from ISSUES.md. No reports were moved."
+      "observed_at": "2026-11-29T05:50:05.505Z",
+      "event": "CSSN (21) project response and its audit publication",
+      "outcome": "Preserved CSSN's private-commit claim in PR #249, left the guardian-overriding case pending, and recorded that no private fix was verified. The publication-open event is own work and received no automated reply."
     },
     "environment_selection": "inherited",
     "environments": null,
@@ -5683,7 +5677,75 @@
       "merged_at": "2026-11-29T00:25:10Z",
       "closed_at": "2026-11-29T00:25:10Z",
       "merge_commit_sha": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
-      "updated_at": "2026-11-29T00:25:11Z",
+      "updated_at": "2026-11-29T05:48:37Z",
+      "discussion_version": {
+        "comments": 2,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7251388222,
+          7251472791
+        ],
+        "review_ids": [],
+        "review_versions": [],
+        "latest_comments": [
+          {
+            "id": 7251388222,
+            "updated_at": null
+          },
+          {
+            "id": 7251472791,
+            "updated_at": null
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-11-29T05:48:37Z"
+      },
+      "comment_cursor": 7251472791,
+      "review_cursor": null,
+      "delivery_ids": [
+        "521b70d0-eb8b-11f1-9dea-f1551aec9924",
+        "56cf07cc-eb8b-11f1-88eb-3bd12456daf4",
+        "53a79d12-ebb7-11f1-8903-64588cbf2970"
+      ],
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/184-pr248-cssn21-editorial-response-20261129.json",
+      "source_pins": {
+        "glp_main": "915bfbb1048284f2c4222e86fbbb2f7c0891123f",
+        "cssn20_papers": "c1385034cb388a5c45b7a289519db0cd4bf8ecd9",
+        "cssn20_pdf_blob": "86b4e6635ce6c6dab10f8df895d387dbdf795338",
+        "cssn21_papers": "738fbec8dd5bd4dfafd3c1332bd2e6ec354b4676",
+        "cssn21_pdf_blob": "92af4c250bcd9ef622f968189386b79bd52b7255",
+        "children_catalogue_blob": "eda6d4db3ac950837e915d322580a139e2b2f811",
+        "children_app_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
+        "village_play_blob": "7e05ab3a6c2fbf43f8faa13dcfb52992a3cb1987",
+        "audit_main": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "pr_248_head": "a0dec2b61c9ed30ddd6d5b64eb060d62323ae39b",
+        "pr_248_merge": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "response_comment_id": 7251388222,
+        "audit_response_comment_id": 7251472791,
+        "publication_pr": 249,
+        "publication_head": "99896d7a565bf10cf24934107adb3d8a88ef153c",
+        "publication_tree": "eeb52b1d7e479eea514ab4fd7d3c34d587fb4d89",
+        "publication_report_blob": "dc13d2b59fd398bfd306a8ca6dd40dfc765f9cd6",
+        "publication_editorial_blob": "15dac726d102408aa0ca26a48d3a8d113ab3da9e",
+        "glp_papers": "d9ba1692cc1c387cbc55aacf788aa9420b92edcc",
+        "public_cssn_pdf_blob": "75d828e8d03de2be107374ed472a03274ca4e16c",
+        "public_cssn_pdf_size": 2182876,
+        "status_table_blob": "374d0a43a5d8ec72a7765f6cb87d052ed5522dc1"
+      },
+      "notes": "CSSN reports private commit e864f90 adopted eight editorial items. The guardian-ending-friendship-over-child-objection case remains unapproved. Preserved as an attributed claim in PR #249; private manuscript change not independently verified.",
+      "own_comment_ids": [
+        7251472791
+      ]
+    },
+    {
+      "number": 249,
+      "head_sha": "99896d7a565bf10cf24934107adb3d8a88ef153c",
+      "base_sha": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+      "state": "open",
+      "updated_at": "2026-11-29T05:46:34Z",
+      "merged_at": null,
+      "merge_commit_sha": "3d1078924c349c2175c0f388a53298f52822e409",
       "discussion_version": {
         "comments": 0,
         "reviews": 0,
@@ -5697,23 +5759,30 @@
       },
       "comment_cursor": null,
       "review_cursor": null,
+      "mergeable": true,
+      "own_publication": true,
       "delivery_ids": [
-        "521b70d0-eb8b-11f1-9dea-f1551aec9924",
-        "56cf07cc-eb8b-11f1-88eb-3bd12456daf4"
+        "3d35e0a6-ebb8-11f1-93b0-0ba71e315f6f"
       ],
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json",
+      "notes": "Own main-based publication preserving CSSN's dated response to the focused review. No automated reply to its opening event. Exact head awaits independent review.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/184-pr248-cssn21-editorial-response-20261129.json",
       "source_pins": {
-        "glp_main": "24b34bc92d0a75fdd6cb1c8d670c2ff58824652b",
-        "cssn20_papers": "c1385034cb388a5c45b7a289519db0cd4bf8ecd9",
-        "cssn20_pdf_blob": "86b4e6635ce6c6dab10f8df895d387dbdf795338",
-        "cssn21_papers": "738fbec8dd5bd4dfafd3c1332bd2e6ec354b4676",
-        "cssn21_pdf_blob": "92af4c250bcd9ef622f968189386b79bd52b7255",
-        "children_catalogue_blob": "eda6d4db3ac950837e915d322580a139e2b2f811",
-        "children_app_blob": "453b261e4b953c777da56c4ed40372923526cbb4",
-        "village_play_blob": "7e05ab3a6c2fbf43f8faa13dcfb52992a3cb1987",
-        "audit_main": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110"
-      },
-      "notes": "Checked merged CSSN (21) editorial publication. Stable findings preserved."
+        "audit_main": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "pr_248_head": "a0dec2b61c9ed30ddd6d5b64eb060d62323ae39b",
+        "pr_248_merge": "b7d63c8ce20b8c8ae59b64e33832b757dcdaf110",
+        "response_comment_id": 7251388222,
+        "audit_response_comment_id": 7251472791,
+        "publication_pr": 249,
+        "publication_head": "99896d7a565bf10cf24934107adb3d8a88ef153c",
+        "publication_tree": "eeb52b1d7e479eea514ab4fd7d3c34d587fb4d89",
+        "publication_report_blob": "dc13d2b59fd398bfd306a8ca6dd40dfc765f9cd6",
+        "publication_editorial_blob": "15dac726d102408aa0ca26a48d3a8d113ab3da9e",
+        "glp_main": "915bfbb1048284f2c4222e86fbbb2f7c0891123f",
+        "glp_papers": "d9ba1692cc1c387cbc55aacf788aa9420b92edcc",
+        "public_cssn_pdf_blob": "75d828e8d03de2be107374ed472a03274ca4e16c",
+        "public_cssn_pdf_size": 2182876,
+        "status_table_blob": "374d0a43a5d8ec72a7765f6cb87d052ed5522dc1"
+      }
     }
   ],
   "source_observed_after_tests": {

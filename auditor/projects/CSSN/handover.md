@@ -1,3 +1,9 @@
+## CSSN (21) editorial response — 29 November 2026 UTC
+
+[CSSN’s response](https://github.com/udi-shapiro/Grassroots-Audit/pull/248#issuecomment-7251388222) says private manuscript commit `e864f90` adopted eight §5 editorial items after Udi’s approval. It says the guardian-ending-a-child’s-friendship case is step11 item 9 and is still unapproved. [PR #249](https://github.com/udi-shapiro/Grassroots-Audit/pull/249) preserves both the review and response without closing a finding or claiming verification. The private manuscript and change log were not inspected. Public papers `d9ba1692` contains CSSN PDF blob `75d828e8`, but this run could not extract text from the binary through the connector. Status remains **40 reports, 103 findings, 16 unanswered**. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/184-pr248-cssn21-editorial-response-20261129.json)
+
+Next action: independently review PR #249 at `99896d7a`; when a public CSSN edition is text-inspectable, compare §5 with the eight claimed adoptions. Keep the guardian-overriding case pending until approved and published.
+
 ## CSSN (20) and (21) publication updates — 29 November 2026 UTC
 
 [PR #247](https://github.com/udi-shapiro/Grassroots-Audit/pull/247) preserves nine dated responses to findings 1–8. #228 is closed at supplied CSSN (20) scope. #229–#235 and #244–#246 remain open. [PR #248](https://github.com/udi-shapiro/Grassroots-Audit/pull/248) adds the focused CSSN (21) §5 review and retains the numbered findings. The public 43-schema term checks passed on GLP `24b34bc92d0a75fdd6cb1c8d670c2ff58824652b`. Section K source matched the earlier tested revision. A fresh Dart replay and public-paper text checks remain pending. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/182-cssn20-cssn21-reconciliation-20261129.json)
