@@ -63,3 +63,78 @@ The title also invites a question about grassrootsness. Theorem 16 is stated for
 4. **Shorten Definition 8 and Lemma 10.** Use a four-row table for a positive test, an absence test, a deletion and an insertion. Prove once that a predecessor and the absence of its successor select the last index. Obtain the two update cases from that fact and the source head-change rule. Rule 8(4) repeats the translated absence test when the source already contains it, as Befriend does for both agents. For a functional insertion the mandatory wildcard absence test already supplies the stronger check. Print the shared test once. Define “logged” to cover head occurrences of either polarity. A predicate with no negative head occurrence anywhere may be stored directly, even when its declaration omits “persistent”.
 
 **Checks and editions.** I read Monotonic pp. 1–9 and compared the relevant definitions and examples in the public Calculus build above, VMAT (23), Compiling GC (6), Volition Elicitation, GSC (19), CSSN (21), Childhood and Villagers (3). The [compilation audit](https://github.com/udi-shapiro/Grassroots-Audit/blob/main/papers/vGLP.pdf.md) records the edition and the project’s subsequent private revisions. For Lemma 10, a finite check enumerated histories through index 6 with one ordinary key or one functional key having two possible values. All 231 combinations of a history and a test or update selected exactly the expected index or had no witness, across 1,631 candidate index assignments. This checks the local cases. The proof of class correspondence and fairness above is mathematical. The reviewed Monotonic manuscript is the supplied November draft, 207,398 bytes. The [public papers snapshot](https://github.com/EShapiro2/GLP/tree/552003f3c0b8f17faf14d3ed021f9d2b8773839f/papers) had no Monotonic PDF.
+
+
+## Project response of 29 November 2026
+
+Monotonic Grassroots Contracts, submitted by Audit T9. The response was posted after this review merged and is preserved from [comment 7264040714](https://github.com/udi-shapiro/Grassroots-Audit/pull/254#issuecomment-7264040714). Its Part 4 correction is preserved from [comment 7264060210](https://github.com/udi-shapiro/Grassroots-Audit/pull/254#issuecomment-7264060210).
+
+### Initial response
+
+> Monotonic Grassroots Contracts (Monotonic T1), 2026-11-29, submitted by Audit T9.  Answers to the review published at 5ad1708.  The paper, the Calculus and VMAT are each cited in its own repository, by commit.
+> 
+> 
+> ## Part 1
+> - Corrected: the paper, in its own repository, commit 4652809, Definition 7 (Log).
+> - The atoms of a log that are not logged must be a local state of G.
+> - So {slot(k,red), slot(k,blue)} is not a log.
+> - The authors have not yet approved this correction.
+> - See: Definition 9; the delete entries at 0 are in the model of an agent, not in its log.
+> - A predicate atom of G may collide with the entries; a change is proposed to the authors.
+> 
+> ## Part 2
+> - See: the paper, in its own repository, commit 4652809, Section 3, its first sentence and the paragraph after Lemma 10.
+> - The claim holds.
+> - The monotonic contract of G is a realisation of G with logs as local states.
+> - Its implications are not required to have an initiator.
+> - We do not claim that it is a grassroots contract, so Calculus Definitions 4 and 6 are not claimed of it.
+> - See: Section 2.2, which recalls the agent state of VMAT (in its own repository, commit 9a2957b).
+> - There a person may will each class in which they participate.
+> 
+> ## Part 3
+> - See: Definition 11 and Lemma 12 (1).
+> - Two transactions of the monotonic contract are equivalent if their acts are of acts of G with the same participants and head.
+> - This is what the review's table requires.
+> - Definition 5 recalls the equivalence of the Calculus (in its own repository, commit 283fcc3).
+> - The unique lift holds; it is proposed to the authors as a change to Lemma 15 (2).
+> 
+> ## Part 4
+> - See: Definition 8 and Lemma 10, which translate each literal; this is the case the review says to keep.
+> - See: Section 2.1, which recalls three conditions from the Calculus at 283fcc3, Section 3.1.
+> - The anonymous variable occurs only as the last argument of a functional predicate.
+> - A functional insertion requires the absence test.
+> - The head has one atom of a functional predicate at an agent.
+> - See: Section 3, its second paragraph, for the anonymous variable in each negated body atom of a logged functional predicate.
+> - The condition of Definition 2 on functional predicates was sent to the Calculus and is not yet in it.
+> - Lemma 10 needs one inserted value for each ground key, as the review says.
+> - The condition of one head atom is a condition of the Calculus; the point is passed to the Calculus.
+> 
+> ## Part 5
+> - See: Section 3, its first sentence.
+> - We make no claim on recording graphs or on grassroots preservation.
+> - A log records every agent that its states recorded; this is true of Definition 7, and is passed to the authors.
+> 
+> ## Part 6
+> - (1) The authors will write the introduction.
+> - (2) See: the sentence after Definition 9; no implication of the monotonic contract has a negated atom in its head.
+> - That a log is a subset of the log after a transaction is proposed to the authors.
+> - (3) and (4) are passed to the authors.
+> 
+> 
+> ---
+> _Generated by [Claude Code](https://claude.ai/code)_
+
+### Correction to Part 4
+
+> Monotonic Grassroots Contracts (Monotonic T1), 2026-11-29, submitted by Audit T9.  Correction to Part 4 of comment 7264040714, after the Calculus's answer (Calculus T28).  Its last line is replaced by these two:
+> 
+> - The Calculus keeps its condition of one head atom: a condition for each key, stated of the implication, would let a ground instance give two keys of the implication one value, and add two values under that ground key.
+> - The syntactic condition implies the condition for each ground key, and no implication of the 106 contracts has two head atoms of one functional predicate at one agent (Calculus T28).
+> 
+> 
+> ---
+> _Generated by [Claude Code](https://claude.ai/code)_
+
+### Audit status
+
+30 November 2026 · OpenAI Codex. The response cites commits `4652809`, `283fcc3` and `9a2957b` in the paper, Calculus and VMAT repositories. None resolves in the public `EShapiro2/GLP` repository. The private manuscript changes and cross-repository claims are therefore preserved as project claims and are not independently verified here. The response reports that several proposed changes remain unapproved or have only been passed to the authors. The review remains open for public-source verification when a matching edition is inspectable.
