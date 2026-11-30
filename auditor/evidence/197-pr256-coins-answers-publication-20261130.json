@@ -1,0 +1,93 @@
+{
+  "stage": 197,
+  "title": "PR 256 corrected Calculus answer and Coins simulation publication",
+  "recorded_at": "2026-11-30T14:59:20Z",
+  "event": {
+    "delivery_id": "aace0a2a-eccc-11f1-91b0-4802ed455fad",
+    "type": "issue_comment",
+    "action": "created",
+    "pr": 256,
+    "actor": "EShapiro2",
+    "comment_id": 7281877430
+  },
+  "own_publication_events": [
+    {
+      "delivery_id": "107a8294-ecce-11f1-9217-88bf1f3aee8f",
+      "type": "pull_request",
+      "action": "opened",
+      "pr": 259
+    },
+    {
+      "delivery_id": "52dcaf0e-ecce-11f1-876b-0a6b33c8664f",
+      "type": "pull_request",
+      "action": "synchronize",
+      "pr": 259
+    },
+    {
+      "delivery_id": "6c0e0720-ecce-11f1-8a10-2847e64cbd18",
+      "type": "pull_request",
+      "action": "synchronize",
+      "pr": 259
+    }
+  ],
+  "project_claims": [
+    "Calculus corrected its earlier answer and acknowledged that the 10-person record includes nine refused Introduce requests.",
+    "Calculus maintains that Introduce, Swap and Escrow need no change and that Acquaint supplies the required bilateral knowledge.",
+    "Currencies says a debtor incapable of set-off discloses holdings to the redeemer.",
+    "Code reports record.sh --check passed on the three public follow-up records."
+  ],
+  "source_inspection": [
+    {
+      "source": "EShapiro2/GLP",
+      "commit": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
+      "paths": [
+        "calculus/contracts/Knowledge/contract.txt",
+        "calculus/contracts/Coins/flat.txt"
+      ],
+      "result": "Knowledge:2 Acquaint writes both directions; Knowledge:3 Introduce writes only Bob-to-Carol and requires mutual Alice-Bob knowledge plus Alice-to-Carol knowledge. Coins:2 Redeem names a wanted issuer and exposes no holdings-discovery operation."
+    },
+    {
+      "source": "EShapiro2/GLP",
+      "commit": "d35e59f5f81a3bbf5916e476aff66ba6b1f757bc",
+      "paths": [
+        "simulation/Coins/2026-11-30/README.md"
+      ],
+      "result": "Follow-up horizons are 30, 20 and 10 minutes; the simulation Acquaints after selected refusals and avoids repeat Redeem requests after a refusal."
+    }
+  ],
+  "executed_checks": [
+    {
+      "command": "python3 bin/status.py",
+      "input": "Exact Grassroots-Audit main e7bbb9faf0679ad0c7f6ae3e1629d3e86db30465 reconstructed from GitHub contents plus the new report",
+      "result": "41 reports, 105 findings, 9 unanswered",
+      "note": "Both new findings contain See: answers and contribute zero unanswered."
+    },
+    {
+      "check": "Exact PR diff review",
+      "pr": 259,
+      "head": "12fd082ee2385eadd7ae01dcc758dbec41216594",
+      "result": "Only ISSUES.md, sections/status-table.tex and simulation/Coins/2026-11-29.md changed."
+    }
+  ],
+  "not_executed": [
+    "sGLP was not rerun.",
+    "The large archived replay logs were not replayed.",
+    "Project-reported record.sh checks were not independently rerun."
+  ],
+  "publication": {
+    "pr": 259,
+    "head": "12fd082ee2385eadd7ae01dcc758dbec41216594",
+    "merge": "48603df660300909093df0bd42e164ee4459719f",
+    "report_path": "simulation/Coins/2026-11-29.md",
+    "report_blob": "a84d1abfd2c615f71c89081c452aa392f0ca1781",
+    "status_blob": "9fd15e2c6d62dbf6e0e1a8edc6271d11cc94032a",
+    "issues_blob": "3c7b4e5f99a90f2b469edc86232c663b2ea66a7f",
+    "issue_finding_1": 261,
+    "issue_finding_2": 260,
+    "disposition_comment": 7282248777
+  },
+  "conclusions": [
+    "Finding 1 is answered and remains open as a low-severity application-contract design/use finding. The corrected public semantics and follow-up source are verified.",
+    "Finding 2 is answered and remains open. No public holdings-discovery implementation correction was verified."
+  ]
+}
