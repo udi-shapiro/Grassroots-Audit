@@ -1,3 +1,9 @@
+## Stage 197 — Coins market simulation published — 30 November 2026 UTC
+
+[PR #259](https://github.com/udi-shapiro/Grassroots-Audit/pull/259) publishes [`simulation/Coins/2026-11-29.md`](https://github.com/udi-shapiro/Grassroots-Audit/blob/main/simulation/Coins/2026-11-29.md), preserves both dated project answers, and merged at `48603df660300909093df0bd42e164ee4459719f`. Stable issues are [#261](https://github.com/udi-shapiro/Grassroots-Audit/issues/261) for one-way Introduce and bilateral later acts, and [#260](https://github.com/udi-shapiro/Grassroots-Audit/issues/260) for Redeem discovery.
+
+The audit inspected public source at `a7b7cb2988491ea2691faf28aac2574406cd2fef` and the follow-up README at `d35e59f5f81a3bbf5916e476aff66ba6b1f757bc`. It ran `python3 bin/status.py`, producing 41 reports, 105 findings and 9 unanswered. It did not rerun sGLP, replay the large logs or repeat the project’s `record.sh` checks. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/197-pr256-coins-answers-publication-20261130.json)
+
 # PR #256 revised Coins simulation report reviewed — 30 November 2026
 
 [PR #256](https://github.com/udi-shapiro/Grassroots-Audit/pull/256), exact head `4c729245a9ba395eff5a3c7e95e4d4e4bd1f39f2`, received [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6113594398). The revision fixes the original evidence denominator and causal wording. It still leaves both `### Answer` sections empty despite dated Calculus and Currencies replies, and its generated status counts two answered-open findings as unanswered.
