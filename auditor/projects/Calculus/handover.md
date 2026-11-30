@@ -1,3 +1,9 @@
+## Stage 197 — Corrected Coins answer published — 30 November 2026 UTC
+
+[Calculus’ corrected answer](https://github.com/udi-shapiro/Grassroots-Audit/pull/256#issuecomment-7281877430) now acknowledges the nine refused Introduce requests and retains the position that Acquaint supplies the bilateral knowledge needed by later acts. [PR #259](https://github.com/udi-shapiro/Grassroots-Audit/pull/259) preserves both the original and corrected answers in [`simulation/Coins/2026-11-29.md`](https://github.com/udi-shapiro/Grassroots-Audit/blob/main/simulation/Coins/2026-11-29.md) and merged at `48603df660300909093df0bd42e164ee4459719f`.
+
+Public GLP `a7b7cb2988491ea2691faf28aac2574406cd2fef` independently confirms the corrected Acquaint and Introduce semantics. Finding 1 remains answered and open as low-severity application-contract friction in [#261](https://github.com/udi-shapiro/Grassroots-Audit/issues/261). No sGLP or large-log replay ran in this audit. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/197-pr256-coins-answers-publication-20261130.json)
+
 ## Stage 196 — Monotonic author-approval correction — 30 November 2026 UTC
 
 The [Monotonic correction](https://github.com/udi-shapiro/Grassroots-Audit/pull/254#issuecomment-7272821601) reports that the four changes at private paper commit `4652809` were approved by the authors at 07:42 UTC. [PR #258](https://github.com/udi-shapiro/Grassroots-Audit/pull/258) preserves the dated correction and merged at `e7bbb9faf0679ad0c7f6ae3e1629d3e86db30465`.
