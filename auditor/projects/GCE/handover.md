@@ -1,3 +1,9 @@
+## Stage 193 — PR #27 rewritten head rechecked — 30 November 2026 UTC
+
+[PR #27](https://github.com/udi-shapiro/Grassroots-Audit/pull/27) now points to `191eccf3`. The exact tree matches approved `5332701a`. The prospective merge on `6c312421` changed only the four reviewed tooling files. Nine tests passed, the status table reproduced 40 reports, 103 findings and 9 unanswered byte for byte, and a scratch alias built from the CSSN report preserved and linked `#cssn-9`. GitHub reports the [existing approval](https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6104596474) on the rewritten head. The PR remains open. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/193-pr27-rewritten-head-20261130.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/193-pr27-rewritten-head-20261130.json)
+
+Recheck any change to the head, base or discussion before acting on the open coordination tooling proposal.
+
 ## Stage 171 — Report migration tooling reviewed — 28 November 2026 UTC
 
 [PR #27](https://github.com/udi-shapiro/Grassroots-Audit/pull/27) at `06675688` fixes the `ISSUES.md` false positive. The four fixture checks passed and the status table reproduced 39 reports, 82 findings and 12 unanswered byte for byte. The proposed old-path stub lacks finding anchors and clickable links. A two-stub cycle passes the scanner. The [review](https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6096178333) requests both corrections before merge. The public pathname scan also surfaced three Villagers paper entries that need separate interpretation. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/171-pr27-report-migration-20261128.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/171-pr27-report-migration-20261128.json)

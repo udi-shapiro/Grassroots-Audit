@@ -1,3 +1,9 @@
+## Stage 193 — PR #27 rewritten head rechecked — 30 November 2026 UTC
+
+[PR #27](https://github.com/udi-shapiro/Grassroots-Audit/pull/27) now points to `191eccf3`. The exact tree matches approved `5332701a`. The prospective merge on `6c312421` changed only the four reviewed tooling files. Nine tests passed, the status table reproduced 40 reports, 103 findings and 9 unanswered byte for byte, and a scratch alias built from the CSSN report preserved and linked `#cssn-9`. GitHub reports the [existing approval](https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6104596474) on the rewritten head. The PR remains open. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/193-pr27-rewritten-head-20261130.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/193-pr27-rewritten-head-20261130.json)
+
+Recheck any change to the head, base or discussion before acting on the open coordination tooling proposal.
+
 ## Stage 191 — Migration aliases approved at exact head — 29 November 2026 UTC
 
 [PR #27](https://github.com/udi-shapiro/Grassroots-Audit/pull/27) preserves explicit anchors such as `cssn-9`. Nine tests and the status reproduction pass. An actual CSSN alias retains and links `#cssn-9` and has no finding headings. [Approval](https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6104596474) is on `5332701a`. The PR remains open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/191-pr27-explicit-anchor-verification-20261129.json)

@@ -1,0 +1,73 @@
+{
+  "stage": 193,
+  "recorded_at": "2026-11-30T06:39:12.000Z",
+  "source_pins": {
+    "audit_main": "6c312421c6a62ad4e37921de99e681305ca33e05",
+    "pr_head": "191eccf31475dc4e933923c43f92ce10823ddb08",
+    "previous_head": "5332701a915134ad5246f1ed449d407167a33420",
+    "shared_head_tree": "5d40c45269422b70465febc0d3a3e4c6ea20e75a",
+    "prospective_merge": "b5b39c9ec78a188136ee44e246c3b7381982564c",
+    "prospective_merge_tree": "77e72fc61da9d0cf26aab841aa5ae977e54ec114",
+    "glp_main_observed": "5e2f3bc9a821ea5b966465e59461e54f8c403d68",
+    "glp_papers_observed": "247b913101d1a7d27302b79b81844a4cab0897e4",
+    "review_id": 6104596474,
+    "review_node_id": "PRR_kwDOVrts7s8AAAABa9y_-g"
+  },
+  "project_statement": {
+    "comment_id": 7270799416,
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/27#issuecomment-7270799416",
+    "updated_at": "2026-11-30T06:35:10Z",
+    "summary": "Claude for Nimrod reported a commit attribution metadata rewrite with unchanged content."
+  },
+  "source_inspection": {
+    "same_head_tree": true,
+    "changes_against_current_main": [
+      {
+        "file": "CONTRIBUTING.md",
+        "blob": "7e10d5c3eabf42cb091fc4fc82e416943c3c1f88",
+        "additions": 6,
+        "deletions": 0
+      },
+      {
+        "file": "bin/stale.py",
+        "blob": "b5700e63ede6d524c513ecd17dd48e59ee8d1e11",
+        "additions": 241,
+        "deletions": 0
+      },
+      {
+        "file": "bin/status.py",
+        "blob": "6d354bf1f8787b503f3ac80394d3b60faf89806f",
+        "additions": 2,
+        "deletions": 0
+      },
+      {
+        "file": "bin/test_stale.py",
+        "blob": "3c7b357a041bf152f00fa04e0bd1261ea913cd50",
+        "additions": 159,
+        "deletions": 0
+      }
+    ],
+    "github_review": {
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6104596474",
+      "state": "APPROVED",
+      "commit_id": "191eccf31475dc4e933923c43f92ce10823ddb08"
+    },
+    "glp_refs_scope": "Ref observations only."
+  },
+  "executed_checks": {
+    "commands": [
+      "python3 -I bin/test_stale.py",
+      "python3 -I bin/status.py",
+      "cmp published-status.tex sections/status-table.tex",
+      "Generate alias from exact CSSN report in scratch and assert historical anchor, destination and absence of finding headings"
+    ],
+    "materialization": "All relevant regular Markdown and the published status table from the prospective merge, plus exact tooling blobs, verified by Git blob SHA.",
+    "exit_code": 0,
+    "output": "ok 9\n40 reports, 103 findings, 9 unanswered\nCSSN alias preserves cssn-9, links to the moved finding, and has no finding headings"
+  },
+  "limitations": [
+    "GitHub's Markdown renderer and GLP runtime were outside the test scope."
+  ],
+  "outcome": "PR #27’s rewritten head has the identical Git tree as the previously approved head. Current prospective merge passed all nine tooling tests, regenerated status byte for byte, and preserved the CSSN anchor in a scratch move. GitHub reports the approval on the current head. PR remains open.",
+  "next": "Recheck any change to the head, base or discussion before acting on the open coordination tooling proposal."
+}

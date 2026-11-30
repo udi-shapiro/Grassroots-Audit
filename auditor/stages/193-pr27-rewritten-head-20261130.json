@@ -1,0 +1,117 @@
+{
+  "stage": 193,
+  "title": "Verify PR #27 after commit metadata rewrite",
+  "recorded_at": "2026-11-30T06:39:12.000Z",
+  "event": {
+    "delivery_id": "2a81ee98-ec88-11f1-9397-78bc19f26059",
+    "processed_at": "2026-11-30T06:39:12.000Z",
+    "event_type": "pull_request",
+    "action": "synchronize",
+    "actor_login": "nimrodtalmon",
+    "pull_request_number": 27,
+    "head_sha": "191eccf31475dc4e933923c43f92ce10823ddb08",
+    "outcome": "PR #27’s rewritten head has the identical Git tree as the previously approved head. Current prospective merge passed all nine tooling tests, regenerated status byte for byte, and preserved the CSSN anchor in a scratch move. GitHub reports the approval on the current head. PR remains open.",
+    "source_pins": {
+      "audit_main": "6c312421c6a62ad4e37921de99e681305ca33e05",
+      "pr_head": "191eccf31475dc4e933923c43f92ce10823ddb08",
+      "previous_head": "5332701a915134ad5246f1ed449d407167a33420",
+      "shared_head_tree": "5d40c45269422b70465febc0d3a3e4c6ea20e75a",
+      "prospective_merge": "b5b39c9ec78a188136ee44e246c3b7381982564c",
+      "prospective_merge_tree": "77e72fc61da9d0cf26aab841aa5ae977e54ec114",
+      "glp_main_observed": "5e2f3bc9a821ea5b966465e59461e54f8c403d68",
+      "glp_papers_observed": "247b913101d1a7d27302b79b81844a4cab0897e4",
+      "review_id": 6104596474,
+      "review_node_id": "PRR_kwDOVrts7s8AAAABa9y_-g"
+    },
+    "discussion_version": {
+      "comments": 9,
+      "reviews": 4,
+      "review_threads": 0,
+      "comment_ids": [
+        5939538357,
+        7053098368,
+        7234961940,
+        6096178333,
+        7251110591,
+        6101540141,
+        7261040542,
+        6104596474,
+        7270799416
+      ],
+      "review_ids": [
+        "PRR_kwDOVrts7s8AAAABYgYptQ",
+        "PRR_kwDOVrts7s8AAAABa1xMnQ",
+        "PRR_kwDOVrts7s8AAAABa64dLQ",
+        "PRR_kwDOVrts7s8AAAABa9y_-g"
+      ],
+      "latest_item_at": "2026-11-30T06:35:10Z",
+      "comment_versions": [
+        {
+          "id": 7053098368,
+          "updated_at": "2026-11-20T23:23:58Z"
+        },
+        {
+          "id": 7234961940,
+          "updated_at": "2026-11-28T05:54:45Z"
+        },
+        {
+          "id": 7251110591,
+          "updated_at": "2026-11-29T05:12:04Z"
+        },
+        {
+          "id": 7261040542,
+          "updated_at": "2026-11-29T19:08:27Z"
+        },
+        {
+          "id": 7270799416,
+          "updated_at": "2026-11-30T06:35:10Z"
+        }
+      ],
+      "review_versions": [
+        {
+          "id": 5939538357,
+          "commit_id": "da764b4829d4e0b7210d11469097e03891cb5903",
+          "state": "CHANGES_REQUESTED",
+          "submitted_at": "2026-11-17T13:42:36Z"
+        },
+        {
+          "id": 6096178333,
+          "commit_id": "06675688ed7902e7b5e226fb5c0863756bb4a002",
+          "state": "CHANGES_REQUESTED",
+          "submitted_at": "2026-11-28T05:57:35Z"
+        },
+        {
+          "id": 6101540141,
+          "commit_id": "d3b5fd2103e93bb33c632843187430bf468eeeba",
+          "state": "CHANGES_REQUESTED",
+          "submitted_at": "2026-11-29T05:14:37Z"
+        },
+        {
+          "id": 6104596474,
+          "commit_id": "191eccf31475dc4e933923c43f92ce10823ddb08",
+          "state": "APPROVED",
+          "submitted_at": "2026-11-29T20:13:32Z"
+        }
+      ]
+    },
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/193-pr27-rewritten-head-20261130.json",
+    "stage": 193
+  },
+  "source_pins": {
+    "audit_main": "6c312421c6a62ad4e37921de99e681305ca33e05",
+    "pr_head": "191eccf31475dc4e933923c43f92ce10823ddb08",
+    "previous_head": "5332701a915134ad5246f1ed449d407167a33420",
+    "shared_head_tree": "5d40c45269422b70465febc0d3a3e4c6ea20e75a",
+    "prospective_merge": "b5b39c9ec78a188136ee44e246c3b7381982564c",
+    "prospective_merge_tree": "77e72fc61da9d0cf26aab841aa5ae977e54ec114",
+    "glp_main_observed": "5e2f3bc9a821ea5b966465e59461e54f8c403d68",
+    "glp_papers_observed": "247b913101d1a7d27302b79b81844a4cab0897e4",
+    "review_id": 6104596474,
+    "review_node_id": "PRR_kwDOVrts7s8AAAABa9y_-g"
+  },
+  "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/193-pr27-rewritten-head-20261130.json",
+  "previous_stage": 191,
+  "outcome": "PR #27’s rewritten head has the identical Git tree as the previously approved head. Current prospective merge passed all nine tooling tests, regenerated status byte for byte, and preserved the CSSN anchor in a scratch move. GitHub reports the approval on the current head. PR remains open.",
+  "next": "Recheck any change to the head, base or discussion before acting on the open coordination tooling proposal.",
+  "core_answer_gate": "All six answers are present in the pinned main reports. The gate was already lifted by PR #23. Pending paper and compiler verifications retain their recorded scope."
+}
