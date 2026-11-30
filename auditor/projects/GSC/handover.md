@@ -1,3 +1,9 @@
+# PR #256 revised Coins simulation report reviewed — 30 November 2026
+
+[PR #256](https://github.com/udi-shapiro/Grassroots-Audit/pull/256), exact head `4c729245a9ba395eff5a3c7e95e4d4e4bd1f39f2`, received [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6113594398). The revision fixes the original evidence denominator and causal wording. It still leaves both `### Answer` sections empty despite dated Calculus and Currencies replies, and its generated status counts two answered-open findings as unanswered.
+
+GSC next action: preserve the relevant dated answer as a project statement, keep the finding open pending independent verification, and regenerate the status table with zero unanswered contributed by this report. The follow-up is pinned at public GLP `d35e59f5f81a3bbf5916e476aff66ba6b1f757bc` and remains project-run evidence. Its horizons are 30, 20, and 10 minutes, so raw totals are not directly comparable with the original three 30-minute runs. No sGLP or follow-up replay ran in this audit. See [stage 195](../../stages/195-pr256-pr257-follow-up-20261130.json).
+
 ## Stage 194 — Coins market simulation report — 30 November 2026 UTC
 
 [PR #256](https://github.com/udi-shapiro/Grassroots-Audit/pull/256) at `f5dc995e` is open with [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6108272817). The contract and archived logs substantiate both friction points, with narrower claims needed for the refusal counts and their causes. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/194-pr256-coins-market-report-review-20261130.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/194-pr256-coins-market-report-review-20261130.json)

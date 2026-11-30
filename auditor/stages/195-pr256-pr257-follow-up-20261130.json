@@ -1,0 +1,26 @@
+{
+  "stage": 195,
+  "date": "2026-11-30",
+  "title": "PR 256 revision and PR 257 Secure Friendship proposal",
+  "summary": "Requested changes on exact heads of PRs 256 and 257. PR 256 now has narrowed evidence but still omits two dated answers and counts answered-open findings as unanswered. Public-paper inspection confirms PR 257 F3 and F4, while F1 and F2 describe an implementation or simulation mismatch rather than defects in the current public SPM paper.",
+  "evidence": "../evidence/195-pr256-pr257-follow-up-20261130.json",
+  "reviews": [
+    {
+      "pull_request_number": 256,
+      "head_sha": "4c729245a9ba395eff5a3c7e95e4d4e4bd1f39f2",
+      "review_id": 6113594398,
+      "state": "CHANGES_REQUESTED"
+    },
+    {
+      "pull_request_number": 257,
+      "head_sha": "c22dad4f3c3f31fff35367f506a2a684f7cc9830",
+      "review_id": 6113607655,
+      "state": "CHANGES_REQUESTED"
+    }
+  ],
+  "next": [
+    "On PR 256, preserve Calculus and Currencies answers under the findings, regenerate status with zero unanswered from the new report, and retain independent-verification boundaries.",
+    "On PR 257, move source artifacts to pinned public GLP source, create mirrored reports, preserve the corrected SPM answer, and reconcile PR 76 stable findings.",
+    "Independently inspect any future public correction commit before changing verification state."
+  ]
+}

@@ -1,3 +1,11 @@
+# PR #257 Secure Friendship simulation proposal reviewed — 30 November 2026
+
+[PR #257](https://github.com/udi-shapiro/Grassroots-Audit/pull/257), exact head `c22dad4f3c3f31fff35367f506a2a684f7cc9830`, received [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/257#pullrequestreview-6113607655). Public GLP main is pinned at `a7b7cb2988491ea2691faf28aac2574406cd2fef`, Secure Friendship blob `274fbff1f2f5c34248284462ff0a90561d72eae1`. The public papers branch is pinned at `33569e30046d541d6d71c5c672d575c1523f23af`, SPM PDF blob `3aa85f9907a46b8da3f0278a646f5bb53fb72cd2`.
+
+The public PDF already carries identity records in Befriend and stores them in Definitions 23 and 24. PR #257 F1 and F2 therefore need reclassification as implementation or simulation mismatches. Public inspection confirms F3’s recovery gap when only a third party records the edge, and confirms F4’s divergence between the paper appendix and the current GLP contract. Preserve the Calculus answer, SPM answer, and SPM’s corrected F4 answer as dated project contributions.
+
+Publish the paper claim at `papers/SPM.pdf.md` and the contract divergence with `programs/social/spm/Secure-Friendship.txt.md`. Reconcile the older stable Findings 2–4 in PR #76 and retain PR #257’s contributor labels in the history. The six scenarios and 38 unit cases are project-run evidence. This audit converted and inspected the public PDF and current contract. It did not execute the rewrite, scenarios, tests, compiler, or runtime. See [stage 195](../../stages/195-pr256-pr257-follow-up-20261130.json).
+
 # Stage 96 — Secure Friendship composition blocks Villagers Retire — 24 November 2026
 
 Calculus #11 shows that Secure Friendship Restore can add an outgoing friendship without adding its converse, while Guardians Retire deletes both directions. The audit confirmed byte-identical schemas at GLP main `17f0c0d3` and candidate `5e6186d`. Decide whether Villagers uses Friendship or SPM changes Secure Friendship, then rerun both aggregate translations and retirement. [Stage record](../../stages/96-pr120-122-villagers-calculus-20261124.json)

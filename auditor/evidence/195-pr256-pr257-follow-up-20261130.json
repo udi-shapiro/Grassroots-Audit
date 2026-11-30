@@ -1,0 +1,112 @@
+{
+  "stage": 195,
+  "date": "2026-11-30",
+  "events": [
+    {
+      "delivery_id": "3639362e-ec92-11f1-82d8-0c890bc3f97e",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "pull_request_number": 256,
+      "comment_id": 7272115074
+    },
+    {
+      "delivery_id": "96b4a2dc-ec96-11f1-989a-7d2ed7bef40c",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "OhadEitan",
+      "pull_request_number": 257
+    },
+    {
+      "delivery_id": "86d80356-ec9e-11f1-926f-2c428e91519e",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "OhadEitan",
+      "pull_request_number": 256
+    }
+  ],
+  "audit_main": "6c312421c6a62ad4e37921de99e681305ca33e05",
+  "pull_requests": {
+    "256": {
+      "head_sha": "4c729245a9ba395eff5a3c7e95e4d4e4bd1f39f2",
+      "report_blob": "94e56d362b0a8d6075ae088f40abd23bc2366279",
+      "review_id": 6113594398,
+      "review_url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6113594398",
+      "project_answers": [
+        {
+          "project": "Calculus",
+          "date": "2026-11-30",
+          "comment_id": 7272115074,
+          "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/256#issuecomment-7272115074"
+        },
+        {
+          "project": "Currencies",
+          "date": "2026-11-30",
+          "comment_id": 7272125135,
+          "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/256#issuecomment-7272125135"
+        }
+      ],
+      "source_pins": {
+        "archive": "66c3fe12544fc9eefd00d841652d9d38135d5cbc",
+        "experiment_base": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+        "follow_up": "d35e59f5f81a3bbf5916e476aff66ba6b1f757bc"
+      },
+      "decision": "Changes requested. Preserve both dated answers, classify both findings as answered and open, regenerate the status table, and keep the follow-up as project-run evidence with unequal horizons stated.",
+      "executed_checks": [
+        "Inspected the exact PR diff and discussion.",
+        "Inspected the public follow-up source, README, manifests, replay source, and recorded measures at the pinned follow-up commit."
+      ],
+      "not_executed": [
+        "sGLP",
+        "record.sh --check",
+        "replay.py on the follow-up logs"
+      ]
+    },
+    "257": {
+      "head_sha": "c22dad4f3c3f31fff35367f506a2a684f7cc9830",
+      "findings_blob": "dd95141d806dede47e4972bd24a20f19ec44d1ec",
+      "readme_blob": "a30e1d44286875db7060dd8eb10ef13dbca48aba",
+      "review_id": 6113607655,
+      "review_url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/257#pullrequestreview-6113607655",
+      "source_pins": {
+        "glp_main": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
+        "secure_friendship_blob": "274fbff1f2f5c34248284462ff0a90561d72eae1",
+        "glp_papers": "33569e30046d541d6d71c5c672d575c1523f23af",
+        "spm_pdf_blob": "3aa85f9907a46b8da3f0278a646f5bb53fb72cd2"
+      },
+      "project_answers": [
+        {
+          "project": "Calculus",
+          "date": "2026-11-30",
+          "comment_id": 7273311944,
+          "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/257#issuecomment-7273311944"
+        },
+        {
+          "project": "SPM",
+          "date": "2026-11-30",
+          "comment_id": 7273491151,
+          "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/257#issuecomment-7273491151"
+        },
+        {
+          "project": "SPM",
+          "date": "2026-11-30",
+          "comment_id": 7274054377,
+          "kind": "correction",
+          "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/257#issuecomment-7274054377"
+        }
+      ],
+      "decision": "Changes requested. Reclassify F1 and F2 as implementation or simulation mismatches, preserve the confirmed F3 paper gap and F4 paper-contract divergence, publish at mirrored report paths, and reconcile the older stable Secure Friendship finding history.",
+      "executed_checks": [
+        "Fetched the public papers-branch PDF and converted it with pdftotext -layout.",
+        "Inspected Definition 5, Sections D.8 through D.16, Definitions 23 and 24, Lemma 18, the five-clause appendix, and the current public GLP contract.",
+        "Inspected the exact PR diff, changed filenames, findings document, README, and discussion."
+      ],
+      "not_executed": [
+        "the PR local rewrite",
+        "six scenarios",
+        "38 project unit cases",
+        "GLP compiler or runtime"
+      ]
+    }
+  }
+}
