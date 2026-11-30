@@ -1,0 +1,35 @@
+{
+  "stage": 190,
+  "recorded_at": "2026-11-29T20:13:32Z",
+  "claim": "GLP 7229262c6 corrects CSSN #235 at monitor-source scope.",
+  "source": {
+    "file": "programs/sglp/cssn/sim/measure.py",
+    "before": "ta <= t",
+    "after": "r[\"t\"] <= ta <= t",
+    "commit": "7229262c6eccaf43b41ea09adddc26902a16f665",
+    "parent": "915bfbb1048284f2c4222e86fbbb2f7c0891123f",
+    "current_main": "16afa3044d7926eeeb482d89d801409da9b4af5b"
+  },
+  "execution": {
+    "result": "PASS old monitor accepts stale yes; corrected monitor rejects stale and accepts only in-window willingness"
+  },
+  "archive": {
+    "inspected": true,
+    "independently_rerun": false,
+    "reported": "zero exceptions"
+  },
+  "publication": {
+    "pr": 253,
+    "head": "21777b39be10ace612b4ce790924fc90abec72a5",
+    "merge": "1d9de247a7cbf383b91c0d0c135af199566336f2",
+    "issue_235": "closed"
+  },
+  "private_claims": {
+    "commit": "50a4a73",
+    "findings": [
+      229,
+      234
+    ],
+    "status": "open"
+  }
+}

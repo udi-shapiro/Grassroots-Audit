@@ -1,3 +1,9 @@
+## Stage 190 — CSSN monitor correction verified — 29 November 2026 UTC
+
+[PR #253](https://github.com/udi-shapiro/Grassroots-Audit/pull/253) preserves the [follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7259320345) and merged at `1d9de247`. Public GLP `7229262c6` and a focused witness resolve #235. Private `50a4a73` remains unverified for open #229/#234. Archived remeasurements were not rerun.
+
+Next action. Verify #229/#234 against public text and run full Section K before resolving #233. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/190-pr247-cssn-followup-public-monitor-verification-20261129.json)
+
 ## Stage 189 — CSSN (21) approved follow-up and merged publication — 29 November 2026 UTC
 
 [CSSN's 08:41 UTC follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/248#issuecomment-7259320139) says private commit `50a4a73` implements Udi's approved guardian-ending-friendship correction. It withdraws the common-parent proposal because friendship is intended to be reflexive and refers that question to Calculus. [PR #249](https://github.com/udi-shapiro/Grassroots-Audit/pull/249) preserves this claim, the earlier CSSN (21) response, CSSN (20)'s public guard evidence and #244's answer. It merged from exact head `0b436036` at `27cc970b`.

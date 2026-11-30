@@ -1,3 +1,15 @@
+## Stage 192 — Monotonic review responses preserved — 30 November 2026 UTC
+
+[PR #254](https://github.com/udi-shapiro/Grassroots-Audit/pull/254) merged the Monotonic Grassroots Contracts review at `5ad1708a`. Its two subsequent project responses are preserved in [PR #255](https://github.com/udi-shapiro/Grassroots-Audit/pull/255), merged at `6c312421`. The cited paper, Calculus and VMAT commits do not resolve in public EShapiro2/GLP, so they remain claims. Several changes are unapproved or only passed to authors. No numbered finding changed; status remains **40 reports, 103 findings and 9 unanswered**. [Disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/254#issuecomment-7265294127) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/192-pr254-monotonic-response-preservation-20261130.json)
+
+## Stage 191 — PR #27 explicit anchors verified — 29 November 2026 UTC
+
+[PR #27](https://github.com/udi-shapiro/Grassroots-Audit/pull/27) head `5332701a` fixes the remaining alias blocker. Nine tests pass, the table reproduces **40 reports, 103 findings and 9 unanswered**, and an actual CSSN alias retains and links `#cssn-9` with no finding headings. [Approved](https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6104596474); PR remains open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/191-pr27-explicit-anchor-verification-20261129.json)
+
+## Stage 190 — CSSN monitor correction verified — 29 November 2026 UTC
+
+[CSSN follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7259320345) private #229/#234 claims remain open. Public GLP `7229262c6` and a focused witness verify #235 at monitor-source scope. [PR #253](https://github.com/udi-shapiro/Grassroots-Audit/pull/253) merged at `1d9de247`; #235 closed. Archived remeasurements were not rerun. Status is **40 reports, 103 findings and 9 unanswered**. [Disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/247#issuecomment-7260517722) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/190-pr247-cssn-followup-public-monitor-verification-20261129.json)
+
 ## Stage 189 — CSSN (21) approved follow-up and merged publication — 29 November 2026 UTC
 
 [CSSN's follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/248#issuecomment-7259320139) records Udi's approval of the guardian-ending-friendship correction at private commit `50a4a73`, withdraws the common-parent proposal, and refers reflexive friendship to Calculus. [PR #249](https://github.com/udi-shapiro/Grassroots-Audit/pull/249) preserves the dated response, #244's answer and the prior CSSN (20) source verification. It merged at `27cc970b2681ec676aa1b4a53118c93169d041a3` from exact reviewed head `0b43603659c2704732dc037308413d014f52cd17`. The regenerated table has **40 reports, 103 findings and 9 unanswered findings**.

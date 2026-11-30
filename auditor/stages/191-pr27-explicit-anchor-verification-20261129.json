@@ -1,0 +1,41 @@
+{
+  "stage": 191,
+  "title": "PR #27 explicit finding-anchor verification",
+  "recorded_at": "2026-11-29T20:13:32Z",
+  "event": {
+    "delivery_id": "3b523bde-ec28-11f1-897b-70ed3119edd5",
+    "type": "pull_request",
+    "action": "synchronize",
+    "pr": 27,
+    "actor": "nimrodtalmon"
+  },
+  "source_pins": {
+    "audit_main": "1d9de247a7cbf383b91c0d0c135af199566336f2",
+    "pr_head": "5332701a915134ad5246f1ed449d407167a33420",
+    "previous_head": "d3b5fd2103e93bb33c632843187430bf468eeeba",
+    "contributing_blob": "7e10d5c3eabf42cb091fc4fc82e416943c3c1f88",
+    "stale_blob": "b5700e63ede6d524c513ecd17dd48e59ee8d1e11",
+    "status_blob": "6d354bf1f8787b503f3ac80394d3b60faf89806f",
+    "test_blob": "3c7b357a041bf152f00fa04e0bd1261ea913cd50"
+  },
+  "checks": [
+    {
+      "command": "python3 -I bin/test_stale.py",
+      "result": "ok 9"
+    },
+    {
+      "command": "python3 bin/status.py and cmp",
+      "result": "40 reports, 103 findings, 9 unanswered; byte-identical"
+    },
+    {
+      "check": "actual CSSN alias",
+      "result": "preserved and linked #cssn-9; zero finding headings"
+    },
+    {
+      "check": "current diff",
+      "result": "four intended files only"
+    }
+  ],
+  "outcome": "Approved exact head 5332701a; PR remains open.",
+  "review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6104596474"
+}

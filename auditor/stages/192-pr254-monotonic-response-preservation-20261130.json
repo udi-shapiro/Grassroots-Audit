@@ -1,0 +1,67 @@
+{
+  "stage": 192,
+  "title": "Monotonic review publication and response preservation",
+  "recorded_at": "2026-11-30T00:27:30Z",
+  "events": [
+    {
+      "delivery_id": "0f1480fe-ec46-11f1-9957-f36ae3633bf5",
+      "type": "pull_request",
+      "action": "opened",
+      "pr": 254,
+      "actor": "udi-shapiro"
+    },
+    {
+      "delivery_id": "182b14aa-ec46-11f1-8fc2-309d3a6501f4",
+      "type": "pull_request",
+      "action": "closed",
+      "merged": true,
+      "pr": 254,
+      "actor": "udi-shapiro"
+    },
+    {
+      "delivery_id": "cbe5caae-ec54-11f1-8314-42174c0c151e",
+      "type": "pull_request",
+      "action": "opened",
+      "pr": 255,
+      "actor": "udi-shapiro",
+      "own_publication": true
+    }
+  ],
+  "outcome": "PR #254 review verified merged. Two subsequent project responses preserved in exact-head publication PR #255, merged at 6c312421. Private-repository commit claims remain unverified. No numbered finding changed.",
+  "source_pins": {
+    "audit_main_before": "1d9de247a7cbf383b91c0d0c135af199566336f2",
+    "pr_254_head": "d22ecb52feb259d70558fc7d0d707ef143a201df",
+    "pr_254_merge": "5ad1708a87d6c43524d0f0be994452e53f53024b",
+    "response_comments": [
+      7264040714,
+      7264060210
+    ],
+    "audit_disposition_comment": 7265294127,
+    "publication_pr": 255,
+    "publication_head": "3d82084a52897a06adbf584c46fe51c0ffbb2dce",
+    "publication_merge": "6c312421c6a62ad4e37921de99e681305ca33e05",
+    "review_blob_before": "14b0b2c2adfc6ab05908467f164830381d379205",
+    "review_blob_after": "683e7a3ba77e2b701c22c8b07c8a2b02d8f007df",
+    "private_claim_commits": [
+      "4652809",
+      "283fcc3",
+      "9a2957b"
+    ]
+  },
+  "checks": [
+    "PR #254 one-file merged publication inspected.",
+    "Both response comments read, including Part 4 correction.",
+    "All three cited short commits checked against public EShapiro2/GLP and returned no matching commit.",
+    "PR #255 exact one-file patch reviewed; no comments, reviews or review threads; main unchanged before merge.",
+    "PR #255 merged with expected head and merged blob matched reviewed blob."
+  ],
+  "limitations": [
+    "The paper, Calculus and VMAT repositories cited by the response are private or otherwise outside the public GLP source; their commits were not inspected.",
+    "Several reported changes remain unapproved or only proposed to the authors."
+  ],
+  "status": {
+    "reports": 40,
+    "findings": 103,
+    "unanswered": 9
+  }
+}

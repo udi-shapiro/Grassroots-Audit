@@ -1,3 +1,9 @@
+## Stage 191 — Migration aliases approved at exact head — 29 November 2026 UTC
+
+[PR #27](https://github.com/udi-shapiro/Grassroots-Audit/pull/27) preserves explicit anchors such as `cssn-9`. Nine tests and the status reproduction pass. An actual CSSN alias retains and links `#cssn-9` and has no finding headings. [Approval](https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6104596474) is on `5332701a`. The PR remains open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/191-pr27-explicit-anchor-verification-20261129.json)
+
+Next action. If the head moves, rerun exact-head review.
+
 ## Stage 183 — Existing finding anchors in migration aliases — 29 November 2026 UTC
 
 [PR #27](https://github.com/udi-shapiro/Grassroots-Audit/pull/27) at `d3b5fd21` passes the eight submitted tests. Its prospective merge reproduces the published **40 reports, 103 findings, 16 unanswered** table byte for byte. The GLP scan identifies four recorded renames and six paths with no recorded rename. A scratch alias for the current CSSN report dropped every explicit finding anchor, including `#cssn-9` linked by the issue index. The scanner accepted the alias. Preserve explicit fragments and verify their destination before merging. [Review](https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6101540141) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/183-pr27-explicit-finding-anchors-20261129.json)
