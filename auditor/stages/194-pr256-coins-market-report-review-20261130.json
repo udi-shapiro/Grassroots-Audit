@@ -1,0 +1,127 @@
+{
+  "stage": 194,
+  "title": "Coins market simulation report review",
+  "recorded_at": "2026-11-30T07:27:53.000Z",
+  "event": {
+    "delivery_id": "b7fb1514-ec8e-11f1-92d5-7501290469e7",
+    "processed_at": "2026-11-30T07:27:53.000Z",
+    "event_type": "pull_request",
+    "action": "opened",
+    "actor_login": "OhadEitan",
+    "pull_request_number": 256,
+    "head_sha": "f5dc995e0cffe0371fda3146e3f0820c2aa401c5",
+    "outcome": "Changes requested at exact PR #256 head. Pinned contract and schemas support both interaction limits. All three archive counts reproduce under the defined replay rule; the first finding needs causal scope and the totals need their denominator. Report remains open for revision.",
+    "source_pins": {
+      "audit_main": "6c312421c6a62ad4e37921de99e681305ca33e05",
+      "pr_head": "f5dc995e0cffe0371fda3146e3f0820c2aa401c5",
+      "report_blob": "013cd714d98e2cc9661d396b8b2db8c471c1ff7c",
+      "glp_experiment_base": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+      "glp_archive": "66c3fe12544fc9eefd00d841652d9d38135d5cbc",
+      "glp_main_observed": "5e2f3bc9a821ea5b966465e59461e54f8c403d68",
+      "glp_papers_observed": "247b913101d1a7d27302b79b81844a4cab0897e4",
+      "coins_contract_blob": "85c977d088e1d33a9557fc2d2e3f8f0a65072b11",
+      "coins_schema_blob": "e073a387a2eb7d30b8dd4818cb6a79ad40a957ae",
+      "notes_contract_blob": "879e3d0ed37e6d366026eb2323f796a844fa0ed1",
+      "knowledge_contract_blob": "885485936718a8548852a95cf4d2bad370d1a44c",
+      "platform_blob": "a44e63bf7a50173a8be6e911686517f005470dab",
+      "replay_blob": "6ba3658b48b03e518094572880161f22f8255479",
+      "logs": [
+        {
+          "persons": 3,
+          "log_blob": "860c1cdf143be8afaf3f4d1486313a5781ed1ec6",
+          "manifest_blob": "7c116cd4bd310d197202b4439ac6df1a1e579180",
+          "measures_blob": "20dc9c40f3a3156f6a4fb54fcdfea60e8ba4171a"
+        },
+        {
+          "persons": 6,
+          "log_blob": "0fca516d597d71a45e8e9ffc7524b757575f56e4",
+          "manifest_blob": "f3e9022a6eef6150ef67a48e77d59cefd6b1b0dd",
+          "measures_blob": "076cc19c6e30e703503e3e869e397b065d37d173"
+        },
+        {
+          "persons": 10,
+          "log_blob": "9746dd9d7cc714256afd44abb0d17080a0090af9",
+          "manifest_blob": "570621ae69a5aea0d7a167b6611684ca02b877ad",
+          "measures_blob": "b55eb1a485b1d885eb21b92f00efcc8b4d4f1be0"
+        }
+      ]
+    },
+    "discussion_version": {
+      "comments": 2,
+      "reviews": 2,
+      "review_threads": 0,
+      "comment_ids": [
+        6108228199,
+        6108272817
+      ],
+      "review_ids": [
+        "PRR_kwDOVrts7s8AAAABbBQqZw",
+        "PRR_kwDOVrts7s8AAAABbBTYsQ"
+      ],
+      "latest_item_at": "2026-11-30T07:26:58Z",
+      "comment_versions": [],
+      "review_versions": [
+        {
+          "id": 6108228199,
+          "commit_id": "f5dc995e0cffe0371fda3146e3f0820c2aa401c5",
+          "state": "COMMENTED",
+          "submitted_at": "2026-11-30T07:22:00Z"
+        },
+        {
+          "id": 6108272817,
+          "commit_id": "f5dc995e0cffe0371fda3146e3f0820c2aa401c5",
+          "state": "CHANGES_REQUESTED",
+          "submitted_at": "2026-11-30T07:26:58Z"
+        }
+      ]
+    },
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/194-pr256-coins-market-report-review-20261130.json",
+    "stage": 194
+  },
+  "source_pins": {
+    "audit_main": "6c312421c6a62ad4e37921de99e681305ca33e05",
+    "pr_head": "f5dc995e0cffe0371fda3146e3f0820c2aa401c5",
+    "report_blob": "013cd714d98e2cc9661d396b8b2db8c471c1ff7c",
+    "glp_experiment_base": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+    "glp_archive": "66c3fe12544fc9eefd00d841652d9d38135d5cbc",
+    "glp_main_observed": "5e2f3bc9a821ea5b966465e59461e54f8c403d68",
+    "glp_papers_observed": "247b913101d1a7d27302b79b81844a4cab0897e4",
+    "coins_contract_blob": "85c977d088e1d33a9557fc2d2e3f8f0a65072b11",
+    "coins_schema_blob": "e073a387a2eb7d30b8dd4818cb6a79ad40a957ae",
+    "notes_contract_blob": "879e3d0ed37e6d366026eb2323f796a844fa0ed1",
+    "knowledge_contract_blob": "885485936718a8548852a95cf4d2bad370d1a44c",
+    "platform_blob": "a44e63bf7a50173a8be6e911686517f005470dab",
+    "replay_blob": "6ba3658b48b03e518094572880161f22f8255479",
+    "logs": [
+      {
+        "persons": 3,
+        "log_blob": "860c1cdf143be8afaf3f4d1486313a5781ed1ec6",
+        "manifest_blob": "7c116cd4bd310d197202b4439ac6df1a1e579180",
+        "measures_blob": "20dc9c40f3a3156f6a4fb54fcdfea60e8ba4171a"
+      },
+      {
+        "persons": 6,
+        "log_blob": "0fca516d597d71a45e8e9ffc7524b757575f56e4",
+        "manifest_blob": "f3e9022a6eef6150ef67a48e77d59cefd6b1b0dd",
+        "measures_blob": "076cc19c6e30e703503e3e869e397b065d37d173"
+      },
+      {
+        "persons": 10,
+        "log_blob": "9746dd9d7cc714256afd44abb0d17080a0090af9",
+        "manifest_blob": "570621ae69a5aea0d7a167b6611684ca02b877ad",
+        "measures_blob": "b55eb1a485b1d885eb21b92f00efcc8b4d4f1be0"
+      }
+    ]
+  },
+  "review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6108272817",
+  "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/194-pr256-coins-market-report-review-20261130.json",
+  "outcome": "Changes requested at exact PR #256 head. Pinned contract and schemas support both interaction limits. All three archive counts reproduce under the defined replay rule; the first finding needs causal scope and the totals need their denominator. Report remains open for revision.",
+  "next": "Review the amended PR and dated answers, retaining the LBM simulation path and original finding numbers. Ask GSC and Currencies to address the inherited knowledge design, and Currencies to address Redeem. Regenerate the table and map accepted findings in the issue index before publication. Any independent sGLP reproduction requires Dart and the exact harness inputs.",
+  "disposition": {
+    "published": false,
+    "merged": false,
+    "findings_closed": [],
+    "status_table_changed": false
+  },
+  "core_answer_gate": "Six original answers already present on main. The application-contract review did not independently verify any core-paper corrections."
+}

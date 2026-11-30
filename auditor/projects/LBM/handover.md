@@ -1,3 +1,9 @@
+## Stage 194 — Coins market simulation report — 30 November 2026 UTC
+
+[PR #256](https://github.com/udi-shapiro/Grassroots-Audit/pull/256) at `f5dc995e` is open with [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6108272817). The contract and archived logs substantiate both friction points, with narrower claims needed for the refusal counts and their causes. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/194-pr256-coins-market-report-review-20261130.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/194-pr256-coins-market-report-review-20261130.json)
+
+Keep the dated LBM attribution and findings at the mirrored archive path. Revise matched non-Establish totals and distinguish observations from replay classification. Preserve the project’s replay claim separately from the auditor’s log scan.
+
 # PR 83 / PR 50 audit checkpoint — 24 November 2026
 
 The revised LBM reports and all five answers are on main via [PR #83](https://github.com/udi-shapiro/Grassroots-Audit/pull/83). [PR #114](https://github.com/udi-shapiro/Grassroots-Audit/pull/114) publishes dated verification and maps issues #109–113. The regenerated table has 31 reports, 45 findings and four unanswered. The five additions are answered and open. The generator-only check was previously executed. Independent Dart checks remain pending. [Stage record](../../stages/94-pr83-pr50-lbm-spm-20261124.json)

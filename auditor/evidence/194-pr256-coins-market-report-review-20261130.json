@@ -1,0 +1,188 @@
+{
+  "stage": 194,
+  "recorded_at": "2026-11-30T07:27:53.000Z",
+  "source_pins": {
+    "audit_main": "6c312421c6a62ad4e37921de99e681305ca33e05",
+    "pr_head": "f5dc995e0cffe0371fda3146e3f0820c2aa401c5",
+    "report_blob": "013cd714d98e2cc9661d396b8b2db8c471c1ff7c",
+    "glp_experiment_base": "84b754104ad11b3da8e322d8366f0aecf06baa21",
+    "glp_archive": "66c3fe12544fc9eefd00d841652d9d38135d5cbc",
+    "glp_main_observed": "5e2f3bc9a821ea5b966465e59461e54f8c403d68",
+    "glp_papers_observed": "247b913101d1a7d27302b79b81844a4cab0897e4",
+    "coins_contract_blob": "85c977d088e1d33a9557fc2d2e3f8f0a65072b11",
+    "coins_schema_blob": "e073a387a2eb7d30b8dd4818cb6a79ad40a957ae",
+    "notes_contract_blob": "879e3d0ed37e6d366026eb2323f796a844fa0ed1",
+    "knowledge_contract_blob": "885485936718a8548852a95cf4d2bad370d1a44c",
+    "platform_blob": "a44e63bf7a50173a8be6e911686517f005470dab",
+    "replay_blob": "6ba3658b48b03e518094572880161f22f8255479",
+    "logs": [
+      {
+        "persons": 3,
+        "log_blob": "860c1cdf143be8afaf3f4d1486313a5781ed1ec6",
+        "manifest_blob": "7c116cd4bd310d197202b4439ac6df1a1e579180",
+        "measures_blob": "20dc9c40f3a3156f6a4fb54fcdfea60e8ba4171a"
+      },
+      {
+        "persons": 6,
+        "log_blob": "0fca516d597d71a45e8e9ffc7524b757575f56e4",
+        "manifest_blob": "f3e9022a6eef6150ef67a48e77d59cefd6b1b0dd",
+        "measures_blob": "076cc19c6e30e703503e3e869e397b065d37d173"
+      },
+      {
+        "persons": 10,
+        "log_blob": "9746dd9d7cc714256afd44abb0d17080a0090af9",
+        "manifest_blob": "570621ae69a5aea0d7a167b6611684ca02b877ad",
+        "measures_blob": "b55eb1a485b1d885eb21b92f00efcc8b4d4f1be0"
+      }
+    ]
+  },
+  "links": {
+    "proposed_report": "https://github.com/udi-shapiro/Grassroots-Audit/pull/256/files",
+    "project_archive": "https://github.com/EShapiro2/GLP/pull/205",
+    "review": "https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6108272817"
+  },
+  "source_inspection": [
+    "Knowledge:3 and the inherited introduce schema add only Bob-knows-Carol. Notes:2 Swap and Notes:4 Release require reciprocal knowledge. Deposit additionally needs depositor-to-beneficiary knowledge alongside the mutual depositor-holder relation.",
+    "Coins:2 Redeem names a target issuer in the interface and requires a matching note at the current issuer; no holdings query is specified by the contract. Coins.txt identifies Currencies as owner, while Notes and Knowledge identify GSC. The archive and proposal credit LBM."
+  ],
+  "executed_checks": {
+    "engine": "JavaScript log scan of archived UTF-8 Git blobs",
+    "procedure": [
+      "Parse tab-separated events. For each non-Establish Request? propose term, consume the first unused matching refused output with the exact act term in [request time − 1e-9, request time + 60). Count the project labels by act and recorded reason.",
+      "Separately count unmatched raw refusal lines. Partition explicit missing-knows refusals by act. For generic Release refusals, track the last preceding view for each party in log order. Check the holder's exact named escrow entry, holder-to-beneficiary knowledge and reverse knowledge.",
+      "For each empty issuer-side Redeem refusal, compare the issuer's last preceding view with the requested issuer. Match the whole note predicate (not escrow_note), exact coin type, and a single note identifier."
+    ],
+    "replay_matches": {
+      "3": {
+        "counts": {
+          "total": 31,
+          "explicitKnows": 0,
+          "genericRelease": 0,
+          "taggedOneWay": 0,
+          "emptyRedeem": 10,
+          "establishRequests": 144,
+          "establishedSeen": 3
+        },
+        "detailed": {
+          "release": {
+            "total": 0,
+            "knownBeneficiary": 0,
+            "missingEscrow": 0,
+            "missingView": 0,
+            "beneficiaryKnowsHolder": 0
+          }
+        },
+        "unmatched": [
+          [
+            "establish",
+            141
+          ]
+        ]
+      },
+      "6": {
+        "counts": {
+          "total": 48,
+          "explicitKnows": 3,
+          "genericRelease": 7,
+          "taggedOneWay": 10,
+          "emptyRedeem": 31,
+          "establishRequests": 244,
+          "establishedSeen": 6
+        },
+        "detailed": {
+          "release": {
+            "total": 7,
+            "knownBeneficiary": 0,
+            "missingEscrow": 0,
+            "missingView": 0,
+            "beneficiaryKnowsHolder": 0
+          }
+        },
+        "unmatched": [
+          [
+            "acquaint",
+            2
+          ],
+          [
+            "establish",
+            238
+          ]
+        ]
+      },
+      "10": {
+        "counts": {
+          "total": 130,
+          "explicitKnows": 23,
+          "genericRelease": 29,
+          "taggedOneWay": 52,
+          "emptyRedeem": 69,
+          "establishRequests": 428,
+          "establishedSeen": 10
+        },
+        "detailed": {
+          "release": {
+            "total": 29,
+            "knownBeneficiary": 0,
+            "missingEscrow": 0,
+            "missingView": 0,
+            "beneficiaryKnowsHolder": 25
+          }
+        },
+        "unmatched": [
+          [
+            "acquaint",
+            3
+          ],
+          [
+            "establish",
+            418
+          ]
+        ]
+      }
+    },
+    "explicit_missing_knows_by_act": {
+      "3": {},
+      "6": {
+        "swap": 2,
+        "deposit": 1
+      },
+      "10": {
+        "swap": 13,
+        "introduce": 9,
+        "deposit": 1
+      }
+    },
+    "redeem_view_check": {
+      "3": {
+        "empties": 10,
+        "match": 10,
+        "miss": 0,
+        "holds": 0,
+        "roles": []
+      },
+      "6": {
+        "empties": 31,
+        "match": 31,
+        "miss": 0,
+        "holds": 0,
+        "roles": []
+      },
+      "10": {
+        "empties": 69,
+        "match": 69,
+        "miss": 0,
+        "holds": 0,
+        "roles": []
+      }
+    }
+  },
+  "project_checks": [
+    "Archive measurements and record.sh --check come from the project. The audit did not rerun record.sh, the simulator, compiler or full replay.py. Dart and Flutter were not found in PATH."
+  ],
+  "limits": [
+    "A preceding view is evidence about recorded state, with no independent runtime reproduction. The scope here is the three archived censuses and seed 1. Establish is outside the matched-refusal calculation.",
+    "Raw Release details are consistent with a missing holder-to-beneficiary edge, but a generic refusal and a preceding view do not by themselves identify a preceding introduction. Nine of the ten-person explicit missing-knows refusals are Introduce requests."
+  ],
+  "outcome": "Changes requested at exact PR #256 head. Pinned contract and schemas support both interaction limits. All three archive counts reproduce under the defined replay rule; the first finding needs causal scope and the totals need their denominator. Report remains open for revision.",
+  "next": "Review the amended PR and dated answers, retaining the LBM simulation path and original finding numbers. Ask GSC and Currencies to address the inherited knowledge design, and Currencies to address Redeem. Regenerate the table and map accepted findings in the issue index before publication. Any independent sGLP reproduction requires Dart and the exact harness inputs."
+}

@@ -1,3 +1,9 @@
+## Stage 194 — Coins market simulation report — 30 November 2026 UTC
+
+[PR #256](https://github.com/udi-shapiro/Grassroots-Audit/pull/256) at `f5dc995e` is open with [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6108272817). The contract and archived logs substantiate both friction points, with narrower claims needed for the refusal counts and their causes. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/194-pr256-coins-market-report-review-20261130.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/194-pr256-coins-market-report-review-20261130.json)
+
+GSC owns Knowledge and Notes. Directional introduction and the mutual knowledge guards are present as written. Discuss their interaction with Currencies, including whether the market should arrange reciprocal acquaintance before Swap or Escrow.
+
 ## Stage 151 — Calculus (14) and inherited act answers — 26 November 2026 UTC
 
 [PR #190](https://github.com/udi-shapiro/Grassroots-Audit/pull/190) records Calculus’s responses on [#168](https://github.com/udi-shapiro/Grassroots-Audit/issues/168) and [#169](https://github.com/udi-shapiro/Grassroots-Audit/issues/169). The project leaves scope to Udi. The nonempty scalar-argument rule reported for revision (14) excludes the old empty-argument witness under the stated assumptions. Role extents, clearing, multiset witnessing and active-ward results remain open. [Stage](../../stages/151-pr189-calculus14-answers-20261126.json)
