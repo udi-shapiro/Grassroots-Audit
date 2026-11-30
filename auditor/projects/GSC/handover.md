@@ -1,3 +1,9 @@
+## Stage 197 — Inherited Coins knowledge finding published — 30 November 2026 UTC
+
+The Coins simulation report now preserves Calculus’ corrected explanation of the inherited Knowledge clauses. Public GLP `a7b7cb2988491ea2691faf28aac2574406cd2fef` confirms mutual Acquaint, one-way Introduce and the bilateral preconditions used by Swap and Escrow. [PR #259](https://github.com/udi-shapiro/Grassroots-Audit/pull/259) merged the report and registered [#261](https://github.com/udi-shapiro/Grassroots-Audit/issues/261).
+
+The finding remains open as a low-severity application-contract design/use question. No GSC production source changed and no runtime replay ran in this audit. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/197-pr256-coins-answers-publication-20261130.json)
+
 # PR #256 revised Coins simulation report reviewed — 30 November 2026
 
 [PR #256](https://github.com/udi-shapiro/Grassroots-Audit/pull/256), exact head `4c729245a9ba395eff5a3c7e95e4d4e4bd1f39f2`, received [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6113594398). The revision fixes the original evidence denominator and causal wording. It still leaves both `### Answer` sections empty despite dated Calculus and Currencies replies, and its generated status counts two answered-open findings as unanswered.
