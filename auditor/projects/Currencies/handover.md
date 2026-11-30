@@ -1,3 +1,9 @@
+## Stage 197 — Coins simulation findings published — 30 November 2026 UTC
+
+[PR #259](https://github.com/udi-shapiro/Grassroots-Audit/pull/259) preserves the dated Currencies answer under Finding 2 and merged at `48603df660300909093df0bd42e164ee4459719f`. Public Coins at `a7b7cb2988491ea2691faf28aac2574406cd2fef` still exposes no holdings-discovery operation. The follow-up at `d35e59f5f81a3bbf5916e476aff66ba6b1f757bc` avoids retrying an issuer after refusal and still reports wrong Redeem guesses.
+
+Finding 2 remains answered and open in [#260](https://github.com/udi-shapiro/Grassroots-Audit/issues/260). Next action is an inspectable discovery mechanism, contract correction or explicit application-level resolution. The audit inspected source and recorded measures, without rerunning sGLP, replay or project-reported checks. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/197-pr256-coins-answers-publication-20261130.json)
+
 # PR #256 revised Coins simulation report reviewed — 30 November 2026
 
 [PR #256](https://github.com/udi-shapiro/Grassroots-Audit/pull/256), exact head `4c729245a9ba395eff5a3c7e95e4d4e4bd1f39f2`, received [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/256#pullrequestreview-6113594398). The revision fixes the original evidence denominator and causal wording. It still leaves both `### Answer` sections empty despite dated Calculus and Currencies replies, and its generated status counts two answered-open findings as unanswered.
