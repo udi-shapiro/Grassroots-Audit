@@ -1,3 +1,9 @@
+## Stage 197 — Coins simulation answers published — 30 November 2026 UTC
+
+[PR #259](https://github.com/udi-shapiro/Grassroots-Audit/pull/259) merged the stable report `simulation/Coins/2026-11-29.md` at `48603df660300909093df0bd42e164ee4459719f`. It preserves the original and corrected Calculus answers and the Currencies answer, registers [#261](https://github.com/udi-shapiro/Grassroots-Audit/issues/261) and [#260](https://github.com/udi-shapiro/Grassroots-Audit/issues/260), and regenerates 41 reports / 105 findings / 9 unanswered.
+
+Public source inspection at GLP `a7b7cb2988491ea2691faf28aac2574406cd2fef` verifies the corrected Acquaint/Introduce account and confirms that Coins:2 exposes no holdings-discovery operation. The follow-up source is pinned at `d35e59f5f81a3bbf5916e476aff66ba6b1f757bc`. Both findings are answered and remain open. No sGLP, large-log replay or repeat of project-run `record.sh` checks was executed. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/197-pr256-coins-answers-publication-20261130.json)
+
 ## Stage 192 — Monotonic review responses preserved — 30 November 2026 UTC
 
 [PR #254](https://github.com/udi-shapiro/Grassroots-Audit/pull/254) merged the Monotonic Grassroots Contracts review at `5ad1708a`. Its two subsequent project responses are preserved in [PR #255](https://github.com/udi-shapiro/Grassroots-Audit/pull/255), merged at `6c312421`. The cited paper, Calculus and VMAT commits do not resolve in public EShapiro2/GLP, so they remain claims. Several changes are unapproved or only passed to authors. No numbered finding changed; status remains **40 reports, 103 findings and 9 unanswered**. [Disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/254#issuecomment-7265294127) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/192-pr254-monotonic-response-preservation-20261130.json)
