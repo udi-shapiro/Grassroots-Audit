@@ -1,3 +1,11 @@
+## Stage 196 — Monotonic author-approval correction — 30 November 2026 UTC
+
+The [Monotonic correction](https://github.com/udi-shapiro/Grassroots-Audit/pull/254#issuecomment-7272821601) reports that the four changes at private paper commit `4652809` were approved by the authors at 07:42 UTC. [PR #258](https://github.com/udi-shapiro/Grassroots-Audit/pull/258) preserves the dated correction and merged at `e7bbb9faf0679ad0c7f6ae3e1629d3e86db30465`.
+
+Approval and verification remain separate. Public GLP papers `33569e30046d541d6d71c5c672d575c1523f23af` has no `papers/Monotonic.pdf`, and `4652809` does not resolve in public EShapiro2/GLP. The three further changes remain project-reported as unapproved. No numbered finding or status count changed.
+
+Next action. Inspect a matching public Monotonic edition before verifying the four approved corrections. Preserve later answers for the remaining changes with their dates and attribution. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/196-pr254-monotonic-approval-correction-20261130.json)
+
 ## Stage 192 — Monotonic review response claims — 30 November 2026 UTC
 
 [PR #254](https://github.com/udi-shapiro/Grassroots-Audit/pull/254) publishes a review of Monotonic Grassroots Contracts. The response cites paper `4652809`, Calculus `283fcc3` and VMAT `9a2957b`; none resolves in public EShapiro2/GLP. [PR #255](https://github.com/udi-shapiro/Grassroots-Audit/pull/255) preserves both response comments and the Part 4 correction. Reported fixes and cross-repository claims remain unverified, and several are still unapproved or proposed.

@@ -1,0 +1,43 @@
+{
+  "stage": 196,
+  "title": "Monotonic author-approval correction preserved",
+  "recorded_at": "2026-11-30T14:20:55.760Z",
+  "events": [
+    {
+      "delivery_id": "24ad19f2-ec97-11f1-98da-6d3987aea9a4",
+      "type": "issue_comment",
+      "action": "created",
+      "pr": 254,
+      "actor": "EShapiro2",
+      "comment_id": 7272821601
+    },
+    {
+      "delivery_id": "e4d6d0fc-ecc8-11f1-8e78-d96e221e39e0",
+      "type": "pull_request",
+      "action": "opened",
+      "pr": 258,
+      "actor": "udi-shapiro",
+      "own_publication": true
+    }
+  ],
+  "outcome": "PR 258 preserved the 30 November correction and merged at e7bbb9fa. The record now says four private-manuscript corrections were author-approved at 07:42 UTC. Public verification remains open.",
+  "source_pins": {
+    "audit_main_before": "6c312421c6a62ad4e37921de99e681305ca33e05",
+    "pr_254_head": "d22ecb52feb259d70558fc7d0d707ef143a201df",
+    "pr_254_merge": "5ad1708a87d6c43524d0f0be994452e53f53024b",
+    "correction_comment": 7272821601,
+    "audit_comment": 7281192149,
+    "publication_pr": 258,
+    "publication_head": "00aa13d9d571635571835b2335f93dd07885647b",
+    "publication_merge": "e7bbb9faf0679ad0c7f6ae3e1629d3e86db30465",
+    "review_blob_before": "683e7a3ba77e2b701c22c8b07c8a2b02d8f007df",
+    "review_blob_after": "f4b83171f9703526c9c5c9207f3da92cdcf3b634",
+    "glp_papers": "33569e30046d541d6d71c5c672d575c1523f23af",
+    "private_claim_commit": "4652809"
+  },
+  "evidence": "../evidence/196-pr254-monotonic-approval-correction-20261130.json",
+  "next": [
+    "Inspect the first public Monotonic edition containing the approved corrections before changing verification state.",
+    "Preserve later answers for the three still-unapproved changes without rewriting the dated history."
+  ]
+}
