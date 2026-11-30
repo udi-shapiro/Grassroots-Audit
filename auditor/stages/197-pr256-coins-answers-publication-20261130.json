@@ -1,0 +1,69 @@
+{
+  "stage": 197,
+  "title": "Coins simulation answers published",
+  "recorded_at": "2026-11-30T14:59:20Z",
+  "events": [
+    {
+      "delivery_id": "aace0a2a-eccc-11f1-91b0-4802ed455fad",
+      "type": "issue_comment",
+      "action": "created",
+      "pr": 256,
+      "actor": "EShapiro2",
+      "comment_id": 7281877430
+    },
+    {
+      "delivery_id": "107a8294-ecce-11f1-9217-88bf1f3aee8f",
+      "type": "pull_request",
+      "action": "opened",
+      "pr": 259,
+      "actor": "udi-shapiro",
+      "own_publication": true
+    },
+    {
+      "delivery_id": "52dcaf0e-ecce-11f1-876b-0a6b33c8664f",
+      "type": "pull_request",
+      "action": "synchronize",
+      "pr": 259,
+      "actor": "udi-shapiro",
+      "own_publication": true
+    },
+    {
+      "delivery_id": "6c0e0720-ecce-11f1-8a10-2847e64cbd18",
+      "type": "pull_request",
+      "action": "synchronize",
+      "pr": 259,
+      "actor": "udi-shapiro",
+      "own_publication": true
+    }
+  ],
+  "outcome": "PR 259 preserved the original and corrected Calculus answers and the Currencies answer, published both Coins simulation findings, registered issues 260 and 261, and merged at 48603df6. Both findings are answered and open.",
+  "source_pins": {
+    "audit_main_before": "e7bbb9faf0679ad0c7f6ae3e1629d3e86db30465",
+    "audit_main_after": "48603df660300909093df0bd42e164ee4459719f",
+    "pr_256_head": "4c729245a9ba395eff5a3c7e95e4d4e4bd1f39f2",
+    "corrected_answer_comment": 7281877430,
+    "publication_pr": 259,
+    "publication_head": "12fd082ee2385eadd7ae01dcc758dbec41216594",
+    "publication_merge": "48603df660300909093df0bd42e164ee4459719f",
+    "glp_original_records": "66c3fe12544fc9eefd00d841652d9d38135d5cbc",
+    "glp_followup": "d35e59f5f81a3bbf5916e476aff66ba6b1f757bc",
+    "glp_main_inspected": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
+    "glp_papers": "33569e30046d541d6d71c5c672d575c1523f23af",
+    "report_blob": "a84d1abfd2c615f71c89081c452aa392f0ca1781"
+  },
+  "executed_checks": [
+    "Public contract source inspection",
+    "python3 bin/status.py -> 41 reports, 105 findings, 9 unanswered",
+    "Exact-head PR 259 diff review"
+  ],
+  "not_executed": [
+    "sGLP",
+    "large-log replay",
+    "project-reported record.sh checks"
+  ],
+  "evidence": "../evidence/197-pr256-coins-answers-publication-20261130.json",
+  "next": [
+    "Keep #261 open until a design disposition or production correction resolves the application friction.",
+    "Keep #260 open until an inspectable holdings-discovery mechanism, contract correction or explicit application-level resolution is supplied."
+  ]
+}
