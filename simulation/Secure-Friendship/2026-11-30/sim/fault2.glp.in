@@ -1,0 +1,68 @@
+
+%% --- Several faults in one run (sfrec-sim/tap.sh, for the simulation page) ---------------
+%% plan/1, printed by tap.sh from FAULTS, draws each fault's time with rated/2
+%% and gives a copy of its token to each key it concerns: loses(restarts) a
+%% state loss, loses(none) an identity loss, newid the new identity of a lost
+%% one, whose agent starts at the loss, from the empty state.
+
+Tk ::= tk(Key, Role, Token).
+Role ::= loses(Start) ; newid.
+Start ::= restarts ; none ; fresh.
+Pick ::= nopick ; r(Role, Token).
+
+procedure seat2(Key?, Stream(Net)?, Stream(Net), Stream(Output), Stream(Ask(Question)), Stream(Tk)?, Stream(Tk)).
+seat2(K, In, Out?, Thr?, Asks?, Ts, Rest?) :- ground(K?) |
+    pick(K?, Ts?, P, Rest),
+    seat_as(P?, K?, In?, Out, Thr, Asks).
+
+procedure pick(Key?, Stream(Tk)?, Pick, Stream(Tk)).
+pick(K, [tk(K1, Ro, T)|Ts], r(Ro?, T?), Ts?) :- ground(K?), ground(K1?), K? =?= K1? | true.
+pick(K, [tk(K1, Ro, T)|Ts], P?, [tk(K1?, Ro?, T?)|Rest?]) :- ground(K?), ground(K1?), K? =?\= K1? | pick(K?, Ts?, P, Rest).
+pick(_, [], nopick, []).
+
+procedure seat_as(Pick?, Key?, Stream(Net)?, Stream(Net), Stream(Output), Stream(Ask(Question))).
+seat_as(nopick, K, In, Out?, Thr?, Asks?) :-
+    agent(K?, In?, Out, Thr, @ENV0@Asks).
+seat_as(r(loses(S), Tok), K, In, Out?, Thr?, Asks?) :-
+    copies(Tok?, T1, T2, T3, T4, T5),
+    switch_in(T1?, In?, In1, In2),
+    agent(K?, In1?, Out1, Thr1, @ENV0@Asks1),
+    cut(T2?, Out1?, OutA),
+    cut(T3?, Thr1?, ThrA),
+    cut(T4?, Asks1?, AsksA),
+    after2(T5?, S?, K?, In2?, Out2, Thr2, Asks2),
+    fmerge(OutA?, Out2?, Out),
+    fmerge(ThrA?, Thr2?, Thr),
+    fmerge(AsksA?, Asks2?, Asks).
+seat_as(r(newid, Tok), K, In, Out?, Thr?, Asks?) :-
+    copies2(Tok?, T1, T2),
+    switch_in(T1?, In?, In1, In2),
+    drain(In1?),
+    after2(T2?, fresh, K?, In2?, Out, Thr, Asks).
+
+procedure after2(Token?, Start?, Key?, Stream(Net)?, Stream(Net), Stream(Output), Stream(Ask(Question))).
+after2(go(_), S, K, In, Out?, Thr?, Asks?) :- ground(K?) | start2(S?, K?, In?, Out, Thr, Asks).
+after2(stop, _, _, _, [], [], []).
+
+procedure start2(Start?, Key?, Stream(Net)?, Stream(Net), Stream(Output), Stream(Ask(Question))).
+start2(restarts, K, In, Out?, Thr?, Asks?) :- agent(K?, In?, Out, Thr, @ENV1@Asks).
+start2(fresh, K, In, Out?, Thr?, Asks?) :- agent(K?, In?, Out, Thr, @ENV0@Asks).
+start2(none, _, _, [], [], []).
+
+procedure copies2(Token?, Token, Token).
+copies2(go(T), go(T?), go(T?)) :- number(T?) | true.
+copies2(stop, stop, stop).
+
+procedure drain(Stream(Net)?).
+drain([_|Xs]) :- drain(Xs?).
+drain([]).
+
+%% erlang(N?, R?, Tok): a token at the end of N exponential delays of rate R
+%% each, so the fault comes near N/R seconds rather than any time from the start.
+procedure erlang(Integer?, Number?, Token).
+erlang(1, R, T?) :- number(R?) | rated(R?, T).
+erlang(N, R, T?) :- integer(N?), N? > 1, number(R?) | rated(R?, X), erlang_go(X?, N?, R?, T).
+
+procedure erlang_go(Token?, Integer?, Number?, Token).
+erlang_go(go(_), N, R, T?) :- integer(N?), number(R?) | N1 := N? - 1, erlang(N1?, R?, T).
+erlang_go(stop, _, _, stop).
