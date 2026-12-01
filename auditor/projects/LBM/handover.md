@@ -1,3 +1,9 @@
+## Stage 198 — Bonds market simulation review — 1 December 2026 UTC
+
+[PR #263](https://github.com/udi-shapiro/Grassroots-Audit/pull/263) at `d411d6ee2855a474f458a1f6aa36db6eaaa889cb` received [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/263#pullrequestreview-6140050805). The pinned public [GLP candidate](https://github.com/EShapiro2/GLP/pull/235) is `3ba000fa03328a1ebbc04835e4769b78abf09573`. The independent scans reproduced 126 and 353 matched refusals, including 27 and 59 early bond-redemption refusals. Each of the 86 diagnostics contains additional checks alongside the maturity comparison. The ten-person raw log could not be retrieved. Project `record.sh --check` covers the transformation and first simulated day. The status generator reproduced the proposed table byte for byte (42 reports, 105 findings and 9 unanswered). No new numbered finding or merge. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/198-pr263-bonds-simulation-review-20261201.json)
+
+Next action. Document observable commit and note-identity evidence or narrow the claims to replay classifications. Retain the three owner questions.
+
 ## Stage 197 — Coins market simulation published — 30 November 2026 UTC
 
 [PR #259](https://github.com/udi-shapiro/Grassroots-Audit/pull/259) publishes [`simulation/Coins/2026-11-29.md`](https://github.com/udi-shapiro/Grassroots-Audit/blob/main/simulation/Coins/2026-11-29.md), preserves both dated project answers, and merged at `48603df660300909093df0bd42e164ee4459719f`. Stable issues are [#261](https://github.com/udi-shapiro/Grassroots-Audit/issues/261) for one-way Introduce and bilateral later acts, and [#260](https://github.com/udi-shapiro/Grassroots-Audit/issues/260) for Redeem discovery.

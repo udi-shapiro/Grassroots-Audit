@@ -1,3 +1,9 @@
+## Stage 198 — Bonds market simulation review — 1 December 2026 UTC
+
+[PR #263](https://github.com/udi-shapiro/Grassroots-Audit/pull/263) at `d411d6ee2855a474f458a1f6aa36db6eaaa889cb` received [changes requested](https://github.com/udi-shapiro/Grassroots-Audit/pull/263#pullrequestreview-6140050805). The pinned public [GLP candidate](https://github.com/EShapiro2/GLP/pull/235) is `3ba000fa03328a1ebbc04835e4769b78abf09573`. The independent scans reproduced 126 and 353 matched refusals, including 27 and 59 early bond-redemption refusals. Each of the 86 diagnostics contains additional checks alongside the maturity comparison. The ten-person raw log could not be retrieved. Project `record.sh --check` covers the transformation and first simulated day. The status generator reproduced the proposed table byte for byte (42 reports, 105 findings and 9 unanswered). No new numbered finding or merge. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/198-pr263-bonds-simulation-review-20261201.json)
+
+Next action. The GB design questions concern bond price, resale after repayment and visibility of the issuer’s date. Existing GB escrow and Coins discovery findings are tracked separately.
+
 ## Stage 197 — Coins simulation findings published — 30 November 2026 UTC
 
 [PR #259](https://github.com/udi-shapiro/Grassroots-Audit/pull/259) preserves the dated Currencies answer under Finding 2 and merged at `48603df660300909093df0bd42e164ee4459719f`. Public Coins at `a7b7cb2988491ea2691faf28aac2574406cd2fef` still exposes no holdings-discovery operation. The follow-up at `d35e59f5f81a3bbf5916e476aff66ba6b1f757bc` avoids retrying an issuer after refusal and still reports wrong Redeem guesses.

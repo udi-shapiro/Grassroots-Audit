@@ -1,0 +1,200 @@
+{
+  "stage": 198,
+  "recorded_at": "2026-12-01T20:59:41.106Z",
+  "event": {
+    "delivery_id": "62be9bca-edc9-11f1-8594-325abb72348a",
+    "processed_at": "2026-12-01T20:59:41.106Z",
+    "event_type": "pull_request",
+    "action": "opened",
+    "actor_login": "OhadEitan",
+    "pull_request_number": 263,
+    "head_sha": "d411d6ee2855a474f458a1f6aa36db6eaaa889cb",
+    "stage": 198,
+    "outcome": "Changes requested. Both audited raw logs reproduce the matched refusal and maturity-class counts; all 86 maturity-class diagnostics contain additional entries. The report needs narrower claims about diagnostic causes, completed acts and note identity, plus first-day replay scope. No numbered finding accepted.",
+    "source_pins": {
+      "audit_main": "48603df660300909093df0bd42e164ee4459719f",
+      "pr_head": "d411d6ee2855a474f458a1f6aa36db6eaaa889cb",
+      "report_blob": "fa19ee277bcceaec50fffd0f5949b59157bd9030",
+      "status_blob": "9e7271c6ca9c7d1e7e9e17ed0b154e27b09cc146",
+      "glp_main_observed": "c751b2ef9e4417d0f8e35da050727eeef6fbee41",
+      "glp_papers_observed": "a683592183ee5158d4b16c92f2ec387ead3f6673",
+      "glp_archive": "3ba000fa03328a1ebbc04835e4769b78abf09573",
+      "glp_experiment_base": "d9da83507be4a5ddd48c496c35010164d66816d1",
+      "glp_contract_blob": "fbc7c0dcfcb41255126a5af704e690e1d3482e7a",
+      "canonical_platform_blob": "628a07b075b16d65fc8ddd462e6ccc250ff7549b",
+      "replay_blob": "a212e3b658053334513595f74161071cbf5f6937",
+      "archive_readme_blob": "fd1945d76c17711470cc987ac6cb40ba894d344c",
+      "harness_blob": "0dea77889c0256dabd44fc84596ff6635fde331f",
+      "status_generator_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+      "records": [
+        {
+          "persons": 3,
+          "blobs": {
+            "1.log": {
+              "sha": "ab824a43b33035dd688ff79c0752461a0a0f055d",
+              "size": 2011588
+            },
+            "manifest.md": {
+              "sha": "ddb4db4babf785c2ebe6e66997be0fb872baa737",
+              "size": 1022
+            },
+            "measures.json": {
+              "sha": "cc1234adb0186135f4dad38a772b56ae3f360ad7",
+              "size": 869
+            }
+          }
+        },
+        {
+          "persons": 6,
+          "blobs": {
+            "1.log": {
+              "sha": "5042ee64e381ee11a9887185c9a29a7390fdd482",
+              "size": 5222960
+            },
+            "manifest.md": {
+              "sha": "6f3a349368d028f65a5c9dfa78c1fcf7f63f354d",
+              "size": 1023
+            },
+            "measures.json": {
+              "sha": "9840d9ae905ea3feb422eefbc662b88363725e07",
+              "size": 935
+            }
+          }
+        },
+        {
+          "persons": 10,
+          "blobs": {
+            "1.log": {
+              "sha": "d20813f38c0265c51f4ac3b47306b2a39e9848d7",
+              "size": 9693069
+            },
+            "manifest.md": {
+              "sha": "648e30da5ddbfe0164f7d1a10b6d5960ff7cb49a",
+              "size": 1025
+            },
+            "measures.json": {
+              "sha": "51846030233f3216e7ac62309228ff3ccd33033d",
+              "size": 961
+            }
+          }
+        }
+      ]
+    },
+    "discussion_version": {
+      "comments": 0,
+      "reviews": 2,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [
+        "PRR_kwDOVrts7s8AAAABbfjThg",
+        "PRR_kwDOVrts7s8AAAABbfm9dQ"
+      ],
+      "latest_item_at": "2026-12-01T20:58:40Z",
+      "comment_versions": [],
+      "review_versions": [
+        {
+          "id": 6139990918,
+          "node_id": "PRR_kwDOVrts7s8AAAABbfjThg",
+          "commit_id": "d411d6ee2855a474f458a1f6aa36db6eaaa889cb",
+          "state": "COMMENTED",
+          "submitted_at": "2026-12-01T20:54:35Z"
+        },
+        {
+          "id": 6140050805,
+          "node_id": "PRR_kwDOVrts7s8AAAABbfm9dQ",
+          "commit_id": "d411d6ee2855a474f458a1f6aa36db6eaaa889cb",
+          "state": "CHANGES_REQUESTED",
+          "submitted_at": "2026-12-01T20:58:40Z"
+        }
+      ],
+      "inline_versions": []
+    },
+    "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/198-pr263-bonds-simulation-review-20261201.json",
+    "review_url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/263#pullrequestreview-6140050805"
+  },
+  "source_inspection": [
+    "Public GLP PR #235 is open at the candidate. At the observed GLP main pin, the archive README is absent. The candidate descends from the cited experiment base and both carry the identical canonical platform blob.",
+    "Contract permits exchange and returns the redeemed bond to its issuer. The issuer-side date and inequality are in the Bonds clauses. Three questions are about design intent and the user interface of the simulation.",
+    "The archive replay treats each request without a matched refusal as an effect and aggregates its final note counts. It does not independently establish a commit per request or reconcile issued and final identifier sets.",
+    "The harness source checks transformation and the first simulated day. The archived manifests describe a six-day record."
+  ],
+  "executed_checks": [
+    {
+      "command": "python3 bin/status.py",
+      "inputs": "46 Git blob-verified audit main Markdown/tool inputs, plus separately Git blob-verified candidate report",
+      "main": "41 reports, 105 findings, 9 unanswered",
+      "candidate": "42 reports, 105 findings, 9 unanswered",
+      "result": "Both generated tables match their GitHub blobs byte for byte."
+    },
+    {
+      "check": "Independent JavaScript scan of the public three- and six-person log blobs",
+      "method": "Read tab-delimited timestamp, agent, event and term. In proposal order, match a non-Establish Request? propose(term) to the first unused output refused(term, peer, diagnostic) with identical proposal text at time >= request time (1e-9 tolerance) and < request time + 60 seconds. Count unmatched refusal lines. For both bond redemption acts, require the exact le(num('Day'), num('Today')) substring and compare timestamp to Day * 86400. Count singleton versus composite diagnostics. In each person's last view, enumerate note and escrow_note entries by issuer, type and identifier and count repeated keys. The later no-refusal requests are only a search for the same holder/issuer/maturity/identifier list, with no inference of commit.",
+      "results": [
+        {
+          "n": 3,
+          "matched": 126,
+          "totalRef": 126,
+          "unmatched": 0,
+          "maturity": 27,
+          "maturitySole": 0,
+          "maturityWithAdditionalDiagnostics": 27,
+          "sample": {
+            "t": 29825.203886504278,
+            "act": "redeem_bond(carol, bob, 2, [638364701], bob)",
+            "reason": "unable([], [], [le(num('Day'), num('Today')), eq(fn(size, [num('CarolCoin1Set')]), num(1))])",
+            "who": "bob"
+          },
+          "laterSameHolderAndBondWithoutMatchedRefusal": 21,
+          "finalViewNoteCounts": {
+            "coin": 70,
+            "bond": 18
+          },
+          "duplicateIssuerTypeId": 0
+        },
+        {
+          "n": 6,
+          "matched": 353,
+          "totalRef": 355,
+          "unmatched": 2,
+          "maturity": 59,
+          "maturitySole": 0,
+          "maturityWithAdditionalDiagnostics": 59,
+          "sample": {
+            "t": 14680.791331283277,
+            "act": "redeem_bond(bob, carol, 1, [18712601], carol)",
+            "reason": "unable([], [], [le(num('Day'), num('Today')), eq(fn(size, [num('CarolCoin1Set')]), num(1))])",
+            "who": "carol"
+          },
+          "laterSameHolderAndBondWithoutMatchedRefusal": 50,
+          "finalViewNoteCounts": {
+            "coin": 190,
+            "bond": 36
+          },
+          "duplicateIssuerTypeId": 0
+        }
+      ],
+      "before_maturity_boundary": [
+        27,
+        59
+      ],
+      "at_or_after_boundary": [
+        0,
+        0
+      ]
+    }
+  ],
+  "project_claims": [
+    "Project records a six-day run for each census and first-day checks of 126, 198 and 392 seconds.",
+    "The source-controlled measures agree with the reported matched refusal totals (126, 353, 607) and maturity-class counts (27, 59, 74) for the three sizes."
+  ],
+  "not_executed": [
+    "No sGLP simulation or project first-day command reran.",
+    "The 10-person 9.69 MB raw log could not be retrieved via the authorized blob connector (transport closed); only checked-in measures and blob metadata were read for that run.",
+    "No exhaustive per-act commitment or final asset-identity reconciliation was performed."
+  ],
+  "next": [
+    "LBM: revise report at its existing mirrored path and supply direct transition/identifier evidence or use qualified archive classifications. Review the next exact head before merging.",
+    "Currencies (GB): consider the three design questions about price, resale after repayment and date visibility. Retain the separate GB escrow finding and Coins holdings-discovery finding at their recorded scopes.",
+    "The six original core-paper answers are present. Continue the recorded queue, including GLP-Spec #31 proof normalization and the pending public vGLP/sGLP cross-check. This application review did not make a new proof determination."
+  ]
+}
