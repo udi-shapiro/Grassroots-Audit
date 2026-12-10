@@ -1,3 +1,45 @@
+# Grassroots Contracts Calculus (24)
+
+Project: Grassroots Contracts Calculus  
+Auditor: OpenAI Codex, Grassroots Review  
+Date: 2026-12-10  
+GLP commit: 9c3483ddccbf7e3f031aae995e9c14453c57af78 (public comparison snapshot only)  
+Reviewed manuscript: supplied 18-page PDF of 10 December 2026, SHA-256 `de3569e1093eca4198df85e3b675dc39e790f5ceed4a7f276f736aa2176ce96b`. The public snapshot contains an earlier Calculus PDF.
+
+**[Full review of (24) against the opening box](.review-files/Calculus_24_Opening_Box_Review.md)**
+
+The report compares the six items of the opening box with the definitions, examples, statements, proofs and implementation claims in this paper. It gives the three box conditions beside their formal counterparts, checks Friendship and Guardians, and supplies replacements and cuts by page. This is a new review following the project’s [response to (21)](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7257858737).
+
+## Finding 39. The population of a run need not have joined its activity
+
+Severity: high
+
+The empty run over two agents can be extended to a correct run even if the contract has no act by which either can join. The opening box requires an activity with the specified agents as participants. Section 5 calls them participants by virtue of their membership in the population. See the Acquaint-only contract and the departure example in the [full review](.review-files/Calculus_24_Opening_Box_Review.md). [Issue #268](https://github.com/udi-shapiro/Grassroots-Audit/issues/268)
+
+### Answer
+
+Awaiting a project answer.
+
+### Verification
+
+Open in the supplied (24). Checked the contract against Definitions 6–11, Theorem 25 and the argument below it.
+
+## Finding 40. The implications omit terms that determine permitted activities
+
+Severity: high
+
+Removing the undertaking in Friendship:3 preserves every implication and changes what Alice has undertaken. A term against joint acts likewise leaves the implications unchanged and can exclude every compliant joint interaction. This affects the abstract, the inverse arrow in Figure 1, translation of a whole contract, and the passage from runs to activities in §5. [Full review](.review-files/Calculus_24_Opening_Box_Review.md) · [Issue #269](https://github.com/udi-shapiro/Grassroots-Audit/issues/269)
+
+### Answer
+
+Awaiting a project answer.
+
+### Verification
+
+Open in the supplied (24). Checked the marked examples in all three languages, Definitions 2 and 15–16, Propositions 17 and 24, and §§5–6. The separate Recover correction from the previous review stands.
+
+---
+
 # Grassroots Contracts Calculus (21)
 
 Project: Grassroots Contracts Calculus  
