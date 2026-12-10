@@ -1,0 +1,97 @@
+{
+  "stage": 199,
+  "title": "Calculus (24) opening-box publication reconciled",
+  "recorded_at": "2026-12-10T11:05:45.706Z",
+  "events": [
+    {
+      "delivery_id": "0d414d7a-f489-11f1-875f-b70295c5fa37",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 270,
+      "requested_event_merged": false,
+      "observed_merged": true,
+      "observed_merge_sha": "1e155e4f5e94f24ac9d4fd1815890355500268aa",
+      "processed_at": "2026-12-10T11:05:45.706Z",
+      "head_sha": "6a9362468a15e51886131ef10f4db6061f05d1a9",
+      "stage": 199,
+      "outcome": "Reconciled the already-merged Calculus (24) audit publication. All four changed blobs match main and the previous canonical report is preserved verbatim. Open findings 39 and 40 await Calculus answers. The public PDF is the older build.",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "latest_item_at": null,
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": []
+      },
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/199-pr270-calculus24-publication-20261210.json"
+    },
+    {
+      "delivery_id": "174b28a4-f489-11f1-8196-ad87f91ff803",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 270,
+      "requested_event_merged": true,
+      "observed_merged": true,
+      "observed_merge_sha": "1e155e4f5e94f24ac9d4fd1815890355500268aa",
+      "processed_at": "2026-12-10T11:05:45.706Z",
+      "head_sha": "6a9362468a15e51886131ef10f4db6061f05d1a9",
+      "stage": 199,
+      "outcome": "Reconciled the already-merged Calculus (24) audit publication. All four changed blobs match main and the previous canonical report is preserved verbatim. Open findings 39 and 40 await Calculus answers. The public PDF is the older build.",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "latest_item_at": null,
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": []
+      },
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/199-pr270-calculus24-publication-20261210.json"
+    }
+  ],
+  "outcome": "Reconciled the already-merged Calculus (24) audit publication. All four changed blobs match main and the previous canonical report is preserved verbatim. Open findings 39 and 40 await Calculus answers. The public PDF is the older build.",
+  "source_pins": {
+    "audit_main_before": "48603df660300909093df0bd42e164ee4459719f",
+    "audit_pr_head": "6a9362468a15e51886131ef10f4db6061f05d1a9",
+    "audit_merge": "1e155e4f5e94f24ac9d4fd1815890355500268aa",
+    "audit_tree": "6f02636ed98554d87e4f29ce103447f63a0c9f7b",
+    "glp_main": "7f2ba5871b3d49480ed72722af030351ce300ac5",
+    "glp_papers": "9c3483ddccbf7e3f031aae995e9c14453c57af78",
+    "public_pdf_blob": "433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108",
+    "public_pdf_sha256": "e1b15af740ad8f5e574d30a3b4cde0ffa3b4c4f405c7185b320e65d9c081112a",
+    "supplied_pdf_reported_sha256": "de3569e1093eca4198df85e3b675dc39e790f5ceed4a7f276f736aa2176ce96b",
+    "status_generator_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "changed_blobs": {
+      "ISSUES.md": "4e51ec8807c81644248853eed6992f6f509e5e64",
+      "papers/.review-files/Calculus_24_Opening_Box_Review.md": "5846331dfcebecc55bd6d0f2c85d3c20a983caa5",
+      "papers/Calculus.pdf.md": "64982f9fd867c3a5955ccd9f0442be390847753f",
+      "sections/status-table.tex": "13d618437521ff30298925592263703c22bf8303"
+    }
+  },
+  "discussion_version": {
+    "comments": 0,
+    "reviews": 0,
+    "review_threads": 0,
+    "comment_ids": [],
+    "review_ids": [],
+    "latest_item_at": null,
+    "comment_versions": [],
+    "review_versions": [],
+    "inline_versions": []
+  },
+  "evidence": "../evidence/199-pr270-calculus24-publication-20261210.json",
+  "publication": "https://github.com/udi-shapiro/Grassroots-Audit/pull/270",
+  "review": "https://github.com/udi-shapiro/Grassroots-Audit/blob/1e155e4f5e94f24ac9d4fd1815890355500268aa/papers/.review-files/Calculus_24_Opening_Box_Review.md",
+  "next": [
+    "Calculus: preserve dated answers to #268 and #269 at the same finding numbers and check a matching public edition for any claimed revision.",
+    "Calculus #38 / #238 remains answered and open at public-paper scope. Recheck datatype equality and answer types on the first matching public edition.",
+    "Continue the recorded application and core verification queues. The six original core findings have answers."
+  ]
+}
