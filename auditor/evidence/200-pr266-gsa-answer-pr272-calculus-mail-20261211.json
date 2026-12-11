@@ -1,0 +1,115 @@
+{
+  "stage": 200,
+  "date": "2026-12-11",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "events": [
+    {
+      "delivery_id": "cf245f30-f561-11f1-9518-f9a62072a2d0",
+      "event_type": "issue_comment",
+      "action": "created",
+      "pull_request_number": 266,
+      "comment_id": 7621066161,
+      "actor_login": "EShapiro2",
+      "author_login": "danbachar"
+    },
+    {
+      "delivery_id": "143c0620-f578-11f1-9aee-9b6ddee67ac3",
+      "event_type": "pull_request",
+      "action": "opened",
+      "pull_request_number": 272,
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2"
+    },
+    {
+      "delivery_id": "99b3cb76-f57d-11f1-9036-ed971f8fdbce",
+      "event_type": "pull_request",
+      "action": "opened",
+      "pull_request_number": 275,
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "own_publication": true
+    }
+  ],
+  "lease": {
+    "acquired_commit": "006f35c78a06dcd685c57729753333f8193c4d14",
+    "base_head": "a849a7c55350e476a700d373222770d36f6a5ea0",
+    "run_id": "cf245f30-f561-11f1-9518-f9a62072a2d0"
+  },
+  "source_pins": {
+    "audit_main_before": "1e155e4f5e94f24ac9d4fd1815890355500268aa",
+    "audit_main_after": "924c8d1940a48ed028609c81375e62edb5d587f8",
+    "pr_266_head": "4d48569f5e8e9c2649b25fc0d5c1077a1121eaef",
+    "pr_266_comment": 7621066161,
+    "audit_disposition_comment": 7626775620,
+    "publication_pr": 275,
+    "publication_head": "b7f73910f47676b6673f4578701e888bdc881722",
+    "publication_merge": "924c8d1940a48ed028609c81375e62edb5d587f8",
+    "published_blobs": {
+      "papers/GSA.pdf.md": "0717c8488bb304fef1edf154cc84c9fde7278cad",
+      "ISSUES.md": "e15da09d73be5731e5b00e6f9c730888edae924d",
+      "sections/status-table.tex": "cfbb3f842559699633e31f1acfd062e62a57a7ff"
+    },
+    "issues": [
+      273,
+      274
+    ],
+    "pr_272_head": "a460d4667bc2d13b37f5d915ee150e31920b33e1",
+    "pr_272_tree": "4598dc7b9c21b1ed59d0478e73938e2e73df9ffe",
+    "pr_272_review_id": 6302080995,
+    "pr_272_review_node_id": "PRR_kwDOVrts7s8AAAABd6If4w",
+    "glp_main": "087be4184732b6e29eedd3fe46b2e60d3923afac",
+    "glp_papers": "a03931b1e61fd21bf135474ce6b0e7d32c3dac00",
+    "gsa_pdf_blob": "0bd963017b002a82cd43601af035302c5525d7d6",
+    "calculus_pdf_blob": "433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108"
+  },
+  "checks": [
+    {
+      "kind": "source inspection",
+      "target": "public GSA PDF",
+      "result": "Legacy online claim, attested-only channel rule, unattested App Store path and social-graph policy all remain in the current public PDF."
+    },
+    {
+      "kind": "source inspection",
+      "target": "GLP social graph code",
+      "files": [
+        "programs/social/graph/core/agent.glp",
+        "home.glp",
+        "links.glp",
+        "place.glp",
+        "channels.glp"
+      ],
+      "result": "Redeemed links Acquaint strangers; Befriend is exposed through Nearby; unattested channels close."
+    },
+    {
+      "kind": "executed",
+      "command": "python3 bin/status.py",
+      "tree": "publication head b7f73910f47676b6673f4578701e888bdc881722",
+      "result": "42 reports, 109 findings, 11 unanswered"
+    },
+    {
+      "kind": "executed",
+      "command": "python3 bin/status.py",
+      "tree": "PR 272 head a460d4667bc2d13b37f5d915ee150e31920b33e1",
+      "result": "43 reports, 107 findings, 11 unanswered; two new blank-source rows"
+    },
+    {
+      "kind": "source inspection",
+      "target": "public Calculus PDF",
+      "result": "The 15-page public edition supports the distinctions cited in the review. Private-copy-specific statements were not promoted to public verification."
+    }
+  ],
+  "not_executed": [
+    "GSA phone/browser replay",
+    "GLP runtime tests",
+    "private GSA or Calculus repository inspection"
+  ],
+  "outcomes": {
+    "pr_266": "Project answer preserved and published through PR 275. Both findings answered and open. Original PR closed as superseded.",
+    "pr_272": "Changes requested at exact head for path/status integration and public-source scoping.",
+    "pr_275": "Own main-based publication merged with expected head. No automated reply to its webhook event."
+  },
+  "next_work": [
+    "Verify a matching public GSA paper/code correction for issues 273 and 274 and repeat focused runtime checks when supplied.",
+    "Recheck PR 272 after its review material moves beneath a hidden review directory and its status table is regenerated."
+  ]
+}
