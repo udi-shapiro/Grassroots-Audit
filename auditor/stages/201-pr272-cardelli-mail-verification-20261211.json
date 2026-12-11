@@ -1,0 +1,20 @@
+{
+  "stage": 201,
+  "date": "2026-12-11",
+  "title": "Cardelli mail materials verified and merged",
+  "evidence": "auditor/evidence/201-pr272-cardelli-mail-verification-20261211.json",
+  "summary": {
+    "pr_266": "Own Stage 200 disposition and close events were already recorded and skipped.",
+    "pr_275": "Own Stage 200 publication merge was already recorded and skipped.",
+    "pr_272": "Final review-material placement and public/private source scoping verified at exact head 26114fc927d4009123e800c9bb3463cb70dacf83; approved and merged at ec636e0e5437c7b23977374c295c3becafb2fd55."
+  },
+  "checks": {
+    "source_inspection": "Hidden review paths, status generator rule, coordinator source scoping and merged-main integration inspected.",
+    "executed": "Published table rows parsed at the PR head and merged main.",
+    "not_executed": "python3 bin/status.py and PDF/runtime replays."
+  },
+  "next_work": [
+    "Continue the public Calculus verification queue from papers e98bb173794f6c7415c1e415f5b5b10335f5df95.",
+    "Keep private-copy-specific claims scoped to the supplied copy."
+  ]
+}
