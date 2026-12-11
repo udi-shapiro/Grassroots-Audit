@@ -1,0 +1,146 @@
+{
+  "stage": 201,
+  "date": "2026-12-11",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "events": [
+    {
+      "delivery_id": "aa20d5e4-f57d-11f1-8f57-a7d999e542a5",
+      "event_type": "issue_comment",
+      "action": "created",
+      "pull_request_number": 266,
+      "comment_id": 7626775620,
+      "actor_login": "udi-shapiro",
+      "author_login": "danbachar",
+      "outcome": "Skipped own already-recorded Stage 200 disposition comment."
+    },
+    {
+      "delivery_id": "b29c51da-f57d-11f1-8199-e13e7f53e277",
+      "event_type": "pull_request",
+      "action": "closed",
+      "pull_request_number": 275,
+      "merged": true,
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "outcome": "Skipped own already-recorded Stage 200 publication merge."
+    },
+    {
+      "delivery_id": "bd4967c6-f57d-11f1-8c3d-b95e3d10023e",
+      "event_type": "pull_request",
+      "action": "closed",
+      "pull_request_number": 266,
+      "merged": false,
+      "actor_login": "udi-shapiro",
+      "author_login": "danbachar",
+      "outcome": "State and exact head already recorded in Stage 200."
+    },
+    {
+      "delivery_id": "becf3ce2-f57d-11f1-9ab5-f3b4a56eea2e",
+      "event_type": "issue_comment",
+      "action": "created",
+      "pull_request_number": 272,
+      "comment_id": 7626791231,
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2"
+    },
+    {
+      "delivery_id": "beb53f5e-f57d-11f1-949d-4e06712dd4b0",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "pull_request_number": 272,
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2"
+    }
+  ],
+  "reconciled_prior_events": [
+    {
+      "delivery_id": "3a7da118-f57d-11f1-8536-5f063a659fc0",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "pull_request_number": 272
+    },
+    {
+      "delivery_id": "407270ee-f57d-11f1-8bad-07b1ec94ee55",
+      "event_type": "issue_comment",
+      "action": "created",
+      "pull_request_number": 272,
+      "comment_id": 7626696845
+    }
+  ],
+  "lease": {
+    "base_head": "20947589237d697c108d2ebb3625d0216119b62f",
+    "acquired_commit": "582810c60f6565f948c4ee86a4416ad971a32c31",
+    "run_id": "becf3ce2-f57d-11f1-9ab5-f3b4a56eea2e"
+  },
+  "source_pins": {
+    "audit_main_before": "924c8d1940a48ed028609c81375e62edb5d587f8",
+    "pr_base": "1e155e4f5e94f24ac9d4fd1815890355500268aa",
+    "pr_head": "26114fc927d4009123e800c9bb3463cb70dacf83",
+    "merge_commit": "ec636e0e5437c7b23977374c295c3becafb2fd55",
+    "audit_main_after": "ec636e0e5437c7b23977374c295c3becafb2fd55",
+    "glp_main": "087be4184732b6e29eedd3fe46b2e60d3923afac",
+    "glp_papers_current": "e98bb173794f6c7415c1e415f5b5b10335f5df95",
+    "public_calculus_comparison_commit": "a03931b1e61fd21bf135474ce6b0e7d32c3dac00",
+    "public_calculus_pdf_blob": "433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108",
+    "published_blobs": {
+      "coordinator_comments": "318200e1d809a25dccbcbb34dfbea5d44217ee07",
+      "mail": "323568f1f0857ae3f2b581d1b88338ea0b8e9e09",
+      "status_table": "cfbb3f842559699633e31f1acfd062e62a57a7ff"
+    },
+    "approval_review_id": 6306342660,
+    "approval_review_node_id": "PRR_kwDOVrts7s8AAAABd-MnBA",
+    "correction_comment_id": 7634530313
+  },
+  "checks": [
+    {
+      "kind": "project claim",
+      "target": "PR head 26114fc927d4009123e800c9bb3463cb70dacf83",
+      "claim": "python3 bin/status.py reports 41 reports, 107 findings and 11 unanswered."
+    },
+    {
+      "kind": "source inspection",
+      "target": "PR revision from a460d4667bc2d13b37f5d915ee150e31920b33e1 to 26114fc927d4009123e800c9bb3463cb70dacf83",
+      "result": "All six Cardelli files moved beneath calculus/.review-files/cardelli-2026-12-10; coordinator comments expanded and the visible originals were removed."
+    },
+    {
+      "kind": "source inspection",
+      "target": "bin/status.py at PR head",
+      "result": "Directory traversal excludes dot-prefixed directories."
+    },
+    {
+      "kind": "executed",
+      "target": "PR-head generated status table blob 13d618437521ff30298925592263703c22bf8303",
+      "method": "Parsed every published table row and summed findings and unanswered columns.",
+      "result": "41 reports, 107 findings and 11 unanswered."
+    },
+    {
+      "kind": "source inspection",
+      "target": "coordinator-comments.md blob 318200e1d809a25dccbcbb34dfbea5d44217ee07",
+      "result": "Part 1 pins the public Calculus source and Part 2 labels the private-copy comparison as uncheckable from the audit repository."
+    },
+    {
+      "kind": "executed",
+      "target": "merged-main generated status table blob cfbb3f842559699633e31f1acfd062e62a57a7ff",
+      "method": "Parsed every published table row and summed findings and unanswered columns.",
+      "result": "42 reports, 109 findings and 11 unanswered."
+    },
+    {
+      "kind": "source inspection",
+      "target": "merge commit ec636e0e5437c7b23977374c295c3becafb2fd55",
+      "result": "The merge preserves the newer GSA publication table from main while adding only hidden Cardelli review material."
+    }
+  ],
+  "not_executed": [
+    "python3 bin/status.py, because a full repository checkout was unavailable",
+    "public Calculus PDF text reinspection, already pinned and inspected in Stage 200",
+    "private Calculus copy inspection"
+  ],
+  "outcomes": {
+    "pr_266": "Supplied own disposition and close events were already represented by Stage 200 and produced no reply.",
+    "pr_275": "Supplied own publication merge event was already represented by Stage 200 and produced no reply.",
+    "pr_272": "Final fixes verified by source and generated-table inspection, approved at exact head, merged with an expected-head guard, and post-merge table wording corrected in the PR record."
+  },
+  "next_work": [
+    "Treat PR 272 review, comment and merge webhooks as own already-recorded actions unless its discussion or merged state changes.",
+    "Continue the recorded Calculus verification queue from the public papers branch; private-copy claims remain claims."
+  ]
+}
