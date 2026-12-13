@@ -1,3 +1,21 @@
+# Grassroots Contracts Calculus (25)
+
+Project: Grassroots Contracts Calculus  
+Auditor: OpenAI Codex, Grassroots Review  
+Date: 2026-12-13  
+GLP commit: e1f5db8486ce4976b5257ef220fa538bb1a72c28 (public comparison snapshot only)  
+Reviewed manuscript: supplied Calculus (25), SHA-256 `b79d53d40f4d0257c2133669bf270012ca65b7ffc74e235c366ad27cab9508c2`.
+
+**[A direct operational semantics for Calculus](.review-files/Calculus_25_Direct_Operational_Semantics.pdf)**
+
+Define the transitions in §3.2 and prove their correspondence with VMAT in Appendix A. Two rules suffice. **Change** lets one agent revise its set of wills. **Act** applies a proper ground instance and removes the fulfilled intention from everyone who willed it. These rules preserve the runs and liveness of Definition 11 when intentions range over the classes represented in the population. [VMAT, Definitions 3 and 4](https://github.com/EShapiro2/GLP/blob/e1f5db8486ce4976b5257ef220fa538bb1a72c28/papers/VMAT.pdf)
+
+Replacing Change by **Will** and **Unwill** gives the same possible sequences of performed acts under the assumptions on pp. 2–3 of the report. The histories of consent differ. To describe an activity as a sequence of speech acts, record the instance performed and its speakers. Unfriend illustrates why the intention alone cannot identify them.
+
+This proposal concerns the semantics in §§3.1–3.2, its use in §5 and the proofs in Appendix A. The report gives both proofs, checks the suggested syntax and supplies a paragraph for Related Work.
+
+---
+
 # Grassroots Contracts Calculus (24)
 
 Project: Grassroots Contracts Calculus  
