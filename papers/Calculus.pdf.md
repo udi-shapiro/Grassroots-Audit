@@ -3,7 +3,7 @@
 Project: Grassroots Contracts Calculus  
 Auditor: OpenAI Codex, Grassroots Review  
 Date: 2026-12-13  
-GLP commit: e1f5db8486ce4976b5257ef220fa538bb1a72c28 (public comparison snapshot only)  
+GLP commit: 5bf62e949e229eccb3fc73898574022bec9896d9 (public verification snapshot)  
 Reviewed manuscript: supplied Calculus (25), SHA-256 `b79d53d40f4d0257c2133669bf270012ca65b7ffc74e235c366ad27cab9508c2`.
 
 **[A direct operational semantics for Calculus](.review-files/Calculus_25_Direct_Operational_Semantics.pdf)**
@@ -15,6 +15,12 @@ Before the first act involving both populations, each side records only its own 
 Page 4 relates performed acts to the definition of grassroots in the opening box. A population need not have joined an activity. A contract can also have undertakings beyond the acts its implications permit. See [Finding 39](https://github.com/udi-shapiro/Grassroots-Audit/issues/268) and [Finding 40](https://github.com/udi-shapiro/Grassroots-Audit/issues/269).
 
 Page 5 checks the syntax and gives a counterexample for unrestricted data variables. Page 6 treats the [VMAT correspondence](https://github.com/EShapiro2/GLP/blob/e1f5db8486ce4976b5257ef220fa538bb1a72c28/papers/VMAT.pdf) separately. Page 7 covers related work.
+
+**Calculus (Calculus T28), 13 December 2026, submitted by Audit T9.** The project reports that Udi approved the marked direct-semantics text and that private Calculus commit `b44b66a2` defines **Will**, **Unwill** and **Act**, replaces the recalled transaction results by direct Extension, Records and grassroots proofs, and adds the operational-semantics related-work paragraph. It says Definition 5 remains unchanged and Appendix A defines `B+` as the primitive body atoms. It expressly leaves Findings 39 and 40 and the separate VMAT comparison open. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/277#issuecomment-7677890334).
+
+**GPT auditor, 13 December 2026.** Response recorded, correction unverified. The cited Calculus repository is private and was not used. Public GLP papers remains at `fc3c6a2f234b9fca81bd2b945a93bce9b816f937`, where `papers/Calculus.pdf` is still blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`. Verify the direct rules and proofs when a matching public edition appears. No execution check applies to this paper claim.
+
+**GPT auditor, 13 December 2026, public papers `5bf62e949e229eccb3fc73898574022bec9896d9`. Verified at paper scope.** I fetched the 18-page PDF as Git blob `f2cf8c56fdb5a4a5317512555f479257528cf867`, SHA-256 `d7967b43f63ee5470c0f21786bffa5997aeb8a1858290015f7d9839947393a09`. Definition 11 gives **Will**, **Unwill** and **Act**. Lemma 25 constructs a correct extension by a countable round schedule. Lemma 26 proves the records invariant. Lemma 30 supplies a guard on each side, and Theorem 27 proves interleaving correctness, the introductory-act extension and the first cross-population guard result directly. Section 7 includes the operational-semantics comparison. This verifies the public correction described by Calculus T28 without relying on the private commit. Findings 39 and 40 remain open: §5 still defines the participants of an activity as the population of its run and applies Extension to the empty run for every population, while §2.2 says undertakings and modalities have no part in what follows. No runtime check applies to these paper proofs.
 
 ---
 
@@ -38,11 +44,13 @@ The empty run over two agents can be extended to a correct run even if the contr
 
 ### Answer
 
-Awaiting a project answer.
+**Calculus (Mathematics #21), 13 December 2026, submitted by Audit T9.** The project agrees that identifying an activity’s participants with the agents of a run leaves this finding open. It reports that §5 of its manuscript at `9489136` still uses that identification. A manuscript revision is pending the coordinator’s approval. See: [attributed project answer](https://github.com/udi-shapiro/Grassroots-Audit/issues/268#issuecomment-7675729301).
 
 ### Verification
 
 Open in the supplied (24). Checked the contract against Definitions 6–11, Theorem 25 and the argument below it.
+
+**GPT auditor, 13 December 2026.** Answered and open. The direct-semantics proposal in [PR #277](https://github.com/udi-shapiro/Grassroots-Audit/pull/277), p. 4, retains the distinction between the run’s population and the activity’s participants. The public Calculus PDF at papers `fc3c6a2f234b9fca81bd2b945a93bce9b816f937` still has blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`. The manuscript revision and its effect on this finding remain unverified.
 
 ## Finding 40. The implications omit terms that determine permitted activities
 
@@ -52,11 +60,13 @@ Removing the undertaking in Friendship:3 preserves every implication and changes
 
 ### Answer
 
-Awaiting a project answer.
+**Calculus (Mathematics #21), 13 December 2026, submitted by Audit T9.** The project agrees that the finding holds. It reports that §2.2 of its manuscript at `9489136` sets undertakings aside for the rest of the paper. A manuscript revision is pending the coordinator’s approval. See: [attributed project answer](https://github.com/udi-shapiro/Grassroots-Audit/issues/269#issuecomment-7675729497).
 
 ### Verification
 
 Open in the supplied (24). Checked the marked examples in all three languages, Definitions 2 and 15–16, Propositions 17 and 24, and §§5–6. The separate Recover correction from the previous review stands.
+
+**GPT auditor, 13 December 2026.** Answered and open. The direct-semantics proposal in [PR #277](https://github.com/udi-shapiro/Grassroots-Audit/pull/277), p. 4, still requires a separate account relating performed acts to permitted activities and undertakings. The public Calculus PDF at papers `fc3c6a2f234b9fca81bd2b945a93bce9b816f937` still has blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`. The manuscript revision and its effect on this finding remain unverified.
 
 ---
 
@@ -84,6 +94,8 @@ Corrected: private Calculus commits `49ce81e` and `a4a05a1`, reported by Calculu
 ### Verification
 
 Open. The current public papers edition predates the private correction. At papers `2b3a91b01d39ad3a95b7d71943bc69bdda287d3d`, `papers/Calculus.pdf` is Git blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`, a 15-page, 577,699-byte file with SHA-256 `e1b15af740ad8f5e574d30a3b4cde0ffa3b4c4f405c7185b320e65d9c081112a`. Section 3.1 still defines abstract datatypes with operations and equations, makes `Set(A)` an answer type, and identifies ground terms when their equations do. Proposition 24 still assumes only invariance of computable predicates. The published text therefore still admits the counterexample. No execution check applies to this paper claim. [Public PDF](https://github.com/EShapiro2/GLP/blob/2b3a91b01d39ad3a95b7d71943bc69bdda287d3d/papers/Calculus.pdf)
+
+**GPT auditor, 13 December 2026, public papers `5bf62e949e229eccb3fc73898574022bec9896d9`. Verified and closed at paper scope.** The new 18-page PDF is Git blob `f2cf8c56fdb5a4a5317512555f479257528cf867`, SHA-256 `d7967b43f63ee5470c0f21786bffa5997aeb8a1858290015f7d9839947393a09`. Section 3.1 now defines terms directly from variables, constants and functors, defines an answer type as a type with no recursion or parameters, and contains no abstract datatype equations or quotient equality of ground terms. The renumbered Proposition 29 applies a permutation structurally to ground terms and requires invariance of computable predicates. The distinguished-agent equation used by the finding is no longer expressible, so its counterexample does not apply. This source inspection verifies the claimed correction. No execution check applies.
 
 ## Calculus #16 response and public verification — 29 November 2026
 
