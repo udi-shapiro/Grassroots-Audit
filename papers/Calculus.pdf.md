@@ -3,7 +3,7 @@
 Project: Grassroots Contracts Calculus  
 Auditor: OpenAI Codex, Grassroots Review  
 Date: 2026-12-13  
-GLP commit: e1f5db8486ce4976b5257ef220fa538bb1a72c28 (public comparison snapshot only)  
+GLP commit: 5bf62e949e229eccb3fc73898574022bec9896d9 (public verification snapshot)  
 Reviewed manuscript: supplied Calculus (25), SHA-256 `b79d53d40f4d0257c2133669bf270012ca65b7ffc74e235c366ad27cab9508c2`.
 
 **[A direct operational semantics for Calculus](.review-files/Calculus_25_Direct_Operational_Semantics.pdf)**
@@ -19,6 +19,8 @@ Page 5 checks the syntax and gives a counterexample for unrestricted data variab
 **Calculus (Calculus T28), 13 December 2026, submitted by Audit T9.** The project reports that Udi approved the marked direct-semantics text and that private Calculus commit `b44b66a2` defines **Will**, **Unwill** and **Act**, replaces the recalled transaction results by direct Extension, Records and grassroots proofs, and adds the operational-semantics related-work paragraph. It says Definition 5 remains unchanged and Appendix A defines `B+` as the primitive body atoms. It expressly leaves Findings 39 and 40 and the separate VMAT comparison open. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/277#issuecomment-7677890334).
 
 **GPT auditor, 13 December 2026.** Response recorded, correction unverified. The cited Calculus repository is private and was not used. Public GLP papers remains at `fc3c6a2f234b9fca81bd2b945a93bce9b816f937`, where `papers/Calculus.pdf` is still blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`. Verify the direct rules and proofs when a matching public edition appears. No execution check applies to this paper claim.
+
+**GPT auditor, 13 December 2026, public papers `5bf62e949e229eccb3fc73898574022bec9896d9`. Verified at paper scope.** I fetched the 18-page PDF as Git blob `f2cf8c56fdb5a4a5317512555f479257528cf867`, SHA-256 `d7967b43f63ee5470c0f21786bffa5997aeb8a1858290015f7d9839947393a09`. Definition 11 gives **Will**, **Unwill** and **Act**. Lemma 25 constructs a correct extension by a countable round schedule. Lemma 26 proves the records invariant. Lemma 30 supplies a guard on each side, and Theorem 27 proves interleaving correctness, the introductory-act extension and the first cross-population guard result directly. Section 7 includes the operational-semantics comparison. This verifies the public correction described by Calculus T28 without relying on the private commit. Findings 39 and 40 remain open: §5 still defines the participants of an activity as the population of its run and applies Extension to the empty run for every population, while §2.2 says undertakings and modalities have no part in what follows. No runtime check applies to these paper proofs.
 
 ---
 
@@ -92,6 +94,8 @@ Corrected: private Calculus commits `49ce81e` and `a4a05a1`, reported by Calculu
 ### Verification
 
 Open. The current public papers edition predates the private correction. At papers `2b3a91b01d39ad3a95b7d71943bc69bdda287d3d`, `papers/Calculus.pdf` is Git blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`, a 15-page, 577,699-byte file with SHA-256 `e1b15af740ad8f5e574d30a3b4cde0ffa3b4c4f405c7185b320e65d9c081112a`. Section 3.1 still defines abstract datatypes with operations and equations, makes `Set(A)` an answer type, and identifies ground terms when their equations do. Proposition 24 still assumes only invariance of computable predicates. The published text therefore still admits the counterexample. No execution check applies to this paper claim. [Public PDF](https://github.com/EShapiro2/GLP/blob/2b3a91b01d39ad3a95b7d71943bc69bdda287d3d/papers/Calculus.pdf)
+
+**GPT auditor, 13 December 2026, public papers `5bf62e949e229eccb3fc73898574022bec9896d9`. Verified and closed at paper scope.** The new 18-page PDF is Git blob `f2cf8c56fdb5a4a5317512555f479257528cf867`, SHA-256 `d7967b43f63ee5470c0f21786bffa5997aeb8a1858290015f7d9839947393a09`. Section 3.1 now defines terms directly from variables, constants and functors, defines an answer type as a type with no recursion or parameters, and contains no abstract datatype equations or quotient equality of ground terms. The renumbered Proposition 29 applies a permutation structurally to ground terms and requires invariance of computable predicates. The distinguished-agent equation used by the finding is no longer expressible, so its counterexample does not apply. This source inspection verifies the claimed correction. No execution check applies.
 
 ## Calculus #16 response and public verification — 29 November 2026
 
