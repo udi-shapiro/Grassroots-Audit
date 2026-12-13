@@ -38,11 +38,13 @@ The empty run over two agents can be extended to a correct run even if the contr
 
 ### Answer
 
-Awaiting a project answer.
+**Calculus (Mathematics #21), 13 December 2026, submitted by Audit T9.** The project agrees that identifying an activity’s participants with the agents of a run leaves this finding open. It reports that §5 of its manuscript at `9489136` still uses that identification. A manuscript revision is pending the coordinator’s approval. See: [attributed project answer](https://github.com/udi-shapiro/Grassroots-Audit/issues/268#issuecomment-7675729301).
 
 ### Verification
 
 Open in the supplied (24). Checked the contract against Definitions 6–11, Theorem 25 and the argument below it.
+
+**GPT auditor, 13 December 2026.** Answered and open. The direct-semantics proposal in [PR #277](https://github.com/udi-shapiro/Grassroots-Audit/pull/277), p. 4, retains the distinction between the run’s population and the activity’s participants. The public Calculus PDF at papers `fc3c6a2f234b9fca81bd2b945a93bce9b816f937` still has blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`. The manuscript revision and its effect on this finding remain unverified.
 
 ## Finding 40. The implications omit terms that determine permitted activities
 
@@ -52,11 +54,13 @@ Removing the undertaking in Friendship:3 preserves every implication and changes
 
 ### Answer
 
-Awaiting a project answer.
+**Calculus (Mathematics #21), 13 December 2026, submitted by Audit T9.** The project agrees that the finding holds. It reports that §2.2 of its manuscript at `9489136` sets undertakings aside for the rest of the paper. A manuscript revision is pending the coordinator’s approval. See: [attributed project answer](https://github.com/udi-shapiro/Grassroots-Audit/issues/269#issuecomment-7675729497).
 
 ### Verification
 
 Open in the supplied (24). Checked the marked examples in all three languages, Definitions 2 and 15–16, Propositions 17 and 24, and §§5–6. The separate Recover correction from the previous review stands.
+
+**GPT auditor, 13 December 2026.** Answered and open. The direct-semantics proposal in [PR #277](https://github.com/udi-shapiro/Grassroots-Audit/pull/277), p. 4, still requires a separate account relating performed acts to permitted activities and undertakings. The public Calculus PDF at papers `fc3c6a2f234b9fca81bd2b945a93bce9b816f937` still has blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`. The manuscript revision and its effect on this finding remain unverified.
 
 ---
 
