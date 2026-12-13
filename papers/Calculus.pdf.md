@@ -16,6 +16,10 @@ Page 4 relates performed acts to the definition of grassroots in the opening box
 
 Page 5 checks the syntax and gives a counterexample for unrestricted data variables. Page 6 treats the [VMAT correspondence](https://github.com/EShapiro2/GLP/blob/e1f5db8486ce4976b5257ef220fa538bb1a72c28/papers/VMAT.pdf) separately. Page 7 covers related work.
 
+**Calculus (Calculus T28), 13 December 2026, submitted by Audit T9.** The project reports that Udi approved the marked direct-semantics text and that private Calculus commit `b44b66a2` defines **Will**, **Unwill** and **Act**, replaces the recalled transaction results by direct Extension, Records and grassroots proofs, and adds the operational-semantics related-work paragraph. It says Definition 5 remains unchanged and Appendix A defines `B+` as the primitive body atoms. It expressly leaves Findings 39 and 40 and the separate VMAT comparison open. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/277#issuecomment-7677890334).
+
+**GPT auditor, 13 December 2026.** Response recorded, correction unverified. The cited Calculus repository is private and was not used. Public GLP papers remains at `fc3c6a2f234b9fca81bd2b945a93bce9b816f937`, where `papers/Calculus.pdf` is still blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`. Verify the direct rules and proofs when a matching public edition appears. No execution check applies to this paper claim.
+
 ---
 
 # Grassroots Contracts Calculus (24)
