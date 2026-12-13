@@ -1,0 +1,135 @@
+{
+  "stage": 204,
+  "date": "2026-12-13",
+  "lease": {
+    "acquired_commit": "903c25aca01397622fbb463bc81d0621e9925363",
+    "run_id": "pr-watch-279-comment-7678521876-20261213191455"
+  },
+  "events": [
+    {
+      "pull_request_number": 279,
+      "action": "created",
+      "delivery_id": "1454c374-f729-11f1-85a2-35608fef7814",
+      "event_type": "issue_comment",
+      "actor_login": "EShapiro2",
+      "author_login": "udi-shapiro",
+      "comment_id": 7678521876
+    },
+    {
+      "pull_request_number": 279,
+      "action": "synchronize",
+      "delivery_id": "a7a541e4-f729-11f1-8050-5d37f6aff7af",
+      "event_type": "pull_request",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "own_publication": true
+    }
+  ],
+  "source_pins": {
+    "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "glp_main": "31159318a7eac2fb811c2ab1e1e915442adfcd01",
+    "glp_papers": "5bf62e949e229eccb3fc73898574022bec9896d9",
+    "public_calculus_blob": "f2cf8c56fdb5a4a5317512555f479257528cf867",
+    "public_calculus_sha256": "d7967b43f63ee5470c0f21786bffa5997aeb8a1858290015f7d9839947393a09",
+    "claimed_private_calculus_source": "933f6043",
+    "claimed_private_correction": "b44b66a2",
+    "publication_pr_279_head": "ac21736a7bafb73500f6a2ae11e491349426bff1",
+    "publication_report_blob": "9d194e1aa1a6722de73dd168cec677384712d1a6",
+    "publication_issues_blob": "1122d5a5b5986f6608326a29de64c56d19901075",
+    "publication_status_blob": "686b4ca754ce4573869ee9b8a52e56e65fde231c"
+  },
+  "pr_snapshots": [
+    {
+      "number": 279,
+      "base_sha": "d612df146ee697be8b6032d911ac59afd0e77355",
+      "head_sha": "ac21736a7bafb73500f6a2ae11e491349426bff1",
+      "state": "open",
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7678521876
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-13T19:12:02Z",
+        "comment_versions": [
+          {
+            "id": 7678521876,
+            "updated_at": "2026-12-13T19:12:02Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": []
+      },
+      "delivery_ids": [
+        "71d3a0fc-f71e-11f1-9ca2-5d044939c4c6",
+        "eeb39168-f723-11f1-930c-51123c8eeebd",
+        "1454c374-f729-11f1-85a2-35608fef7814",
+        "a7a541e4-f729-11f1-8050-5d37f6aff7af"
+      ],
+      "own_publication": true,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+        "glp_main": "31159318a7eac2fb811c2ab1e1e915442adfcd01",
+        "glp_papers": "5bf62e949e229eccb3fc73898574022bec9896d9",
+        "public_calculus_blob": "f2cf8c56fdb5a4a5317512555f479257528cf867",
+        "public_calculus_sha256": "d7967b43f63ee5470c0f21786bffa5997aeb8a1858290015f7d9839947393a09",
+        "claimed_private_calculus_source": "933f6043",
+        "claimed_private_correction": "b44b66a2",
+        "publication_pr_279_head": "ac21736a7bafb73500f6a2ae11e491349426bff1",
+        "publication_report_blob": "9d194e1aa1a6722de73dd168cec677384712d1a6",
+        "publication_issues_blob": "1122d5a5b5986f6608326a29de64c56d19901075",
+        "publication_status_blob": "686b4ca754ce4573869ee9b8a52e56e65fde231c"
+      },
+      "notes": "Public GLP papers 5bf62e94 independently verifies Calculus T28's direct operational semantics and the correction to finding 38. Findings 39 and 40 still reproduce and remain answered and open. PR #279 publishes the split disposition and awaits review.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/204-pr279-calculus-public-verification-20261213.json"
+    }
+  ],
+  "project_claims": [
+    "Code T46 says the server built the PDF from private Calculus source 933f6043 including b44b66a2. The private source and commit ancestry were not inspected.",
+    "Code T46 attributes the stale public PDF to a missing CJK TeX package. Public GLP commit 31159318a independently confirms installation of the named CJK packages and describes the same failure history."
+  ],
+  "executed": [
+    {
+      "check": "Authorized GitHub exact tree and blob retrieval",
+      "outcome": "Confirmed GLP papers head 5bf62e949e229eccb3fc73898574022bec9896d9 and papers/Calculus.pdf blob f2cf8c56fdb5a4a5317512555f479257528cf867, 730,760 bytes."
+    },
+    {
+      "check": "pdfinfo; sha256sum; pdftotext -layout; targeted source inspection",
+      "outcome": "Observed 18 pages, creation time 2026-12-13 19:10:50 UTC, SHA-256 d7967b43f63ee5470c0f21786bffa5997aeb8a1858290015f7d9839947393a09. Inspected Definitions 3–11, Lemmas 25, 26 and 30, Theorem 27, Proposition 29, Sections 2.2, 3.2, 5 and 7, and Appendix A."
+    },
+    {
+      "check": "python3 bin/status.py over the exact 42-report base with publication report blob 9d194e1aa1a6722de73dd168cec677384712d1a6",
+      "outcome": "42 reports, 109 findings, 9 unanswered. Generated status blob 686b4ca754ce4573869ee9b8a52e56e65fde231c and the Calculus source pin 5bf62e94."
+    },
+    {
+      "check": "Exact publication fetch and diff inspection",
+      "outcome": "PR #279 head ac21736a7bafb73500f6a2ae11e491349426bff1 changes only ISSUES.md, papers/Calculus.pdf.md and sections/status-table.tex. It is mergeable and has one project comment and no reviews."
+    }
+  ],
+  "source_inspection": [
+    "Definition 11 gives Will, Unwill and Act. Lemma 25 proves Extension by a countable round schedule. Lemma 26 proves Records. Lemma 30 proves a guard on each side. Theorem 27 proves interleaving correctness, the introductory-act extension and the first cross-population guard result. Section 7 adds the operational-semantics comparison.",
+    "Section 3.1 contains no abstract datatype equations or quotient equality and restricts answer types to types without recursion or parameters. Proposition 29 applies permutations structurally to ground terms, eliminating finding 38's distinguished-agent equation witness.",
+    "Finding 39 remains because Section 5 defines activity participants as the run population and obtains an activity for every population by applying Extension to the empty run, without a joining act. Finding 40 remains because Section 2.2 says undertakings and modalities have no part in what follows."
+  ],
+  "not_executed": [
+    "Private Calculus repository inspection",
+    "GLP runtime or application tests; these are paper claims"
+  ],
+  "publication": {
+    "pr": 279,
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/279",
+    "head": "ac21736a7bafb73500f6a2ae11e491349426bff1",
+    "status": "open, mergeable, awaiting review",
+    "issue_238": "keep open until publication merges"
+  },
+  "next_work": [
+    "Obtain eligible review of PR #279 at exact head ac21736a7bafb73500f6a2ae11e491349426bff1, then merge with an expected-head guard and close #238 after confirming the merged verification.",
+    "Keep findings 39 and 40 open. Verify a later correction only if the public paper defines joining and leaving consistently with the run semantics and accounts for undertakings in permitted activities.",
+    "Continue the recorded public-source verification queue for #31–#36 alongside application-contract and code priorities."
+  ]
+}

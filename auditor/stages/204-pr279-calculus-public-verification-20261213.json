@@ -1,0 +1,17 @@
+{
+  "stage": 204,
+  "date": "2026-12-13",
+  "title": "Public Calculus direct semantics and finding 38 verified",
+  "evidence": "auditor/evidence/204-pr279-calculus-public-verification-20261213.json",
+  "summary": {
+    "238": "Verified at public-paper scope; closure awaits merge of PR #279.",
+    "268": "Answered and open; still reproduced in the public paper.",
+    "269": "Answered and open; still reproduced in the public paper.",
+    "279": "Public GLP papers 5bf62e94 independently verifies Calculus T28's direct operational semantics and the correction to finding 38. Findings 39 and 40 still reproduce and remain answered and open. PR #279 publishes the split disposition and awaits review."
+  },
+  "next_work": [
+    "Obtain eligible review of PR #279 at exact head ac21736a7bafb73500f6a2ae11e491349426bff1, then merge with an expected-head guard and close #238 after confirming the merged verification.",
+    "Keep findings 39 and 40 open. Verify a later correction only if the public paper defines joining and leaving consistently with the run semantics and accounts for undertakings in permitted activities.",
+    "Continue the recorded public-source verification queue for #31–#36 alongside application-contract and code priorities."
+  ]
+}
