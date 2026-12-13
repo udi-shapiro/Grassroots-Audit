@@ -8,11 +8,13 @@ Reviewed manuscript: supplied Calculus (25), SHA-256 `b79d53d40f4d0257c2133669bf
 
 **[A direct operational semantics for Calculus](.review-files/Calculus_25_Direct_Operational_Semantics.pdf)**
 
-Define the transitions in §3.2 and prove their correspondence with VMAT in Appendix A. Two rules suffice. **Change** lets one agent revise its set of wills. **Act** applies a proper ground instance and removes the fulfilled intention from everyone who willed it. These rules preserve the runs and liveness of Definition 11 when intentions range over the classes represented in the population. [VMAT, Definitions 3 and 4](https://github.com/EShapiro2/GLP/blob/e1f5db8486ce4976b5257ef220fa538bb1a72c28/papers/VMAT.pdf)
+**Revised 13 December 2026.** Define the semantics in §3.2 by **Will**, **Unwill** and **Act**. Use the typed implications of §3.1, with positive primitive body atoms for Agent provenance and the edges of the implication graph. Pages 2–3 give the rules and direct proofs of Extension and Theorem 25.
 
-Replacing Change by **Will** and **Unwill** gives the same possible sequences of performed acts under the assumptions on pp. 2–3 of the report. The histories of consent differ. To describe an activity as a sequence of speech acts, record the instance performed and its speakers. Unfriend illustrates why the intention alone cannot identify them.
+Before the first act involving both populations, each side records only its own agents. The graph of the act has a component on each side. By Volition each side has a guard. This also explains why such an act cannot be enabled in an interleaving of independent runs. The proof on page 3 covers liveness, including a finite component whose last state persists.
 
-This proposal concerns the semantics in §§3.1–3.2, its use in §5 and the proofs in Appendix A. The report gives both proofs, checks the suggested syntax and supplies a paragraph for Related Work.
+Page 4 relates performed acts to the definition of grassroots in the opening box. A population need not have joined an activity. A contract can also have undertakings beyond the acts its implications permit. See [Finding 39](https://github.com/udi-shapiro/Grassroots-Audit/issues/268) and [Finding 40](https://github.com/udi-shapiro/Grassroots-Audit/issues/269).
+
+Page 5 checks the syntax and gives a counterexample for unrestricted data variables. Page 6 treats the [VMAT correspondence](https://github.com/EShapiro2/GLP/blob/e1f5db8486ce4976b5257ef220fa538bb1a72c28/papers/VMAT.pdf) separately. Page 7 covers related work.
 
 ---
 
