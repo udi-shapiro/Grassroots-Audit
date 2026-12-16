@@ -1,0 +1,9 @@
+#!/bin/bash
+# memo.sh <platform.glp> <out.glp>: memoises st_class by the exact class (local experiment).
+perl -0pe '
+s/^St ::= st\(Peer, App, Integer, Peers, Peers, Peers, Peers, Waits, Infos, /St ::= st(Peer, App, Integer, Peers, Peers, Peers, Peers, Waits, Cache, /m or die "St";
+s/(\nInfos ::= \[\] ; \[Info \| Infos\]\.\n)/$1Cache ::= cache(Infos, Memo).\nMemo ::= [] ; [MemoEntry | Memo].\nMemoEntry ::= m(Class, ClassRes).\nMemoFound ::= found(ClassRes) ; nomemo.\n/ or die "Infos";
+s/app\(G0\?, 0, unlocked, \[\]\), 0, \[\], \[\], \[\], \[\], \[\], \[\], \[\], \[\], \[\], ix\(/app(G0?, 0, unlocked, []), 0, [], [], [], [], [], cache([], []), [], [], [], ix(/ or die "init";
+s/(R\?, st\(Id\?, Ap\?, D\?, Se\?, Rc\?, ISe\?, IRc\?, W\?, Ca1\?, Pd\?, Pr\?, Hd\?, Ix\?, Rq\?\)\) :- ground\(Id\?\) \| )class_info\(C\?, Id\?, Ca\?, R, Ca1\)\./$1memo_class(C?, Id?, Ca?, R, Ca1)./ or die "st_class";
+s/(\nprocedure class_info\(Class\?, Peer\?, Infos\?, ClassRes, Infos\)\.)/\nprocedure memo_class(Class?, Peer?, Cache?, ClassRes, Cache).\nmemo_class(C, Id, cache(Is, Ms), R?, Ca1?) :- ground(C?), ground(Ms?) | memo_find(C?, Ms?, F), memo_class1(F?, C?, Id?, Is?, Ms?, R, Ca1).\n\nprocedure memo_find(Class?, Memo?, MemoFound).\nmemo_find(_, [], nomemo).\nmemo_find(C, [m(C1, R) | _], found(R?)) :- C? =?= C1? | true.\nmemo_find(C, [m(C1, _) | Ms], F?) :- C? =?\\= C1? | memo_find(C?, Ms?, F).\n\nprocedure memo_class1(MemoFound?, Class?, Peer?, Infos?, Memo?, ClassRes, Cache).\nmemo_class1(found(R), _, _, Is, Ms, R?, cache(Is?, Ms?)).\nmemo_class1(nomemo, C, Id, Is, Ms, R?, Ca1?) :- ground(C?) | class_info(C?, Id?, Is?, R0, Is1), memo_class2(R0?, C?, Is1?, Ms?, R, Ca1).\n\nprocedure memo_class2(ClassRes?, Class?, Infos?, Memo?, ClassRes, Cache).\nmemo_class2(R0, C, Is1, Ms, R0?, cache(Is1?, [m(C?, R0?) | Ms?])) :- ground(R0?) | true.\n$1/ or die "ci";
+' "$1" > "$2"

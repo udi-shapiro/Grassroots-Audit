@@ -1,0 +1,494 @@
+
+%% --- ship: a checkpoint, and a befriending, carry the sender's list (local extension, sfrec-sim/opt/ship.sh) ---
+%% The Calculus has no list place, so PR 144's Checkpoint is a marker and its contents go piece by piece.
+%% Here the act checkpoint(Bob, Alice) carries Alice's list in its commit, as GSG's Algorithm 4 has
+%% checkpoint(from, IR, L): the opener Alice puts her friends, custodians and threshold into the commit
+%% binding (b(val(ship_friend), p(X)), b(val(ship_custodian), p(C)), b(val(ship_threshold), n(N)), ship_out; values the binding already has, so no type changes), and Bob, the receiver, takes them out
+%% (ship_split) and adopts what is missing (ship_in): records_friend(Alice, X) for each friend X of Alice
+%% (observer heal), records_custodian(Alice, C) and records_threshold(Alice, N) (her identity record),
+%% and, where X is Bob himself and Bob has suffered a state loss, friend(Alice) (the direct heal), with
+%% recovered(Alice) where it was missing.  The marker checkpoint(Alice) is kept once.
+
+procedure ship_out(Class?, Peer?, GAtoms?, Binding?, Binding).
+ship_out(vouch(Cu, Wn, X), Id, S, W, W1?) :- ground(Cu?), ground(Id?) | same(Cu?, Id?, Me), ship_learn_out(Me?, X?, Wn?, S?, W?, W1).
+ship_out(accept(B, Wn, X), Id, S, W, W1?) :- ground(B?), ground(Id?) | same(B?, Id?, Me), ship_rebind_out(Me?, Wn?, X?, S?, W?, W1).
+ship_out(C, Id, S, W, W1?) :- otherwise | ship_to(C?, Id?, To), ship_out0(To?, S?, W?, W1).
+
+procedure ship_out0(ShipTo?, GAtoms?, Binding?, Binding).
+ship_out0(to(_), S, W, W1?) :- ship_out1(yes, S?, W?, W1).
+ship_out0(none, _, W, W?).
+
+%% Who ships to whom.  The opener of checkpoint(Bob, Alice) is Alice, and she ships to Bob.  befriend(A, B)
+%% ships the opener's list to the other, so a new friend gets the record at once, in the act that makes
+%% the friendship (the record PR 144 sent as Send record and Send threshold); the other's list comes back
+%% in the checkpoint its app sends a new friend first.
+ShipTo ::= to(Peer) ; none.
+procedure ship_to(Class?, Peer?, ShipTo).
+ship_to(checkpoint(R, Sn), Id, T?) :- ground(R?), ground(Sn?), ground(Id?) | same(Sn?, Id?, Me), ship_to1(Me?, R?, T).
+ship_to(befriend(A, B), Id, T?) :- ground(A?), ground(B?), ground(Id?) | same(A?, Id?, MeA), ship_pair(MeA?, A?, B?, Id?, T).
+ship_to(accept(B, Wn, _), Id, T?) :- ground(B?), ground(Id?) | same(B?, Id?, Me), ship_to1(Me?, Wn?, T).
+ship_to(_, _, none) :- otherwise | true.
+
+procedure ship_to1(YesNo?, Peer?, ShipTo).
+ship_to1(yes, R, to(R?)).
+ship_to1(no, _, none).
+
+%% ship_pair(Id is A?, A, B, Id, the other): the other party of befriend(A, B), from either side.
+procedure ship_pair(YesNo?, Peer?, Peer?, Peer?, ShipTo).
+ship_pair(yes, _, B, _, to(B?)).
+ship_pair(no, A, B, Id, T?) :- ground(B?), ground(Id?) | same(B?, Id?, MeB), ship_to1(MeB?, A?, T).
+
+procedure ship_out1(YesNo?, GAtoms?, Binding?, Binding).
+ship_out1(no, _, W, W?).
+ship_out1(yes, S, W, W1?) :- ground(S?) | ship_list(S?, Es), ship_pairs(S?, S?, Ps), ship_pairs_b(Ps?, Bs), app(W?, Es?, W0), app(W0?, Bs?, W1).
+
+procedure ship_list(GAtoms?, Binding).
+ship_list([], []).
+ship_list([g(N, Vs) | Gs], Es?) :- ground(N?), ground(Vs?) | ship_key(N?, K), ship_keep(K?, Vs?, Gs?, Es).
+
+procedure ship_keep(Constant?, Vals?, GAtoms?, Binding).
+ship_keep(none, _, Gs, Es?) :- ship_list(Gs?, Es).
+ship_keep(K, [V], Gs, [b(val(K?), V?) | Es?]) :- otherwise | ship_list(Gs?, Es).
+ship_keep(_, _, Gs, Es?) :- otherwise | ship_list(Gs?, Es).
+
+procedure ship_key(Constant?, Constant).
+ship_key(friend, none).
+ship_key(custodian, ship_custodian).
+ship_key(threshold, ship_threshold).
+ship_key(_, none) :- otherwise | true.
+
+procedure ship_split(Binding?, Binding, GAtoms).
+ship_split([], [], []).
+ship_split([b(val(ship_fep), X), b(val(ship_fepn), N) | Bs], W?, [g(fep, [X?, N?]) | Gs?]) :- ship_split(Bs?, W, Gs).
+ship_split([b(val(ship_epoch), N) | Bs], W?, [g(ship_epoch, [N?]) | Gs?]) :- ship_split(Bs?, W, Gs).
+ship_split([b(val(ship_learn), V) | Bs], W?, [g(learn, [V?]) | Gs?]) :- ship_split(Bs?, W, Gs).
+ship_split([b(val(ship_friend), V) | Bs], W?, [g(friend, [V?]) | Gs?]) :- ship_split(Bs?, W, Gs).
+ship_split([b(val(ship_custodian), V) | Bs], W?, [g(custodian, [V?]) | Gs?]) :- ship_split(Bs?, W, Gs).
+ship_split([b(val(ship_threshold), V) | Bs], W?, [g(threshold, [V?]) | Gs?]) :- ship_split(Bs?, W, Gs).
+ship_split([B | Bs], [B? | W?], Gs?) :- otherwise | ship_split(Bs?, W, Gs).
+
+procedure ship_in(Class?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_in(checkpoint(R, Sn), Id, Gs, S, S1?) :- ground(R?), ground(Sn?), ground(Id?), ground(Gs?), ground(S?) | same(R?, Id?, Me), ship_in1(Me?, Sn?, Id?, Gs?, S?, S2), ship_mark(Me?, Sn?, S2?, S1).
+ship_in(befriend(A, B), Id, Gs, S, S1?) :- ground(A?), ground(B?), ground(Id?), ground(Gs?), ground(S?) | same(A?, Id?, MeA), ship_pair(MeA?, A?, B?, Id?, F), ship_in2(F?, Id?, Gs?, S?, S1).
+ship_in(vouch(Cu, Wn, X), Id, Gs, S, S1?) :- ground(Wn?), ground(Id?) | same(Wn?, Id?, Me), ship_learn_in(Me?, Cu?, X?, Wn?, Gs?, S?, S1).
+ship_in(accept(B, Wn, _), Id, Gs, S, S1?) :- ground(Wn?), ground(Id?) | same(Wn?, Id?, Me), ship_rebind_in(Me?, B?, Id?, Gs?, S?, S1).
+ship_in(_, _, _, S, S?) :- otherwise | true.
+
+procedure ship_in2(ShipTo?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_in2(to(Sn), Id, Gs, S, S1?) :- ship_in1(yes, Sn?, Id?, Gs?, S?, S1).
+ship_in2(none, _, _, S, S?).
+
+%% The marker checkpoint(Alice), kept once, for a checkpoint only.
+procedure ship_mark(YesNo?, Peer?, GAtoms?, GAtoms).
+ship_mark(yes, Sn, S, S1?) :- ship_once(g(checkpoint, [p(Sn?)]), S?, S1).
+ship_mark(no, _, S, S?).
+
+procedure ship_in1(YesNo?, Peer?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_in1(no, _, _, _, S, S?).
+ship_in1(yes, Sn, Id, Gs, S, S1?) :- ground(Sn?), ground(Id?), ground(S?), ground(Gs?) | mem(g(state_loss, []), S?, Lost), mem(g(friend, [p(Sn?)]), S?, Had), ship_atoms(Gs?, Sn?, Id?, Lost?, As), ship_add(As?, S?, S0), ship_fold(Gs?, Sn?, Id?, S0?, S0b), ship_healed(Had?, Sn?, S0b?, S1).
+
+%% recovered(Alice) marks a friendship the checkpoint gave back: friend(Alice) absent before, present after.
+procedure ship_healed(YesNo?, Peer?, GAtoms?, GAtoms).
+ship_healed(yes, _, S, S?).
+ship_healed(no, Sn, S, S1?) :- ground(Sn?), ground(S?) | mem(g(friend, [p(Sn?)]), S?, Now), ship_healed1(Now?, Sn?, S?, S1).
+
+procedure ship_healed1(YesNo?, Peer?, GAtoms?, GAtoms).
+ship_healed1(yes, Sn, S, S1?) :- ship_add([g(recovered, [p(Sn?)])], S?, S1).
+ship_healed1(no, _, S, S?).
+
+procedure ship_atoms(GAtoms?, Peer?, Peer?, YesNo?, GAtoms).
+ship_atoms([], _, _, _, []).
+ship_atoms([g(friend, [p(X)]) | Gs], Sn, Id, Lost, As?) :- ground(X?), ground(Sn?), ground(Id?), ground(Lost?) | same(X?, Id?, Me), ship_friend(Me?, Lost?, Sn?, X?, A1), ship_atoms(Gs?, Sn?, Id?, Lost?, A2), app(A1?, A2?, As).
+ship_atoms([g(custodian, [C]) | Gs], Sn, Id, Lost, [g(records_custodian, [p(Sn?), C?]) | As?]) :- ground(Sn?) | ship_atoms(Gs?, Sn?, Id?, Lost?, As).
+ship_atoms([g(threshold, [N]) | Gs], Sn, Id, Lost, [g(records_threshold, [p(Sn?), N?]) | As?]) :- ground(Sn?) | ship_atoms(Gs?, Sn?, Id?, Lost?, As).
+ship_atoms([_ | Gs], Sn, Id, Lost, As?) :- otherwise | ship_atoms(Gs?, Sn?, Id?, Lost?, As).
+
+procedure ship_friend(YesNo?, YesNo?, Peer?, Peer?, GAtoms).
+ship_friend(yes, yes, Sn, _, [g(friend, [p(Sn?)])]).
+ship_friend(yes, no, _, _, []).
+ship_friend(no, _, Sn, X, [g(records_friend, [p(Sn?), p(X?)])]).
+
+procedure ship_add(GAtoms?, GAtoms?, GAtoms).
+ship_add([], S, S?).
+ship_add([A | As], S, S1?) :- ground(A?), ground(S?) | mem(A?, S?, In), ship_add1(In?, A?, As?, S?, S1).
+
+procedure ship_add1(YesNo?, GAtom?, GAtoms?, GAtoms?, GAtoms).
+ship_add1(yes, _, As, S, S1?) :- ship_add(As?, S?, S1).
+ship_add1(no, A, As, S, S1?) :- ship_add(As?, [A? | S?], S1).
+
+procedure ship_once(GAtom?, GAtoms?, GAtoms).
+ship_once(A, S, S1?) :- ground(A?), ground(S?) | mem(A?, S?, In), remove_all(A?, S?, S0), ship_once1(In?, A?, S0?, S1).
+
+procedure ship_once1(YesNo?, GAtom?, GAtoms?, GAtoms).
+ship_once1(yes, A, S, [A? | S?]).
+ship_once1(no, _, S, S?).
+
+%% --- the sender's notes (ship_notes): Alice's checkpoint to Bob is her record for him, so she notes what it
+%% gave him, as Tell, Send record and Send threshold would: told(Bob, X) for each friend X of hers but Bob,
+%% sent_custodian(Bob, C) and sent_threshold(Bob, N).  A Tell to Bob of a friend already in a checkpoint then
+%% never opens (it requires the note absent), and Send record and Send threshold are gone from the contract:
+%% the checkpoint the app sends a new friend first carries the record in one act.
+procedure ship_notes(Class?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_notes(C, Id, S, S1, S2?) :- ground(C?), ground(Id?), ground(S?) | ship_to(C?, Id?, To), ship_notes0(To?, S?, S1?, S2).
+
+procedure ship_notes0(ShipTo?, GAtoms?, GAtoms?, GAtoms).
+ship_notes0(to(R), S, S1, S2?) :- ship_notes1(yes, R?, S?, S1?, S2).
+ship_notes0(none, _, S1, S1?).
+
+procedure ship_notes1(YesNo?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_notes1(no, _, _, S1, S1?).
+ship_notes1(yes, R, S, S1, S2?) :- ship_note_atoms(S?, R?, Ns), ship_add(Ns?, S1?, S2).
+
+procedure ship_note_atoms(GAtoms?, Peer?, GAtoms).
+ship_note_atoms([], _, []).
+ship_note_atoms([g(friend, [p(X)]) | Gs], R, Ns?) :- ground(X?), ground(R?) | same(X?, R?, Self), ship_told(Self?, R?, X?, N1), ship_note_atoms(Gs?, R?, N2), app(N1?, N2?, Ns).
+ship_note_atoms([g(custodian, [C]) | Gs], R, [g(sent_custodian, [p(R?), C?]) | Ns?]) :- ground(R?) | ship_note_atoms(Gs?, R?, Ns).
+ship_note_atoms([g(threshold, [N]) | Gs], R, [g(sent_threshold, [p(R?), N?]) | Ns?]) :- ground(R?) | ship_note_atoms(Gs?, R?, Ns).
+ship_note_atoms([_ | Gs], R, Ns?) :- otherwise | ship_note_atoms(Gs?, R?, Ns).
+
+procedure ship_told(YesNo?, Peer?, Peer?, GAtoms).
+ship_told(yes, _, _, []).
+ship_told(no, R, X, [g(told, [p(R?), p(X?)])]).
+
+%% --- both lists at once in a befriending (ship_vote, ship_back): the opener's list goes in the commit, as
+%% above, and the other party's goes back in its vote yes, as atoms ship_friend(X), ship_custodian(C),
+%% ship_threshold(N) added to the atoms a vote yes already carries (yes(Bindings, GAtoms)); no condition
+%% names those predicates, so the vote decides nothing differently.  At the commit the opener adopts them
+%% (ship_back), and the other party, at the outcome, notes what its vote gave (ship_notes).  So both new
+%% friends hold each other's identity record from the act that makes the friendship, as friend_request
+%% and accept carrying my_IR would in GSG's Algorithm 2.
+procedure ship_vote(Class?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_vote(befriend(A, B), Id, S, Gs, Gs1?) :- ground(S?) | ship_gatoms(S?, Es), ship_pairs(S?, S?, Ps), ship_pairs_v(Ps?, Vs), ship_to(befriend(A?, B?), Id?, T), ship_myep(T?, S?, Ev), app(Gs?, Es?, G0), app(G0?, Vs?, G1), app(G1?, [g(ship_epoch, [n(Ev?)])], Gs1).
+ship_vote(_, _, _, Gs, Gs?) :- otherwise | true.
+
+procedure ship_gatoms(GAtoms?, GAtoms).
+ship_gatoms([], []).
+ship_gatoms([g(custodian, Vs) | Gs], [g(ship_custodian, Vs?) | Es?]) :- ship_gatoms(Gs?, Es).
+ship_gatoms([g(threshold, Vs) | Gs], [g(ship_threshold, Vs?) | Es?]) :- ship_gatoms(Gs?, Es).
+ship_gatoms([_ | Gs], Es?) :- otherwise | ship_gatoms(Gs?, Es).
+
+procedure ship_unvote(GAtoms?, GAtoms).
+ship_unvote([], []).
+ship_unvote([g(ship_fep, Vs) | Gs], [g(fep, Vs?) | Es?]) :- ship_unvote(Gs?, Es).
+ship_unvote([g(ship_friend, Vs) | Gs], [g(friend, Vs?) | Es?]) :- ship_unvote(Gs?, Es).
+ship_unvote([g(ship_custodian, Vs) | Gs], [g(custodian, Vs?) | Es?]) :- ship_unvote(Gs?, Es).
+ship_unvote([g(ship_threshold, Vs) | Gs], [g(threshold, Vs?) | Es?]) :- ship_unvote(Gs?, Es).
+ship_unvote([_ | Gs], Es?) :- otherwise | ship_unvote(Gs?, Es).
+
+ShipGot ::= got(Peer, GAtoms) ; nogot.
+procedure ship_back(Class?, Attempt?, Peer?, Recs?, GAtoms?, GAtoms).
+ship_back(befriend(_, _), At, Id, R, S, S1?) :- ground(At?), ground(R?) | ship_got(R?, At?, G), ship_back1(G?, Id?, S?, S1).
+ship_back(_, _, _, _, S, S?) :- otherwise | true.
+
+procedure ship_back1(ShipGot?, Peer?, GAtoms?, GAtoms).
+ship_back1(nogot, _, S, S?).
+ship_back1(got(F, Gs), Id, S, S1?) :- ship_unvote(Gs?, Ls), ship_in1(yes, F?, Id?, Ls?, S?, S1).
+
+procedure ship_got(Recs?, Attempt?, ShipGot).
+ship_got([], _, nogot).
+ship_got([got(A, F, yes(_, Gs)) | _], At, got(F?, Gs?)) :- A? =?= At? | true.
+ship_got([_ | R], At, G?) :- otherwise | ship_got(R?, At?, G).
+
+%% --- epochs (GSG, Algorithms 1-4; implementation outside the contract, as the contract has none) ---
+%% epoch(X, E): the agent's epoch with X, FMap[X].epoch, odd while the friendship is active, kept after it
+%% ends.  rec_epoch(Y, X, E): the epoch of Y's friendship with X it records, FoFMap[Y][X].epoch.
+%% A befriending raises the epoch to the next odd number above both sides' (the other's comes in its vote),
+%% an end of friendship to the next even one; the opener ships it in the commit (ship_epoch) and both set it.
+%% A list (checkpoint, befriending) carries every epoch the sender has, ended ones included, as pairs
+%% ship_fep X, ship_fepn E; the receiver adopts a pair only where its epoch is newer (should_update):
+%% about itself, the direct heal (odd: friend again; even: the friendship ended), about another, the observer
+%% heal (records_friend added for odd, dropped for even).
+procedure ship_pairs(GAtoms?, GAtoms?, GAtoms).
+ship_pairs([], _, []).
+ship_pairs([g(epoch, [p(X), n(E)]) | Gs], S, [g(fep, [p(X?), n(E?)]) | Ps?]) :- ship_pairs(Gs?, S?, Ps).
+ship_pairs([g(friend, [p(X)]) | Gs], S, Ps?) :- ground(X?), ground(S?) | ship_ep(S?, X?, M), ship_pair1(M?, X?, Gs?, S?, Ps).
+ship_pairs([_ | Gs], S, Ps?) :- otherwise | ship_pairs(Gs?, S?, Ps).
+
+%% a friend with no epoch atom (befriended before epochs were kept) is shipped at epoch 1.
+procedure ship_pair1(Integer?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_pair1(0, X, Gs, S, [g(fep, [p(X?), n(1)]) | Ps?]) :- ship_pairs(Gs?, S?, Ps).
+ship_pair1(M, _, Gs, S, Ps?) :- M? > 0 | ship_pairs(Gs?, S?, Ps).
+
+procedure ship_pairs_b(GAtoms?, Binding).
+ship_pairs_b([], []).
+ship_pairs_b([g(fep, [X, N]) | Ps], [b(val(ship_fep), X?), b(val(ship_fepn), N?) | Bs?]) :- ship_pairs_b(Ps?, Bs).
+ship_pairs_b([_ | Ps], Bs?) :- otherwise | ship_pairs_b(Ps?, Bs).
+
+procedure ship_pairs_v(GAtoms?, GAtoms).
+ship_pairs_v([], []).
+ship_pairs_v([g(fep, Vs) | Ps], [g(ship_fep, Vs?) | Qs?]) :- ship_pairs_v(Ps?, Qs).
+ship_pairs_v([_ | Ps], Qs?) :- otherwise | ship_pairs_v(Ps?, Qs).
+
+procedure ship_myep(ShipTo?, GAtoms?, Integer).
+ship_myep(to(O), S, E?) :- ship_ep(S?, O?, E).
+ship_myep(none, _, 0).
+
+%% ship_ep(S, X, E): the epoch with X, 0 where there is none.
+procedure ship_ep(GAtoms?, Peer?, Integer).
+ship_ep([], _, 0).
+ship_ep([g(epoch, [p(Y), n(E)]) | _], X, E?) :- Y? =?= X? | true.
+ship_ep([_ | Gs], X, E?) :- otherwise | ship_ep(Gs?, X?, E).
+
+procedure ship_setep(GAtoms?, Peer?, Integer?, GAtoms).
+ship_setep(S, X, E, [g(epoch, [p(X?), n(E?)]) | S1?]) :- ground(X?) | ship_dropep(S?, X?, S1).
+
+procedure ship_dropep(GAtoms?, Peer?, GAtoms).
+ship_dropep([], _, []).
+ship_dropep([g(epoch, [p(Y), _]) | Gs], X, S?) :- Y? =?= X? | ship_dropep(Gs?, X?, S).
+ship_dropep([G | Gs], X, [G? | S?]) :- otherwise | ship_dropep(Gs?, X?, S).
+
+procedure ship_rep(GAtoms?, Peer?, Peer?, Integer).
+ship_rep([], _, _, 0).
+ship_rep([g(rec_epoch, [p(A), p(B), n(E)]) | _], Y, X, E?) :- A? =?= Y?, B? =?= X? | true.
+ship_rep([_ | Gs], Y, X, E?) :- otherwise | ship_rep(Gs?, Y?, X?, E).
+
+procedure ship_setrep(GAtoms?, Peer?, Peer?, Integer?, GAtoms).
+ship_setrep(S, Y, X, E, [g(rec_epoch, [p(Y?), p(X?), n(E?)]) | S1?]) :- ground(Y?), ground(X?) | ship_droprep(S?, Y?, X?, S1).
+
+procedure ship_droprep(GAtoms?, Peer?, Peer?, GAtoms).
+ship_droprep([], _, _, []).
+ship_droprep([g(rec_epoch, [p(A), p(B), _]) | Gs], Y, X, S?) :- A? =?= Y?, B? =?= X? | ship_droprep(Gs?, Y?, X?, S).
+ship_droprep([G | Gs], Y, X, [G? | S?]) :- otherwise | ship_droprep(Gs?, Y?, X?, S).
+
+%% ship_fold(Gs, Sender, Me, S, S1): adopt the newer pairs of a list.
+procedure ship_fold(GAtoms?, Peer?, Peer?, GAtoms?, GAtoms).
+ship_fold([], _, _, S, S?).
+ship_fold([g(fep, [p(X), n(E)]) | Gs], Sn, Id, S, S2?) :- ground(X?), ground(Id?), ground(Sn?), integer(E?) | same(X?, Id?, Me), ship_fep(Me?, Sn?, X?, E?, S?, S1), ship_fold(Gs?, Sn?, Id?, S1?, S2).
+ship_fold([_ | Gs], Sn, Id, S, S1?) :- otherwise | ship_fold(Gs?, Sn?, Id?, S?, S1).
+
+procedure ship_fep(YesNo?, Peer?, Peer?, Integer?, GAtoms?, GAtoms).
+ship_fep(yes, Sn, _, E, S, S1?) :- ground(S?), ground(Sn?) | ship_ep(S?, Sn?, M), ship_newer(M?, E?, N), ship_direct(N?, Sn?, E?, S?, S1).
+ship_fep(no, Sn, X, E, S, S1?) :- ground(S?), ground(Sn?), ground(X?) | ship_rep(S?, Sn?, X?, M), ship_newer(M?, E?, N), ship_observe(N?, Sn?, X?, E?, S?, S1).
+
+procedure ship_newer(Integer?, Integer?, YesNo).
+ship_newer(M, E, yes) :- E? > M? | true.
+ship_newer(_, _, no) :- otherwise | true.
+
+procedure ship_direct(YesNo?, Peer?, Integer?, GAtoms?, GAtoms).
+ship_direct(no, _, _, S, S?).
+ship_direct(yes, Sn, E, S, S1?) :- integer(E?), ground(Sn?) | ship_setep(S?, Sn?, E?, S0), P := E? mod 2, ship_direct1(P?, Sn?, S0?, S1).
+
+procedure ship_direct1(Integer?, Peer?, GAtoms?, GAtoms).
+ship_direct1(1, Sn, S, S1?) :- ship_add([g(friend, [p(Sn?)])], S?, S1).
+ship_direct1(0, Sn, S, S1?) :- remove_all(g(friend, [p(Sn?)]), S?, S1).
+
+procedure ship_observe(YesNo?, Peer?, Peer?, Integer?, GAtoms?, GAtoms).
+ship_observe(no, _, _, _, S, S?).
+ship_observe(yes, Sn, X, E, S, S1?) :- integer(E?), ground(Sn?), ground(X?), ground(S?) | ship_setrep(S?, Sn?, X?, E?, S0), P := E? mod 2, ship_observe1(P?, Sn?, X?, S0?, S2), ship_ep(S?, X?, Mx), ship_mirror(Mx?, X?, Sn?, E?, S2?, S1).
+
+%% update_fofmap writes both FoFMap[Sn][X] and FoFMap[X][Sn] (GSG Algorithm 1); the mirror is kept here
+%% only where X is one of the agent's own friends or past friends (it has an epoch with X), as FoFMap is
+%% "for each direct friend, a map of their friends".
+procedure ship_mirror(Integer?, Peer?, Peer?, Integer?, GAtoms?, GAtoms).
+ship_mirror(0, _, _, _, S, S?).
+ship_mirror(M, X, Sn, E, S, S1?) :- M? > 0, ground(X?), ground(Sn?), ground(S?) | ship_rep(S?, X?, Sn?, R), ship_newer(R?, E?, N), ship_observe2(N?, X?, Sn?, E?, S?, S1).
+
+procedure ship_observe2(YesNo?, Peer?, Peer?, Integer?, GAtoms?, GAtoms).
+ship_observe2(no, _, _, _, S, S?).
+ship_observe2(yes, X, Sn, E, S, S1?) :- integer(E?), ground(X?), ground(Sn?) | ship_setrep(S?, X?, Sn?, E?, S0), P := E? mod 2, ship_observe1(P?, X?, Sn?, S0?, S1).
+
+procedure ship_observe1(Integer?, Peer?, Peer?, GAtoms?, GAtoms).
+ship_observe1(1, Sn, X, S, S1?) :- ship_add([g(records_friend, [p(Sn?), p(X?)])], S?, S1).
+ship_observe1(0, Sn, X, S, S1?) :- remove_all(g(records_friend, [p(Sn?), p(X?)]), S?, S1).
+
+%% --- the epoch an act sets, at its opener (ship_epval), shipped in the commit (ship_epw) and set there and
+%% at the other party (ship_epo, ship_epin).  befriend: the next odd above both sides' epochs (the other's in
+%% its vote); unfriend: the next even above the opener's; accept(Bob, Alicia, Alice): Bob's epoch with Alice,
+%% which Alicia takes for her friendship with Bob (the rename keeps the epoch, GSG Algorithm 7).
+ShipEp ::= ep(Peer, Integer) ; noep.
+procedure ship_epval(Class?, Attempt?, Peer?, GAtoms?, Recs?, ShipEp).
+ship_epval(befriend(A, B), At, Id, S, R, V?) :- ground(A?), ground(B?), ground(Id?), ground(S?), ground(R?), ground(At?) | ship_to(befriend(A?, B?), Id?, T), ship_epval_b(T?, At?, S?, R?, V).
+ship_epval(unfriend(A, B), _, Id, S, _, V?) :- ground(A?), ground(B?), ground(Id?), ground(S?) | ship_to(befriend(A?, B?), Id?, T), ship_epval_u(T?, S?, V).
+ship_epval(accept(B, W, X), _, Id, S, _, V?) :- ground(B?), ground(W?), ground(X?), ground(Id?), ground(S?) | same(B?, Id?, Me), ship_epval_a(Me?, W?, X?, S?, V).
+%% tell(Alice, Carol, Bob), tell_end(Alice, Carol, Bob): Alice's epoch with Bob, for Carol's record (GSG stream_update(from, f, epoch)).
+ship_epval(tell(X, Z, Y), _, Id, S, _, V?) :- ground(X?), ground(Id?), ground(S?) | same(X?, Id?, Me), ship_epval_t(Me?, Z?, Y?, S?, V).
+ship_epval(tell_end(X, Z, Y), _, Id, S, _, V?) :- ground(X?), ground(Id?), ground(S?) | same(X?, Id?, Me), ship_epval_t(Me?, Z?, Y?, S?, V).
+ship_epval(_, _, _, _, _, noep) :- otherwise | true.
+
+procedure ship_epval_t(YesNo?, Peer?, Peer?, GAtoms?, ShipEp).
+ship_epval_t(no, _, _, _, noep).
+ship_epval_t(yes, Z, Y, S, V?) :- ship_ep(S?, Y?, E), ship_epval_t1(E?, Z?, V).
+procedure ship_epval_t1(Integer?, Peer?, ShipEp).
+ship_epval_t1(0, _, noep).
+ship_epval_t1(E, Z, ep(Z?, E?)) :- E? > 0 | true.
+
+procedure ship_epval_b(ShipTo?, Attempt?, GAtoms?, Recs?, ShipEp).
+ship_epval_b(none, _, _, _, noep).
+ship_epval_b(to(O), At, S, R, ep(O?, E?)) :- ground(O?), ground(S?) | ship_ep(S?, O?, M1), ship_got(R?, At?, G), ship_voted_ep(G?, M2), ship_max(M1?, M2?, M), ship_next_odd(M?, E).
+
+procedure ship_voted_ep(ShipGot?, Integer).
+ship_voted_ep(nogot, 0).
+ship_voted_ep(got(_, Gs), E?) :- ship_epoch_in(Gs?, E).
+
+procedure ship_epoch_in(GAtoms?, Integer).
+ship_epoch_in([], 0).
+ship_epoch_in([g(ship_epoch, [n(E)]) | _], E?).
+ship_epoch_in([_ | Gs], E?) :- otherwise | ship_epoch_in(Gs?, E).
+
+procedure ship_epval_u(ShipTo?, GAtoms?, ShipEp).
+ship_epval_u(none, _, noep).
+ship_epval_u(to(O), S, ep(O?, E?)) :- ground(O?) | ship_ep(S?, O?, M), ship_next_even(M?, E).
+
+procedure ship_epval_a(YesNo?, Peer?, Peer?, GAtoms?, ShipEp).
+ship_epval_a(no, _, _, _, noep).
+ship_epval_a(yes, W, X, S, ep(W?, E?)) :- ship_ep(S?, X?, M), ship_at_least1(M?, E).
+
+procedure ship_max(Integer?, Integer?, Integer).
+ship_max(A, B, A?) :- A? >= B? | true.
+ship_max(A, B, B?) :- A? < B? | true.
+
+procedure ship_next_odd(Integer?, Integer).
+ship_next_odd(M, E?) :- integer(M?) | P := M? mod 2, ship_next_odd1(P?, M?, E).
+procedure ship_next_odd1(Integer?, Integer?, Integer).
+ship_next_odd1(0, M, E?) :- E := M? + 1.
+ship_next_odd1(1, M, E?) :- E := M? + 2.
+
+procedure ship_next_even(Integer?, Integer).
+ship_next_even(M, E?) :- integer(M?) | P := M? mod 2, ship_next_even1(P?, M?, E).
+procedure ship_next_even1(Integer?, Integer?, Integer).
+ship_next_even1(1, M, E?) :- E := M? + 1.
+ship_next_even1(0, M, E?) :- E := M? + 2.
+
+procedure ship_at_least1(Integer?, Integer).
+ship_at_least1(0, 1).
+ship_at_least1(M, M?) :- M? > 0 | true.
+
+%% ship_epw(V, W, W1): the epoch in the commit binding.
+procedure ship_epw(ShipEp?, Binding?, Binding).
+ship_epw(noep, W, W?).
+ship_epw(ep(_, E), W, W1?) :- app(W?, [b(val(ship_epoch), n(E?))], W1).
+
+%% ship_epo(Class, V, Id, S, S1): at the opener: befriend, unfriend set the epoch with the other; accept
+%% renames Alice to Alicia in all Bob's records, the epoch included (GSG Algorithm 7, on_new_identity).
+procedure ship_epo(Class?, ShipEp?, Peer?, GAtoms?, GAtoms).
+ship_epo(accept(B, W, X), _, Id, S, S1?) :- ground(B?), ground(Id?) | same(B?, Id?, Me), ship_rename_if(Me?, full, X?, W?, S?, S1).
+ship_epo(tell(_, _, _), _, _, S, S?).
+ship_epo(tell_end(_, _, _), _, _, S, S?).
+ship_epo(_, ep(O, E), _, S, S1?) :- otherwise | ship_setep(S?, O?, E?, S1).
+ship_epo(_, noep, _, S, S?) :- otherwise | true.
+
+%% ship_epin(Class, Id, Gs, S, S1): at the other party, from the commit: the epoch the opener set.
+%% tell_change(Bob, Carol, Alice, Alicia): Carol renames Alice to Alicia where she records Alice as a
+%% friend of another (FoFMap[r][old], and the custodian lists).
+procedure ship_epin(Class?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_epin(befriend(A, B), Id, Gs, S, S1?) :- ground(A?), ground(B?), ground(Id?) | ship_to(befriend(A?, B?), Id?, T), ship_epoch_in(Gs?, E), ship_epin1(T?, E?, S?, S1).
+ship_epin(unfriend(A, B), Id, Gs, S, S1?) :- ground(A?), ground(B?), ground(Id?) | ship_to(befriend(A?, B?), Id?, T), ship_epoch_in(Gs?, E), ship_epin1(T?, E?, S?, S1).
+ship_epin(accept(B, W, _), Id, Gs, S, S1?) :- ground(B?), ground(W?), ground(Id?) | same(W?, Id?, Me), ship_to1(Me?, B?, T), ship_epoch_in(Gs?, E), ship_epin1(T?, E?, S?, S1).
+ship_epin(tell_change(_, C, X, W), Id, _, S, S1?) :- ground(C?), ground(Id?) | same(C?, Id?, Me), ship_rename_if(Me?, observed, X?, W?, S?, S1).
+ship_epin(tell(X, Z, Y), Id, Gs, S, S1?) :- ground(Z?), ground(Id?) | same(Z?, Id?, Me), ship_epoch_in(Gs?, E), ship_epin_t(Me?, X?, Y?, E?, S?, S1).
+ship_epin(tell_end(X, Z, Y), Id, Gs, S, S1?) :- ground(Z?), ground(Id?) | same(Z?, Id?, Me), ship_epoch_in(Gs?, E), ship_epin_t(Me?, X?, Y?, E?, S?, S1).
+ship_epin(_, _, _, S, S?) :- otherwise | true.
+
+%% Carol, told by Alice of her friendship with Bob at epoch E, keeps the epoch where it is newer (update_fofmap).
+procedure ship_epin_t(YesNo?, Peer?, Peer?, Integer?, GAtoms?, GAtoms).
+ship_epin_t(no, _, _, _, S, S?).
+ship_epin_t(yes, _, _, 0, S, S?).
+ship_epin_t(yes, X, Y, E, S, S1?) :- E? > 0 | ship_fep(no, X?, Y?, E?, S?, S1).
+
+procedure ship_epin1(ShipTo?, Integer?, GAtoms?, GAtoms).
+ship_epin1(none, _, S, S?).
+ship_epin1(to(_), 0, S, S?).
+ship_epin1(to(O), E, S, S1?) :- E? > 0 | ship_setep(S?, O?, E?, S1).
+
+%% --- the rename, Alice to Alicia: full at a friend that accepted (every record naming Alice, her own
+%% records and epoch included); observed at a friend's friend told of the change (Alice as a friend of
+%% another, and as another's custodian).
+ShipRen ::= full ; observed.
+procedure ship_rename_if(YesNo?, ShipRen?, Peer?, Peer?, GAtoms?, GAtoms).
+ship_rename_if(no, _, _, _, S, S?).
+ship_rename_if(yes, K, X, W, S, S1?) :- ground(K?), ground(X?) | ship_drop_ir(K?, S?, X?, Sd), ship_rename(Sd?, K?, X?, W?, S0), dedup(S0?, S1).
+
+%% A full rename overwrites the identity record (GSG 3.3: "the identity record overwritten with (ICList',
+%% sigma')"): Bob drops the custodians and threshold he recorded for Alice; Alicia's own come with her lists.
+procedure ship_drop_ir(ShipRen?, GAtoms?, Peer?, GAtoms).
+ship_drop_ir(observed, S, _, S?).
+ship_drop_ir(full, [], _, []).
+ship_drop_ir(full, [g(records_custodian, [p(A), _]) | Gs], X, S?) :- A? =?= X? | ship_drop_ir(full, Gs?, X?, S).
+ship_drop_ir(full, [g(records_threshold, [p(A), _]) | Gs], X, S?) :- A? =?= X? | ship_drop_ir(full, Gs?, X?, S).
+ship_drop_ir(full, [G | Gs], X, [G? | S?]) :- otherwise | ship_drop_ir(full, Gs?, X?, S).
+
+procedure ship_rename(GAtoms?, ShipRen?, Peer?, Peer?, GAtoms).
+ship_rename([], _, _, _, []).
+ship_rename([g(N, Vs) | Gs], K, X, W, [g(N?, Vs1?) | Rs?]) :- ground(N?), ground(K?), ground(X?), ground(W?) | ship_renamed(N?, K?, Ps), ship_vals(Vs?, Ps?, 1, X?, W?, Vs1), ship_rename(Gs?, K?, X?, W?, Rs).
+
+%% the places renamed in each predicate: all, for a full rename, of the records; the second, for an
+%% observed one, of records_friend, rec_epoch and records_custodian.
+ShipPlaces ::= all ; second ; nowhere.
+procedure ship_renamed(Constant?, ShipRen?, ShipPlaces).
+ship_renamed(N, full, P?) :- ship_full_places(N?, P).
+ship_renamed(records_friend, observed, second).
+ship_renamed(rec_epoch, observed, second).
+ship_renamed(records_custodian, observed, second).
+ship_renamed(_, _, nowhere) :- otherwise | true.
+
+procedure ship_full_places(Constant?, ShipPlaces).
+ship_full_places(records_friend, all).
+ship_full_places(records_custodian, all).
+ship_full_places(records_threshold, all).
+ship_full_places(checkpoint, all).
+ship_full_places(told, all).
+ship_full_places(sent_custodian, all).
+ship_full_places(sent_threshold, all).
+ship_full_places(epoch, all).
+ship_full_places(rec_epoch, all).
+ship_full_places(_, nowhere) :- otherwise | true.
+
+procedure ship_vals(Vals?, ShipPlaces?, Integer?, Peer?, Peer?, Vals).
+ship_vals([], _, _, _, _, []).
+ship_vals([V | Vs], Ps, I, X, W, [V1? | Vs1?]) :- ground(Ps?), integer(I?), ground(X?), ground(W?) | ship_place(Ps?, I?, In), ship_one(V?, In?, X?, W?, V1), I1 := I? + 1, ship_vals(Vs?, Ps?, I1?, X?, W?, Vs1).
+
+procedure ship_one(Val?, YesNo?, Peer?, Peer?, Val).
+ship_one(p(Y), In, X, W, V1?) :- ground(Y?), ground(X?) | same(Y?, X?, Is), ship_val(In?, Is?, Y?, W?, V1).
+ship_one(V, _, _, _, V?) :- otherwise | true.
+
+procedure ship_place(ShipPlaces?, Integer?, YesNo).
+ship_place(all, _, yes).
+ship_place(second, 2, yes).
+ship_place(_, _, no) :- otherwise | true.
+
+procedure ship_val(YesNo?, YesNo?, Peer?, Peer?, Val).
+ship_val(yes, yes, _, W, p(W?)).
+ship_val(_, _, Y, _, p(Y?)) :- otherwise | true.
+
+%% ship_recv: at the other party, the epoch the opener set first, then the list (so a stale pair about
+%% the receiver itself never undoes the act).
+procedure ship_recv(Class?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_recv(C, Id, Gs, S, S1?) :- ground(C?), ground(Id?), ground(Gs?) | ship_epin(C?, Id?, Gs?, S?, S0), ship_in(C?, Id?, Gs?, S0?, S1).
+
+%% --- the vouch carries the custodian's view of Alice's friends (GSG Algorithm 6: vouch(p, p_new, L, ...)):
+%% Carol ships each D she records as a friend of Alice (records_friend(Alice, D)), and herself; Alicia
+%% learns of them (learned_friend(Carol, Alice, D), seedL) and so knows whom to announce herself to.
+procedure ship_learn_out(YesNo?, Peer?, Peer?, GAtoms?, Binding?, Binding).
+ship_learn_out(no, _, _, _, W, W?).
+ship_learn_out(yes, X, Wn, S, W, W1?) :- ship_learn_list(S?, X?, Wn?, Ls), app(W?, Ls?, W1).
+
+procedure ship_learn_list(GAtoms?, Peer?, Peer?, Binding).
+ship_learn_list([], _, _, []).
+ship_learn_list([g(records_friend, [p(A), p(D)]) | Gs], X, Wn, Ls?) :- ground(A?), ground(D?), ground(X?), ground(Wn?) | same(A?, X?, Of), same(D?, Wn?, Self), ship_learn1(Of?, Self?, D?, Gs?, X?, Wn?, Ls).
+ship_learn_list([_ | Gs], X, Wn, Ls?) :- otherwise | ship_learn_list(Gs?, X?, Wn?, Ls).
+
+procedure ship_learn1(YesNo?, YesNo?, Peer?, GAtoms?, Peer?, Peer?, Binding).
+ship_learn1(yes, no, D, Gs, X, Wn, [b(val(ship_learn), p(D?)) | Ls?]) :- ship_learn_list(Gs?, X?, Wn?, Ls).
+ship_learn1(_, _, _, Gs, X, Wn, Ls?) :- otherwise | ship_learn_list(Gs?, X?, Wn?, Ls).
+
+procedure ship_learn_in(YesNo?, Peer?, Peer?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_learn_in(no, _, _, _, _, S, S?).
+ship_learn_in(yes, Cu, X, Wn, Gs, S, S1?) :- ship_learned(Gs?, Cu?, X?, Wn?, As), ship_add(As?, S?, S1).
+
+procedure ship_learned(GAtoms?, Peer?, Peer?, Peer?, GAtoms).
+ship_learned([], _, _, _, []).
+ship_learned([g(learn, [p(D)]) | Gs], Cu, X, Wn, [g(learned_friend, [p(Cu?), p(X?), p(D?)]) | As?]) :- ground(Cu?), ground(X?) | ship_learned(Gs?, Cu?, X?, Wn?, As).
+ship_learned([_ | Gs], Cu, X, Wn, As?) :- otherwise | ship_learned(Gs?, Cu?, X?, Wn?, As).
+
+%% --- the rebind carries Bob's list (GSG Algorithm 7: rebind(my_name, e, my_IR, L, Lp)): when Bob accepts
+%% Alicia in place of Alice, the commit carries his identity record and every friend with its epoch, as
+%% after the rename (Alice already Alicia, so Alicia finds herself in it at Bob's epoch with Alice), and
+%% Alicia adopts it at once (her record of Bob's friends and of his custodians).  Lp, Bob's view of Alice's
+%% friends, goes as before by Tell friends.
+procedure ship_rebind_out(YesNo?, Peer?, Peer?, GAtoms?, Binding?, Binding).
+ship_rebind_out(no, _, _, _, W, W?).
+ship_rebind_out(yes, Wn, X, S, W, W1?) :- ground(X?), ground(Wn?) | remove_all(g(friend, [p(X?)]), S?, S0), ship_rename(S0?, full, X?, Wn?, S1), ship_out1(yes, S1?, W?, W1).
+
+procedure ship_rebind_in(YesNo?, Peer?, Peer?, GAtoms?, GAtoms?, GAtoms).
+ship_rebind_in(no, _, _, _, S, S?).
+ship_rebind_in(yes, B, Id, Gs, S, S1?) :- ship_in1(yes, B?, Id?, Gs?, S?, S1).
