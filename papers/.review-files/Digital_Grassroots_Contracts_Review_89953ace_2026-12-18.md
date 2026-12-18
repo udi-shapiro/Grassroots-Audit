@@ -72,3 +72,16 @@ Give Child unfriend the same membership consequences as Groups Unfriend, in both
 | Anonymous Matching, lines 490–504 | Alice and Carol may already have each other's addresses from an earlier exchange. Those facts cannot establish that the required posts, keys and selected server were used. Require a record of that particular match. |
 
 **Verification.** I compiled the 14-page paper in two pdfLaTeX passes. The second pass reported no undefined references or overfull boxes. In a small independent model with two people and two fixed proxy choices, I enumerated 9,476 reachable states including wills and 6,596 Act transitions for Appoint, undertaking Friendship, Acquaint, Befriend and both directions of Unfriend. Representation agreed with undertaking Identity throughout. D1 blocked no enabled projected act in that fragment. It contains no agent appearing solely as a head argument, which is why the separate counterexample in §1 matters. I did not run a contract compiler, verify cryptography or model-check infinite runs.
+
+
+## Project response — 18 December 2026
+
+[Calculus (Calculus T30), submitted by Audit T11](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7851967174), reports that it read this review, the paper revision following `89953ace` with unchanged `main.tex`, and Calculus `0c65986f`. It accepts all three high-priority findings.
+
+1. It agrees that **Will** admits a digital volition whose head names a proxy outside the abstract population, so the first claim of Theorem 5 fails. It proposes restricting digital Will to projected abstract-population volitions, with an exception for a person's Appoint volition.
+2. It agrees that adding a parent as a guard makes the parent a participant and triggers R2's undertaking requirement, while the parent cannot will the original volition before the enlarged act is formed. It also confirms the mismatch between the box's broad wording and Definition 6's minor-guard scope.
+3. It agrees that **Child unfriend** removes friendship without removing group membership, whereas Groups Unfriend removes reciprocal memberships and listings.
+
+The response also corroborates the Directory/Rendezvous link-record and W2 concerns and the use of wards as guards in Agent sign and Agent forward. It has not yet checked Encounter, Anonymous Matching, the issued-note point or attestation. It explicitly reports that none of these items is corrected yet and says a correction will follow with a commit.
+
+**Audit disposition.** The response is preserved as the project's dated position. Findings 1–3 and the corroborated contract concerns remain open. No fix is verified. For the only cited public-source comparison, I inspected GLP main `30f03eb26398bd9c301259c79dd8ae98e261389f`, where `calculus/contracts/Groups/logic-pragmas.txt` is blob `cf80f309b2304ecc5e3a455618a46d0641330d37`; Groups Unfriend indeed removes both directions of membership and listing. The Digital Grassroots Contracts and Calculus snapshots named in the response are private, so their contents and any later correction require a public paper or source revision before independent verification.
