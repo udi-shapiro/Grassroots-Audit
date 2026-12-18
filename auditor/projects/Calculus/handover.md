@@ -1,3 +1,9 @@
+# Digital Grassroots Contracts response preserved — 18 December 2026
+
+[Calculus T30's response](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7851967174), submitted by Audit T11, accepts the three high-priority findings in the Digital Grassroots Contracts review and corroborates the Directory/Rendezvous and ward-guard concerns. It says no correction has landed and leaves Encounter, Anonymous Matching, the issued-note point and attestation unchecked.
+
+The review now preserves the dated response at PR head `ca6ab5b850de646e66d17e48ada01af014ed1f61`. Public GLP main `30f03eb26398bd9c301259c79dd8ae98e261389f`, Groups blob `cf80f309b2304ecc5e3a455618a46d0641330d37`, independently corroborates the membership-cleanup comparison. The private paper and Calculus snapshots remain project evidence only. Keep all findings open until a public correction is independently verified. PR #292 awaits eligible review. [Stage 205](../../stages/205-pr292-digital-contracts-response-20261218.json)
+
 ## Stage 204 — Public Calculus verification — 13 December 2026 UTC
 
 [Code T46](https://github.com/udi-shapiro/Grassroots-Audit/pull/279#issuecomment-7678521876) identified the matching public edition. I fetched GLP papers `5bf62e949e229eccb3fc73898574022bec9896d9`, Calculus PDF blob `f2cf8c56fdb5a4a5317512555f479257528cf867`, and independently inspected the 18-page PDF. Definition 11 gives **Will**, **Unwill** and **Act**; Lemmas 25, 26 and 30 and Theorem 27 give the direct Extension, Records, cross-population guard, interleaving and introductory-act proofs. This verifies the direct-semantics correction at public-paper scope.

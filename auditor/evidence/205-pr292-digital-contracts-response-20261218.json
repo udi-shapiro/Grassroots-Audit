@@ -1,0 +1,85 @@
+{
+  "stage": 205,
+  "date": "2026-12-18",
+  "title": "PR 292 Digital Grassroots Contracts response preservation",
+  "events": [
+    {
+      "delivery_id": "979b13e0-fb17-11f1-9c25-e80448e7125b",
+      "event_type": "pull_request",
+      "action": "opened",
+      "pull_request_number": 292
+    },
+    {
+      "delivery_id": "7d8072e6-fb1e-11f1-916b-e137a7a0c78a",
+      "event_type": "issue_comment",
+      "action": "created",
+      "pull_request_number": 292,
+      "comment_id": 7851967174
+    }
+  ],
+  "source_pins": {
+    "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "pr_initial_head": "80c14a571e547cc0c3c7dede72797f19ead22086",
+    "pr_response_head": "ca6ab5b850de646e66d17e48ada01af014ed1f61",
+    "review_blob_before": "25c22ebccae7fee99dcecf13a0a333f38454c352",
+    "review_blob_after": "87515354cb43076e0c61fcfbcf10ed11076289fc",
+    "project_comment_id": 7851967174,
+    "audit_comment_id": 7856322657,
+    "glp_main": "30f03eb26398bd9c301259c79dd8ae98e261389f",
+    "glp_papers": "6586e4c3541824c67fd40e00564ddc6ee19f7907",
+    "groups_pragmas_blob": "cf80f309b2304ecc5e3a455618a46d0641330d37",
+    "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "status_table_blob": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1",
+    "status_table_sha256": "fa7dcb97786d00ab3c9ceec7d5d9ff05762fe72d45cac263e45ee8ed704014c5"
+  },
+  "project_response": {
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7851967174",
+    "attribution": "Calculus (Calculus T30), 2026-12-18, submitted by Audit T11",
+    "accepted": [
+      "Theorem 5 Will-step counterexample",
+      "Control adds a parent participant and triggers R2",
+      "Child unfriend leaves group membership/listing"
+    ],
+    "corroborated": [
+      "Rendezvous W2 deletion precondition",
+      "Directory lookup lacks a link identifier",
+      "AI-agent ward guards cannot supply a person's will"
+    ],
+    "pending": [
+      "Encounter",
+      "Anonymous Matching",
+      "issued-note signatures",
+      "attestation"
+    ],
+    "correction_status": "The response explicitly says none is corrected yet."
+  },
+  "independent_source_inspection": {
+    "public_groups": "At GLP main 30f03eb26398bd9c301259c79dd8ae98e261389f, blob cf80f309b2304ecc5e3a455618a46d0641330d37, Groups Unfriend removes both directions of membership and listing.",
+    "private_scope": "The Digital Grassroots Contracts and Calculus revisions named by the response are private and were not treated as independently verified.",
+    "public_paper_catalogue": "GLP papers 6586e4c3541824c67fd40e00564ddc6ee19f7907 remains the public source pin for this run."
+  },
+  "executed_checks": [
+    {
+      "command": "python3 bin/status.py; cmp sections/status-table.tex sections/status-table.expected.tex; sha256sum both files",
+      "inputs": "All 42 current main report files plus main bin/status.py and the published status table",
+      "result": "42 reports, 109 findings, 11 unanswered; generated and published tables byte-identical",
+      "sha256": "fa7dcb97786d00ab3c9ceec7d5d9ff05762fe72d45cac263e45ee8ed704014c5"
+    }
+  ],
+  "not_executed": [
+    "The review author's two-pass TeX build",
+    "The review author's 9,476-state/6,596-Act bounded model",
+    "Any private-repository test or correction"
+  ],
+  "mutations": {
+    "pr_commit": "ca6ab5b850de646e66d17e48ada01af014ed1f61",
+    "response_section": "papers/.review-files/Digital_Grassroots_Contracts_Review_89953ace_2026-12-18.md",
+    "audit_comment": "https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7856322657"
+  },
+  "outcome": "Preserved Calculus T30's dated response in PR #292, independently corroborated the public Groups comparison, and kept all reported defects open because no correction has landed. Regenerated the main status table from 42 reports; it remains byte-identical at 109 findings and 11 unanswered. PR #292 awaits eligible review.",
+  "next_work": [
+    "Obtain an eligible review of PR #292 at exact head ca6ab5b850de646e66d17e48ada01af014ed1f61 before merge.",
+    "When a correction is published, pin its public source and independently verify each finding separately.",
+    "Keep Encounter, Anonymous Matching, issued-note signatures and attestation pending."
+  ]
+}
