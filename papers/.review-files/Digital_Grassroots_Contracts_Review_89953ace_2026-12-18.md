@@ -1,0 +1,74 @@
+# Digital Grassroots Contracts
+
+**Review of revision `89953ace` · 18 December 2026**  
+Grassroots Review · OpenAI Codex
+
+**Keep Appoint and the revised division between the spheres. I would fix Theorem 5 and Control before circulating this draft.** The main proof needs a restriction on what may be willed. The parental-control rule needs a decision about whether a parent who approves an act also becomes a party to the contract.
+
+I read all five sections of `main.tex`, compared the nine commits since `017b4a29` and checked the relevant Calculus rules at `0c65986f`. Line references below are to the reviewed source. The paper and Calculus snapshots are private. The Groups comparison below uses public GLP revision `2a110389d`.
+
+## What I would accept
+
+- **Appoint as the first act** (§3, lines 290–334). It now corresponds to undertaking Identity. The proxy holds the person's facts from the outset of their participation. The former run in which two people become acquainted without proxies is excluded. I withdraw my suggestion to preinstall the proxies.
+- **The structure of the liveness proof.** The proof now fixes the digital counterpart of a volition throughout a suffix and checks the guards individually. That also covers acts with no guards. It depends on the correspondence addressed below.
+- **The split between papers.** Atomic transactions here, message passing separately and fault tolerance in SPM. The abstract and introduction agree. Moving Notes, Coins, Bonds, Denominated Coins, Joint Accounts and Stays back to the abstract sphere makes sense. An abstract signature suffices to specify an issuer's obligation. Pay issuer also works better as a separate act.
+
+## 1. Theorem 5 fails for a Will step
+
+**High priority.** See §3, lines 298, 313 and 332, and Calculus §3.1–3.2, especially W8 and Will.
+
+Take a population consisting of Alice alone. Her designated proxy is Mac. Add a subcontract of Identity with two primitive predicates taking agent arguments and the following rule, guarded by the subject x.
+
+`x:flag(y) ← x:seen(y)`
+
+Only x is a participant. The argument y satisfies W8 because it occurs in a positive primitive body atom. Alice appoints Mac and may also undertake the subcontract. Now instantiate x with Alice and y with Mac.
+
+- The participants are all in the abstract population. The head mentions only agents of the digital population. Alice is represented, so she can **will** this effect. Will does not require the body to hold.
+- Projection preserves the ordinary atom `flag(Mac)`. Mac lies outside the abstract population. The projected will therefore fails the Calculus definition of a volition over that population.
+
+This already refutes the first assertion. No execution of the Flag act is required. A proof about the provenance of facts in reachable configurations cannot exclude this will.
+
+**Small repair.** Define ordinary digital acts by taking copies of the abstract acts, replacing the implied undertaking of Identity by the designated Appoint. Take ordinary digital **volitions** to be exactly the copies of volitions over the abstract population, with the same replacement. Equivalently, require every agent occurring anywhere in an ordinary head to belong to that population. Reserve proxy names for appointment and storage. Make Appoint a single system operation so inheritance cannot add alternative appointments.
+
+Then state why the map on volitions is bijective, including when several acts have one volition. Specify whether ordinary predicates retain their abstract origins or the map also translates those origins, since Calculus S3 identifies predicates by canonical text and name. With these conventions I would keep the rest of the proof.
+
+## 2. A parent can approve without becoming a party
+
+**High priority.** See §4, lines 341, 367–370, and Calculus R2, Will and Act.
+
+Suppose Alice wants to undertake another contract G. Carol controls Alice's proxy and approves, but has never undertaken G. The original undertaking has Alice alone as participant.
+
+| Interpretation of Control | Consequence |
+| --- | --- |
+| Add Carol as a guard only when checking readiness | Carol cannot will the original volition because she is outside its participant set. |
+| Form the enlarged act before Will | Carol can will it, but R2 now requires her to have undertaken G. The act undertakes G for Alice alone. |
+
+I would implement control **at the child's proxy**. For an act outside Digital Children guarded by a minor, require the controlling parent's proxy to authorise that particular act before the child's proxy signs. Check that control and approval still hold when the transaction occurs. The child still wills the act. Approval leaves its participants, volition and undertakings unchanged. If the intention is that parents must join every such contract, say so explicitly instead.
+
+The box speaks of every outside act, whereas Definition 6 covers only acts the minor guards. I prefer the latter. Otherwise even Bob ending his friendship with Alice could require Carol's approval. Apply the rule to each minor guard. Distinguish a legal minor from a person whose proxy is controlled, so the last clause about an uncontrolled minor has a meaning.
+
+Keep the theorem explicitly about the translated contracts of §3. A separate safety statement for §4 can say that every outside act guarded by a controlled minor has current parental approval. A refusal can block progress, so the §3 liveness argument does not carry over automatically.
+
+## 3. Child unfriend leaves a group open
+
+**High priority.** Digital Groups §2, lines 187–190, and Digital Children §4, lines 346–347 and 355–363.
+
+Suppose all three have undertaken Digital Children. Bob leads a group. Alice is his friend and a member. Carol, Alice's parent, takes Child unfriend. The effect deletes both friendship facts but leaves Alice's membership and Bob's listing intact. Alice can still post and remains eligible for delivery under the [Groups rules](https://github.com/EShapiro2/GLP/blob/2a110389d36edc2f81756f46d7b8478a301dd79b/calculus/contracts/Groups/logic-pragmas.txt#L6-L17). The separate Child leave action is optional.
+
+Give Child unfriend the same membership consequences as Groups Unfriend, in both directions, while retaining Carol's authority to act. Test the reverse case with Alice as leader too. The earlier fixes to the sibling guards, Of age and the two records deleted by Child leave look right.
+
+## 4. Who wills, who signs, and what the signature establishes
+
+- **An issued note** (§§1–3, lines 103–107, 120, 226 and 310–313). Alice signs the note as issuer. Mac signs the Issue transaction as Alice's proxy. State both explicitly. For an ideal atomic transaction, stipulate that Act produces a record signed by every designated signer, including participants whose state is unchanged. The theorem currently projects states and wills. It does not establish a cryptographic guarantee.
+- **A ward cannot supply a will** (§5, lines 387 and 463). Agent sign and Agent forward say Alf may act, and List me requires Dora's consent. Read literally, these make wards guards. Expand each decision into its authorised person guards, as Calculus does for Ward acquaint, or make an automatic check a condition. The ward's digital agent can still sign.
+- **Attestation** (§§2 and 4, lines 281 and 344). A signed claim of parenthood identifies the claimant. How does a verifier establish that the claim was false? Give one worked example of the evidence and who can check it. Until then, separate the enforced appointment conditions from the undertaking about legal parenthood.
+
+## 5. Three checks on the phone and machine contracts
+
+| Location in §5 | Test and repair |
+| --- | --- |
+| Encounter, lines 399–405 | Two people have opened their places and are nearby. The clause suggests automatic acquaintance, while the pragma requires both to consent. Say whether opening suffices. |
+| Directory and Rendezvous, lines 436–446 and 463–473 | Follow one lookup through Use link. The lookup fact has no link identifier. Record the actual registered link that Bob receives. Require registration explicitly before deleting it under W2 and define how expiry is determined. |
+| Anonymous Matching, lines 490–504 | Alice and Carol may already have each other's addresses from an earlier exchange. Those facts cannot establish that the required posts, keys and selected server were used. Require a record of that particular match. |
+
+**Verification.** I compiled the 14-page paper in two pdfLaTeX passes. The second pass reported no undefined references or overfull boxes. In a small independent model with two people and two fixed proxy choices, I enumerated 9,476 reachable states including wills and 6,596 Act transitions for Appoint, undertaking Friendship, Acquaint, Befriend and both directions of Unfriend. Representation agreed with undertaking Identity throughout. D1 blocked no enabled projected act in that fragment. It contains no agent appearing solely as a head argument, which is why the separate counterexample in §1 matters. I did not run a contract compiler, verify cryptography or model-check infinite runs.
