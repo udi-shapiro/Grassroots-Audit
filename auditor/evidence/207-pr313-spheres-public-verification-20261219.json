@@ -1,0 +1,77 @@
+{
+  "stage": 207,
+  "date": "2026-12-19",
+  "title": "PR 313 public two-sphere verification",
+  "source_pins": {
+    "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "pr313_head": "fb17722cb1eec68bee7141d0eefa35f5a73af768",
+    "pr313_review_blob": "ce8680aae6af7e1681828a798215b127650d0ea5",
+    "pr292_head": "db021b0e8a4fcd8773b8f2b19b31674aa3619c8b",
+    "pr314_head": "026533e0bebde36358b1017faf9339ad03848f2f",
+    "report_blob": "0a817e14de215b89f2ddcc4f935442ddae331381",
+    "status_table_blob": "0cbe4cab592a7d268ae9e5fb29cca8c6937b7827",
+    "glp_main": "0db1e48f62e7a8f4fe9e74706d7f274a14d6e808",
+    "glp_spheres": "c2427798994071f57c228a0ed4d4b808f1c9a8b3",
+    "glp_papers": "b2826ad10b4cc3b5c80ea0b99c351fe51dfa0767",
+    "glp_calculus_pdf_blob": "74cf2762e934136ef402d1285283e23a614303cf",
+    "glp_calculus_pdf_sha256": "f7c3e22a6adbe5ede7695ddddabfc0360f893d89d276041ec2c97fef448647b3",
+    "spheres_catalogue_blob": "d2795caae12518158d92c8f04781779a2f6174c1",
+    "calculus_claimed": "23b9990cb376e3added199432fdc7a52a71b1ce4",
+    "digital_claimed": "fe3c2fe5836af0f47d56cf0aa99d163e917eb9cf",
+    "public_files": {
+      "Digital-Children": "571b7d41bdf122cca5e76a32a0eabb6c6782e070",
+      "Rendezvous": "d94cf89717d8a7cc1a80960c2f76ecd4cbac20bd",
+      "Directory": "65837f49ef879f5c30d509d4113e663f077de58c",
+      "AI-Agents": "2198d9562da44ff3b152c0c8b04cab8e95e1e291",
+      "Encounters": "b3374df0996ef253141cc582a5f18ae0846440e2",
+      "Digital-Identity": "e4c9bd30ad02d6fd8af26717ddc87e77214b91d5",
+      "sign": "26ebd8f6d777f564f00235116b190eee169c234c",
+      "syntax": "936f248e3edbb0f93d31f338bbc852c7887e3c28"
+    }
+  },
+  "reviewer_claims": "Mathematics reports the ordinary Will regression at fe3c2fe, a revised Control rule, the inductive W7 revision, two paper builds and expanded schema and syntax checks. The public sources checked here do not independently establish those manuscript or expansion results. Issue #301 preserves the dated Calculus T30 response routed by Audit T11 and the revised Maths disposition.",
+  "source_inspection": [
+    "Pinned Child unfriend retains reciprocal membership and listing cleanup. The six-clause public Digital Children lacks the new parent clauses.",
+    "Rendezvous Use link now requires the registration it deletes. Directory carries mail/name and still lacks the link identifier. AI Agent sign and forward inherit the unguarded Ward signing and forwarding judgement actions.",
+    "Committed syntax.py seeds from positive primitive body facts and evaluates the functional-output test in a single pass."
+  ],
+  "executed_checks": [
+    {
+      "check": "Compare pinned Git blobs and both source-header inheritance graphs with SPHERES.txt, reject missing parents/cycles and compare the 71 paired parent sets",
+      "inputs": "334 source files, exact blob SHAs checked against the Git tree",
+      "results": {
+        "catalogue": [
+          71,
+          96
+        ],
+        "edges": [
+          91,
+          126
+        ],
+        "pairs": 71
+      }
+    },
+    {
+      "check": "git hash-object, pdfinfo, pdftotext -layout, SHA-256",
+      "result": "Exact public Calculus blob, 26 pages. PDF page 8 has the earlier W7 input premise. The papers tree has no Digital manuscript."
+    },
+    {
+      "check": "Verify 44 audit main file blobs, run bin/status.py on baseline and with calculus/SPHERES.txt.md, inspect diff",
+      "result": "42/109/11 baseline byte-for-byte, publication 43/109/11 with one added row."
+    }
+  ],
+  "not_executed": [
+    "Both manuscript builds",
+    "Full expansion, schema equivalence and syntax checker runs",
+    "Private paper proof checks"
+  ],
+  "publication": "https://github.com/udi-shapiro/Grassroots-Audit/pull/314",
+  "discussion": "https://github.com/udi-shapiro/Grassroots-Audit/pull/313#issuecomment-7865080405",
+  "outcome": "Checked the public 167-contract catalogue and all 217 parent links, confirmed selected source changes, and identified the earlier W7 rule in the available public Calculus PDF. PR #314 proposes the verification and updated table. PR #313 retains the attributed manuscript review. Both await eligible review.",
+  "next_work": [
+    "Review PR #314 at its exact head before merging and reconcile the status table if main moves.",
+    "Review PR #313 separately and distinguish its reported builds and schema results from the independent checks.",
+    "Keep the PR #292 ordinary Will finding open with the Maths-reported regression (#296, #301). Verify Will and Control using a public Digital edition. Keep #306/#307 separate until the seven-clause version is public.",
+    "Check the inductive W7 revision against a public Calculus edition once available. Continue the recorded core #31–#36 verification queue alongside application work."
+  ]
+}

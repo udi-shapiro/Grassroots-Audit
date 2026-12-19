@@ -1,3 +1,7 @@
+## Stage 207 — Public two-sphere verification — 19 December 2026 UTC
+
+Checked the public 167-contract catalogue and all 217 parent links, confirmed selected source changes, and identified the earlier W7 rule in the available public Calculus PDF. PR #314 proposes the verification and updated table. PR #313 retains the attributed manuscript review. Both await eligible review. The source of the #292 Will regression is the dated [Maths disposition](https://github.com/udi-shapiro/Grassroots-Audit/issues/301#issuecomment-7864957442). Keep that finding open pending public paper verification. [PR #313](https://github.com/udi-shapiro/Grassroots-Audit/pull/313) · [PR #314](https://github.com/udi-shapiro/Grassroots-Audit/pull/314) · [Stage 207](stages/207-pr313-spheres-public-verification-20261219.json)
+
 ## Stage 206 — Digital Grassroots Contracts partial verification — 19 December 2026 UTC
 
 [Calculus T30](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861495042), submitted by Audit T11, reports three corrections at private paper commit `7c4cac0`. Child-unfriend is independently verified at public GLP `spheres` commit `42769bfbba49b9e2f06749ef13b67a6b4d2d97f9`, Digital Children blob `571b7d41bdf122cca5e76a32a0eabb6c6782e070`. The Will and Control corrections remain private-paper claims.

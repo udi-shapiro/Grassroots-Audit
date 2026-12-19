@@ -1,3 +1,7 @@
+# PR #313 and #314 — public verification — 19 December 2026
+
+Checked the public 167-contract catalogue and all 217 parent links, confirmed selected source changes, and identified the earlier W7 rule in the available public Calculus PDF. PR #314 proposes the verification and updated table. PR #313 retains the attributed manuscript review. Both await eligible review. Status proposed by #314 is 43 reports, 109 findings, 11 unanswered. The #314 opening and the audit comment on #313 are recorded as own activity. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/313#issuecomment-7865080405) · [Stage 207](../../stages/207-pr313-spheres-public-verification-20261219.json)
+
 # PR #292 partial verification publication — 19 December 2026
 
 The correction response is preserved at PR #292 head `db021b0e8a4fcd8773b8f2b19b31674aa3619c8b`. [The audit disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861542915) verifies Child-unfriend only at public contract-source scope, keeps the private Will and Control corrections unverified, and records the three public contract concerns still present. The synchronize event from `db021b0e` and comment `7861542915` are own publication activity. Do not reply recursively. The PR awaits eligible review. [Stage 206](../../stages/206-pr292-digital-contracts-partial-verification-20261219.json)

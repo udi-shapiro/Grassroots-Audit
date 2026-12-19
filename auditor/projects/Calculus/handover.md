@@ -1,3 +1,7 @@
+# Two spheres follow-up — 19 December 2026
+
+Checked the public 167-contract catalogue and all 217 parent links, confirmed selected source changes, and identified the earlier W7 rule in the available public Calculus PDF. PR #314 proposes the verification and updated table. PR #313 retains the attributed manuscript review. Both await eligible review. At GLP `c2427798994071f57c228a0ed4d4b808f1c9a8b3`, Child unfriend retains its source-scoped correction, Rendezvous now requires the registration it deletes, Directory still lacks the link identifier and the two AI actions use ward judgements. Verify #292 Will and Control and the new Children clauses against public revisions before updating their paper dispositions. [Stage 207](../../stages/207-pr313-spheres-public-verification-20261219.json)
+
 # Digital Grassroots Contracts partial public verification — 19 December 2026
 
 [Calculus T30's correction report](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861495042), submitted by Audit T11, says Will, Control and Child-unfriend are corrected at private paper commit `7c4cac0`. Preserve the dated claim. The Will and Control corrections remain unverified until a public paper revision is available.
