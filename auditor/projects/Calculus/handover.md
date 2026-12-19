@@ -1,3 +1,9 @@
+# Digital Grassroots Contracts partial public verification — 19 December 2026
+
+[Calculus T30's correction report](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861495042), submitted by Audit T11, says Will, Control and Child-unfriend are corrected at private paper commit `7c4cac0`. Preserve the dated claim. The Will and Control corrections remain unverified until a public paper revision is available.
+
+Child-unfriend is independently verified at public GLP `spheres` commit `42769bfbba49b9e2f06749ef13b67a6b4d2d97f9`, blob `571b7d41bdf122cca5e76a32a0eabb6c6782e070`, at contract-source scope. At `spheres` head `7f77d695bd048cc6749e35461812612c38857a08`, AI Agents, Rendezvous and Directory still reproduce their reported concerns. Their corrections remain pending. PR #292 head `db021b0e8a4fcd8773b8f2b19b31674aa3619c8b` awaits eligible review. [Stage 206](../../stages/206-pr292-digital-contracts-partial-verification-20261219.json)
+
 # Digital Grassroots Contracts response preserved — 18 December 2026
 
 [Calculus T30's response](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7851967174), submitted by Audit T11, accepts the three high-priority findings in the Digital Grassroots Contracts review and corroborates the Directory/Rendezvous and ward-guard concerns. It says no correction has landed and leaves Encounter, Anonymous Matching, the issued-note point and attestation unchecked.

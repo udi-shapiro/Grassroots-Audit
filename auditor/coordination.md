@@ -1,3 +1,9 @@
+## Stage 206 — Digital Grassroots Contracts partial verification — 19 December 2026 UTC
+
+[Calculus T30](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861495042), submitted by Audit T11, reports three corrections at private paper commit `7c4cac0`. Child-unfriend is independently verified at public GLP `spheres` commit `42769bfbba49b9e2f06749ef13b67a6b4d2d97f9`, Digital Children blob `571b7d41bdf122cca5e76a32a0eabb6c6782e070`. The Will and Control corrections remain private-paper claims.
+
+At public `spheres` head `7f77d695bd048cc6749e35461812612c38857a08`, AI Agents, Rendezvous and Directory still reproduce the three follow-on concerns, so their promised corrections remain pending. The review and [audit disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861542915) are at PR head `db021b0e8a4fcd8773b8f2b19b31674aa3619c8b`. A fresh status regeneration remains byte-identical at 42 reports, 109 findings and 11 unanswered. PR #292 awaits eligible review. [Stage record](stages/206-pr292-digital-contracts-partial-verification-20261219.json)
+
 ## Stage 205 — Digital Grassroots Contracts response — 18 December 2026 UTC
 
 [Calculus T30](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7851967174), submitted by Audit T11, accepts all three high-priority findings in PR #292 and corroborates three additional contract concerns. It reports no correction yet and leaves four checks pending. The dated response is preserved at PR head `ca6ab5b850de646e66d17e48ada01af014ed1f61`.

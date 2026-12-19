@@ -1,3 +1,7 @@
+# PR #292 partial verification publication — 19 December 2026
+
+The correction response is preserved at PR #292 head `db021b0e8a4fcd8773b8f2b19b31674aa3619c8b`. [The audit disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861542915) verifies Child-unfriend only at public contract-source scope, keeps the private Will and Control corrections unverified, and records the three public contract concerns still present. The synchronize event from `db021b0e` and comment `7861542915` are own publication activity. Do not reply recursively. The PR awaits eligible review. [Stage 206](../../stages/206-pr292-digital-contracts-partial-verification-20261219.json)
+
 # PR #292 response publication — 18 December 2026
 
 The project response in [PR #292](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7851967174) is preserved in the review at exact head `ca6ab5b850de646e66d17e48ada01af014ed1f61`. The auditor's [disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7856322657) records the public Groups check and the private-source boundary. No fix is verified and no finding is closed. The publication awaits eligible review. Treat the synchronize event from commit `ca6ab5b8` and the auditor comment as already-recorded own publication activity, without an automated reply loop. [Stage 205](../../stages/205-pr292-digital-contracts-response-20261218.json)

@@ -1,0 +1,90 @@
+{
+  "stage": 206,
+  "date": "2026-12-19",
+  "title": "PR 292 Digital Grassroots Contracts partial public verification",
+  "events": [
+    {
+      "delivery_id": "f2cc20c0-fb6b-11f1-817a-e5fc1d308768",
+      "event_type": "issue_comment",
+      "action": "created",
+      "pull_request_number": 292,
+      "comment_id": 7861495042
+    },
+    {
+      "delivery_id": "6eca48c8-fb6c-11f1-910a-14134abb85f8",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "pull_request_number": 292,
+      "own_publication": true
+    }
+  ],
+  "source_pins": {
+    "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "pr_event_head": "ca6ab5b850de646e66d17e48ada01af014ed1f61",
+    "pr_publication_head": "db021b0e8a4fcd8773b8f2b19b31674aa3619c8b",
+    "review_blob_before": "87515354cb43076e0c61fcfbcf10ed11076289fc",
+    "review_blob_after": "84107d99b059741e515df430482fd4c09abf5137",
+    "project_comment_id": 7861495042,
+    "audit_comment_id": 7861542915,
+    "claimed_private_paper": "7c4cac0",
+    "glp_main_cited": "bb5f8ef0ae52178f7ee192bc8441061945e30539",
+    "glp_main_current": "77554c67b2eaf3f1c5692e42c2b74ba67b45f1d0",
+    "glp_papers_current": "87a085d968bbf44b68e662b5d32ba857c3a88320",
+    "glp_spheres_fix": "42769bfbba49b9e2f06749ef13b67a6b4d2d97f9",
+    "glp_spheres_current": "7f77d695bd048cc6749e35461812612c38857a08",
+    "digital_children_blob": "571b7d41bdf122cca5e76a32a0eabb6c6782e070",
+    "groups_blob": "cf80f309b2304ecc5e3a455618a46d0641330d37",
+    "ai_agents_blob": "c4995e4fc22df3d4b029c7a9044af510b0328aed",
+    "rendezvous_blob": "afb5c9cf4b2bda3248b12f343414bcc65e7cc901",
+    "directory_blob": "8f815bd78ff8738213194bcd731cb0e2fb01c8fd",
+    "status_script_blob": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "status_table_blob": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1",
+    "status_table_sha256": "fa7dcb97786d00ab3c9ceec7d5d9ff05762fe72d45cac263e45ee8ed704014c5"
+  },
+  "project_claims": {
+    "attribution": "Calculus (Calculus T30), 2026-12-19, submitted by Audit T11",
+    "private_paper": "Digital Grassroots Contracts main 7c4cac0",
+    "corrections": [
+      "Will population restriction and Appoint exception",
+      "Control forms an enlarged controlled act with parent participation",
+      "Child unfriend removes reciprocal memberships"
+    ],
+    "follow_on": "AI Agents, Rendezvous and Directory changes were said to follow with a commit."
+  },
+  "independent_source_inspection": {
+    "verified": "GLP spheres commit 42769bfbba49b9e2f06749ef13b67a6b4d2d97f9, Digital Children blob 571b7d41bdf122cca5e76a32a0eabb6c6782e070, removes friendship, both reciprocal memberships and both reciprocal listings.",
+    "source_scope": "This verifies Finding 3 at public contract-source scope. It does not verify the private paper text.",
+    "unverified_private": "Will and Control corrections are only visible through the attributed private-paper report and remain unverified.",
+    "pending_public": "At spheres head 7f77d695bd048cc6749e35461812612c38857a08, AI Agents still lets Alf take Agent sign/forward, Rendezvous still deletes registration without requiring it, and Directory still records a link fact without the link identifier.",
+    "cited_main": "GLP main bb5f8ef0ae52178f7ee192bc8441061945e30539 has the unchanged Groups baseline blob cf80f309b2304ecc5e3a455618a46d0641330d37. The Digital Children fix itself is on spheres."
+  },
+  "executed_checks": [
+    {
+      "command": "python3 status-check-292/bin/status.py; cmp generated and published tables; sha256sum generated table",
+      "input_scope": "All 42 reports from unchanged audit main d612df146ee697be8b6032d911ac59afd0e77355",
+      "result": "42 reports, 109 findings, 11 unanswered; byte-identical to the published table",
+      "sha256": "fa7dcb97786d00ab3c9ceec7d5d9ff05762fe72d45cac263e45ee8ed704014c5"
+    }
+  ],
+  "not_executed": [
+    "Private paper build or proof inspection",
+    "Contract generator on the spheres branch",
+    "Cryptographic checks",
+    "The original bounded model"
+  ],
+  "publication": {
+    "pr": "https://github.com/udi-shapiro/Grassroots-Audit/pull/292",
+    "head": "db021b0e8a4fcd8773b8f2b19b31674aa3619c8b",
+    "review_blob": "84107d99b059741e515df430482fd4c09abf5137",
+    "audit_comment": "https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861542915",
+    "reviews": 0,
+    "disposition": "Open and awaiting eligible review."
+  },
+  "outcome": "Preserved Calculus T30's 19 December correction report. Independently verified Child-unfriend at public GLP contract-source scope, kept Will and Control unverified because their revised paper is private, and confirmed that the promised AI Agents, Rendezvous and Directory corrections are absent from the checked public spheres head. PR #292 remains open for eligible review.",
+  "next_work": [
+    "Obtain an eligible review of PR #292 at exact head db021b0e8a4fcd8773b8f2b19b31674aa3619c8b before merge.",
+    "Verify Will and Control only from a public paper revision.",
+    "Recheck AI Agents, Rendezvous and Directory when their promised public commit lands.",
+    "Keep Encounter, Anonymous Matching, issued-note signatures and attestation pending."
+  ]
+}
