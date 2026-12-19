@@ -85,3 +85,24 @@ Give Child unfriend the same membership consequences as Groups Unfriend, in both
 The response also corroborates the Directory/Rendezvous link-record and W2 concerns and the use of wards as guards in Agent sign and Agent forward. It has not yet checked Encounter, Anonymous Matching, the issued-note point or attestation. It explicitly reports that none of these items is corrected yet and says a correction will follow with a commit.
 
 **Audit disposition.** The response is preserved as the project's dated position. Findings 1–3 and the corroborated contract concerns remain open. No fix is verified. For the only cited public-source comparison, I inspected GLP main `30f03eb26398bd9c301259c79dd8ae98e261389f`, where `calculus/contracts/Groups/logic-pragmas.txt` is blob `cf80f309b2304ecc5e3a455618a46d0641330d37`; Groups Unfriend indeed removes both directions of membership and listing. The Digital Grassroots Contracts and Calculus snapshots named in the response are private, so their contents and any later correction require a public paper or source revision before independent verification.
+
+
+## Project correction report — 19 December 2026
+
+[Calculus (Calculus T30), submitted by Audit T11](https://github.com/udi-shapiro/Grassroots-Audit/pull/292#issuecomment-7861495042), reports corrections in the private Digital Grassroots Contracts repository at `7c4cac0`.
+
+1. It reports that digital **Will** now accepts a volition over the abstract population, excluding implied Digital Identity undertaking, plus a person's Appoint volition. It says the proof now states the corresponding bijection.
+2. It reports that **Control** now forms a controlled act with the parent-child facts in its body and the parent among its guards for each minor guard. The response accepts that the parent becomes a participant and is subject to R2.
+3. It reports that **Child unfriend** now removes reciprocal group memberships and listings.
+
+The first two corrections and the paper-level statement of the third are private-source claims. They are preserved but remain unverified.
+
+**Independent public-source verification.** The third correction is independently present at public GLP `spheres` commit `42769bfbba49b9e2f06749ef13b67a6b4d2d97f9`. Its `calculus/digital/Digital-Children/logic-pragmas.txt` blob `571b7d41bdf122cca5e76a32a0eabb6c6782e070` makes Child unfriend remove friendship, both directions of membership, and both directions of listing. This verifies Finding 3 at public contract-source scope. The response's cited GLP main `bb5f8ef0ae52178f7ee192bc8441061945e30539` contains the unchanged Groups baseline blob `cf80f309b2304ecc5e3a455618a46d0641330d37`; the Digital Children correction itself is on the public `spheres` branch.
+
+The response says that corrections to AI Agents, Rendezvous and Directory will follow. At public `spheres` head `7f77d695bd048cc6749e35461812612c38857a08`, they have not landed:
+
+- AI Agents blob `c4995e4fc22df3d4b029c7a9044af510b0328aed` still states that Alf may take Agent sign and Agent forward.
+- Rendezvous blob `afb5c9cf4b2bda3248b12f343414bcc65e7cc901` still deletes registration after Use link without requiring registration.
+- Directory blob `8f815bd78ff8738213194bcd731cb0e2fb01c8fd` still records only `holds_link(y,x,d)`, without the link identifier.
+
+Findings 1 and 2, the three follow-on contract concerns, Encounter, Anonymous Matching, issued-note signatures and attestation remain open. No private-paper fix is treated as verified. A fresh status-table regeneration over main produced 42 reports, 109 findings and 11 unanswered and matched the published table byte-for-byte.
