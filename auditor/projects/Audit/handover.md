@@ -1,3 +1,7 @@
+# PR #314 public follow-up verification — 19 December 2026
+
+Preserved [Calculus T30's dated response](https://github.com/udi-shapiro/Grassroots-Audit/pull/314#issuecomment-7865859176) and published the independent verification at exact PR head `bc46635e703ca9c613b42c42f07221206dbf506e`. The public W7 correction is verified in the exact five-case function check and the public Calculus PDF. Digital Children, inherited Appoint and the rendezvous-server binding are verified at source scope. The status run remains **43 reports / 109 findings / 11 unanswered**. PR #314 awaits eligible review. Treat comment `7865970200` and the synchronize event from `bc46635e` as recorded own activity. [Stage 208](../../stages/208-pr314-public-followup-verification-20261219.json)
+
 # PR #313 and #314 — public verification — 19 December 2026
 
 Checked the public 167-contract catalogue and all 217 parent links, confirmed selected source changes, and identified the earlier W7 rule in the available public Calculus PDF. PR #314 proposes the verification and updated table. PR #313 retains the attributed manuscript review. Both await eligible review. Status proposed by #314 is 43 reports, 109 findings, 11 unanswered. The #314 opening and the audit comment on #313 are recorded as own activity. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/313#issuecomment-7865080405) · [Stage 207](../../stages/207-pr313-spheres-public-verification-20261219.json)

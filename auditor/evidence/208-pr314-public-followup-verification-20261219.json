@@ -1,0 +1,82 @@
+{
+  "stage": 208,
+  "date": "2026-12-19",
+  "title": "PR 314 public W7 and spheres follow-up verification",
+  "event": {
+    "delivery_id": "0da8d5ac-fb9c-11f1-87db-398ce6c5e69c",
+    "pull_request_number": 314,
+    "comment_id": 7865859176,
+    "comment_updated_at": "2026-12-19T11:05:08Z",
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/314#issuecomment-7865859176"
+  },
+  "source_pins": {
+    "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "pr314_previous_head": "026533e0bebde36358b1017faf9339ad03848f2f",
+    "pr314_head": "bc46635e703ca9c613b42c42f07221206dbf506e",
+    "report_blob": "6c70c8ef49bed97aef8defea0c1649b83f720982",
+    "status_table_blob": "0cbe4cab592a7d268ae9e5fb29cca8c6937b7827",
+    "glp_main": "95464c35beff7bf6c4dac7e589b033578113aebb",
+    "glp_spheres_observed": "144924c460d07eb36b38657ed51fb398845c9493",
+    "glp_digital_children": "f253f02b04f633d16f8715ffb9ec63b0b97c73fb",
+    "glp_checker": "c4fb6c8a4d4491dfc9afa548c9beee7dd1178b92",
+    "glp_checker_tests": "668ba22ee6e74d894ece60a4d18af16f2375beee",
+    "glp_papers_verified": "a4e9788bef7b752c098ff2bcfd401b46945b7225",
+    "glp_papers_observed": "5fab93ecc3d861b820bb74df74b9c867fc3d8b09",
+    "glp_calculus_pdf_blob": "94d703dceafded49fc4312afa6a39bac5335f62c",
+    "glp_calculus_pdf_sha256": "7e33c2d95c132a3fdd818a3525c6d0c6be7854e576d06971ce9a323c4c772cf3",
+    "public_files": {
+      "digital_children_contract": "bb324f41f88ad315aa25947872e46d7b740e36f2",
+      "digital_children_pragmas": "35d5d312e5945b9aafe5c44372ff04f89568c589",
+      "syntax_tests": "7b5bf276f9319f600110e356caa608de8055e8bd",
+      "expand": "47574104ffaddbf7739d96e60b8f9026f020ead3e",
+      "gcsas": "c5df9ed67e501cd9757a4943e4e6c6e2c8161a3e",
+      "anonymous_rendezvous": "331e1e81f9e1a2d91f526e4711e64e3818092d3d",
+      "anonymous_matching": "5e3b17292434e583f9253874cf17eb70dd31c005",
+      "digital_identity": "e4c9bd30ad02d6fd8af26717ddc87e77214b91d5"
+    }
+  },
+  "project_claims": [
+    "Digital Children has the seven clauses of Digital Grassroots Contracts fe3c2fe since f253f02b0.",
+    "syntax.py has the inductive W7 since c4fb6c8a4 and five --test cases at 668ba22ee.",
+    "A public Calculus edition contains that W7.",
+    "c4fb6c8a4 limits proxy Appoint to Digital Identity and binds the rendezvous server into address_by and Meet.",
+    "PR #292 Findings 1 and 2 remain with Mathematics."
+  ],
+  "source_inspection": [
+    "The two public Digital Children files at f253f02b0 each contain seven clauses, including Parents and the expanded join cases.",
+    "c4fb6c8a4 implements W7 as a least fixed point and filters Digital Identity:4 from inherited expansion paths.",
+    "Anonymous Rendezvous records the server in address_by; Anonymous Matching requires that same selected server at Meet.",
+    "The public Calculus PDF on the papers branch defines W7 inductively on page 8. The contemporaneous GLP main has no papers/Calculus.pdf."
+  ],
+  "executed_checks": [
+    {
+      "check": "Load given_by and selftest from exact syntax.py blob via Python AST and execute the five committed cases",
+      "input": "668ba22ee6e74d894ece60a4d18af16f2375beee / blob 7b5bf276f9319f600110e356caa608de8055e8bd",
+      "result": "exit 0; head-fed given, two-step chain given, unseeded cycle not given, another-agent computation not given, computable wildcard W4 fault; 5 cases, 0 differ"
+    },
+    {
+      "check": "git hash-object, SHA-256, pdfinfo and pdftotext -layout on the exact public PDF",
+      "input": "papers a4e9788bef7b752c098ff2bcfd401b46945b7225 / blob 94d703dceafded49fc4312afa6a39bac5335f62c",
+      "result": "26 pages; SHA-256 7e33c2d95c132a3fdd818a3525c6d0c6be7854e576d06971ce9a323c4c772cf3; page 8 has inductive W7"
+    },
+    {
+      "check": "Run python3 bin/status.py over the exact main snapshot plus updated calculus/SPHERES.txt.md",
+      "result": "43 reports, 109 findings, 11 unanswered; sections/status-table.tex remained blob 0cbe4cab592a7d268ae9e5fb29cca8c6937b7827"
+    }
+  ],
+  "not_executed": [
+    "The full 167-contract expansion after c4fb6c8a4",
+    "The full imported syntax.py module against generated contract schemas",
+    "Private Calculus or Digital repository checks",
+    "PR #292 Will and Control proof verification"
+  ],
+  "publication": "https://github.com/udi-shapiro/Grassroots-Audit/pull/314",
+  "discussion": "https://github.com/udi-shapiro/Grassroots-Audit/pull/314#issuecomment-7865970200",
+  "outcome": "The public W7 correction is verified in the checker selftest and public paper. Digital Children, inherited Appoint and rendezvous-server changes are verified at public-source scope. PR #292 Findings 1 and 2 and #306/#307 remain open. PR #314 awaits eligible review.",
+  "next_work": [
+    "Obtain eligible exact-head review of PR #314. After merge, close #293 and #312 with the published verification.",
+    "Keep PR #292 Findings 1 and 2 open under their recorded dispositions and keep #306/#307 open.",
+    "Repeat the full public expansion before treating the inherited-Appoint result as executed output evidence.",
+    "Continue the recorded core #31–#36 verification queue alongside application work."
+  ]
+}

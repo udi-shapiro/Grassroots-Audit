@@ -1,21 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-19T10:05:03.797Z",
-  "active_run": {
-    "id": "pr-watch-314-0da8d5ac",
-    "started_at": "2026-12-19T11:06:27.437Z",
-    "lease_expires_at": "2026-12-19T11:36:27.437Z",
-    "delivery_ids": [
-      "0da8d5ac-fb9c-11f1-87db-398ce6c5e69c"
-    ],
-    "pull_request_numbers": [
-      314
-    ],
-    "head_shas": [
-      "026533e0bebde36358b1017faf9339ad03848f2f"
-    ]
-  },
+  "updated_at": "2026-12-19T11:16:20.098Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -7322,64 +7309,80 @@
     {
       "number": 314,
       "base_sha": "d612df146ee697be8b6032d911ac59afd0e77355",
-      "head_sha": "026533e0bebde36358b1017faf9339ad03848f2f",
+      "head_sha": "bc46635e703ca9c613b42c42f07221206dbf506e",
       "state": "open",
       "merge_commit_sha": null,
       "discussion_version": {
-        "head_sha": "026533e0bebde36358b1017faf9339ad03848f2f",
+        "head_sha": "bc46635e703ca9c613b42c42f07221206dbf506e",
         "state": "open",
         "merge_commit_sha": null,
-        "comments": 0,
+        "comments": 2,
         "reviews": 0,
         "review_threads": 0,
-        "comment_ids": [],
+        "comment_ids": [
+          7865859176,
+          7865970200
+        ],
         "review_ids": [],
-        "latest_item_at": null,
-        "comment_versions": [],
+        "latest_item_at": "2026-12-19T11:13:46Z",
+        "comment_versions": [
+          {
+            "id": 7865859176,
+            "updated_at": "2026-12-19T11:05:08Z"
+          },
+          {
+            "id": 7865970200,
+            "updated_at": "2026-12-19T11:13:46Z"
+          }
+        ],
         "review_versions": [],
         "inline_versions": [],
-        "observed_at": "2026-12-19T10:05:03.797Z"
+        "observed_at": "2026-12-19T11:16:20.098Z"
       },
-      "comment_cursor": null,
+      "comment_cursor": 7865970200,
       "review_cursor": null,
       "delivery_ids": [
-        "65cef760-fb93-11f1-951d-55a939dbe382"
+        "65cef760-fb93-11f1-951d-55a939dbe382",
+        "0da8d5ac-fb9c-11f1-87db-398ce6c5e69c",
+        "35a17a68-fb9d-11f1-8e6b-91ded9f5c8c6"
       ],
       "own_publication": true,
       "own_publication_heads": [
-        "026533e0bebde36358b1017faf9339ad03848f2f"
+        "026533e0bebde36358b1017faf9339ad03848f2f",
+        "bc46635e703ca9c613b42c42f07221206dbf506e"
       ],
-      "own_comment_ids": [],
+      "own_comment_ids": [
+        7865970200
+      ],
       "own_review_ids": [],
       "source_pins": {
         "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
-        "pr313_head": "fb17722cb1eec68bee7141d0eefa35f5a73af768",
-        "pr313_review_blob": "ce8680aae6af7e1681828a798215b127650d0ea5",
-        "pr292_head": "db021b0e8a4fcd8773b8f2b19b31674aa3619c8b",
-        "pr314_head": "026533e0bebde36358b1017faf9339ad03848f2f",
-        "report_blob": "0a817e14de215b89f2ddcc4f935442ddae331381",
+        "pr314_previous_head": "026533e0bebde36358b1017faf9339ad03848f2f",
+        "pr314_head": "bc46635e703ca9c613b42c42f07221206dbf506e",
+        "report_blob": "6c70c8ef49bed97aef8defea0c1649b83f720982",
         "status_table_blob": "0cbe4cab592a7d268ae9e5fb29cca8c6937b7827",
-        "glp_main": "0db1e48f62e7a8f4fe9e74706d7f274a14d6e808",
-        "glp_spheres": "c2427798994071f57c228a0ed4d4b808f1c9a8b3",
-        "glp_papers": "b2826ad10b4cc3b5c80ea0b99c351fe51dfa0767",
-        "glp_calculus_pdf_blob": "74cf2762e934136ef402d1285283e23a614303cf",
-        "glp_calculus_pdf_sha256": "f7c3e22a6adbe5ede7695ddddabfc0360f893d89d276041ec2c97fef448647b3",
-        "spheres_catalogue_blob": "d2795caae12518158d92c8f04781779a2f6174c1",
-        "calculus_claimed": "23b9990cb376e3added199432fdc7a52a71b1ce4",
-        "digital_claimed": "fe3c2fe5836af0f47d56cf0aa99d163e917eb9cf",
+        "glp_main": "95464c35beff7bf6c4dac7e589b033578113aebb",
+        "glp_spheres_observed": "144924c460d07eb36b38657ed51fb398845c9493",
+        "glp_digital_children": "f253f02b04f633d16f8715ffb9ec63b0b97c73fb",
+        "glp_checker": "c4fb6c8a4d4491dfc9afa548c9beee7dd1178b92",
+        "glp_checker_tests": "668ba22ee6e74d894ece60a4d18af16f2375beee",
+        "glp_papers_verified": "a4e9788bef7b752c098ff2bcfd401b46945b7225",
+        "glp_papers_observed": "5fab93ecc3d861b820bb74df74b9c867fc3d8b09",
+        "glp_calculus_pdf_blob": "94d703dceafded49fc4312afa6a39bac5335f62c",
+        "glp_calculus_pdf_sha256": "7e33c2d95c132a3fdd818a3525c6d0c6be7854e576d06971ce9a323c4c772cf3",
         "public_files": {
-          "Digital-Children": "571b7d41bdf122cca5e76a32a0eabb6c6782e070",
-          "Rendezvous": "d94cf89717d8a7cc1a80960c2f76ecd4cbac20bd",
-          "Directory": "65837f49ef879f5c30d509d4113e663f077de58c",
-          "AI-Agents": "2198d9562da44ff3b152c0c8b04cab8e95e1e291",
-          "Encounters": "b3374df0996ef253141cc582a5f18ae0846440e2",
-          "Digital-Identity": "e4c9bd30ad02d6fd8af26717ddc87e77214b91d5",
-          "sign": "26ebd8f6d777f564f00235116b190eee169c234c",
-          "syntax": "936f248e3edbb0f93d31f338bbc852c7887e3c28"
+          "digital_children_contract": "bb324f41f88ad315aa25947872e46d7b740e36f2",
+          "digital_children_pragmas": "35d5d312e5945b9aafe5c44372ff04f89568c589",
+          "syntax_tests": "7b5bf276f9319f600110e356caa608de8055e8bd",
+          "expand": "47574104ffaddbf7739d96e60b8f9026f020ead3e",
+          "gcsas": "c5df9ed67e501cd9757a4943e4e6c6e2c8161a3e",
+          "anonymous_rendezvous": "331e1e81f9e1a2d91f526e4711e64e3818092d3d",
+          "anonymous_matching": "5e3b17292434e583f9253874cf17eb70dd31c005",
+          "digital_identity": "e4c9bd30ad02d6fd8af26717ddc87e77214b91d5"
         }
       },
-      "notes": "Own main-based verification publication, recorded at exact head and discussion.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/207-pr313-spheres-public-verification-20261219.json"
+      "notes": "Preserves Calculus T30's dated public-source response and the independent stage 208 verification. Await eligible exact-head review before merge.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/208-pr314-public-followup-verification-20261219.json"
     }
   ],
   "source_observed_after_tests": {
@@ -30436,16 +30439,146 @@
       },
       "outcome": "Own main-based verification publication, recorded at exact head and discussion.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/207-pr313-spheres-public-verification-20261219.json"
+    },
+    {
+      "delivery_id": "0da8d5ac-fb9c-11f1-87db-398ce6c5e69c",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "udi-shapiro",
+      "comment_id": 7865859176,
+      "pull_request_number": 314,
+      "head_sha": "026533e0bebde36358b1017faf9339ad03848f2f",
+      "own_publication": false,
+      "processed_at": "2026-12-19T11:16:20.098Z",
+      "stage": 208,
+      "discussion_version": {
+        "head_sha": "026533e0bebde36358b1017faf9339ad03848f2f",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7865859176
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-19T11:05:08Z",
+        "comment_versions": [
+          {
+            "id": 7865859176,
+            "updated_at": "2026-12-19T11:05:08Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-19T11:06:27.437Z"
+      },
+      "source_pins": {
+        "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+        "pr314_previous_head": "026533e0bebde36358b1017faf9339ad03848f2f",
+        "pr314_head": "bc46635e703ca9c613b42c42f07221206dbf506e",
+        "report_blob": "6c70c8ef49bed97aef8defea0c1649b83f720982",
+        "status_table_blob": "0cbe4cab592a7d268ae9e5fb29cca8c6937b7827",
+        "glp_main": "95464c35beff7bf6c4dac7e589b033578113aebb",
+        "glp_spheres_observed": "144924c460d07eb36b38657ed51fb398845c9493",
+        "glp_digital_children": "f253f02b04f633d16f8715ffb9ec63b0b97c73fb",
+        "glp_checker": "c4fb6c8a4d4491dfc9afa548c9beee7dd1178b92",
+        "glp_checker_tests": "668ba22ee6e74d894ece60a4d18af16f2375beee",
+        "glp_papers_verified": "a4e9788bef7b752c098ff2bcfd401b46945b7225",
+        "glp_papers_observed": "5fab93ecc3d861b820bb74df74b9c867fc3d8b09",
+        "glp_calculus_pdf_blob": "94d703dceafded49fc4312afa6a39bac5335f62c",
+        "glp_calculus_pdf_sha256": "7e33c2d95c132a3fdd818a3525c6d0c6be7854e576d06971ce9a323c4c772cf3",
+        "public_files": {
+          "digital_children_contract": "bb324f41f88ad315aa25947872e46d7b740e36f2",
+          "digital_children_pragmas": "35d5d312e5945b9aafe5c44372ff04f89568c589",
+          "syntax_tests": "7b5bf276f9319f600110e356caa608de8055e8bd",
+          "expand": "47574104ffaddbf7739d96e60b8f9026f020ead3e",
+          "gcsas": "c5df9ed67e501cd9757a4943e4e6c6e2c8161a3e",
+          "anonymous_rendezvous": "331e1e81f9e1a2d91f526e4711e64e3818092d3d",
+          "anonymous_matching": "5e3b17292434e583f9253874cf17eb70dd31c005",
+          "digital_identity": "e4c9bd30ad02d6fd8af26717ddc87e77214b91d5"
+        }
+      },
+      "outcome": "Preserved the dated Calculus T30 response, independently verified the public Digital Children, W7, Appoint and rendezvous-server changes at their recorded scopes, and updated PR #314.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/208-pr314-public-followup-verification-20261219.json"
+    },
+    {
+      "delivery_id": "35a17a68-fb9d-11f1-8e6b-91ded9f5c8c6",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "comment_id": null,
+      "pull_request_number": 314,
+      "head_sha": "bc46635e703ca9c613b42c42f07221206dbf506e",
+      "own_publication": true,
+      "processed_at": "2026-12-19T11:16:20.098Z",
+      "stage": 208,
+      "discussion_version": {
+        "head_sha": "bc46635e703ca9c613b42c42f07221206dbf506e",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 2,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7865859176,
+          7865970200
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-19T11:13:46Z",
+        "comment_versions": [
+          {
+            "id": 7865859176,
+            "updated_at": "2026-12-19T11:05:08Z"
+          },
+          {
+            "id": 7865970200,
+            "updated_at": "2026-12-19T11:13:46Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-19T11:16:20.098Z"
+      },
+      "source_pins": {
+        "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+        "pr314_previous_head": "026533e0bebde36358b1017faf9339ad03848f2f",
+        "pr314_head": "bc46635e703ca9c613b42c42f07221206dbf506e",
+        "report_blob": "6c70c8ef49bed97aef8defea0c1649b83f720982",
+        "status_table_blob": "0cbe4cab592a7d268ae9e5fb29cca8c6937b7827",
+        "glp_main": "95464c35beff7bf6c4dac7e589b033578113aebb",
+        "glp_spheres_observed": "144924c460d07eb36b38657ed51fb398845c9493",
+        "glp_digital_children": "f253f02b04f633d16f8715ffb9ec63b0b97c73fb",
+        "glp_checker": "c4fb6c8a4d4491dfc9afa548c9beee7dd1178b92",
+        "glp_checker_tests": "668ba22ee6e74d894ece60a4d18af16f2375beee",
+        "glp_papers_verified": "a4e9788bef7b752c098ff2bcfd401b46945b7225",
+        "glp_papers_observed": "5fab93ecc3d861b820bb74df74b9c867fc3d8b09",
+        "glp_calculus_pdf_blob": "94d703dceafded49fc4312afa6a39bac5335f62c",
+        "glp_calculus_pdf_sha256": "7e33c2d95c132a3fdd818a3525c6d0c6be7854e576d06971ce9a323c4c772cf3",
+        "public_files": {
+          "digital_children_contract": "bb324f41f88ad315aa25947872e46d7b740e36f2",
+          "digital_children_pragmas": "35d5d312e5945b9aafe5c44372ff04f89568c589",
+          "syntax_tests": "7b5bf276f9319f600110e356caa608de8055e8bd",
+          "expand": "47574104ffaddbf7739d96e60b8f9026f020ead3e",
+          "gcsas": "c5df9ed67e501cd9757a4943e4e6c6e2c8161a3e",
+          "anonymous_rendezvous": "331e1e81f9e1a2d91f526e4711e64e3818092d3d",
+          "anonymous_matching": "5e3b17292434e583f9253874cf17eb70dd31c005",
+          "digital_identity": "e4c9bd30ad02d6fd8af26717ddc87e77214b91d5"
+        }
+      },
+      "outcome": "This synchronize event was generated solely by the stage 208 publication update. It is recorded without a reply or recursive publication.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/208-pr314-public-followup-verification-20261219.json"
     }
   ],
   "source_observed_after_event": {
-    "observed_at": "2026-12-19T10:05:03.797Z",
+    "observed_at": "2026-12-19T11:16:20.098Z",
     "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
-    "audit_pr_313": "fb17722cb1eec68bee7141d0eefa35f5a73af768",
-    "audit_pr_314": "026533e0bebde36358b1017faf9339ad03848f2f",
-    "glp_main": "0db1e48f62e7a8f4fe9e74706d7f274a14d6e808",
-    "glp_papers": "b2826ad10b4cc3b5c80ea0b99c351fe51dfa0767",
-    "glp_spheres": "c2427798994071f57c228a0ed4d4b808f1c9a8b3"
+    "audit_pr_314": "bc46635e703ca9c613b42c42f07221206dbf506e",
+    "glp_main": "95464c35beff7bf6c4dac7e589b033578113aebb",
+    "glp_papers": "5fab93ecc3d861b820bb74df74b9c867fc3d8b09",
+    "glp_spheres": "144924c460d07eb36b38657ed51fb398845c9493"
   },
   "ledger_reconciliation": {
     "recorded_at": "2026-11-30T02:35:18.733Z",
@@ -30469,12 +30602,14 @@
     "evidence_blob": "auditor/evidence/192-pr254-monotonic-response-preservation-20261130.json"
   },
   "latest_source_observed": {
-    "observed_at": "2026-11-30T06:39:12.000Z",
-    "audit_main": "6c312421c6a62ad4e37921de99e681305ca33e05",
+    "observed_at": "2026-12-19T11:16:20.098Z",
+    "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
     "pr_27_head": "191eccf31475dc4e933923c43f92ce10823ddb08",
     "glp_correction_commit": "7229262c6eccaf43b41ea09adddc26902a16f665",
-    "glp_main": "5e2f3bc9a821ea5b966465e59461e54f8c403d68",
-    "glp_papers": "247b913101d1a7d27302b79b81844a4cab0897e4"
+    "glp_main": "95464c35beff7bf6c4dac7e589b033578113aebb",
+    "glp_papers": "5fab93ecc3d861b820bb74df74b9c867fc3d8b09",
+    "audit_pr_314": "bc46635e703ca9c613b42c42f07221206dbf506e",
+    "glp_spheres": "144924c460d07eb36b38657ed51fb398845c9493"
   },
   "discussion_versions": {
     "27": {
@@ -31495,19 +31630,31 @@
       "observed_at": "2026-12-19T10:05:03.797Z"
     },
     "314": {
-      "head_sha": "026533e0bebde36358b1017faf9339ad03848f2f",
+      "head_sha": "bc46635e703ca9c613b42c42f07221206dbf506e",
       "state": "open",
       "merge_commit_sha": null,
-      "comments": 0,
+      "comments": 2,
       "reviews": 0,
       "review_threads": 0,
-      "comment_ids": [],
+      "comment_ids": [
+        7865859176,
+        7865970200
+      ],
       "review_ids": [],
-      "latest_item_at": null,
-      "comment_versions": [],
+      "latest_item_at": "2026-12-19T11:13:46Z",
+      "comment_versions": [
+        {
+          "id": 7865859176,
+          "updated_at": "2026-12-19T11:05:08Z"
+        },
+        {
+          "id": 7865970200,
+          "updated_at": "2026-12-19T11:13:46Z"
+        }
+      ],
       "review_versions": [],
       "inline_versions": [],
-      "observed_at": "2026-12-19T10:05:03.797Z"
+      "observed_at": "2026-12-19T11:16:20.098Z"
     }
   }
 }
