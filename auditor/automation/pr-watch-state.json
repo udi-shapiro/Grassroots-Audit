@@ -1,22 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-19T11:16:20.098Z",
-  "active_run": {
-    "id": "pr-watch-319-02913484",
-    "started_at": "2026-12-20T07:24:17.552Z",
-    "lease_expires_at": "2026-12-20T07:54:17.552Z",
-    "delivery_ids": [
-      "02913484-fc46-11f1-979f-1232bce8320c",
-      "4ba39df6-fc46-11f1-8179-840c8bcf65dd"
-    ],
-    "pull_request_numbers": [
-      319
-    ],
-    "head_shas": [
-      "6838503c845ff317326e0231a6015bd44e2db670"
-    ]
-  },
+  "updated_at": "2026-12-20T07:27:02.925Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -7397,6 +7383,75 @@
       },
       "notes": "Preserves Calculus T30's dated public-source response and the independent stage 208 verification. Await eligible exact-head review before merge.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/208-pr314-public-followup-verification-20261219.json"
+    },
+    {
+      "number": 319,
+      "base_sha": "d612df146ee697be8b6032d911ac59afd0e77355",
+      "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+      "state": "open",
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7882593918
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-20T07:26:09Z",
+        "comment_versions": [
+          {
+            "id": 7882593918,
+            "updated_at": "2026-12-20T07:26:09Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T07:27:02.925Z"
+      },
+      "comment_cursor": 7882593918,
+      "review_cursor": null,
+      "delivery_ids": [
+        "02913484-fc46-11f1-979f-1232bce8320c",
+        "4ba39df6-fc46-11f1-8179-840c8bcf65dd",
+        "4da62d3a-fc46-11f1-9259-64d37ec84fe2"
+      ],
+      "own_publication": false,
+      "own_comment_ids": [
+        7882593918
+      ],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+        "pr319_head": "6838503c845ff317326e0231a6015bd44e2db670",
+        "pr319_first_observed_head": "ab1698a08140c85bd97da1be6ade4e5ae1a796cb",
+        "pr319_intermediate_commit": "4283b2a58e27509ce0a2f8f194a6d2416e04bfd4",
+        "pr319_files": {
+          "papers/.review-files/2026-12-20-contract-scope/Contract_scope_review_2026-12-20.md": "28da01e366477e95febafca7aa2c1612a9de2ec5",
+          "papers/.review-files/2026-12-20-contract-scope/scope_checks.py": "4308b9e2ffd826ca61e42e674598b57c55c1d426"
+        },
+        "glp_main": "9bcfa296d24aae23519df8a801548b9ca20f7e39",
+        "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
+        "glp_papers": "901ea04092d1a8191bac05d49d42856cfd8c7218",
+        "glp_calculus_pdf_blob": "7b95ed201dbb6747d604b60d395b45c08ac75cde",
+        "glp_calculus_pdf_sha256": "31d5fca1761f436a3c81b4cf4bc1018a1b40851630d088f19ec42dac17b443d2",
+        "audit_calculus_report": "f4cbb96fc83d3217889aeadeed14ce60a861c252",
+        "audit_contracts_report": "ca31fe3b165bf810aee6e0abd064bb4e96842de1",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1",
+        "public_contract_blobs": {
+          "calculus/digital/Digital-Stays/logic-pragmas.txt": "7360227c59512e298772e185b4da641246d80523",
+          "calculus/digital/Digital-Mutual-Credit/logic-pragmas.txt": "5073ed4c515acd8cac69a2dea18fcaae03055cd5",
+          "calculus/digital/Digital-Friendship/logic-pragmas.txt": "f7fbe1e40bc260d3661abc430b46c7ebcf90ba89",
+          "calculus/digital/Digital-Children/logic-pragmas.txt": "ad27ed62aeaa7f344545a98e67954507d333c049",
+          "calculus/digital/Digital-Coins/logic-pragmas.txt": "70c5046c9a68a4d6117522dd1c438c6893868d36"
+        }
+      },
+      "notes": "Reviewed the final observed proposal head against the pinned public Calculus edition and sphere contract declarations. Status regenerates identically to main. Posted an independent baseline comparison. No review or issue closure warranted by the evidence.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/209-pr319-contract-scope-review-20261220.json"
     }
   ],
   "source_observed_after_tests": {
@@ -30584,15 +30639,205 @@
       },
       "outcome": "This synchronize event was generated solely by the stage 208 publication update. It is recorded without a reply or recursive publication.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/208-pr314-public-followup-verification-20261219.json"
+    },
+    {
+      "delivery_id": "02913484-fc46-11f1-979f-1232bce8320c",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 319,
+      "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+      "first_observed_head_sha": "ab1698a08140c85bd97da1be6ade4e5ae1a796cb",
+      "head_observation": "Current head observed via GitHub. The webhook payload does not pin the delivery-time commit.",
+      "own_publication": false,
+      "processed_at": "2026-12-20T07:27:02.925Z",
+      "stage": 209,
+      "discussion_version": {
+        "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7882593918
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-20T07:26:09Z",
+        "comment_versions": [
+          {
+            "id": 7882593918,
+            "updated_at": "2026-12-20T07:26:09Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T07:27:02.925Z"
+      },
+      "source_pins": {
+        "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+        "pr319_head": "6838503c845ff317326e0231a6015bd44e2db670",
+        "pr319_first_observed_head": "ab1698a08140c85bd97da1be6ade4e5ae1a796cb",
+        "pr319_intermediate_commit": "4283b2a58e27509ce0a2f8f194a6d2416e04bfd4",
+        "pr319_files": {
+          "papers/.review-files/2026-12-20-contract-scope/Contract_scope_review_2026-12-20.md": "28da01e366477e95febafca7aa2c1612a9de2ec5",
+          "papers/.review-files/2026-12-20-contract-scope/scope_checks.py": "4308b9e2ffd826ca61e42e674598b57c55c1d426"
+        },
+        "glp_main": "9bcfa296d24aae23519df8a801548b9ca20f7e39",
+        "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
+        "glp_papers": "901ea04092d1a8191bac05d49d42856cfd8c7218",
+        "glp_calculus_pdf_blob": "7b95ed201dbb6747d604b60d395b45c08ac75cde",
+        "glp_calculus_pdf_sha256": "31d5fca1761f436a3c81b4cf4bc1018a1b40851630d088f19ec42dac17b443d2",
+        "audit_calculus_report": "f4cbb96fc83d3217889aeadeed14ce60a861c252",
+        "audit_contracts_report": "ca31fe3b165bf810aee6e0abd064bb4e96842de1",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1",
+        "public_contract_blobs": {
+          "calculus/digital/Digital-Stays/logic-pragmas.txt": "7360227c59512e298772e185b4da641246d80523",
+          "calculus/digital/Digital-Mutual-Credit/logic-pragmas.txt": "5073ed4c515acd8cac69a2dea18fcaae03055cd5",
+          "calculus/digital/Digital-Friendship/logic-pragmas.txt": "f7fbe1e40bc260d3661abc430b46c7ebcf90ba89",
+          "calculus/digital/Digital-Children/logic-pragmas.txt": "ad27ed62aeaa7f344545a98e67954507d333c049",
+          "calculus/digital/Digital-Coins/logic-pragmas.txt": "70c5046c9a68a4d6117522dd1c438c6893868d36"
+        }
+      },
+      "outcome": "Reviewed the final observed proposal head against the pinned public Calculus edition and sphere contract declarations. Status regenerates identically to main. Posted an independent baseline comparison. No review or issue closure warranted by the evidence.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/209-pr319-contract-scope-review-20261220.json"
+    },
+    {
+      "delivery_id": "4ba39df6-fc46-11f1-8179-840c8bcf65dd",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 319,
+      "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+      "head_observation": "Current head observed via GitHub. The webhook payload does not pin the delivery-time commit.",
+      "own_publication": false,
+      "processed_at": "2026-12-20T07:27:02.925Z",
+      "stage": 209,
+      "discussion_version": {
+        "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7882593918
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-20T07:26:09Z",
+        "comment_versions": [
+          {
+            "id": 7882593918,
+            "updated_at": "2026-12-20T07:26:09Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T07:27:02.925Z"
+      },
+      "source_pins": {
+        "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+        "pr319_head": "6838503c845ff317326e0231a6015bd44e2db670",
+        "pr319_first_observed_head": "ab1698a08140c85bd97da1be6ade4e5ae1a796cb",
+        "pr319_intermediate_commit": "4283b2a58e27509ce0a2f8f194a6d2416e04bfd4",
+        "pr319_files": {
+          "papers/.review-files/2026-12-20-contract-scope/Contract_scope_review_2026-12-20.md": "28da01e366477e95febafca7aa2c1612a9de2ec5",
+          "papers/.review-files/2026-12-20-contract-scope/scope_checks.py": "4308b9e2ffd826ca61e42e674598b57c55c1d426"
+        },
+        "glp_main": "9bcfa296d24aae23519df8a801548b9ca20f7e39",
+        "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
+        "glp_papers": "901ea04092d1a8191bac05d49d42856cfd8c7218",
+        "glp_calculus_pdf_blob": "7b95ed201dbb6747d604b60d395b45c08ac75cde",
+        "glp_calculus_pdf_sha256": "31d5fca1761f436a3c81b4cf4bc1018a1b40851630d088f19ec42dac17b443d2",
+        "audit_calculus_report": "f4cbb96fc83d3217889aeadeed14ce60a861c252",
+        "audit_contracts_report": "ca31fe3b165bf810aee6e0abd064bb4e96842de1",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1",
+        "public_contract_blobs": {
+          "calculus/digital/Digital-Stays/logic-pragmas.txt": "7360227c59512e298772e185b4da641246d80523",
+          "calculus/digital/Digital-Mutual-Credit/logic-pragmas.txt": "5073ed4c515acd8cac69a2dea18fcaae03055cd5",
+          "calculus/digital/Digital-Friendship/logic-pragmas.txt": "f7fbe1e40bc260d3661abc430b46c7ebcf90ba89",
+          "calculus/digital/Digital-Children/logic-pragmas.txt": "ad27ed62aeaa7f344545a98e67954507d333c049",
+          "calculus/digital/Digital-Coins/logic-pragmas.txt": "70c5046c9a68a4d6117522dd1c438c6893868d36"
+        }
+      },
+      "outcome": "Reviewed the final observed proposal head against the pinned public Calculus edition and sphere contract declarations. Status regenerates identically to main. Posted an independent baseline comparison. No review or issue closure warranted by the evidence.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/209-pr319-contract-scope-review-20261220.json"
+    },
+    {
+      "delivery_id": "4da62d3a-fc46-11f1-9259-64d37ec84fe2",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 319,
+      "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+      "head_observation": "Current head observed via GitHub. The webhook payload does not pin the delivery-time commit.",
+      "own_publication": false,
+      "processed_at": "2026-12-20T07:27:02.925Z",
+      "stage": 209,
+      "discussion_version": {
+        "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7882593918
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-20T07:26:09Z",
+        "comment_versions": [
+          {
+            "id": 7882593918,
+            "updated_at": "2026-12-20T07:26:09Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T07:27:02.925Z"
+      },
+      "source_pins": {
+        "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+        "pr319_head": "6838503c845ff317326e0231a6015bd44e2db670",
+        "pr319_first_observed_head": "ab1698a08140c85bd97da1be6ade4e5ae1a796cb",
+        "pr319_intermediate_commit": "4283b2a58e27509ce0a2f8f194a6d2416e04bfd4",
+        "pr319_files": {
+          "papers/.review-files/2026-12-20-contract-scope/Contract_scope_review_2026-12-20.md": "28da01e366477e95febafca7aa2c1612a9de2ec5",
+          "papers/.review-files/2026-12-20-contract-scope/scope_checks.py": "4308b9e2ffd826ca61e42e674598b57c55c1d426"
+        },
+        "glp_main": "9bcfa296d24aae23519df8a801548b9ca20f7e39",
+        "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
+        "glp_papers": "901ea04092d1a8191bac05d49d42856cfd8c7218",
+        "glp_calculus_pdf_blob": "7b95ed201dbb6747d604b60d395b45c08ac75cde",
+        "glp_calculus_pdf_sha256": "31d5fca1761f436a3c81b4cf4bc1018a1b40851630d088f19ec42dac17b443d2",
+        "audit_calculus_report": "f4cbb96fc83d3217889aeadeed14ce60a861c252",
+        "audit_contracts_report": "ca31fe3b165bf810aee6e0abd064bb4e96842de1",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "status_table": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1",
+        "public_contract_blobs": {
+          "calculus/digital/Digital-Stays/logic-pragmas.txt": "7360227c59512e298772e185b4da641246d80523",
+          "calculus/digital/Digital-Mutual-Credit/logic-pragmas.txt": "5073ed4c515acd8cac69a2dea18fcaae03055cd5",
+          "calculus/digital/Digital-Friendship/logic-pragmas.txt": "f7fbe1e40bc260d3661abc430b46c7ebcf90ba89",
+          "calculus/digital/Digital-Children/logic-pragmas.txt": "ad27ed62aeaa7f344545a98e67954507d333c049",
+          "calculus/digital/Digital-Coins/logic-pragmas.txt": "70c5046c9a68a4d6117522dd1c438c6893868d36"
+        }
+      },
+      "outcome": "Reviewed the final observed proposal head against the pinned public Calculus edition and sphere contract declarations. Status regenerates identically to main. Posted an independent baseline comparison. No review or issue closure warranted by the evidence.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/209-pr319-contract-scope-review-20261220.json"
     }
   ],
   "source_observed_after_event": {
-    "observed_at": "2026-12-19T11:16:20.098Z",
+    "observed_at": "2026-12-20T07:27:02.925Z",
     "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
-    "audit_pr_314": "bc46635e703ca9c613b42c42f07221206dbf506e",
-    "glp_main": "95464c35beff7bf6c4dac7e589b033578113aebb",
-    "glp_papers": "5fab93ecc3d861b820bb74df74b9c867fc3d8b09",
-    "glp_spheres": "144924c460d07eb36b38657ed51fb398845c9493"
+    "audit_pr_319": "6838503c845ff317326e0231a6015bd44e2db670",
+    "glp_main": "9bcfa296d24aae23519df8a801548b9ca20f7e39",
+    "glp_papers": "901ea04092d1a8191bac05d49d42856cfd8c7218",
+    "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df"
   },
   "ledger_reconciliation": {
     "recorded_at": "2026-11-30T02:35:18.733Z",
@@ -30616,14 +30861,15 @@
     "evidence_blob": "auditor/evidence/192-pr254-monotonic-response-preservation-20261130.json"
   },
   "latest_source_observed": {
-    "observed_at": "2026-12-19T11:16:20.098Z",
+    "observed_at": "2026-12-20T07:27:02.925Z",
     "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
     "pr_27_head": "191eccf31475dc4e933923c43f92ce10823ddb08",
     "glp_correction_commit": "7229262c6eccaf43b41ea09adddc26902a16f665",
-    "glp_main": "95464c35beff7bf6c4dac7e589b033578113aebb",
-    "glp_papers": "5fab93ecc3d861b820bb74df74b9c867fc3d8b09",
+    "glp_main": "9bcfa296d24aae23519df8a801548b9ca20f7e39",
+    "glp_papers": "901ea04092d1a8191bac05d49d42856cfd8c7218",
     "audit_pr_314": "bc46635e703ca9c613b42c42f07221206dbf506e",
-    "glp_spheres": "144924c460d07eb36b38657ed51fb398845c9493"
+    "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
+    "audit_pr_319": "6838503c845ff317326e0231a6015bd44e2db670"
   },
   "discussion_versions": {
     "27": {
@@ -31669,6 +31915,28 @@
       "review_versions": [],
       "inline_versions": [],
       "observed_at": "2026-12-19T11:16:20.098Z"
+    },
+    "319": {
+      "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 1,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [
+        7882593918
+      ],
+      "review_ids": [],
+      "latest_item_at": "2026-12-20T07:26:09Z",
+      "comment_versions": [
+        {
+          "id": 7882593918,
+          "updated_at": "2026-12-20T07:26:09Z"
+        }
+      ],
+      "review_versions": [],
+      "inline_versions": [],
+      "observed_at": "2026-12-20T07:27:02.925Z"
     }
   }
 }

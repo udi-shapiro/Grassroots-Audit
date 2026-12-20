@@ -1,3 +1,7 @@
+# PR #319 proposal review — 2026-12-20 UTC
+
+Public Calculus at papers `901ea04092d1a8191bac05d49d42856cfd8c7218` retains the earlier C1, S3 and R3. The pinned sphere first lines confirm Digital Friendship is a subcontract of Digital Identity, with Digital Stays and Digital Mutual Credit declaring different direct extensions. PR #319 at `6838503c845ff317326e0231a6015bd44e2db670` remains open, as do #315–#318. The contributor’s model results remain attributed. The regenerated table matches main at 42 reports, 109 findings and 11 unanswered. [PR discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7882593918) · [Stage 209](../../stages/209-pr319-contract-scope-review-20261220.json)
+
 # PR #314 public follow-up verification — 19 December 2026
 
 Preserved [Calculus T30's dated response](https://github.com/udi-shapiro/Grassroots-Audit/pull/314#issuecomment-7865859176) and published the independent verification at exact PR head `bc46635e703ca9c613b42c42f07221206dbf506e`. The public W7 correction is verified in the exact five-case function check and the public Calculus PDF. Digital Children, inherited Appoint and the rendezvous-server binding are verified at source scope. The status run remains **43 reports / 109 findings / 11 unanswered**. PR #314 awaits eligible review. Treat comment `7865970200` and the synchronize event from `bc46635e` as recorded own activity. [Stage 208](../../stages/208-pr314-public-followup-verification-20261219.json)
