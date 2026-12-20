@@ -1,3 +1,7 @@
+## Stage 221 — Digital manuscript claims on PR #319
+
+The PR review attributes the signer question to the Digital Identity manuscript and reports Digital aff6998 passes the Digital Children C2 test and Supply W7. The public paper and contract pins are unchanged. The public Digital Children declaration still has only Digital Identity and Digital Groups, and Directory Supply still permits distribution before registration. No new public fix or eligible publication review was observed. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/221-pr319-digital-paper-claims-20261220.json)
+
 ## Stage 220 — Public Calculus and digital contract revision — 2026-12-20 UTC
 
 The public PDF verifies subcontract-act ownership. The earlier Warded Groups objection is withdrawn after checking the actual inheritance relations. #318 and Finding 10 remain open on the mixed case. Public digital contracts contain the promised Directory, Encounters and expiry additions, with remaining application concerns in #324–#328. Digital paper checks remain pending. [Audit reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7892576866) · [Publication](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) · [Stage 220](stages/220-pr319-public-revision-and-contracts-20261220.json)

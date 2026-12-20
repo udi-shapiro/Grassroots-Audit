@@ -1,3 +1,7 @@
+## Stage 221 — Directory Supply manuscript update
+
+PR #319 attributes a Supply W7 correction to Digital `aff6998` and still reports the registration gap. Public spheres is unchanged. Keep #325 open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/221-pr319-digital-paper-claims-20261220.json)
+
 ## Stage 220 — Directory, Encounters and expiry reached public spheres
 
 Public spheres `533e3e27f88b7d0b460077aba43b10caacd02eeb` includes Supply and supplied-link Lookup, the Encounter standing request and computable expiry. Directory can supply before registration, Reach cannot update already-held address facts, and the post-close permission question remains. Coordinate with GNA and keep #325, #327 and #328 open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/220-pr319-public-revision-and-contracts-20261220.json)

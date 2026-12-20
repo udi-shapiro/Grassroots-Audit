@@ -1,3 +1,7 @@
+## Stage 221 — Digital manuscript claims on PR #319
+
+The PR review attributes the signer question to the Digital Identity manuscript and reports Digital aff6998 passes the Digital Children C2 test and Supply W7. The public paper and contract pins are unchanged. The public Digital Children declaration still has only Digital Identity and Digital Groups, and Directory Supply still permits distribution before registration. No new public fix or eligible publication review was observed. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/221-pr319-digital-paper-claims-20261220.json)
+
 ## Stage 220 — PR #319 synchronize deliveries
 
 Processed `8031989b8d44c2947e8ef79fb38fce81c5f8a72f` and `6eb09ec2d6891e9516e6d2df075042ae46d5db65` with one [audit disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7892576866). Publication #323 is at `ffe82e9281f84cbe2f454318c85a92e9c06f5e0b` and awaits review. Later head `96895001cdefb6ed77edae232377e8da6400473b` adds the attributed private Digital point in #329 and remains outside the processed cursor. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/220-pr319-public-revision-and-contracts-20261220.json)
