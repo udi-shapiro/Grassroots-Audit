@@ -1,11 +1,12 @@
-"""Reproduce three small counterexamples to items 9, 10, 12 and 14 of Maths #40, file 73.
+"""Reproduce the scope tests for both versions of Maths #40, file 73.
 Run with python3 scope_checks.py. Standard library only. No GLP installation required.
 
 This checks a finite fragment by evaluating the proposed rules independently of GLP.
-All distinct variable letters are instantiated by distinct persons. All predicates
+In the first three tests, all variable letters are instantiated by distinct persons.
+The last test uses one nonperson x with guardian a and two other persons y and z. All predicates
 are simple primitive predicates except for the built-in person and undertaking rules.
 The ownership and typing of predicates and the C1 witnesses are explained in the report.
-No act below creates an agent. A step includes Will by exactly the stated guards,
+The tested steps do not create agents. Test 4 starts after a creation and an undertaking. A step includes Will by exactly the stated guards,
 followed by Act, so no will survives a step. No unguarded act is used.
 """
 from dataclasses import dataclass
@@ -121,3 +122,19 @@ s = take(s,assign)
 assert 'x:person' in s and 'x' not in ward.guards
 assert 'y:credit(x)' in take(s,ward)
 print('Ward form: z spends the ticket of person x without x guarding the payment.')
+
+# 4. At 119c17b, a person cannot occupy the ward position. A fresh person z can
+# still take the guardian's place with no connection to x. See the reachability
+# prefix in the review. Here x,y,z are the only participants of the tested act.
+s = {'a:person','y:person','z:person','x:guardian(a)','a:ward(x)','x:knows(y)',
+     'a:undertake(G)'} | {v+':undertake('+c+')' for v in 'xyz' for c in ['G','V']}
+base = act('G','Confirm','x:confirmed(y)','x:person y:person x:knows(y)','xy')
+check_form(base)
+sub = act('V','WardConfirm','x:confirmed(y)','-x:person y:person x:knows(y) z:person','zy')
+assert not ready(s|{'x:person'},sub,())
+assert 'x:guardian(z)' not in s and 'a' not in sub.guards
+assert 'x:confirmed(y)' in take(s,sub)
+protected = Act('V','Protected',sub.head,sub.body|{'x:guardian(z)'},sub.guards)
+assert not ready(s,protected,())
+assert ready(s|{'x:guardian(z)'},protected,())
+print('119c17b: person substitution blocked. An unrelated z can still guard for nonperson x.')
