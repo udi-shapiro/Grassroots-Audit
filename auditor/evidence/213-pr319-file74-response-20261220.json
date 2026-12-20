@@ -1,0 +1,157 @@
+{
+  "stage": 213,
+  "recorded_at": "2026-12-20T11:09:04.097Z",
+  "deliveries": [
+    "1b0c0cae-fc65-11f1-8d0b-5e544a30d6bf"
+  ],
+  "source_pins": {
+    "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "pr319_head": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+    "pr319_files": {
+      "papers/.review-files/2026-12-20-contract-scope/Contract_scope_review_2026-12-20.md": "97b60ed654c044a6e0a4bba80df14a3cefec5787",
+      "papers/.review-files/2026-12-20-contract-scope/scope_checks.py": "4d7422346cb5cf9227377f3508cc9c50490ba0b5"
+    },
+    "glp_main": "e08dc67114c69eef4ac26876ee4ae1e0368b6585",
+    "glp_papers": "3c097d20c81e97f94ad3edf6c2296e7d31ca2fbe",
+    "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
+    "glp_calculus_pdf_blob": "4bf3102ad0fcc759b3bc8618c47153ec35d9b26b",
+    "glp_calculus_pdf_sha256": "e8ab7e77c4d29fddbb919ed40db17b85e83d078bdc8203ff8ddc517ad21c8e85",
+    "glp_calculus_pdf_pages": 26,
+    "glp_calculus_pdf_creation_utc": "2026-12-20T10:11:31Z",
+    "glp_calculus_text_sha256": "7393998d8cb326c9088b4d75c3f5b2188bc5d60d4b49fd8844e8f26db1e817b8",
+    "prior_glp_papers": "c9e3aee896ba2a7a3311a485fb21e9d245f88f92",
+    "prior_calculus_pdf_blob": "f81e8b27ca3ad9d755b881cfaebdac568e24f1c7",
+    "prior_calculus_text_sha256": "fd11d586e76ded2dc343666a43d886789168530f8642ba0d432e17ab554a4ebd",
+    "project_comment_ids": {
+      "315": 7885136417,
+      "316": 7885136553,
+      "319": 7885493566
+    },
+    "auditor_comment_id": 7885540836,
+    "private_project_references_unverified": {
+      "calculus": "7c0299f",
+      "calculus_record": "1de6ad6",
+      "digital": "231da8d",
+      "digital_record": "ebe4ecb"
+    }
+  },
+  "discussion_version": {
+    "head_sha": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+    "state": "open",
+    "merge_commit_sha": "d48ca7a10b314b2300af783e94c8f560fc0ab8c3",
+    "comments": 7,
+    "reviews": 0,
+    "review_threads": 0,
+    "comment_ids": [
+      7882593918,
+      7883088223,
+      7883137352,
+      7884707914,
+      7884755809,
+      7885493566,
+      7885540836
+    ],
+    "review_ids": [],
+    "latest_item_at": "2026-12-20T11:07:42Z",
+    "comment_versions": [
+      {
+        "id": 7882593918,
+        "updated_at": "2026-12-20T07:26:09Z"
+      },
+      {
+        "id": 7883088223,
+        "updated_at": "2026-12-20T08:06:20Z"
+      },
+      {
+        "id": 7883137352,
+        "updated_at": "2026-12-20T08:10:08Z"
+      },
+      {
+        "id": 7884707914,
+        "updated_at": "2026-12-20T10:05:55Z"
+      },
+      {
+        "id": 7884755809,
+        "updated_at": "2026-12-20T10:09:32Z"
+      },
+      {
+        "id": 7885493566,
+        "updated_at": "2026-12-20T11:04:19Z"
+      },
+      {
+        "id": 7885540836,
+        "updated_at": "2026-12-20T11:07:42Z"
+      }
+    ],
+    "review_versions": [],
+    "inline_versions": [],
+    "observed_at": "2026-12-20T11:09:04.097Z"
+  },
+  "related_discussions": [
+    {
+      "issue_number": 315,
+      "state": "open",
+      "kind": "Mathematics discussion",
+      "comments": [
+        {
+          "id": 7885136417,
+          "updated_at": "2026-12-20T10:37:49Z",
+          "url": "https://github.com/udi-shapiro/Grassroots-Audit/issues/315#issuecomment-7885136417"
+        }
+      ]
+    },
+    {
+      "issue_number": 316,
+      "state": "open",
+      "kind": "Mathematics discussion",
+      "comments": [
+        {
+          "id": 7885136553,
+          "updated_at": "2026-12-20T10:37:49Z",
+          "url": "https://github.com/udi-shapiro/Grassroots-Audit/issues/316#issuecomment-7885136553"
+        }
+      ]
+    }
+  ],
+  "contributor_claims": {
+    "calculus_file": "74",
+    "calculus_commit": "7c0299f",
+    "calculus_record": "1de6ad6",
+    "digital_commit": "231da8d",
+    "digital_record": "ebe4ecb",
+    "summary": "Maths #41 replaces the earlier Calculus T30 proposals. It reports C1 narrowed to one supercontract implication or ward form and R3 removed, with restriction expressed through inheritance. Calculus T30 refers #315 and #316 to those answers."
+  },
+  "source_inspection": [
+    "Public papers advanced to 3c097d20c81e97f94ad3edf6c2296e7d31ca2fbe. Calculus.pdf is Git blob 4bf3102ad0fcc759b3bc8618c47153ec35d9b26b, 774208 bytes and 26 pages.",
+    "The public PDF’s C1 still permits head literals from implications of supercontracts in the plural, including ward forms. Its operational semantics still contains R3. The text is the file 73 design and predates the reported 10:22 UTC approval of file 74.",
+    "GLP main e08dc67114c69eef4ac26876ee4ae1e0368b6585, spheres bd2b23696f99505c14280e138a56ad680c0501df, PR #319 head and both PR blobs are unchanged.",
+    "Public main and the reports are unchanged. Stage 211 remains the latest status regeneration at 42 reports, 109 findings and 11 unanswered."
+  ],
+  "executed_checks": [
+    "Decoded exact Git blob 4bf3102ad0fcc759b3bc8618c47153ec35d9b26b from the authorized GitHub connection. sha256sum returned e8ab7e77c4d29fddbb919ed40db17b85e83d078bdc8203ff8ddc517ad21c8e85.",
+    "pdfinfo reported 26 pages, 774208 bytes and creation/modification time 2026-12-20 10:11:31 UTC.",
+    "pdftotext -layout produced text SHA-256 7393998d8cb326c9088b4d75c3f5b2188bc5d60d4b49fd8844e8f26db1e817b8. A unified diff against prior public blob f81e8b27ca3ad9d755b881cfaebdac568e24f1c7 confirmed the changed file 73 rules, including the plural C1 and retained R3."
+  ],
+  "unexecuted_checks": [
+    "Private Calculus 7c0299f, private Digital 231da8d, their record repositories, the GLP runtime and the contributor checker.",
+    "bin/status.py was not rerun because audit main and the PR report/test blobs were unchanged. Stage 211’s exact status regeneration remains current."
+  ],
+  "dispositions": {
+    "315": "The claimed one-implication C1 would eliminate the reviewed combined-payment construction. Verification awaits a public edition and its preservation proof.",
+    "316": "Removing R3 changes the intended restriction policy and replaces the sibling-subcontract obligation with inheritance. Verification awaits the public operational text and revised proofs.",
+    "317": "Held with Maths #41 under the prior disposition.",
+    "318": "Remains Maths #41’s pending work."
+  },
+  "publication": {
+    "pr_comment_id": 7885540836,
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7885540836",
+    "main_publication_pr": null,
+    "status_change": false
+  },
+  "outcome": "Preserved Maths #41’s replacement answers for #315 and #316 and Calculus T30’s referral. Independently verified that the newly public Calculus build contains the earlier file 73 C1 and R3 rules, not the claimed file 74 changes. The private commits remain unverified. PR #319 and discussions #315–#318 stay open. Posted one consolidated audit disposition.",
+  "next_work": [
+    "Inspect the next public Calculus build for the exact file 74 C1 rule, deletion of R3, renumbered readiness conditions and revised Runs and activities and Grassroots proofs.",
+    "Inspect a public Digital edition for the reported matching renumbering and the previously recorded declaring-contract and Digital Children obligations.",
+    "Keep #315–#318 open until the public text and proofs are independently checked. Continue the application contract/code queue and core verification queue."
+  ]
+}

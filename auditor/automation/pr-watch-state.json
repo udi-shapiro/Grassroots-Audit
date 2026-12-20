@@ -1,19 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-20T11:07:04.676Z",
-  "active_run": {
-    "run_id": "pr-watch-1b0c0cae-fc65-11f1-8d0b-5e544a30d6bf",
-    "acquired_at": "2026-12-20T11:07:04.676Z",
-    "expires_at": "2026-12-20T11:37:04.676Z",
-    "delivery_ids": [
-      "1b0c0cae-fc65-11f1-8d0b-5e544a30d6bf"
-    ],
-    "pull_request_numbers": [
-      319
-    ],
-    "expected_gpt_auditor_head": "175b2ed19767c198547da23789c0bba9025e06c7"
-  },
+  "updated_at": "2026-12-20T11:09:04.097Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -7405,7 +7394,7 @@
         "head_sha": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
         "state": "open",
         "merge_commit_sha": "d48ca7a10b314b2300af783e94c8f560fc0ab8c3",
-        "comments": 5,
+        "comments": 7,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -7413,10 +7402,12 @@
           7883088223,
           7883137352,
           7884707914,
-          7884755809
+          7884755809,
+          7885493566,
+          7885540836
         ],
         "review_ids": [],
-        "latest_item_at": "2026-12-20T10:09:32Z",
+        "latest_item_at": "2026-12-20T11:07:42Z",
         "comment_versions": [
           {
             "id": 7882593918,
@@ -7437,13 +7428,21 @@
           {
             "id": 7884755809,
             "updated_at": "2026-12-20T10:09:32Z"
+          },
+          {
+            "id": 7885493566,
+            "updated_at": "2026-12-20T11:04:19Z"
+          },
+          {
+            "id": 7885540836,
+            "updated_at": "2026-12-20T11:07:42Z"
           }
         ],
         "review_versions": [],
         "inline_versions": [],
-        "observed_at": "2026-12-20T10:10:57.029Z"
+        "observed_at": "2026-12-20T11:09:04.097Z"
       },
-      "comment_cursor": 7884755809,
+      "comment_cursor": 7885540836,
       "review_cursor": null,
       "delivery_ids": [
         "02913484-fc46-11f1-979f-1232bce8320c",
@@ -7452,13 +7451,15 @@
         "3e386dbc-fc4c-11f1-8360-c506f8be751e",
         "80b24226-fc5b-11f1-8221-dbc50934c5b9",
         "832b28e2-fc5b-11f1-87a0-97d954048652",
-        "f2475204-fc5c-11f1-868f-a0768d83fd7d"
+        "f2475204-fc5c-11f1-868f-a0768d83fd7d",
+        "1b0c0cae-fc65-11f1-8d0b-5e544a30d6bf"
       ],
       "own_publication": false,
       "own_comment_ids": [
         7882593918,
         7883137352,
-        7884755809
+        7884755809,
+        7885540836
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -7472,9 +7473,9 @@
         },
         "glp_main": "e08dc67114c69eef4ac26876ee4ae1e0368b6585",
         "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
-        "glp_papers": "c9e3aee896ba2a7a3311a485fb21e9d245f88f92",
-        "glp_calculus_pdf_blob": "f81e8b27ca3ad9d755b881cfaebdac568e24f1c7",
-        "glp_calculus_pdf_sha256": "ed1a818d70ec9d0514bd176bb63dfc6fb45beeb7bb4a4fbec2c7610236d1bbaf",
+        "glp_papers": "3c097d20c81e97f94ad3edf6c2296e7d31ca2fbe",
+        "glp_calculus_pdf_blob": "4bf3102ad0fcc759b3bc8618c47153ec35d9b26b",
+        "glp_calculus_pdf_sha256": "e8ab7e77c4d29fddbb919ed40db17b85e83d078bdc8203ff8ddc517ad21c8e85",
         "audit_calculus_report": "f4cbb96fc83d3217889aeadeed14ce60a861c252",
         "audit_contracts_report": "ca31fe3b165bf810aee6e0abd064bb4e96842de1",
         "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
@@ -7492,27 +7493,34 @@
         "glp_calculus_pdf_followup_sha256": "61496796a031e9796508311d507a7eed7ee2602e3cf37f4b06389620a7efb5af",
         "glp_calculus_pdf_pages": 26,
         "project_comment_ids": {
-          "315": 7884708042,
-          "316": 7884708182,
-          "317": 7884708341,
-          "318": 7884708475,
-          "319": 7884707914
+          "315": 7885136417,
+          "316": 7885136553,
+          "319": 7885493566
         },
-        "auditor_comment_id": 7884755809,
+        "auditor_comment_id": 7885540836,
         "private_project_reference_unverified": "289eb15",
         "prior_head": "6838503c845ff317326e0231a6015bd44e2db670",
         "new_commits": [
           "2d18277bd064d1800ad2fbec7f68a7d7979b2fc1",
           "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737"
         ],
-        "prior_glp_papers": "c55a7114f31ab3a495c1e171ecc8f97a4fb8d443",
-        "prior_calculus_pdf_blob": "7dd4e3a0d8343adfd20254c371721f46fc032c43",
+        "prior_glp_papers": "c9e3aee896ba2a7a3311a485fb21e9d245f88f92",
+        "prior_calculus_pdf_blob": "f81e8b27ca3ad9d755b881cfaebdac568e24f1c7",
         "extracted_calculus_text_sha256": "fd11d586e76ded2dc343666a43d886789168530f8642ba0d432e17ab554a4ebd",
         "digital_children_logic_pragmas_blob": "ad27ed62aeaa7f344545a98e67954507d333c049",
-        "digital_identity_logic_pragmas_blob": "8d23540a0a0fa18cf3c52eb018cb752b869c79df"
+        "digital_identity_logic_pragmas_blob": "8d23540a0a0fa18cf3c52eb018cb752b869c79df",
+        "glp_calculus_pdf_creation_utc": "2026-12-20T10:11:31Z",
+        "glp_calculus_text_sha256": "7393998d8cb326c9088b4d75c3f5b2188bc5d60d4b49fd8844e8f26db1e817b8",
+        "prior_calculus_text_sha256": "fd11d586e76ded2dc343666a43d886789168530f8642ba0d432e17ab554a4ebd",
+        "private_project_references_unverified": {
+          "calculus": "7c0299f",
+          "calculus_record": "1de6ad6",
+          "digital": "231da8d",
+          "digital_record": "ebe4ecb"
+        }
       },
-      "notes": "Preserved Calculus T30’s corrected reply, including withdrawal of the earlier per-implication R3 proposal. The revised citation-scoped proposal addresses the auditor’s counterexample in principle. Permitted public sources did not change, so no fix is verified. PR #319 and Mathematics discussions #315–#318 remain open. Posted one consolidated audit disposition.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/212-pr319-corrected-calculus-response-20261220.json",
+      "notes": "Preserved Maths #41’s replacement answers for #315 and #316 and Calculus T30’s referral. Independently verified that the newly public Calculus build contains the earlier file 73 C1 and R3 rules, not the claimed file 74 changes. The private commits remain unverified. PR #319 and discussions #315–#318 stay open. Posted one consolidated audit disposition.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/213-pr319-file74-response-20261220.json",
       "related_issue_comment_ids": [
         7883087731,
         7883087833,
@@ -7521,7 +7529,9 @@
         7884708042,
         7884708182,
         7884708341,
-        7884708475
+        7884708475,
+        7885136417,
+        7885136553
       ]
     }
   ],
@@ -31243,14 +31253,125 @@
       },
       "outcome": "Preserved Calculus T30’s corrected reply, including withdrawal of the earlier per-implication R3 proposal. The revised citation-scoped proposal addresses the auditor’s counterexample in principle. Permitted public sources did not change, so no fix is verified. PR #319 and Mathematics discussions #315–#318 remain open. Posted one consolidated audit disposition.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/212-pr319-corrected-calculus-response-20261220.json"
+    },
+    {
+      "delivery_id": "1b0c0cae-fc65-11f1-8d0b-5e544a30d6bf",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "udi-shapiro",
+      "comment_id": 7885493566,
+      "pull_request_number": 319,
+      "head_sha": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+      "own_publication": false,
+      "processed_at": "2026-12-20T11:09:04.097Z",
+      "stage": 213,
+      "discussion_version": {
+        "head_sha": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+        "state": "open",
+        "merge_commit_sha": "d48ca7a10b314b2300af783e94c8f560fc0ab8c3",
+        "comments": 7,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7882593918,
+          7883088223,
+          7883137352,
+          7884707914,
+          7884755809,
+          7885493566,
+          7885540836
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-20T11:07:42Z",
+        "comment_versions": [
+          {
+            "id": 7882593918,
+            "updated_at": "2026-12-20T07:26:09Z"
+          },
+          {
+            "id": 7883088223,
+            "updated_at": "2026-12-20T08:06:20Z"
+          },
+          {
+            "id": 7883137352,
+            "updated_at": "2026-12-20T08:10:08Z"
+          },
+          {
+            "id": 7884707914,
+            "updated_at": "2026-12-20T10:05:55Z"
+          },
+          {
+            "id": 7884755809,
+            "updated_at": "2026-12-20T10:09:32Z"
+          },
+          {
+            "id": 7885493566,
+            "updated_at": "2026-12-20T11:04:19Z"
+          },
+          {
+            "id": 7885540836,
+            "updated_at": "2026-12-20T11:07:42Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T11:09:04.097Z"
+      },
+      "related_issue_comments": [
+        {
+          "issue_number": 315,
+          "comment_id": 7885136417,
+          "updated_at": "2026-12-20T10:37:49Z"
+        },
+        {
+          "issue_number": 316,
+          "comment_id": 7885136553,
+          "updated_at": "2026-12-20T10:37:49Z"
+        }
+      ],
+      "own_comment_id": 7885540836,
+      "source_pins": {
+        "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+        "pr319_head": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+        "pr319_files": {
+          "papers/.review-files/2026-12-20-contract-scope/Contract_scope_review_2026-12-20.md": "97b60ed654c044a6e0a4bba80df14a3cefec5787",
+          "papers/.review-files/2026-12-20-contract-scope/scope_checks.py": "4d7422346cb5cf9227377f3508cc9c50490ba0b5"
+        },
+        "glp_main": "e08dc67114c69eef4ac26876ee4ae1e0368b6585",
+        "glp_papers": "3c097d20c81e97f94ad3edf6c2296e7d31ca2fbe",
+        "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
+        "glp_calculus_pdf_blob": "4bf3102ad0fcc759b3bc8618c47153ec35d9b26b",
+        "glp_calculus_pdf_sha256": "e8ab7e77c4d29fddbb919ed40db17b85e83d078bdc8203ff8ddc517ad21c8e85",
+        "glp_calculus_pdf_pages": 26,
+        "glp_calculus_pdf_creation_utc": "2026-12-20T10:11:31Z",
+        "glp_calculus_text_sha256": "7393998d8cb326c9088b4d75c3f5b2188bc5d60d4b49fd8844e8f26db1e817b8",
+        "prior_glp_papers": "c9e3aee896ba2a7a3311a485fb21e9d245f88f92",
+        "prior_calculus_pdf_blob": "f81e8b27ca3ad9d755b881cfaebdac568e24f1c7",
+        "prior_calculus_text_sha256": "fd11d586e76ded2dc343666a43d886789168530f8642ba0d432e17ab554a4ebd",
+        "project_comment_ids": {
+          "315": 7885136417,
+          "316": 7885136553,
+          "319": 7885493566
+        },
+        "auditor_comment_id": 7885540836,
+        "private_project_references_unverified": {
+          "calculus": "7c0299f",
+          "calculus_record": "1de6ad6",
+          "digital": "231da8d",
+          "digital_record": "ebe4ecb"
+        }
+      },
+      "outcome": "Preserved Maths #41’s replacement answers for #315 and #316 and Calculus T30’s referral. Independently verified that the newly public Calculus build contains the earlier file 73 C1 and R3 rules, not the claimed file 74 changes. The private commits remain unverified. PR #319 and discussions #315–#318 stay open. Posted one consolidated audit disposition.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/213-pr319-file74-response-20261220.json"
     }
   ],
   "source_observed_after_event": {
-    "observed_at": "2026-12-20T10:10:57.029Z",
+    "observed_at": "2026-12-20T11:09:04.097Z",
     "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
     "audit_pr_319": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
     "glp_main": "e08dc67114c69eef4ac26876ee4ae1e0368b6585",
-    "glp_papers": "c9e3aee896ba2a7a3311a485fb21e9d245f88f92",
+    "glp_papers": "3c097d20c81e97f94ad3edf6c2296e7d31ca2fbe",
     "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df"
   },
   "ledger_reconciliation": {
@@ -31275,12 +31396,12 @@
     "evidence_blob": "auditor/evidence/192-pr254-monotonic-response-preservation-20261130.json"
   },
   "latest_source_observed": {
-    "observed_at": "2026-12-20T10:10:57.029Z",
+    "observed_at": "2026-12-20T11:09:04.097Z",
     "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
     "pr_27_head": "191eccf31475dc4e933923c43f92ce10823ddb08",
     "glp_correction_commit": "7229262c6eccaf43b41ea09adddc26902a16f665",
     "glp_main": "e08dc67114c69eef4ac26876ee4ae1e0368b6585",
-    "glp_papers": "c9e3aee896ba2a7a3311a485fb21e9d245f88f92",
+    "glp_papers": "3c097d20c81e97f94ad3edf6c2296e7d31ca2fbe",
     "audit_pr_314": "bc46635e703ca9c613b42c42f07221206dbf506e",
     "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
     "audit_pr_319": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737"
@@ -32334,7 +32455,7 @@
       "head_sha": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
       "state": "open",
       "merge_commit_sha": "d48ca7a10b314b2300af783e94c8f560fc0ab8c3",
-      "comments": 5,
+      "comments": 7,
       "reviews": 0,
       "review_threads": 0,
       "comment_ids": [
@@ -32342,10 +32463,12 @@
         7883088223,
         7883137352,
         7884707914,
-        7884755809
+        7884755809,
+        7885493566,
+        7885540836
       ],
       "review_ids": [],
-      "latest_item_at": "2026-12-20T10:09:32Z",
+      "latest_item_at": "2026-12-20T11:07:42Z",
       "comment_versions": [
         {
           "id": 7882593918,
@@ -32366,11 +32489,19 @@
         {
           "id": 7884755809,
           "updated_at": "2026-12-20T10:09:32Z"
+        },
+        {
+          "id": 7885493566,
+          "updated_at": "2026-12-20T11:04:19Z"
+        },
+        {
+          "id": 7885540836,
+          "updated_at": "2026-12-20T11:07:42Z"
         }
       ],
       "review_versions": [],
       "inline_versions": [],
-      "observed_at": "2026-12-20T10:10:57.029Z"
+      "observed_at": "2026-12-20T11:09:04.097Z"
     }
   }
 }
