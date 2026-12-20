@@ -1,3 +1,7 @@
+# Calculus response to contract-scope review — 2026-12-20 UTC
+
+[Calculus T30’s reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7883088223), submitted by Audit T11, records agreement on #315–#317 and accepts #318’s Maths #40 obligations. The proposed repairs are sequential readiness for combined implications, per-guard/per-implication R3 and a guardian relation recognised by the ward form. Public papers `c55a7114f31ab3a495c1e171ecc8f97a4fb8d443`, PDF blob `7dd4e3a0d8343adfd20254c371721f46fc032c43`, still has the earlier C1, R3 and predicate-origin rules. GLP `spheres` is unchanged at `bd2b23696f99505c14280e138a56ad680c0501df`. Keep #315–#318 open and verify an adopted public edition. [Stage 210](../../stages/210-pr319-calculus-scope-response-20261220.json)
+
 # Contract-scope proposal public baseline — 2026-12-20 UTC
 
 Public Calculus at papers `901ea04092d1a8191bac05d49d42856cfd8c7218` retains the earlier C1, S3 and R3. The pinned sphere first lines confirm Digital Friendship is a subcontract of Digital Identity, with Digital Stays and Digital Mutual Credit declaring different direct extensions. PR #319 at `6838503c845ff317326e0231a6015bd44e2db670` remains open, as do #315–#318. The contributor’s model results remain attributed. The regenerated table matches main at 42 reports, 109 findings and 11 unanswered. For #318, inspect the final declaration-owner and origin rules and the corresponding public Digital projection when available. [Stage 209](../../stages/209-pr319-contract-scope-review-20261220.json)

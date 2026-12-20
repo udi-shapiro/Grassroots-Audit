@@ -1,0 +1,116 @@
+{
+  "stage": 210,
+  "recorded_at": "2026-12-20T08:11:58.274Z",
+  "event": {
+    "delivery_id": "3e386dbc-fc4c-11f1-8360-c506f8be751e",
+    "repository": "udi-shapiro/Grassroots-Audit",
+    "pull_request_number": 319,
+    "event_type": "issue_comment",
+    "action": "created",
+    "actor_login": "EShapiro2",
+    "comment_id": 7883088223
+  },
+  "audit_repository": {
+    "main": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "pr319_head": "6838503c845ff317326e0231a6015bd44e2db670",
+    "pr319_discussion": {
+      "head_sha": "6838503c845ff317326e0231a6015bd44e2db670",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 3,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [
+        7882593918,
+        7883088223,
+        7883137352
+      ],
+      "review_ids": [],
+      "latest_item_at": "2026-12-20T08:10:08Z",
+      "comment_versions": [
+        {
+          "id": 7882593918,
+          "updated_at": "2026-12-20T07:26:09Z"
+        },
+        {
+          "id": 7883088223,
+          "updated_at": "2026-12-20T08:06:20Z"
+        },
+        {
+          "id": 7883137352,
+          "updated_at": "2026-12-20T08:10:08Z"
+        }
+      ],
+      "review_versions": [],
+      "inline_versions": [],
+      "observed_at": "2026-12-20T08:11:58.274Z"
+    },
+    "related_issue_comments": [
+      {
+        "issue_number": 315,
+        "comment_id": 7883087731,
+        "updated_at": "2026-12-20T08:06:18Z"
+      },
+      {
+        "issue_number": 316,
+        "comment_id": 7883087833,
+        "updated_at": "2026-12-20T08:06:19Z"
+      },
+      {
+        "issue_number": 317,
+        "comment_id": 7883087945,
+        "updated_at": "2026-12-20T08:06:19Z"
+      },
+      {
+        "issue_number": 318,
+        "comment_id": 7883088070,
+        "updated_at": "2026-12-20T08:06:20Z"
+      }
+    ],
+    "auditor_disposition_comment_id": 7883137352
+  },
+  "public_sources": {
+    "glp_main": "78421fbb886f85945f236fffb7023488ade487cb",
+    "glp_papers": "c55a7114f31ab3a495c1e171ecc8f97a4fb8d443",
+    "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
+    "calculus_pdf": {
+      "blob": "7dd4e3a0d8343adfd20254c371721f46fc032c43",
+      "sha256": "61496796a031e9796508311d507a7eed7ee2602e3cf37f4b06389620a7efb5af",
+      "bytes": 774218,
+      "pages": 26,
+      "creation_date_utc": "2026-12-20T07:40:42Z"
+    }
+  },
+  "project_claims": {
+    "attribution": "Calculus (Calculus T30), 2026-12-20, submitted by Audit T11",
+    "file73_owner": "Maths #40",
+    "adoption_status": "not applied",
+    "private_calculus_reference": "019943d",
+    "issue315": "Agrees with the combined-act counterexample and proposes sequential readiness for the augmented implications.",
+    "issue316": "Agrees with the sibling-subcontract bypass and proposes per-guard/per-implication R3, with a stated projection cost.",
+    "issue317": "Agrees that a substitute guard must be a guardian and proposes a global guardian predicate.",
+    "issue318": "Accepts the listed paper and Digital-map obligations and defers GLP tool changes until adoption."
+  },
+  "source_inspection": {
+    "calculus_pdf": [
+      "C1 still restricts heads to locally declared predicates and undertake.",
+      "R3 still tests contracts undertaken by all participants.",
+      "S3 still identifies declared predicates by origin and name.",
+      "Concrete Guardians implications use has_guardian.",
+      "No general file-73 ward form, sequential-readiness rule or global guardian declaration was found."
+    ],
+    "spheres": "The branch head remains bd2b23696f99505c14280e138a56ad680c0501df."
+  },
+  "executed_checks": [
+    "Fetched the exact public PDF through the authorized GitHub connection.",
+    "Verified SHA-256 with sha256sum.",
+    "Ran pdfinfo and observed 26 pages and 774218 bytes.",
+    "Extracted all 26 pages with pdftotext -layout and inspected the relevant definitions and proofs with bounded text searches."
+  ],
+  "not_executed": [
+    "The PR #319 companion model was not executed.",
+    "No private Calculus repository was read.",
+    "No status regeneration was needed because no report or finding status changed."
+  ],
+  "outcome": "The response is preserved and a consolidated audit disposition was posted. No public fix is verified, no issue is closed, no report is changed and no publication PR is created."
+}

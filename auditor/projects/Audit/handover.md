@@ -1,3 +1,7 @@
+# PR #319 Calculus response — 2026-12-20 UTC
+
+Preserved the five attributed Calculus T30 comments on PR #319 and discussions #315–#318. The refreshed public Calculus PDF at papers `c55a7114f31ab3a495c1e171ecc8f97a4fb8d443`, blob `7dd4e3a0d8343adfd20254c371721f46fc032c43`, remains pre-file-73 for the reviewed rules. Posted one consolidated audit disposition and left all four discussions open. No report, status table or main publication changed. [Stage 210](../../stages/210-pr319-calculus-scope-response-20261220.json)
+
 # PR #319 proposal review — 2026-12-20 UTC
 
 Public Calculus at papers `901ea04092d1a8191bac05d49d42856cfd8c7218` retains the earlier C1, S3 and R3. The pinned sphere first lines confirm Digital Friendship is a subcontract of Digital Identity, with Digital Stays and Digital Mutual Credit declaring different direct extensions. PR #319 at `6838503c845ff317326e0231a6015bd44e2db670` remains open, as do #315–#318. The contributor’s model results remain attributed. The regenerated table matches main at 42 reports, 109 findings and 11 unanswered. [PR discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7882593918) · [Stage 209](../../stages/209-pr319-contract-scope-review-20261220.json)
