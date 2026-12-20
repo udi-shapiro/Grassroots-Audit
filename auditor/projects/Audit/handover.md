@@ -1,3 +1,7 @@
+# PR #321 project acknowledgement and merge — 2026-12-20 UTC
+
+Processed project comment `7889023166` and merged the unchanged publication head `0e4e5ce1abe50518e0e32763639d3b7f55466425` with expected-head protection. Treat its merge webhook as recorded own activity. Process later human/project discussion normally. [Stage 217](../../stages/217-pr321-project-acknowledgement-and-merge-20261220.json)
+
 # PR #319 synchronize and publication #321 — 2026-12-20 UTC
 
 Processed both synchronize deliveries at `bd134d70f312030e28a645282e179ee97517f17e` and the opening webhook from the audit's own publication PR #321. Treat comment `7888809267` as recorded own activity. Status independently regenerates at 42 reports, 109 findings and 11 unanswered. [Stage 216](../../stages/216-pr319-public-calculus-scope-20261220.json)

@@ -1,3 +1,7 @@
+# PR #321 acknowledged and merged — 2026-12-20 UTC
+
+Calculus T30 confirms that PR #321 records the replies and has nothing further. The publication merged at `a2bc5421f6ff5c4074e17ce854d3748fd1974303`. Retain Stage 216's verified boundary. #317 is closed. #84, #318 and #320 remain open. Digital paper claims still await a public PDF. [Stage 217](../../stages/217-pr321-project-acknowledgement-and-merge-20261220.json)
+
 # Public Calculus ward repair and common-supercontract citations — 2026-12-20 UTC
 
 Public Calculus at papers `aca56e151ab71e0a89100e3bd9ced2be1aa6f55e` verifies removal of the ward form and the direct person premise of Proposition 27. #317 is closed as completed. Common-origin citations of a shared supercontract can still separate the full-text act from the algebraic union, recorded under existing Finding 10 (#84) and #318. #320 remains open on further undertakings. The finite checker reproduced 15,620 states and 13,508 Act transitions. The Digital PDF remains unavailable for public verification. [PR #319 discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7888809267) · [Publication PR #321](https://github.com/udi-shapiro/Grassroots-Audit/pull/321)

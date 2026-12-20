@@ -1,19 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-20T14:53:36.957Z",
-  "active_run": {
-    "run_id": "pr-watch-e5adfdac-fc86-11f1-8101-22b7250c9f52",
-    "started_at": "2026-12-20T15:07:33.383Z",
-    "expires_at": "2026-12-20T15:37:33.383Z",
-    "delivery_ids": [
-      "e5adfdac-fc86-11f1-8101-22b7250c9f52"
-    ],
-    "pull_request_numbers": [
-      321
-    ],
-    "expected_pr_head": "0e4e5ce1abe50518e0e32763639d3b7f55466425"
-  },
+  "updated_at": "2026-12-20T15:08:57.547Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -48,8 +37,8 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 270,
-  "publication_merge_sha": "1e155e4f5e94f24ac9d4fd1815890355500268aa",
+  "publication_pr": 321,
+  "publication_merge_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
     {
@@ -7620,31 +7609,42 @@
       "number": 321,
       "base_sha": "d612df146ee697be8b6032d911ac59afd0e77355",
       "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
-      "state": "open",
-      "updated_at": "2026-12-20T14:52:03Z",
+      "state": "closed",
+      "updated_at": "2026-12-20T15:08:14Z",
       "discussion_version": {
         "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
-        "state": "open",
-        "merge_commit_sha": null,
-        "comments": 0,
+        "state": "closed",
+        "merge_commit_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+        "comments": 1,
         "reviews": 0,
         "review_threads": 0,
-        "comment_ids": [],
+        "comment_ids": [
+          7889023166
+        ],
         "review_ids": [],
-        "latest_item_at": null,
-        "comment_versions": [],
+        "latest_item_at": "2026-12-20T15:06:12Z",
+        "comment_versions": [
+          {
+            "id": 7889023166,
+            "updated_at": "2026-12-20T15:06:12Z"
+          }
+        ],
         "review_versions": [],
         "inline_versions": [],
-        "observed_at": "2026-12-20T14:53:36.957Z"
+        "observed_at": "2026-12-20T15:08:57.547Z"
       },
-      "comment_cursor": null,
+      "comment_cursor": 7889023166,
       "review_cursor": null,
       "own_publication": true,
       "delivery_ids": [
-        "ec0f2286-fc84-11f1-98bb-58b24b815fb2"
+        "ec0f2286-fc84-11f1-98bb-58b24b815fb2",
+        "e5adfdac-fc86-11f1-8101-22b7250c9f52"
       ],
-      "notes": "Own publication. Skip its recorded opened event. New human or project reviews must still be processed.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/216-pr319-public-calculus-scope-20261220.json"
+      "notes": "Processed Calculus T30's acknowledgement that PR #321 records the replies and needs no additional Calculus change. With the publication head and base unchanged, merged PR #321 at the expected head. Main now contains the dated public Calculus verification, existing Finding 10 update and unchanged generated status table. No new proof or execution evidence accompanied the acknowledgement.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/217-pr321-project-acknowledgement-and-merge-20261220.json",
+      "merged_at": "2026-12-20T15:08:14Z",
+      "merge_commit_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+      "own_merge": true
     }
   ],
   "source_observed_after_tests": {
@@ -31931,6 +31931,43 @@
       "own_publication": true,
       "outcome": "Own publication opened. No additional reply or review loop.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/216-pr319-public-calculus-scope-20261220.json"
+    },
+    {
+      "delivery_id": "e5adfdac-fc86-11f1-8101-22b7250c9f52",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "udi-shapiro",
+      "comment_id": 7889023166,
+      "pull_request_number": 321,
+      "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+      "processed_at": "2026-12-20T15:08:57.547Z",
+      "stage": 217,
+      "discussion_version": {
+        "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+        "state": "closed",
+        "merge_commit_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7889023166
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-20T15:06:12Z",
+        "comment_versions": [
+          {
+            "id": 7889023166,
+            "updated_at": "2026-12-20T15:06:12Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T15:08:57.547Z"
+      },
+      "outcome": "Processed Calculus T30's acknowledgement that PR #321 records the replies and needs no additional Calculus change. With the publication head and base unchanged, merged PR #321 at the expected head. Main now contains the dated public Calculus verification, existing Finding 10 update and unchanged generated status table. No new proof or execution evidence accompanied the acknowledgement.",
+      "merge_commit_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/217-pr321-project-acknowledgement-and-merge-20261220.json"
     }
   ],
   "source_observed_after_event": {
@@ -31964,7 +32001,7 @@
   },
   "latest_source_observed": {
     "observed_at": "2026-12-20T13:08:00.293Z",
-    "audit_main": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "audit_main": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
     "pr_27_head": "191eccf31475dc4e933923c43f92ce10823ddb08",
     "glp_correction_commit": "7229262c6eccaf43b41ea09adddc26902a16f665",
     "glp_main": "e08dc67114c69eef4ac26876ee4ae1e0368b6585",
@@ -31988,7 +32025,9 @@
     "digital_public_pdf": null,
     "publication_head": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
     "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
-    "status_table": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1"
+    "status_table": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1",
+    "pr321_head": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+    "pr321_merge": "a2bc5421f6ff5c4074e17ce854d3748fd1974303"
   },
   "discussion_versions": {
     "27": {
@@ -33119,18 +33158,25 @@
     },
     "321": {
       "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
-      "state": "open",
-      "merge_commit_sha": null,
-      "comments": 0,
+      "state": "closed",
+      "merge_commit_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+      "comments": 1,
       "reviews": 0,
       "review_threads": 0,
-      "comment_ids": [],
+      "comment_ids": [
+        7889023166
+      ],
       "review_ids": [],
-      "latest_item_at": null,
-      "comment_versions": [],
+      "latest_item_at": "2026-12-20T15:06:12Z",
+      "comment_versions": [
+        {
+          "id": 7889023166,
+          "updated_at": "2026-12-20T15:06:12Z"
+        }
+      ],
       "review_versions": [],
       "inline_versions": [],
-      "observed_at": "2026-12-20T14:53:36.957Z"
+      "observed_at": "2026-12-20T15:08:57.547Z"
     }
   }
 }

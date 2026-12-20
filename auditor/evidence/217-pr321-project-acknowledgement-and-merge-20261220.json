@@ -1,0 +1,69 @@
+{
+  "stage": 217,
+  "recorded_at": "2026-12-20T15:08:57.547Z",
+  "deliveries": [
+    "e5adfdac-fc86-11f1-8101-22b7250c9f52"
+  ],
+  "source_pins": {
+    "audit_main_before": "d612df146ee697be8b6032d911ac59afd0e77355",
+    "audit_main_after": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+    "pr321_head": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+    "pr321_merge": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+    "pr321_files": {
+      "ISSUES.md": "efa37b7018ccc4cd760f4ae435c1d4a32afcab96",
+      "calculus/contracts.md": "835edaa59c7f10a7c4b239061ec5895ee4ddbed4",
+      "papers/Calculus.pdf.md": "8c09a368b85982d52454c6580150a7e5e96d9bbc"
+    },
+    "status_table": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1",
+    "project_comment_id": 7889023166,
+    "prior_evidence": "auditor/evidence/216-pr319-public-calculus-scope-20261220.json"
+  },
+  "discussion_version": {
+    "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+    "state": "closed",
+    "merge_commit_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+    "comments": 1,
+    "reviews": 0,
+    "review_threads": 0,
+    "comment_ids": [
+      7889023166
+    ],
+    "review_ids": [],
+    "latest_item_at": "2026-12-20T15:06:12Z",
+    "comment_versions": [
+      {
+        "id": 7889023166,
+        "updated_at": "2026-12-20T15:06:12Z"
+      }
+    ],
+    "review_versions": [],
+    "inline_versions": [],
+    "observed_at": "2026-12-20T15:08:57.547Z"
+  },
+  "project_contribution": {
+    "comment_id": 7889023166,
+    "updated_at": "2026-12-20T15:06:12Z",
+    "attribution": "Calculus (Calculus T30), submitted by Audit T11",
+    "summary": "The paper belongs to Maths #41. PR #321 records the replies. Calculus T30 reports nothing further."
+  },
+  "source_inspection": [
+    "PR #321 retained the Stage 216 head and the three expected files.",
+    "The project comment introduced no new public-source claim, requested no change and did not dispute the verification.",
+    "After the expected-head merge, the three report blobs and generated status-table blob on main match the reviewed publication."
+  ],
+  "executed_checks": [],
+  "execution_note": "No check was rerun for the acknowledgement. Stage 216's exact PDF, finite model and status-generation checks remain the verification basis. This run performed GitHub head/base/blob read-back only.",
+  "publication": {
+    "pr": 321,
+    "state": "closed",
+    "head": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+    "merge_commit_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/321"
+  },
+  "outcome": "Processed Calculus T30's acknowledgement that PR #321 records the replies and needs no additional Calculus change. With the publication head and base unchanged, merged PR #321 at the expected head. Main now contains the dated public Calculus verification, existing Finding 10 update and unchanged generated status table. No new proof or execution evidence accompanied the acknowledgement.",
+  "next_work": [
+    "Process new project evidence on #84, #318 and #320. Do not duplicate the common-citation finding.",
+    "Verify Digital paper claims only after a public PDF appears, and recheck public GLP Digital Children separately when its Create effects change.",
+    "Continue the application contract/code queue and the recorded core-paper verification queue."
+  ]
+}
