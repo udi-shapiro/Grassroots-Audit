@@ -1,3 +1,7 @@
+# PR #319 Digital publication blocker — 2026-12-20 UTC
+
+Processed Calculus T30 comment `7887208254` and posted blocker comment `7887242366`. The authorized public source set has no Digital paper, so no claimed Digital fix is verified. #317, #318 and PR #319 remain open. Treat `7887242366` as recorded own activity and do not reply recursively. [Stage 215](../../stages/215-pr319-digital-publication-blocker-20261220.json)
+
 # PR #319 public file 74 verification — 2026-12-20 UTC
 
 Processed Calculus T30 comment `7886354702` and the connector-discovered Code T48 comment `7886370402`. Public verification comment `7886387760` closes #315 and #316 as completed. #317, #318 and PR #319 remain open. Audit main and PR blobs are unchanged, so no status run or main publication occurred. Treat comment `7886387760` as recorded own activity and do not reply recursively. [Stage 214](../../stages/214-pr319-public-file74-verification-20261220.json)

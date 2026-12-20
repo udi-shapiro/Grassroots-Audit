@@ -1,3 +1,7 @@
+# Digital paper publication blocker — 2026-12-20 UTC
+
+Public GLP papers `f34b219b121f1b73134d8d2912f7447912ba0886` contains no Digital Grassroots Contracts or Digital Realisation PDF, and public `organisation/projects.md` has no Digital project row. Preserve private `231da8d` and record `ebe4ecb` as project claims. The declaring-contract map and Digital Children Create undertaking remain unverified. Udi must publish the approved PDF on GLP papers for verification. Keep #318 open. [Blocker](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7887242366) · [Stage 215](../../stages/215-pr319-digital-publication-blocker-20261220.json)
+
 # Public file 74 verified — 2026-12-20 UTC
 
 The public Calculus at papers `9486f183406ede888c88aa3832eb6183ba18fdab`, blob `044e243f8a43b6646b3a7894923368e82fee6008`, verifies file 74. C1 permits one inherited implication or ward form. The old restriction R3 is removed, and the affected readiness and Grassroots proof dependencies are updated. Close #315 as a scope repair. Close #316 under the adopted semantics that a restricting contract inherits from the act’s contract. Preserve the earlier sibling-bypass counterexample as history of the abandoned policy. Keep #317 and #318 open. [Verification](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7886387760) · [Stage 214](../../stages/214-pr319-public-file74-verification-20261220.json)
