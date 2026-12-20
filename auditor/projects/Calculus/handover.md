@@ -1,3 +1,7 @@
+## Stage 220 — Ownership verified and mixed-origin union open
+
+Public Calculus `620accd8c679c0440447ec5a2ae023cd33985077` verifies the box and §3.2 changes. Withdraw the old Warded Groups objection at both pins. #318 and Finding 10 remain open on the mixed citation and inheritance example. Digital Children still leaves Digital Friendship as supercontract of the two-operand union, conflicting with C2. Recheck #324, #329 and the Digital theorem when public evidence is available. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/220-pr319-public-revision-and-contracts-20261220.json)
+
 ## Stage 219 — Public verification of the remaining Maths #41 reply
 
 Public papers `fb6a909ba706514cd7c35f0202cd6505d49d9a3e`, Calculus blob `a228a9d6b391461db9751e1c81e540932029bab8`, verifies `k ≥ 0`, one-implication C1 and Proposition 14's use of C1. The box and §3.2 still classify the affected act as an act of the supercontract. Private `b13019f` is a project claim. #318 and Finding 10 remain open, including the Warded Groups contradiction. Public papers has no Digital PDF, so private `ae5c068` remains unverified.

@@ -1,3 +1,7 @@
+## Stage 220 — Directory, Encounters and expiry reached public spheres
+
+Public spheres `533e3e27f88b7d0b460077aba43b10caacd02eeb` includes Supply and supplied-link Lookup, the Encounter standing request and computable expiry. Directory can supply before registration, Reach cannot update already-held address facts, and the post-close permission question remains. Coordinate with GNA and keep #325, #327 and #328 open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/220-pr319-public-revision-and-contracts-20261220.json)
+
 ## Stage 219 — Approved Directory proposal awaiting public integration
 
 Public commit `0ae457c4c869217407534293ab51f9fe3047e793` preserves the approved marked proposal with Supply and Lookup of Alice's supplied link. Public `spheres` remains `bd2b23696f99505c14280e138a56ad680c0501df`. Directory lacks Supply and the supplied-link premise, Encounters lacks the standing-request implementation pragma, and Rendezvous does not declare expiry computable. Treat these as approved proposals until the public contracts are updated and rechecked.

@@ -1,3 +1,7 @@
+## Stage 220 — PR #319 synchronize deliveries
+
+Processed `8031989b8d44c2947e8ef79fb38fce81c5f8a72f` and `6eb09ec2d6891e9516e6d2df075042ae46d5db65` with one [audit disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7892576866). Publication #323 is at `ffe82e9281f84cbe2f454318c85a92e9c06f5e0b` and awaits review. Later head `96895001cdefb6ed77edae232377e8da6400473b` adds the attributed private Digital point in #329 and remains outside the processed cursor. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/220-pr319-public-revision-and-contracts-20261220.json)
+
 ## Stage 219 — Remaining Maths #41 reply
 
 Processed external PR #319 comment 7891808200 at unchanged head `bd134d70f312030e28a645282e179ee97517f17e`. Posted the pinned public-source disposition as comment 7891901577. Updated own publication PR #323 to `ae23cdd08f2a7b2f7aebad7621c0b03361b1b1ce`; its synchronize delivery is recorded as own publication activity with no reply. PR #323 is open, mergeable and unreviewed. Next action is eligible review at the exact head.

@@ -1,3 +1,7 @@
+## Stage 220 — Public Calculus and digital contract revision — 2026-12-20 UTC
+
+The public PDF verifies subcontract-act ownership. The earlier Warded Groups objection is withdrawn after checking the actual inheritance relations. #318 and Finding 10 remain open on the mixed case. Public digital contracts contain the promised Directory, Encounters and expiry additions, with remaining application concerns in #324–#328. Digital paper checks remain pending. [Audit reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7892576866) · [Publication](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) · [Stage 220](stages/220-pr319-public-revision-and-contracts-20261220.json)
+
 ## Stage 219 — PR #319 remaining Maths #41 reply and proposal boundary — 2026-12-20 UTC
 
 Public Calculus at papers `fb6a909ba706514cd7c35f0202cd6505d49d9a3e` verifies `k ≥ 0` and the one-implication C1 proof, but still says the affected act is an act of the supercontract. The private ownership correction remains unverified, and #318/Finding 10 stay open. No public Digital PDF exists. GSA's Supply and supplied-link Lookup wording is preserved at public proposal commit `0ae457c4c`, while public `spheres` still lacks that integration, the Encounter standing-request pragma and computable expiry. [PR #319 disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7891901577) · [Publication PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) · [Stage 219](stages/219-pr319-remaining-maths41-reply-20261220.json)
