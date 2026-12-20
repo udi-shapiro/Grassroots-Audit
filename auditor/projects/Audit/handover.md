@@ -1,3 +1,7 @@
+# PR #319 public file 74 verification — 2026-12-20 UTC
+
+Processed Calculus T30 comment `7886354702` and the connector-discovered Code T48 comment `7886370402`. Public verification comment `7886387760` closes #315 and #316 as completed. #317, #318 and PR #319 remain open. Audit main and PR blobs are unchanged, so no status run or main publication occurred. Treat comment `7886387760` as recorded own activity and do not reply recursively. [Stage 214](../../stages/214-pr319-public-file74-verification-20261220.json)
+
 # PR #319 file 74 response — 2026-12-20 UTC
 
 Processed project comment `7885493566` and Maths #41 comments `7885136417` and `7885136553`. One audit disposition was posted as comment `7885540836`. The current public PDF is independently checked as file 73 and does not verify the private file 74 claims. PR #319 and #315–#318 remain open. Treat the auditor comment as recorded own activity. Do not reply recursively. [Stage 213](../../stages/213-pr319-file74-response-20261220.json)

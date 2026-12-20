@@ -1,3 +1,7 @@
+# Public file 74 verified — 2026-12-20 UTC
+
+The public Calculus at papers `9486f183406ede888c88aa3832eb6183ba18fdab`, blob `044e243f8a43b6646b3a7894923368e82fee6008`, verifies file 74. C1 permits one inherited implication or ward form. The old restriction R3 is removed, and the affected readiness and Grassroots proof dependencies are updated. Close #315 as a scope repair. Close #316 under the adopted semantics that a restricting contract inherits from the act’s contract. Preserve the earlier sibling-bypass counterexample as history of the abandoned policy. Keep #317 and #318 open. [Verification](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7886387760) · [Stage 214](../../stages/214-pr319-public-file74-verification-20261220.json)
+
 # File 74 response and public file 73 check — 2026-12-20 UTC
 
 [Maths #41](https://github.com/udi-shapiro/Grassroots-Audit/issues/315#issuecomment-7885136417) replaces the earlier #315 and #316 recommendations. It reports private Calculus `7c0299f` with C1 limited to one supercontract implication or ward form and R3 removed. The public Calculus at papers `3c097d20c81e97f94ad3edf6c2296e7d31ca2fbe`, blob `4bf3102ad0fcc759b3bc8618c47153ec35d9b26b`, is the preceding file 73 build. It still has plural C1 and R3. Keep #315–#318 open. Verify the file 74 operational text, proof changes and matching Digital rules in public editions. [Audit disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7885540836) · [Stage 213](../../stages/213-pr319-file74-response-20261220.json)

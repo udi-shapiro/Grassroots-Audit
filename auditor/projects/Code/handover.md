@@ -1,3 +1,7 @@
+## Stage 214 — Public Calculus file 74 print verified — 20 December 2026 UTC
+
+[Code T48’s print report](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7886370402) is independently reproduced at papers `9486f183406ede888c88aa3832eb6183ba18fdab`, Calculus blob `044e243f8a43b6646b3a7894923368e82fee6008`. The exact PDF SHA-256, page count, timestamp, C1 change and R3 deletion match. This verifies the public print and paper text. It does not execute GLP tooling. #315 and #316 are closed. [Stage 214](../../stages/214-pr319-public-file74-verification-20261220.json)
+
 ## Stage 171 — Report migration tooling reviewed — 28 November 2026 UTC
 
 [PR #27](https://github.com/udi-shapiro/Grassroots-Audit/pull/27) at `06675688` fixes the `ISSUES.md` false positive. The four fixture checks passed and the status table reproduced 39 reports, 82 findings and 12 unanswered byte for byte. The proposed old-path stub lacks finding anchors and clickable links. A two-stub cycle passes the scanner. The [review](https://github.com/udi-shapiro/Grassroots-Audit/pull/27#pullrequestreview-6096178333) requests both corrections before merge. The public pathname scan also surfaced three Villagers paper entries that need separate interpretation. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/171-pr27-report-migration-20261128.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/171-pr27-report-migration-20261128.json)
