@@ -66,7 +66,17 @@ def c1_tests():
 
 
 def union_tests():
-    # All undertakings already in place. Both branches cite G.Use.
+    # The earlier example with two subcontracts is now outside section 3.3.
+    # Let H be a subcontract of G and J inherit G. Both cite G.Use.
+    # U inherits H and J, and G is absorbed. All flags now belong to U.
+    def ok33(kinds):
+        return kinds.count("subcontract") < 2  # same G.Use on both branches
+
+    assert not ok33(("subcontract", "subcontract"))
+    assert ok33(("subcontract", "inherits"))
+    # Section 4.2(4)'s stated cross-augmentation test:
+    assert not all(k == "inherits" for k in ("subcontract", "inherits"))
+    # x has undertaken U and can set either or both flags locally.
     base = rule('x:used', 'x:person', 'x')
     left = Rule(base.head, base.body | {'x:left'}, base.guards)
     right = Rule(base.head, base.body | {'x:right'}, base.guards)
@@ -83,7 +93,7 @@ def union_tests():
         if (ready(left) or ready(right)) != ready(joined):
             diffs.append((a, b))
     assert diffs == [(False, True), (True, False)]
-    print('Union: separate citations and merged conditions disagree in', diffs)
+    print('Mixed union: separate citations and merged conditions disagree in', diffs)
 
 
 def ward_tests():
@@ -295,9 +305,106 @@ def children_tests():
     print('Children: both undertakings, parent approval, last parent and W7 checked.')
 
 
+
+def inheritance_tests():
+    # Each value is (declares person, introductory, supercontracts, inherited).
+    # Here all predicates have distinct names or compatible declarations.
+    di = (True, True, set(), set())
+    df = (False, False, {'DI'}, set())
+    dg = (False, False, {'DF', 'DI'}, set())   # transitivity
+
+    def union(**operands):
+        inherited = set(operands).union(*(v[3] for v in operands.values()))
+        sups = set().union(*(v[2] for v in operands.values())) - inherited
+        return (any(v[0] for v in operands.values()),
+                any(v[1] for v in operands.values()), sups, inherited)
+
+    def c2(v):
+        person, intro, sups, _ = v
+        return (person and intro and not sups) or (not person and bool(sups))
+
+    assert all(c2(v) for v in (di, df, dg))
+    bad = union(DI=di, DG=dg)
+    assert bad[2] == {'DF'} and not c2(bad)
+    partial = union(DI=di, DF=df)
+    fixed = union(Intermediate=partial, DG=dg)
+    assert c2(partial) and c2(fixed) and not fixed[2]
+    # A root signature alone cannot be the required input in section 4.1.
+    assert not c2((True, False, set(), set()))
+    print('C2: DI + DG leaves DF. Combining DI + DF first passes the C2 test.')
+
+
+def initiator_tests():
+    # For a guarded implication with no functional computable outputs, W7.
+    # The arguments list all universal variables, then the head variables,
+    # then the positive primitive body inputs belonging to each guard alone.
+    def missing(names, head, guard_inputs):
+        return {g: set(names) - set(head) - {g} - set(given)
+                for g, given in guard_inputs.items()}
+
+    # A Alice, D Dora, S Dave, N Link, E Mail, M Name.
+    # D:lists(A,E,M) and S:registered(N,A) belong to other agents.
+    for visibility in ('shown', 'unshown'):
+        supply = missing('ADSNEM', 'DNA', {'A': 'D'})
+        assert supply == {'A': set('SEM')}, visibility
+        # Use anonymous listing arguments, plus A:link(N,S).
+        assert missing('ADSN', 'DNA', {'A': 'DNS'}) == {'A': set()}
+    # C Carol, B Bob, Z ward, P proof. Only Z has the proof in the body.
+    assert missing('CBZP', 'BZ', {'C': 'Z', 'B': 'CZ'}) == {
+        'C': {'P'}, 'B': {'P'}}
+    assert not missing('CBZP', 'BZ', {'C': 'ZP', 'B': 'CZ'})['C']
+    print('W7: Supply lacks Dave, Mail, Name. Make guardian lacks Proof.')
+
+
+def consent_tests():
+    # In Encounters, two represented adult parties who are still strangers.
+    # Start just after both Open place acts, with proximity true throughout.
+    parties = frozenset('ab')
+    head = frozenset({'a:knows(b)', 'b:knows(a)'})
+    acquaintance = (parties, head)
+    encounter = (parties, head)
+    close = (frozenset('a'), frozenset({'-a:open'}))
+    opened = {'a', 'b'}
+    w = set()
+    for p in parties:
+        assert p in opened
+        w.add((p, encounter))
+    w.add(('a', close))
+    assert ('a', close) in w
+    opened.remove('a')
+    w = {(p, i) for p, i in w if i != close}
+    assert not parties <= opened
+    assert all((p, acquaintance) in w for p in parties)
+    # A separate receipt makes the volitions distinct. Closing must still
+    # remove unused authorizations or distinguish successive openings.
+    marked = (parties, head | {'a:met_by_encounter(b)'})
+    assert marked != acquaintance
+    w.remove(('a', encounter))
+    assert not all((p, acquaintance) in w for p in parties)
+    print('Close: Encounter blocked. Inherited Acquaint still has both wills.')
+
+
+def reach_tests():
+    # Satisfy the non-address premises. R1 tests each positive literal.
+    address = {'a:address(b)', 'b:address(a)'}
+    def reach(n):
+        return address | {'d:received(' + n + ',a)'}
+    s = set()
+    assert not (s & reach('n1'))
+    s.update(reach('n1'))
+    assert s & reach('n1') == reach('n1')
+    assert s & reach('n2') == address
+    # A completed Use link already leaves the two address atoms.
+    assert address & reach('n1')
+    print('Reach: old and fresh permissions blocked by existing addresses.')
+
 if __name__ == '__main__':
     c1_tests()
     union_tests()
     ward_tests()
     digi_tests()
     children_tests()
+    inheritance_tests()
+    initiator_tests()
+    consent_tests()
+    reach_tests()
