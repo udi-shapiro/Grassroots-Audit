@@ -1,20 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-20T13:08:00.293Z",
-  "active_run": {
-    "run_id": "pr-watch-2f3f99d8-fc84-11f1-8735-2161896fe04a",
-    "started_at": "2026-12-20T14:49:55.043Z",
-    "expires_at": "2026-12-20T15:19:55.043Z",
-    "delivery_ids": [
-      "2ca07210-fc84-11f1-87ab-97bd9a0771b1",
-      "2f3f99d8-fc84-11f1-8735-2161896fe04a"
-    ],
-    "pull_request_numbers": [
-      319
-    ],
-    "expected_pr_head": "bd134d70f312030e28a645282e179ee97517f17e"
-  },
+  "updated_at": "2026-12-20T14:53:36.957Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -7399,14 +7387,14 @@
     {
       "number": 319,
       "base_sha": "d612df146ee697be8b6032d911ac59afd0e77355",
-      "head_sha": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+      "head_sha": "bd134d70f312030e28a645282e179ee97517f17e",
       "state": "open",
       "merge_commit_sha": null,
       "discussion_version": {
-        "head_sha": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+        "head_sha": "bd134d70f312030e28a645282e179ee97517f17e",
         "state": "open",
-        "merge_commit_sha": "d48ca7a10b314b2300af783e94c8f560fc0ab8c3",
-        "comments": 12,
+        "merge_commit_sha": null,
+        "comments": 13,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -7421,10 +7409,11 @@
           7886370402,
           7886387760,
           7887208254,
-          7887242366
+          7887242366,
+          7888809267
         ],
         "review_ids": [],
-        "latest_item_at": "2026-12-20T13:06:58Z",
+        "latest_item_at": "2026-12-20T14:52:21Z",
         "comment_versions": [
           {
             "id": 7882593918,
@@ -7473,13 +7462,17 @@
           {
             "id": 7887242366,
             "updated_at": "2026-12-20T13:06:58Z"
+          },
+          {
+            "id": 7888809267,
+            "updated_at": "2026-12-20T14:52:21Z"
           }
         ],
         "review_versions": [],
         "inline_versions": [],
-        "observed_at": "2026-12-20T13:08:00.293Z"
+        "observed_at": "2026-12-20T14:53:36.957Z"
       },
-      "comment_cursor": 7887242366,
+      "comment_cursor": 7888809267,
       "review_cursor": null,
       "delivery_ids": [
         "02913484-fc46-11f1-979f-1232bce8320c",
@@ -7491,7 +7484,9 @@
         "f2475204-fc5c-11f1-868f-a0768d83fd7d",
         "1b0c0cae-fc65-11f1-8d0b-5e544a30d6bf",
         "83d2ae0c-fc6d-11f1-8e7e-ae669c2ae119",
-        "eb0ae8c0-fc75-11f1-89d3-f19bb01a490b"
+        "eb0ae8c0-fc75-11f1-89d3-f19bb01a490b",
+        "2ca07210-fc84-11f1-87ab-97bd9a0771b1",
+        "2f3f99d8-fc84-11f1-8735-2161896fe04a"
       ],
       "own_publication": false,
       "own_comment_ids": [
@@ -7500,7 +7495,8 @@
         7884755809,
         7885540836,
         7886387760,
-        7887242366
+        7887242366,
+        7888809267
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -7514,7 +7510,7 @@
         },
         "glp_main": "e08dc67114c69eef4ac26876ee4ae1e0368b6585",
         "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
-        "glp_papers": "f34b219b121f1b73134d8d2912f7447912ba0886",
+        "glp_papers": "aca56e151ab71e0a89100e3bd9ced2be1aa6f55e",
         "glp_calculus_pdf_blob": "044e243f8a43b6646b3a7894923368e82fee6008",
         "glp_calculus_pdf_sha256": "a0cef4c5ba5e2f7d10e465fbb1a38a7676674e6c9994b52b86b5dc1cca8a9355",
         "audit_calculus_report": "f4cbb96fc83d3217889aeadeed14ce60a861c252",
@@ -7568,10 +7564,26 @@
         "public_papers_pdf_count": 28,
         "public_digital_pdf": null,
         "public_calculus_pdf_blob": "508474ef6efa88bae15abbb58732d131098963f9",
-        "project_comment_id": 7887208254
+        "project_comment_id": 7887208254,
+        "audit_pr_319": "bd134d70f312030e28a645282e179ee97517f17e",
+        "audit_pr_319_prior": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+        "audit_pr_319_commits": [
+          "e6275228c5891d30af8b94b09552e8ede33a3aa3",
+          "bd134d70f312030e28a645282e179ee97517f17e"
+        ],
+        "audit_pr_319_files": {
+          "papers/.review-files/2026-12-20-contract-scope/Contract_scope_review_2026-12-20.md": "d26b56fa4bc466adc02b127cbbbbaf4c483c1386",
+          "papers/.review-files/2026-12-20-contract-scope/scope_checks.py": "bcdd24de4e35237220950aebed7015cb65246ea4"
+        },
+        "calculus_pdf_blob": "6a91de892b4423635eb4d39d281f76995aa0910a",
+        "calculus_pdf_sha256": "ae903acaaee10278d82fc78ac6152a59e981248edde63d106faeadba44e051f2",
+        "extracted_pdf_text_sha256": "4f61431e20fbf3822275b9756657eb4d0d6f9c8c4c5f98e96d1bae3b91ec87a2",
+        "digital_children_glp_blob": "ad27ed62aeaa7f344545a98e67954507d333c049",
+        "digital_public_pdf": null,
+        "publication_head": "0e4e5ce1abe50518e0e32763639d3b7f55466425"
       },
-      "notes": "Confirmed the project’s Digital publication blocker. The authorized public papers branch has no Digital Grassroots Contracts or Digital Realisation PDF, and public organisation/projects.md has no Digital project row. The declaring-contract map and Digital Children Create undertaking remain unverified. Posted the exact publication action required for verification. #317, #318 and PR #319 remain open.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/215-pr319-digital-publication-blocker-20261220.json",
+      "notes": "Verified removal of the ward-form exception and the direct person premise of Proposition 27 against the public Calculus PDF. Closed #317 as completed at that scope. Existing Finding 10 (#84) and #318 remain open on the same-origin supercontract citation case. #320 remains open on authority for further undertakings. Digital paper changes remain claims while the public PDF is absent. Published the verification as PR #321, awaiting review.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/216-pr319-public-calculus-scope-20261220.json",
       "related_issue_comment_ids": [
         7883087731,
         7883087833,
@@ -7582,11 +7594,46 @@
         7884708341,
         7884708475,
         7885136417,
-        7885136553
+        7885136553,
+        7888587391,
+        7888745761,
+        7888587511,
+        7888747153
       ],
       "related_pr_comment_ids": [
         7886370402
-      ]
+      ],
+      "updated_at": "2026-12-20T14:52:21Z"
+    },
+    {
+      "number": 321,
+      "base_sha": "d612df146ee697be8b6032d911ac59afd0e77355",
+      "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+      "state": "open",
+      "updated_at": "2026-12-20T14:52:03Z",
+      "discussion_version": {
+        "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "latest_item_at": null,
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T14:53:36.957Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "own_publication": true,
+      "delivery_ids": [
+        "ec0f2286-fc84-11f1-98bb-58b24b815fb2"
+      ],
+      "notes": "Own publication. Skip its recorded opened event. New human or project reviews must still be processed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/216-pr319-public-calculus-scope-20261220.json"
     }
   ],
   "source_observed_after_tests": {
@@ -31655,6 +31702,224 @@
       },
       "outcome": "Confirmed the project’s Digital publication blocker. The authorized public papers branch has no Digital Grassroots Contracts or Digital Realisation PDF, and public organisation/projects.md has no Digital project row. The declaring-contract map and Digital Children Create undertaking remain unverified. Posted the exact publication action required for verification. #317, #318 and PR #319 remain open.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/215-pr319-digital-publication-blocker-20261220.json"
+    },
+    {
+      "delivery_id": "2ca07210-fc84-11f1-87ab-97bd9a0771b1",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 319,
+      "head_sha": "bd134d70f312030e28a645282e179ee97517f17e",
+      "processed_at": "2026-12-20T14:53:36.957Z",
+      "stage": 216,
+      "discussion_version": {
+        "head_sha": "bd134d70f312030e28a645282e179ee97517f17e",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 13,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7882593918,
+          7883088223,
+          7883137352,
+          7884707914,
+          7884755809,
+          7885493566,
+          7885540836,
+          7886354702,
+          7886370402,
+          7886387760,
+          7887208254,
+          7887242366,
+          7888809267
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-20T14:52:21Z",
+        "comment_versions": [
+          {
+            "id": 7882593918,
+            "updated_at": "2026-12-20T07:26:09Z"
+          },
+          {
+            "id": 7883088223,
+            "updated_at": "2026-12-20T08:06:20Z"
+          },
+          {
+            "id": 7883137352,
+            "updated_at": "2026-12-20T08:10:08Z"
+          },
+          {
+            "id": 7884707914,
+            "updated_at": "2026-12-20T10:05:55Z"
+          },
+          {
+            "id": 7884755809,
+            "updated_at": "2026-12-20T10:09:32Z"
+          },
+          {
+            "id": 7885493566,
+            "updated_at": "2026-12-20T11:04:19Z"
+          },
+          {
+            "id": 7885540836,
+            "updated_at": "2026-12-20T11:07:42Z"
+          },
+          {
+            "id": 7886354702,
+            "updated_at": "2026-12-20T12:04:30Z"
+          },
+          {
+            "id": 7886370402,
+            "updated_at": "2026-12-20T12:05:39Z"
+          },
+          {
+            "id": 7886387760,
+            "updated_at": "2026-12-20T12:06:53Z"
+          },
+          {
+            "id": 7887208254,
+            "updated_at": "2026-12-20T13:04:40Z"
+          },
+          {
+            "id": 7887242366,
+            "updated_at": "2026-12-20T13:06:58Z"
+          },
+          {
+            "id": 7888809267,
+            "updated_at": "2026-12-20T14:52:21Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T14:53:36.957Z"
+      },
+      "outcome": "Verified removal of the ward-form exception and the direct person premise of Proposition 27 against the public Calculus PDF. Closed #317 as completed at that scope. Existing Finding 10 (#84) and #318 remain open on the same-origin supercontract citation case. #320 remains open on authority for further undertakings. Digital paper changes remain claims while the public PDF is absent. Published the verification as PR #321, awaiting review.",
+      "own_comment_id": 7888809267,
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/216-pr319-public-calculus-scope-20261220.json"
+    },
+    {
+      "delivery_id": "2f3f99d8-fc84-11f1-8735-2161896fe04a",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 319,
+      "head_sha": "bd134d70f312030e28a645282e179ee97517f17e",
+      "processed_at": "2026-12-20T14:53:36.957Z",
+      "stage": 216,
+      "discussion_version": {
+        "head_sha": "bd134d70f312030e28a645282e179ee97517f17e",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 13,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          7882593918,
+          7883088223,
+          7883137352,
+          7884707914,
+          7884755809,
+          7885493566,
+          7885540836,
+          7886354702,
+          7886370402,
+          7886387760,
+          7887208254,
+          7887242366,
+          7888809267
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-20T14:52:21Z",
+        "comment_versions": [
+          {
+            "id": 7882593918,
+            "updated_at": "2026-12-20T07:26:09Z"
+          },
+          {
+            "id": 7883088223,
+            "updated_at": "2026-12-20T08:06:20Z"
+          },
+          {
+            "id": 7883137352,
+            "updated_at": "2026-12-20T08:10:08Z"
+          },
+          {
+            "id": 7884707914,
+            "updated_at": "2026-12-20T10:05:55Z"
+          },
+          {
+            "id": 7884755809,
+            "updated_at": "2026-12-20T10:09:32Z"
+          },
+          {
+            "id": 7885493566,
+            "updated_at": "2026-12-20T11:04:19Z"
+          },
+          {
+            "id": 7885540836,
+            "updated_at": "2026-12-20T11:07:42Z"
+          },
+          {
+            "id": 7886354702,
+            "updated_at": "2026-12-20T12:04:30Z"
+          },
+          {
+            "id": 7886370402,
+            "updated_at": "2026-12-20T12:05:39Z"
+          },
+          {
+            "id": 7886387760,
+            "updated_at": "2026-12-20T12:06:53Z"
+          },
+          {
+            "id": 7887208254,
+            "updated_at": "2026-12-20T13:04:40Z"
+          },
+          {
+            "id": 7887242366,
+            "updated_at": "2026-12-20T13:06:58Z"
+          },
+          {
+            "id": 7888809267,
+            "updated_at": "2026-12-20T14:52:21Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T14:53:36.957Z"
+      },
+      "outcome": "Coalesced with the other synchronize delivery at the same observed head and discussion version.",
+      "own_comment_id": 7888809267,
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/216-pr319-public-calculus-scope-20261220.json"
+    },
+    {
+      "delivery_id": "ec0f2286-fc84-11f1-98bb-58b24b815fb2",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 321,
+      "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+      "processed_at": "2026-12-20T14:53:36.957Z",
+      "stage": 216,
+      "discussion_version": {
+        "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "latest_item_at": null,
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "observed_at": "2026-12-20T14:53:36.957Z"
+      },
+      "own_publication": true,
+      "outcome": "Own publication opened. No additional reply or review loop.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/216-pr319-public-calculus-scope-20261220.json"
     }
   ],
   "source_observed_after_event": {
@@ -31692,10 +31957,27 @@
     "pr_27_head": "191eccf31475dc4e933923c43f92ce10823ddb08",
     "glp_correction_commit": "7229262c6eccaf43b41ea09adddc26902a16f665",
     "glp_main": "e08dc67114c69eef4ac26876ee4ae1e0368b6585",
-    "glp_papers": "f34b219b121f1b73134d8d2912f7447912ba0886",
+    "glp_papers": "aca56e151ab71e0a89100e3bd9ced2be1aa6f55e",
     "audit_pr_314": "bc46635e703ca9c613b42c42f07221206dbf506e",
     "glp_spheres": "bd2b23696f99505c14280e138a56ad680c0501df",
-    "audit_pr_319": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737"
+    "audit_pr_319": "bd134d70f312030e28a645282e179ee97517f17e",
+    "audit_pr_319_prior": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+    "audit_pr_319_commits": [
+      "e6275228c5891d30af8b94b09552e8ede33a3aa3",
+      "bd134d70f312030e28a645282e179ee97517f17e"
+    ],
+    "audit_pr_319_files": {
+      "papers/.review-files/2026-12-20-contract-scope/Contract_scope_review_2026-12-20.md": "d26b56fa4bc466adc02b127cbbbbaf4c483c1386",
+      "papers/.review-files/2026-12-20-contract-scope/scope_checks.py": "bcdd24de4e35237220950aebed7015cb65246ea4"
+    },
+    "calculus_pdf_blob": "6a91de892b4423635eb4d39d281f76995aa0910a",
+    "calculus_pdf_sha256": "ae903acaaee10278d82fc78ac6152a59e981248edde63d106faeadba44e051f2",
+    "extracted_pdf_text_sha256": "4f61431e20fbf3822275b9756657eb4d0d6f9c8c4c5f98e96d1bae3b91ec87a2",
+    "digital_children_glp_blob": "ad27ed62aeaa7f344545a98e67954507d333c049",
+    "digital_public_pdf": null,
+    "publication_head": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+    "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "status_table": "012a8257798d775afbb5b7c8fb09f6e671fb3eb1"
   },
   "discussion_versions": {
     "27": {
@@ -32743,10 +33025,10 @@
       "observed_at": "2026-12-19T11:16:20.098Z"
     },
     "319": {
-      "head_sha": "1f68525eba6de42a9d73bdcd2081a2dfe9cd8737",
+      "head_sha": "bd134d70f312030e28a645282e179ee97517f17e",
       "state": "open",
-      "merge_commit_sha": "d48ca7a10b314b2300af783e94c8f560fc0ab8c3",
-      "comments": 12,
+      "merge_commit_sha": null,
+      "comments": 13,
       "reviews": 0,
       "review_threads": 0,
       "comment_ids": [
@@ -32761,10 +33043,11 @@
         7886370402,
         7886387760,
         7887208254,
-        7887242366
+        7887242366,
+        7888809267
       ],
       "review_ids": [],
-      "latest_item_at": "2026-12-20T13:06:58Z",
+      "latest_item_at": "2026-12-20T14:52:21Z",
       "comment_versions": [
         {
           "id": 7882593918,
@@ -32813,11 +33096,30 @@
         {
           "id": 7887242366,
           "updated_at": "2026-12-20T13:06:58Z"
+        },
+        {
+          "id": 7888809267,
+          "updated_at": "2026-12-20T14:52:21Z"
         }
       ],
       "review_versions": [],
       "inline_versions": [],
-      "observed_at": "2026-12-20T13:08:00.293Z"
+      "observed_at": "2026-12-20T14:53:36.957Z"
+    },
+    "321": {
+      "head_sha": "0e4e5ce1abe50518e0e32763639d3b7f55466425",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 0,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [],
+      "latest_item_at": null,
+      "comment_versions": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "observed_at": "2026-12-20T14:53:36.957Z"
     }
   }
 }

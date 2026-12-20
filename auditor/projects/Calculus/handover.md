@@ -1,3 +1,7 @@
+# Public Calculus ward repair and common-supercontract citations — 2026-12-20 UTC
+
+Public Calculus at papers `aca56e151ab71e0a89100e3bd9ced2be1aa6f55e` verifies removal of the ward form and the direct person premise of Proposition 27. #317 is closed as completed. Common-origin citations of a shared supercontract can still separate the full-text act from the algebraic union, recorded under existing Finding 10 (#84) and #318. #320 remains open on further undertakings. The finite checker reproduced 15,620 states and 13,508 Act transitions. The Digital PDF remains unavailable for public verification. [PR #319 discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7888809267) · [Publication PR #321](https://github.com/udi-shapiro/Grassroots-Audit/pull/321)
+
 # Digital paper publication blocker — 2026-12-20 UTC
 
 Public GLP papers `f34b219b121f1b73134d8d2912f7447912ba0886` contains no Digital Grassroots Contracts or Digital Realisation PDF, and public `organisation/projects.md` has no Digital project row. Preserve private `231da8d` and record `ebe4ecb` as project claims. The declaring-contract map and Digital Children Create undertaking remain unverified. Udi must publish the approved PDF on GLP papers for verification. Keep #318 open. [Blocker](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7887242366) · [Stage 215](../../stages/215-pr319-digital-publication-blocker-20261220.json)
