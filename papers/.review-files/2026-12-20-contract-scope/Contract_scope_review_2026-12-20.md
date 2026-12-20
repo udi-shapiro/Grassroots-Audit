@@ -6,17 +6,19 @@
 
 I compared all 26 items in the [submitted text](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/08bf8d3339fdc72f11261b69c9b2e1307a5c9fb9/docs/marked-changes-73-2026-12-19.md) with the [reworded text](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/c93d4e909ad860bae0761a912ffdbdfe94265b78/docs/marked-changes-73-2026-12-19.md). The attachment matches the first. The changes to items 2, 13 and 14 leave the formal rules intact. I used decisions 215, 223–225 and 285–286, [file 72](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/c93d4e909ad860bae0761a912ffdbdfe94265b78/docs/marked-changes-72-2026-12-19.md), the [Calculus sources](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/tree/c93d4e909ad860bae0761a912ffdbdfe94265b78/sections), [Digital](https://github.com/EShapiro2/DigitalRealisation-of-Grassroots-Contracts/blob/54362e314c0589be018bc3b29592c4cfc0e4b2ff/main.tex) and [GLP spheres](https://github.com/EShapiro2/GLP/tree/bd2b23696f99505c14280e138a56ad680c0501df/calculus). File 73 is a proposal. The examples concern what its rules permit. They make no claim of an exploit in a deployed application.
 
+**Update for [the 23-item revision at 119c17b](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/119c17b3ef23de0d857f1c2cb5eff96aed5dea5e/docs/marked-changes-73-2026-12-19.md).** C1, R3 and the scope rule are unchanged in substance. Tests 1 and 2 still apply. Test 3 against the original draft is now blocked. The new rule still admits a person unconnected to the ward as a replacement guard, as shown in test 4. The objection to lifting a declared guardianship is retired. Item numbers below refer to the submitted 26-item text except where the revision is named.
+
 ## What to keep
 
 When H inherits from G, an act copied into H uses H's copy of a locally declared predicate. When H is a subcontract of G, a reference to G's predicate uses G's facts. This gives a concrete test for each first line. Should a friendship, an authority, or a balance acquired in one contract be usable in the other? If so, identify the contract that owns it and preserve that reference. Copying a definition alone gives a new relationship or balance.
 
 This also separates two questions the revision still treats together. **Which act permits this change? Which undertakings restrict the agent who makes it?** An act may have its own name and several underlying permissions. An origin used to identify a citation cannot by itself answer both questions.
 
-## Three tests before adoption
+## Tests before adoption
 
-From this report’s directory run `python3 scope_checks.py` with the [companion checker](scope_checks.py). I ran the four variants below. The checker evaluates the indicated finite fragment with explicit checks for deletion, guard subjects, variable provenance, the initiator and connected components. Typing, predicate ownership and the C1 witnesses are specified here. It does not implement a general parser or check the whole theorem.
+From this report’s directory run `python3 scope_checks.py` with the [companion checker](scope_checks.py). I ran the four original variants and the new ward test. The checker evaluates the indicated finite fragment with explicit checks for deletion, guard subjects, variable provenance, the initiator and connected components. Typing, predicate ownership and the C1 witnesses are specified here. It does not implement a general parser or check the whole theorem.
 
-Take three distinct persons x, y and z. Root G has the ordinary introductory Acquaint, a one-time Issue for x that adds a ticket and an issued flag, and Pay. G owns the acquaintance, ticket, issued and credit facts. All predicates here are ordinary primitive predicates. Each person first undertakes G and the indicated subcontracts. Let x get acquainted with y and z and issue one ticket. The only way G can give anyone a credit from x is
+For tests 1–3 take three distinct persons x, y and z. Root G has the ordinary introductory Acquaint, a one-time Issue for x that adds a ticket and an issued flag, and Pay. G owns the acquaintance, ticket, issued and credit facts. All predicates here are ordinary primitive predicates. Each person first undertakes G and the indicated subcontracts. Let x get acquainted with y and z and issue one ticket. The only way G can give anyone a credit from x is
 
 ```text
 Pay    ¬x:ticket, y:credit(x) ← x:person, y:person, x:knows(y), x:ticket
@@ -56,7 +58,7 @@ This is the issue with the **proposed** Stays and Mutual Credit as subcontracts 
 
 A separate effect of R2 is worth deciding explicitly. Under the proposal a member may lose the ability to pay a nonmember even inside the limit. Requiring the payer to observe a limit and requiring the issuer to join the agreement are distinct decisions. R3 also has no effect on an act with no guards. If restrictions should reach such an act, say whose undertaking triggers them.
 
-### 3. A subcontract can appoint its own guardian for a person · items 3–5, 8–10 and 15
+### 3. Original person substitution · fixed in the 23-item revision
 
 V declares γ a guardianship. Its ordinary local act Assign and its ward form of Pay are
 
@@ -74,6 +76,23 @@ Assign uses only V's own head predicate. The parties have undertaken V. The acqu
 
 Check W1–W9 again after the substitution. For example, if only x's body supplies an extra variable t absent from the head, replacing the sole guard x by z can leave z without t. A fresh guardian variable also excludes a guardian who is already a participant, or one person representing both wards, under properness. Give those intended cases explicit well-formed variants.
 
+### 4. Who may act for the ward? · revised items 7, 8 and 12
+
+The new `¬x:person` excludes the person in test 3. It is also an improvement to distinguish a passive participant from a guard. There is still no formal link between the new guard and the ward. Consider the following act of G and its ward form in V, a subcontract of G.
+
+```text
+Confirm      x:confirmed(y) ← x:person, y:person, x:knows(y)
+             guarded by x,y
+WardConfirm  x:confirmed(y) ← ¬x:person, y:person, x:knows(y), z:person
+             guarded by z,y
+```
+
+Let x be a nonperson with sole guardian a. Let y and z be other persons, all distinct. The starting state is reachable. Include an introductory Acquaint in G. Let a, y and z undertake G, and y and z undertake V. A Create in G guarded by a and y with body `a:person, y:person` can create x with `x:guardian(a), a:ward(x), x:knows(y)`. Creation supplies its undertaking of G. In G, a can have x undertake V by the ordinary guarded Undertake using the two guardian facts. No relationship between x and z has been established.
+
+The new form passes W7 because z gets x and y from the head. It passes W9 because the x–y component has guard y and the singleton z is a guard. The guards z and y can now confirm for x without a. The checker verifies that adding a required `x:guardian(z)` blocks this instance.
+
+The note after the 23 items intends contracts to add precisely such a condition. This is sufficient for the particular case if the relation is authoritative and any one guardian may decide. The calculus itself guarantees only that a person guards. Keep the calculus neutral about the name of the relationship. Let the supercontract specify which relation or decision authorises this mode, and require the subcontract to preserve that condition. Otherwise weaken the general statement in items 2 and 12 to match the formal rule. The bare form of a one-guard act can also fail W9. Test well-formedness after adding the required relationship.
+
 ## Consequences for the proofs
 
 | Result | Assessment for the submitted rules |
@@ -90,7 +109,7 @@ If the repairs introduce tests that read another contract's facts, revisit Runs 
 
 1. **Separate ownership and provenance.** S3 makes the declaring contract the owner. Items 10, 15 and 17 retain predicate origins. Keep source information for resolving a common inherited declaration if needed. Do not use it to index state. Distinguish a local declaration from a reference to a supercontract. In a canonical writing keep `person` and `undertake` global, write local declarations by name, and qualify external predicates by owner. Show that expansion and the two maps preserve that distinction, including in origins.
 2. **Specify union after copying.** Two paths to the same original declaration may share one local copy. Unrelated declarations of the same name can collide inside the result even when the input contracts had separate scopes. A safe simple choice is to reject an ambiguous union. Test Groups and Agora's two meanings of `member`. Say how references are rebound when union absorbs a former supercontract. Remove the old answer about renaming before union.
-3. **Repair the closure proof.** Item 18 omits the ward-form case of C1. In particular a lift can give a guardianship another argument, although item 8 requires precisely one agent argument. Exclude such lifts or revalidate the transformed witness. Recheck C1 on union and lift as well as addition and augmentation. Checking all outputs is a simple conservative definition. A preservation theorem that avoids the checks needs a proof about the witnesses.
+3. **Repair the closure proof.** Item 18 omits the ward-form case of C1. The objection to lifting a guardianship in the submitted version no longer applies at 119c17b. The proof in revised item 15 still needs to include the ward-form case. Recheck C1 on union and lift as well as addition and augmentation. Checking all outputs is a simple conservative definition. A preservation theorem that avoids the checks needs a proof about the witnesses.
 4. **Give the construction a starting point.** For a pure subcontract such as Friendship, there are no inherited operands. Item 24 needs an initial declaration environment with its supercontracts, or an explicit base case. Item 21 should preserve the binding and origin of every cited act. Explain how a contract can copy definitions from A while directly using B's facts if neither relationship follows from the other. The current first-line grammar offers only one of the two relations at a time.
 5. **Define what counts as an act of G.** Book remains an act of Stays under the definition of an act paired with its contract. Its payment component can realise Pay issuer. An activity under Coins sees Book because it writes a Coins predicate. That does not automatically make its participants count as participants in an act of Coins. State the intended distinction in items 2, 14 and 25.
 
