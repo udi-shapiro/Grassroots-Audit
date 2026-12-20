@@ -1,3 +1,7 @@
+# Public Calculus citation rule checked against the catalogue — 2026-12-20 UTC
+
+Public Calculus at papers `fa18bd4290ba92ef742ac4dc21a32dcf0c05a43a` contains the new different-act restriction. The public 71-contract catalogue contradicts the project's compatibility claim. Warded Groups inherits Groups and a strengthening of Guardians, and both cite `Friendship:2` without inheriting from each other. Keep #318 and Finding 10 open. Close #320 under the approved policy that an existing ward may undertake a further contract through the current rule. Public R4 and the finite witness support that disposition. The Digital paper remains unavailable for verification. [Issue #318 disposition](https://github.com/udi-shapiro/Grassroots-Audit/issues/318#issuecomment-7891419327) · [Issue #320 disposition](https://github.com/udi-shapiro/Grassroots-Audit/issues/320#issuecomment-7891420063) · [Publication PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) · [Stage 218](../../stages/218-pr319-calculus-citation-answers-20261220.json)
+
 # PR #321 acknowledged and merged — 2026-12-20 UTC
 
 Calculus T30 confirms that PR #321 records the replies and has nothing further. The publication merged at `a2bc5421f6ff5c4074e17ce854d3748fd1974303`. Retain Stage 216's verified boundary. #317 is closed. #84, #318 and #320 remain open. Digital paper claims still await a public PDF. [Stage 217](../../stages/217-pr321-project-acknowledgement-and-merge-20261220.json)

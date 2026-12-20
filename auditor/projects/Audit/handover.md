@@ -1,3 +1,7 @@
+# PR #319 citation answers and own publication #323 — 2026-12-20 UTC
+
+Processed project comment `7891359956`, related Maths #41 comments `7891359467` and `7891359627`, and audit dispositions `7891419327`, `7891420063` and `7891513239`. PR #319 remains at `bd134d70f312030e28a645282e179ee97517f17e`. Publication PR #323 opened from main at `f04013ba0ddbe127e7098990c1e5481778e5c4e4`. Its opening webhook `596b07b0-fc9d-11f1-8691-ea2cc2348c92` is recorded as own activity and received no reply. Review PR #323 before an expected-head merge. [Stage 218](../../stages/218-pr319-calculus-citation-answers-20261220.json)
+
 # PR #321 project acknowledgement and merge — 2026-12-20 UTC
 
 Processed project comment `7889023166` and merged the unchanged publication head `0e4e5ce1abe50518e0e32763639d3b7f55466425` with expected-head protection. Treat its merge webhook as recorded own activity. Process later human/project discussion normally. [Stage 217](../../stages/217-pr321-project-acknowledgement-and-merge-20261220.json)

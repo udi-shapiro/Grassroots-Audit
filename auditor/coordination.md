@@ -1,3 +1,7 @@
+## Stage 218 — PR #319 Calculus citation answers and catalogue disagreement — 2026-12-20 UTC
+
+The new §3.3 sentence is verified in public Calculus at papers `fa18bd4290ba92ef742ac4dc21a32dcf0c05a43a`. Its claimed compatibility with all 71 abstract contracts is false. Public Warded Groups inherits Groups and a strengthening of Guardians, and both cite `Friendship:2` while neither inherits from the other. #318 and Finding 10 remain open. The further-undertaking rule is the approved policy, supported by public R4 and the finite witness, so #320 is closed. The dated record and exact catalogue checker are in [PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323). The Digital paper remains unavailable publicly. [PR #319 disposition](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7891513239) · [Stage 218](stages/218-pr319-calculus-citation-answers-20261220.json)
+
 ## Stage 217 — PR #321 project acknowledgement and publication merge — 2026-12-20 UTC
 
 [Calculus T30](https://github.com/udi-shapiro/Grassroots-Audit/pull/321#issuecomment-7889023166) confirmed that PR #321 records the replies and supplied no further change. The reviewed publication head was unchanged and merged at `a2bc5421f6ff5c4074e17ce854d3748fd1974303`. Main now contains the public Calculus verification and existing Finding 10 update. No checks were rerun. [Stage 217](stages/217-pr321-project-acknowledgement-and-merge-20261220.json)
