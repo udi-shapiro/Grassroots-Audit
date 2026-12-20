@@ -1,3 +1,7 @@
+## Stage 219 — Public verification of the remaining Maths #41 reply
+
+Public papers `fb6a909ba706514cd7c35f0202cd6505d49d9a3e`, Calculus blob `a228a9d6b391461db9751e1c81e540932029bab8`, verifies `k ≥ 0`, one-implication C1 and Proposition 14's use of C1. The box and §3.2 still classify the affected act as an act of the supercontract. Private `b13019f` is a project claim. #318 and Finding 10 remain open, including the Warded Groups contradiction. Public papers has no Digital PDF, so private `ae5c068` remains unverified.
+
 # Public Calculus citation rule checked against the catalogue — 2026-12-20 UTC
 
 Public Calculus at papers `fa18bd4290ba92ef742ac4dc21a32dcf0c05a43a` contains the new different-act restriction. The public 71-contract catalogue contradicts the project's compatibility claim. Warded Groups inherits Groups and a strengthening of Guardians, and both cite `Friendship:2` without inheriting from each other. Keep #318 and Finding 10 open. Close #320 under the approved policy that an existing ward may undertake a further contract through the current rule. Public R4 and the finite witness support that disposition. The Digital paper remains unavailable for verification. [Issue #318 disposition](https://github.com/udi-shapiro/Grassroots-Audit/issues/318#issuecomment-7891419327) · [Issue #320 disposition](https://github.com/udi-shapiro/Grassroots-Audit/issues/320#issuecomment-7891420063) · [Publication PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) · [Stage 218](../../stages/218-pr319-calculus-citation-answers-20261220.json)
