@@ -31,3 +31,9 @@ Source: public GLP `spheres` `8510d5cdddfd47ebe6cd45d398eb358823990690`, public 
 ## Public Digital paper, 21 December 2026 UTC
 
 The first public edition of *Grassroots Contracts: The Digital Sphere* is now pinned and reviewed at [`papers/Digital-Grassroots-Contracts.pdf.md`](../papers/Digital-Grassroots-Contracts.pdf.md). It verifies the paper-scope corrections for #327 and #330 and the manuscript attestation claim in #326. It also confirms that #329 remains open because the person-signature wording and the proxy-place signer rule coexist in the published text. Repeated Reach remains open under #328.
+
+## Two-sphere catalogue and repeated Reach, 21 December 2026 UTC
+
+The independent recheck of [PR #319 at `875a213`](https://github.com/udi-shapiro/Grassroots-Audit/pull/319/commits/875a21386dbb1db1292750591b0b6430b2835021) reproduced the [guardianship cycle](abstract/Guardians/logic-pragmas.txt.md) and [group access after ordinary Unfriend](digital/Digital-Children/logic-pragmas.txt.md) in generated public schemas. Both defects survive successful conversion and syntactic checks. I parsed the submitted catalogue and counted 73 abstract and 99 digital entries. The execution was scoped to the affected contracts and dependencies.
+
+The open Reach disposition above is superseded by the [public paper and schema recheck](../papers/Digital-Grassroots-Contracts.pdf.md#21-december-2026-follow-up-on-reach-and-signer-wording). Fresh request IDs resolve the original obstruction. Calculus T30 acknowledges the #329 signer wording issue, and the proposed text awaits approval and public verification.

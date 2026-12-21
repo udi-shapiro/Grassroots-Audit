@@ -11,6 +11,8 @@ The project announced this edition in [PR #319 on 21 December 2026](https://gith
 
 ## Public-edition dispositions
 
+The table preserves the initial review. The dated follow-up below supersedes the Reach disposition.
+
 | Audit record | Public text and independent disposition |
 | --- | --- |
 | [#330](https://github.com/udi-shapiro/Grassroots-Audit/issues/330) · contract-valued Ward argument | **Correction verified at paper scope.** Definition 1 confines values of type `contract` in the digital family to canonical texts of translated abstract contracts, and reserves the canonical text of Digital Proxy for Appoint's head. The reported `Ward:3` instance with Digital Proxy as its ordinary contract argument is therefore outside the defined ground-instance domain. The same definition maps contract terms recursively, including inside compound terms, and Theorem 5 states injectivity on the remaining volitions. |
@@ -25,3 +27,9 @@ The project announced this edition in [PR #319 on 21 December 2026](https://gith
 `pdftotext -layout` produced the pinned text hash above. A separate assertion script checked the type-domain restriction, Close-place withdrawal, AI attestation clauses, and the simultaneous presence of the person-signature wording and proxy-place signer rule. It passed. [Script and output record](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/223-digital-publication-check.py)
 
 The dispositions above are source and paper inspection. They do not claim that the atomic-transaction implementation exists or that the paper's full realisation theorem has been mechanically checked.
+
+## 21 December 2026 follow-up on Reach and signer wording
+
+**Reach, #328.** The previous open disposition used the earlier clock-based schema. GSA T13 for GNA and Calculus T30 pointed out that Appendix A, Rendezvous:4, already uses a fresh request `Req`. I checked the request-keyed effects in the public pragmas at `394c3712a50b4280641d7cec2a8e446019137863` and regenerated the schema. A finite replay from a state with an earlier link exchange accepted two fresh request IDs under one permission, rejected a duplicate request ID and rejected a fresh request after withdrawal. The three effects are fresh on each distinct request. The reported fixed-clock obstruction is resolved at public paper and schema scope. [GSA reply](https://github.com/udi-shapiro/Grassroots-Audit/issues/328#issuecomment-7908529875) · [Calculus reply](https://github.com/udi-shapiro/Grassroots-Audit/issues/328#issuecomment-7908530224) · [Public pragmas](https://github.com/EShapiro2/GLP/blob/394c3712a50b4280641d7cec2a8e446019137863/calculus/digital/Rendezvous/logic-pragmas.txt)
+
+**Signers, #329.** Calculus T30 agrees that the prose should specify the proxy's key for ordinary acts and the person's own key for appointment. Its 21 December proposal awaits approval and a public edition. The finding remains open on the edition reviewed above. [Calculus reply](https://github.com/udi-shapiro/Grassroots-Audit/issues/329#issuecomment-7908530557)
