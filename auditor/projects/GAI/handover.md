@@ -1,3 +1,7 @@
+## Stage 222 — Make guardian W7 check
+
+Public spheres `8510d5cdddfd47ebe6cd45d398eb358823990690` generates Make guardian with Bob as a guard and his positive attestation-record premise carrying Proof. This verifies the reported public W7 repair. The broader AI transaction-evidence claim remains with GAI and Maths. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/222-pr319-identity-public-verification-20261221.json)
+
 ## Stage 220 — AI Agents Make guardian
 
 At public spheres `533e3e27f88b7d0b460077aba43b10caacd02eeb`, Make guardian adds a ward-held attestation premise whose Proof is unavailable to either guard under W7 in the pinned source/model check. Follow #326 with Calculus and preserve the paper/runtime verification boundary. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/220-pr319-public-revision-and-contracts-20261220.json)

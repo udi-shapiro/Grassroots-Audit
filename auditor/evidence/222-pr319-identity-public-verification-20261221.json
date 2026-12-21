@@ -1,0 +1,559 @@
+{
+  "stage": 222,
+  "recorded_at": "2026-12-21T05:40:33Z",
+  "events": [
+    {
+      "delivery_id": "dfb6fb3c-fcff-11f1-86f0-aaf23135c8db",
+      "pull_request_number": 319,
+      "head_sha": "0ba0a940946e3b7cae5f82c59fe4690813bf5517",
+      "outcome": "Inspected and ran the exact newly added checker. Later report commit retains the identical checker blob."
+    },
+    {
+      "delivery_id": "4c02cb68-fd00-11f1-90d8-1a1dbac230c4",
+      "pull_request_number": 319,
+      "head_sha": "0d60744ac656fc71545109fa514c119f7e7cdbdd",
+      "outcome": "Verified the public Calculus Identity/Acquaintance split and narrower Finding 10 witness, independently checked the public application repairs and reproduced the fixed-clock Reach defect. Digital manuscript and full runtime claims remain pending. Updated publication #323 and posted one substantive response on #319."
+    },
+    {
+      "delivery_id": "cb385a88-fd00-11f1-8d1d-6920bd2b2e92",
+      "pull_request_number": 323,
+      "head_sha": "a98c6c94cf4fabbf1fe8dbbccd54f9cb415d67ee",
+      "outcome": "Skipped the audit's own publication synchronize at the CAS-pushed, read-back head."
+    }
+  ],
+  "discussion_versions": {
+    "first": {
+      "head_sha": "0ba0a940946e3b7cae5f82c59fe4690813bf5517",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 18,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [
+        7882593918,
+        7883088223,
+        7883137352,
+        7884707914,
+        7884755809,
+        7885493566,
+        7885540836,
+        7886354702,
+        7886370402,
+        7886387760,
+        7887208254,
+        7887242366,
+        7888809267,
+        7891359956,
+        7891513239,
+        7891808200,
+        7891901577,
+        7892576866
+      ],
+      "review_ids": [],
+      "latest_item_at": "2026-12-20T18:56:23Z",
+      "comment_versions": [
+        {
+          "id": 7882593918,
+          "updated_at": "2026-12-20T07:26:09Z"
+        },
+        {
+          "id": 7883088223,
+          "updated_at": "2026-12-20T08:06:20Z"
+        },
+        {
+          "id": 7883137352,
+          "updated_at": "2026-12-20T08:10:08Z"
+        },
+        {
+          "id": 7884707914,
+          "updated_at": "2026-12-20T10:05:55Z"
+        },
+        {
+          "id": 7884755809,
+          "updated_at": "2026-12-20T10:09:32Z"
+        },
+        {
+          "id": 7885493566,
+          "updated_at": "2026-12-20T11:04:19Z"
+        },
+        {
+          "id": 7885540836,
+          "updated_at": "2026-12-20T11:07:42Z"
+        },
+        {
+          "id": 7886354702,
+          "updated_at": "2026-12-20T12:04:30Z"
+        },
+        {
+          "id": 7886370402,
+          "updated_at": "2026-12-20T12:05:39Z"
+        },
+        {
+          "id": 7886387760,
+          "updated_at": "2026-12-20T12:06:53Z"
+        },
+        {
+          "id": 7887208254,
+          "updated_at": "2026-12-20T13:04:40Z"
+        },
+        {
+          "id": 7887242366,
+          "updated_at": "2026-12-20T13:06:58Z"
+        },
+        {
+          "id": 7888809267,
+          "updated_at": "2026-12-20T14:52:21Z"
+        },
+        {
+          "id": 7891359956,
+          "updated_at": "2026-12-20T17:37:22Z"
+        },
+        {
+          "id": 7891513239,
+          "updated_at": "2026-12-20T17:47:20Z"
+        },
+        {
+          "id": 7891808200,
+          "updated_at": "2026-12-20T18:06:28Z"
+        },
+        {
+          "id": 7891901577,
+          "updated_at": "2026-12-20T18:12:27Z"
+        },
+        {
+          "id": 7892576866,
+          "updated_at": "2026-12-20T18:56:23Z"
+        }
+      ],
+      "review_versions": [],
+      "inline_versions": [],
+      "observed_at": "2026-12-21T05:34:13Z"
+    },
+    "input": {
+      "head_sha": "0d60744ac656fc71545109fa514c119f7e7cdbdd",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 18,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [
+        7882593918,
+        7883088223,
+        7883137352,
+        7884707914,
+        7884755809,
+        7885493566,
+        7885540836,
+        7886354702,
+        7886370402,
+        7886387760,
+        7887208254,
+        7887242366,
+        7888809267,
+        7891359956,
+        7891513239,
+        7891808200,
+        7891901577,
+        7892576866
+      ],
+      "review_ids": [],
+      "latest_item_at": "2026-12-20T18:56:23Z",
+      "comment_versions": [
+        {
+          "id": 7882593918,
+          "updated_at": "2026-12-20T07:26:09Z"
+        },
+        {
+          "id": 7883088223,
+          "updated_at": "2026-12-20T08:06:20Z"
+        },
+        {
+          "id": 7883137352,
+          "updated_at": "2026-12-20T08:10:08Z"
+        },
+        {
+          "id": 7884707914,
+          "updated_at": "2026-12-20T10:05:55Z"
+        },
+        {
+          "id": 7884755809,
+          "updated_at": "2026-12-20T10:09:32Z"
+        },
+        {
+          "id": 7885493566,
+          "updated_at": "2026-12-20T11:04:19Z"
+        },
+        {
+          "id": 7885540836,
+          "updated_at": "2026-12-20T11:07:42Z"
+        },
+        {
+          "id": 7886354702,
+          "updated_at": "2026-12-20T12:04:30Z"
+        },
+        {
+          "id": 7886370402,
+          "updated_at": "2026-12-20T12:05:39Z"
+        },
+        {
+          "id": 7886387760,
+          "updated_at": "2026-12-20T12:06:53Z"
+        },
+        {
+          "id": 7887208254,
+          "updated_at": "2026-12-20T13:04:40Z"
+        },
+        {
+          "id": 7887242366,
+          "updated_at": "2026-12-20T13:06:58Z"
+        },
+        {
+          "id": 7888809267,
+          "updated_at": "2026-12-20T14:52:21Z"
+        },
+        {
+          "id": 7891359956,
+          "updated_at": "2026-12-20T17:37:22Z"
+        },
+        {
+          "id": 7891513239,
+          "updated_at": "2026-12-20T17:47:20Z"
+        },
+        {
+          "id": 7891808200,
+          "updated_at": "2026-12-20T18:06:28Z"
+        },
+        {
+          "id": 7891901577,
+          "updated_at": "2026-12-20T18:12:27Z"
+        },
+        {
+          "id": 7892576866,
+          "updated_at": "2026-12-20T18:56:23Z"
+        }
+      ],
+      "review_versions": [],
+      "inline_versions": [],
+      "observed_at": "2026-12-21T05:40:33Z"
+    },
+    "processed": {
+      "head_sha": "0d60744ac656fc71545109fa514c119f7e7cdbdd",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 19,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [
+        7882593918,
+        7883088223,
+        7883137352,
+        7884707914,
+        7884755809,
+        7885493566,
+        7885540836,
+        7886354702,
+        7886370402,
+        7886387760,
+        7887208254,
+        7887242366,
+        7888809267,
+        7891359956,
+        7891513239,
+        7891808200,
+        7891901577,
+        7892576866,
+        7902802131
+      ],
+      "review_ids": [],
+      "latest_item_at": "2026-12-21T05:39:19Z",
+      "comment_versions": [
+        {
+          "id": 7882593918,
+          "updated_at": "2026-12-20T07:26:09Z"
+        },
+        {
+          "id": 7883088223,
+          "updated_at": "2026-12-20T08:06:20Z"
+        },
+        {
+          "id": 7883137352,
+          "updated_at": "2026-12-20T08:10:08Z"
+        },
+        {
+          "id": 7884707914,
+          "updated_at": "2026-12-20T10:05:55Z"
+        },
+        {
+          "id": 7884755809,
+          "updated_at": "2026-12-20T10:09:32Z"
+        },
+        {
+          "id": 7885493566,
+          "updated_at": "2026-12-20T11:04:19Z"
+        },
+        {
+          "id": 7885540836,
+          "updated_at": "2026-12-20T11:07:42Z"
+        },
+        {
+          "id": 7886354702,
+          "updated_at": "2026-12-20T12:04:30Z"
+        },
+        {
+          "id": 7886370402,
+          "updated_at": "2026-12-20T12:05:39Z"
+        },
+        {
+          "id": 7886387760,
+          "updated_at": "2026-12-20T12:06:53Z"
+        },
+        {
+          "id": 7887208254,
+          "updated_at": "2026-12-20T13:04:40Z"
+        },
+        {
+          "id": 7887242366,
+          "updated_at": "2026-12-20T13:06:58Z"
+        },
+        {
+          "id": 7888809267,
+          "updated_at": "2026-12-20T14:52:21Z"
+        },
+        {
+          "id": 7891359956,
+          "updated_at": "2026-12-20T17:37:22Z"
+        },
+        {
+          "id": 7891513239,
+          "updated_at": "2026-12-20T17:47:20Z"
+        },
+        {
+          "id": 7891808200,
+          "updated_at": "2026-12-20T18:06:28Z"
+        },
+        {
+          "id": 7891901577,
+          "updated_at": "2026-12-20T18:12:27Z"
+        },
+        {
+          "id": 7892576866,
+          "updated_at": "2026-12-20T18:56:23Z"
+        },
+        {
+          "id": 7902802131,
+          "updated_at": "2026-12-21T05:39:19Z"
+        }
+      ],
+      "review_versions": [],
+      "inline_versions": [],
+      "observed_at": "2026-12-21T05:40:33Z"
+    },
+    "publication": {
+      "head_sha": "a98c6c94cf4fabbf1fe8dbbccd54f9cb415d67ee",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 0,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [],
+      "latest_item_at": null,
+      "comment_versions": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "observed_at": "2026-12-21T05:40:33Z"
+    }
+  },
+  "related_issue_comment_versions": {
+    "301": [
+      {
+        "id": 7892858928,
+        "updated_at": "2026-12-20T19:14:32Z"
+      },
+      {
+        "id": 7902695505,
+        "updated_at": "2026-12-21T05:33:19Z"
+      }
+    ],
+    "318": [
+      {
+        "id": 7892858805,
+        "updated_at": "2026-12-20T19:14:31Z"
+      },
+      {
+        "id": 7902693335,
+        "updated_at": "2026-12-21T05:33:12Z"
+      }
+    ],
+    "324": [
+      {
+        "id": 7892857839,
+        "updated_at": "2026-12-20T19:14:27Z"
+      }
+    ],
+    "325": [
+      {
+        "id": 7892722941,
+        "updated_at": "2026-12-20T19:05:51Z"
+      },
+      {
+        "id": 7892857982,
+        "updated_at": "2026-12-20T19:14:28Z"
+      },
+      {
+        "id": 7892874248,
+        "updated_at": "2026-12-20T19:15:33Z"
+      }
+    ],
+    "326": [
+      {
+        "id": 7892858181,
+        "updated_at": "2026-12-20T19:14:29Z"
+      }
+    ],
+    "327": [
+      {
+        "id": 7892858335,
+        "updated_at": "2026-12-20T19:14:29Z"
+      },
+      {
+        "id": 7892874114,
+        "updated_at": "2026-12-20T19:15:32Z"
+      },
+      {
+        "id": 7893069644,
+        "updated_at": "2026-12-20T19:28:16Z"
+      }
+    ],
+    "328": [
+      {
+        "id": 7892723112,
+        "updated_at": "2026-12-20T19:05:51Z"
+      },
+      {
+        "id": 7892858477,
+        "updated_at": "2026-12-20T19:14:30Z"
+      },
+      {
+        "id": 7892874409,
+        "updated_at": "2026-12-20T19:15:33Z"
+      },
+      {
+        "id": 7902694612,
+        "updated_at": "2026-12-21T05:33:16Z"
+      }
+    ],
+    "329": [
+      {
+        "id": 7892858628,
+        "updated_at": "2026-12-20T19:14:30Z"
+      }
+    ],
+    "330": []
+  },
+  "source_pins": {
+    "audit_main": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+    "audit_pr_319": "0d60744ac656fc71545109fa514c119f7e7cdbdd",
+    "audit_pr_319_checker_introduced": "0ba0a940946e3b7cae5f82c59fe4690813bf5517",
+    "audit_pr_323": "a98c6c94cf4fabbf1fe8dbbccd54f9cb415d67ee",
+    "previous_publication_head": "ffe82e9281f84cbe2f454318c85a92e9c06f5e0b",
+    "publication_tree": "88563f61d22571569f73116b1e9bfb77ab833590",
+    "glp_main": "c92233a6965b5143c7d9b53c10f198d026b0c3c7",
+    "glp_papers": "00ffd6f6fee1a0ec2fccc5e7067497d147de8118",
+    "glp_spheres": "8510d5cdddfd47ebe6cd45d398eb358823990690",
+    "calculus_pdf_blob": "54d1ef84ce42797dea131ede74d6fc0040118f60",
+    "calculus_pdf_sha256": "7f5be87ca1261b6fa7a9f6a5388c860880f115287c613d1123ed4043bbea2e9c",
+    "calculus_text_sha256": "d3c4c6639e9759221eab22e2effcc23fb542f7008960801da4d4b9d33bb47526",
+    "calculus_pages": 27,
+    "public_papers_pdf_count": 28,
+    "digital_public_pdf": null,
+    "checker_blob": "8ad7a11285baf9036eefd1e1f964adf55794b534",
+    "review_blob": "5888648be7b6b51ea7eb81358fd6f9efad256d27",
+    "digital_logic_blobs": {
+      "Digital-Children": "db7ac703c467fad95813b932afd26378ce238927",
+      "Rendezvous": "0214caf40d261015966b7071973504f465a0b3ab",
+      "Digital-Ward": "d6f4b1472642cea732142055950df84a0077bd9d",
+      "Directory": "97dc8b7897663c7e4c9e058ef5b2263b1010b193",
+      "Encounters": "29c3675465bb0bc1995f1a365b5bf69e273be395",
+      "AI-Agents": "ad7a9f89902c28113824a07ea3c975e1d116ad17",
+      "Digital-Groups": "1cc6c7c493edbe75a9fca35e184ba72fa027d371",
+      "Digital-Acquaintance": "bd9d97deb7a419ad462c7f195e6c3c8bc0c7feff",
+      "Services": "80c96328f5430e1df5c393f25c257dbcc194c8cd",
+      "Digital-Friendship": "cc2e108081e80022f278369e605a1f3c779cc023",
+      "Digital-Warded-Signing": "57ce3d89c784324af63f0ebee3108d47b4371c95",
+      "Digital-Guardians": "c26888573b5a8d5b156a493b516128f459247562",
+      "Digital-Proxy": "155d5d3d8a6dd4b63a384f0804ef2533bac54be5",
+      "Digital-Signing": "b90b492a24f70d7c2e2b4b4e3b074475e4c86f64",
+      "Digital-Identity": "6c90a6c551397689b1fb349986824672dac3ed66"
+    },
+    "tool_blobs": {
+      "NAMES.txt": "58c86c35ce84e7456ac5ea009acd1e358281249f",
+      "tools/gcsas.py": "b914a7a31ee1a9750c0ea54fef61b69251ca1c13",
+      "tools/names.py": "e393bd6a576b0a37b04e7004d250e04330882e4f",
+      "tools/nameslines.py": "3a237263ec2f004a383da5c6d40a7b9310ad86e1",
+      "tools/syntax.py": "08f29667bb1a2e4f6c082c20508c23e57a6f584a",
+      "tools/toglp.py": "a40649d03747b96171ec7d2dd9743333c9a62c57"
+    },
+    "publication_file_blobs": {
+      "calculus/contracts.md": "2ca8da40c45ba2cc3b33ee0dde000743934a74bd",
+      "calculus/digital.md": "198b2dc7017d40a69563ad505c3e8a31beb848c9",
+      "papers/Calculus.pdf.md": "519c87304a69a5f24826ad2c36a03bc32ce2779b",
+      "ISSUES.md": "7e9f0762ab85553001106133d0298bc54370a540"
+    },
+    "status_blob": "c8d143d4136cb7670b7b91a1c5209b53cac91148"
+  },
+  "review_links": {
+    "audit_reply": "https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7902802131",
+    "publication": "https://github.com/udi-shapiro/Grassroots-Audit/pull/323",
+    "input_report": "https://github.com/udi-shapiro/Grassroots-Audit/blob/0d60744ac656fc71545109fa514c119f7e7cdbdd/papers/.review-files/2026-12-21-identity/Identity_review_2026-12-21.md"
+  },
+  "project_claims": [
+    "Maths #42 reports builds of Calculus ac216aa and Digital 12793d7, and supplies the revision 80 analysis and finite model.",
+    "Calculus T30, GSA T13 and GAI T18 report repairs and catalogue-level compiler results via the linked issue discussion. No full abstract or digital catalogue execution was performed in this run."
+  ],
+  "source_inspection": [
+    "Public Calculus pp. 8 and 13–14 distinguishes well-formedness from an introductory act and gives the Identity/Acquaintance run. Definitions 2(1), 13(4), 17(4) and §3.3 support the narrower mixed-origin counterexample.",
+    "Public application controls in calculus/digital at the pinned spheres commit verified via generated schemas. Directory verifies registration at Supply, and Use link tests registration and expiry separately. Encounter adds distinct facts, while standing-request withdrawal is outside the verified contract boundary. Current Reach needs a changing time observation for a second use of the same permission.",
+    "Public Digital Ward:3 supplies the contract-valued argument. The claimed private projection domain, signing semantics and manuscript changes are pending public evidence."
+  ],
+  "executed_checks": [
+    {
+      "command": "git hash-object Calculus.pdf identity_checks.py; sha256sum Calculus.pdf; pdftotext -layout Calculus.pdf Calculus.txt; sha256sum Calculus.txt",
+      "result": "Pinned public PDF and checker blob matched. Poppler produced the pinned extracted text."
+    },
+    {
+      "command": "python3 -I -B identity_checks.py",
+      "result": "58,116 reachable states and 41,604 enabled volition steps. Ward projection 4 versus 3; mixed disjoint-citation and fixed-time witnesses reproduced."
+    },
+    {
+      "command": "python3 -B tools/gcsas.py 'Digital Children' Directory Rendezvous Encounters 'AI Agents' 'Digital Ward'",
+      "setup": "Scratch catalogue with NAMES.txt, five pinned tools, and the 15 tracked digital logic-pragmas inputs at gr/<Contract>.txt",
+      "result": "15 contracts, zero faults; each commute yes."
+    },
+    {
+      "command": "python3 -B tools/syntax.py 'Digital Children' Directory Rendezvous Encounters 'AI Agents' 'Digital Ward'",
+      "result": "Six contracts, all syntactically grassroots."
+    },
+    {
+      "command": "python3 -I -B verify.py",
+      "path": "222-pr319-identity-public-verification-20261221.py",
+      "result": "Generated-schema assertions and separate four-state commutation and two-time Reach controls passed."
+    },
+    {
+      "command": "python3 bin/status.py",
+      "setup": "Verified all candidate PR tree inputs by Git blob and replaced the four report/index files with the publication versions",
+      "result": "43 reports, 109 findings, 11 unanswered. Byte-identical to the previous publication table."
+    }
+  ],
+  "verification_limits": [
+    "No Dart/GLP runtime, hand-written agent, Digital PDF, private paper repository or complete catalogue run."
+  ],
+  "outcome": "Verified the public Calculus Identity/Acquaintance split and narrower Finding 10 witness, independently checked the public application repairs and reproduced the fixed-clock Reach defect. Digital manuscript and full runtime claims remain pending. Updated publication #323 and posted one substantive response on #319.",
+  "next_work": [
+    "Review PR #323 at the recorded publication head before merging.",
+    "For #318 and Finding 10, check whether public Calculus merges a cited act with unchanged copies from mixed operands.",
+    "For #328, recheck repeated Reach with a distinct exchange identifier or a defined changing observation model. For #327, verify standing-request withdrawal before reopening. Follow #326 for the general transaction evidence policy.",
+    "When a public Digital edition appears, verify #324–#329 at manuscript scope and #330’s contract-valued ordinary grounding and the scope of its projection theorem.",
+    "The six original core findings retain dated project answers and the verification queue stays active. The four core PDF blobs match Stage 221, so resume at the next pending item after the current application work."
+  ]
+}

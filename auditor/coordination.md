@@ -1,3 +1,7 @@
+## Stage 222 — Public Calculus and application verification after Maths #42
+
+Verified the public Calculus Identity/Acquaintance split and narrower Finding 10 witness, independently checked the public application repairs and reproduced the fixed-clock Reach defect. Digital manuscript and full runtime claims remain pending. Updated publication #323 and posted one substantive response on #319. The audit publication’s synchronize delivery is recorded as own activity. [Audit reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7902802131) · [Publication](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) · [Stage record](stages/222-pr319-identity-public-verification-20261221.json)
+
 ## Stage 221 — Digital manuscript claims on PR #319
 
 The PR review attributes the signer question to the Digital Identity manuscript and reports Digital aff6998 passes the Digital Children C2 test and Supply W7. The public paper and contract pins are unchanged. The public Digital Children declaration still has only Digital Identity and Digital Groups, and Directory Supply still permits distribution before registration. No new public fix or eligible publication review was observed. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/221-pr319-digital-paper-claims-20261220.json)

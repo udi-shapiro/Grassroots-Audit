@@ -1,3 +1,7 @@
+## Stage 222 — Directory, Rendezvous and Encounters
+
+At public spheres `8510d5cdddfd47ebe6cd45d398eb358823990690`, both Supply bodies check registration and generate with the required inputs. Encounter and Acquaint now have different effects. Verify withdrawal on Close separately. The fixed functional clock still blocks repeated Reach with one permission. Review this residual with GNA and Maths. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/222-pr319-identity-public-verification-20261221.json)
+
 ## Stage 221 — Directory Supply manuscript update
 
 PR #319 attributes a Supply W7 correction to Digital `aff6998` and still reports the registration gap. Public spheres is unchanged. Keep #325 open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/221-pr319-digital-paper-claims-20261220.json)
