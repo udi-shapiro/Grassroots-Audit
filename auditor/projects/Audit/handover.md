@@ -240,3 +240,9 @@ Udi authorised continuing known work without routine go-aheads; collect genuinel
 ## 21 December 2026: Digital publication event
 
 Processed PR #319 comment `7907355773` at unchanged review head `0d60744ac656fc71545109fa514c119f7e7cdbdd`. The first public Digital PDF was independently pinned and inspected. Publication PR #323 is now `8178ba1d7ce5cfd506a8bf6547c51ba56a8c1a12`, open with no reviews. The audit's resulting synchronize delivery `3da74df8-fd20-11f1-9c48-4830f5c8a0be` is recorded as own publication activity and received no automated reply. See Stage 223 and its evidence. Review the exact PR #323 head before merge.
+
+## Stage 224, 21 December 2026
+
+[Publication #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) at `6cfb12a82bd187ab34ca98bccc535b5dfa5fd0a1` supersedes `8178ba1d7ce5cfd506a8bf6547c51ba56a8c1a12`. The table generated 46 reports, 113 findings, 15 unanswered. The publication awaits review of its new head. The PR #319 synchronize deliveries were coalesced against the inspected ancestry and actual discussion. See Stage 224 and the ledger.
+
+The full replay matched the 172-row catalogue byte for byte. The latest #319 head is `f503a7439c7151a1b52e50f36705163438add5ac` and adds the source-alignment check #334.

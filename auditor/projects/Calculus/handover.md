@@ -245,3 +245,8 @@ The proposed abstract states the commutation result observed on the catalogue. O
 ## 21 December 2026: first public Digital Sphere edition
 
 Public GLP `spheres` `394c3712a50b4280641d7cec2a8e446019137863` contains the 16-page Digital paper, blob `01019146b0a97013d3c00bb241f5480b41930f43`. Definition 1 excludes Digital Proxy's canonical text from ordinary contract values and reserves it for Appoint's head, resolving #330 at paper scope. The paper explicitly removes unfulfilled Encounter volitions at Close place, resolving #327 at paper scope. The person-signature wording still conflicts with Definition 3's proxy-place signer rule, so #329 remains open. Repeated Reach remains open under #328. The full theorem was not mechanically proved. See Stage 223.
+
+## Stage 224, 21 December 2026
+
+At GLP spheres `394c3712a50b4280641d7cec2a8e446019137863`, independently regenerated and reran #331 and #332 on the generated schemas. The two 21-step cycle replays and the 12-step Digital Children replay passed. Check reverse-path rejection and post-Unfriend membership invalidation on a future public revision. The public Calculus at papers `fcaf310937e716964cbfa160b53717fd9d80a3a2` combines unchanged and augmented copies under Definition 17(4). The public text still omits unused declarations from the operations for one parent, so Finding 10/#318 remains open. Calculus T30 acknowledges #329 and proposes a proxy-signer clarification awaiting approval and publication.
+

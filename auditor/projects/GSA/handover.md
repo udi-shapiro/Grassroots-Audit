@@ -103,3 +103,8 @@ Publication: [PR #3](https://github.com/udi-shapiro/Grassroots-Audit/pull/3), ve
 ## 21 December 2026: Digital application paper check
 
 The first public Digital paper now verifies the manuscript-level Encounter withdrawal statement in #327. The public source already distinguishes Encounter's effects. Close place is specified to remove every unfulfilled Encounter volition added while open. This is verified at paper scope only. No asynchronous cancellation implementation ran. Directory's registered-link wording remains consistent with the previously verified public pragmas. See Stage 223.
+
+## Stage 224, 21 December 2026
+
+The public Rendezvous rule at `394c3712a50b4280641d7cec2a8e446019137863` uses fresh Req instead of now. Independent generated-schema controls accept two distinct fresh requests under one permission and reject reuse and withdrawal. This verifies #328 at paper and schema scope. Expiry of Use link is a separate observation model. The correction is pending review in [PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323).
+

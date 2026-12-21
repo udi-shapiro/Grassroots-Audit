@@ -78,3 +78,9 @@ PR [#28](https://github.com/udi-shapiro/Grassroots-Audit/pull/28), head `641d4a7
 Source inspection at public GLP `e817b136f15a4c9d10cca4f105b86a7636ed7fa7` supports the claim: `index.html` lines 274–280 labels every non-live contract “Not compiled” and says no platform was printed; line 1071 says “No app yet”; Ads, Auction and Networked-Organisation manifests explicitly state that they are parametric and intentionally have no realisation/platform; `build.py` exposes platform/record/refusal state but no parametric distinction. The site was not run.
 
 Review [#5939560673](https://github.com/udi-shapiro/Grassroots-Audit/pull/28#pullrequestreview-5939560673) requests changes before merge: update public totals to 29 reports, 17 findings, one unanswered, nine unresolved and eight verified corrected; replace `Auditor: none` with Website GPT auditor ownership while preserving the GCE proposal attribution; regenerate status. Finding remains proposed/unpublished until a corrected head is reviewed.
+
+## Stage 224, 21 December 2026
+
+#333: at builder `b20ef29448de3167e24876f70c455652bf851ee7` with sphere texts `394c3712a50b4280641d7cec2a8e446019137863`, running the extracted builder parser and short-page assembly reproduced Digital Guardians citing abstract Ward:1 and Digital Identity repeating its names line. The explicit source link still works in the assembled data. Live preview coverage is pending. See [PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323).
+
+The #334 addendum confirms legacy Knowledge records and missing sphere input paths. Live behavior remains to check.
