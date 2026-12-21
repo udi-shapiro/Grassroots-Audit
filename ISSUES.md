@@ -1,6 +1,8 @@
 # Audit issues
 
-Updated 20 December 2026. The 43 published reports contain **109 numbered findings**. The generated status table records **11 findings without a project answer**. Verification and closure state remain explicit in each report and its linked ticket. Verified resolutions include withdrawn claims. Each report retains its attributed answers and verification history.
+Updated 21 December 2026. The 44 published reports contain **109 numbered findings**. The generated status table records **11 findings without a project answer**. Verification and closure state remain explicit in each report and its linked ticket. Verified resolutions include withdrawn claims. Each report retains its attributed answers and verification history.
+
+The first public Digital-paper edition verifies the contract-domain correction in [#330](https://github.com/udi-shapiro/Grassroots-Audit/issues/330), the paper-scope Encounter withdrawal in [#327](https://github.com/udi-shapiro/Grassroots-Audit/issues/327), and the manuscript attestation requirement in [#326](https://github.com/udi-shapiro/Grassroots-Audit/issues/326). The same edition leaves the person-versus-proxy signature conflict [#329](https://github.com/udi-shapiro/Grassroots-Audit/issues/329) open and does not resolve repeated Reach [#328](https://github.com/udi-shapiro/Grassroots-Audit/issues/328). [Public-edition report](papers/Digital-Grassroots-Contracts.pdf.md)
 
 All six original core findings now have answers, including vGLP's merged [PR #23](https://github.com/udi-shapiro/Grassroots-Audit/pull/23). The answer-based hold has therefore ended. Their revised proofs and code still require independent verification.
 
