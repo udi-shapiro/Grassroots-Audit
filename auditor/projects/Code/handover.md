@@ -393,3 +393,7 @@ PR [#29](https://github.com/udi-shapiro/Grassroots-Audit/pull/29), head `6a0ad18
 At GLP `e817b136f15a4c9d10cca4f105b86a7636ed7fa7`, source inspection confirms the Friendship:1 contract/Logic-pragmas difference and found no direct rev/gr equivalence check among the 21 Python tools in `calculus/tools/`. `adopt.py` and `ifadopt.py` read both trees for packaging/titles, not equivalence. No tool was run.
 
 Review [#5939623857](https://github.com/udi-shapiro/Grassroots-Audit/pull/29#pullrequestreview-5939623857) requests corrected totals, explicit accepted ownership, preserved GCE proposer attribution and regenerated status. If assigned to Code, retain the exact report path and source pin; otherwise add a coordinated Calculus assignment before merge.
+
+## 21 December 2026: public paper announcement
+
+Code T48, submitted by Audit T11, announced the first public Digital Sphere PDF in PR #319 comment `7907355773`. The auditor verified the 16-page file and its hashes from public GLP `spheres` `394c3712a50b4280641d7cec2a8e446019137863`. This was a paper/source check. No production source, runtime, device or message-passing implementation was changed or executed. See Stage 223.

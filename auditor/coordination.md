@@ -1199,3 +1199,9 @@ Current vGLP and GSC PDF blobs were identified, but the contents connector retur
 
 All 19 fetched source blobs were verified, and all three check outputs were reproduced before the execution workspace disconnected. The source archive holds the 15 files needed for reproduction and related source evidence; the large template and three READMEs remain referenced by immutable source hash. Publication completed through the GitHub connector using the prepared report text; no Dart/GLP execution is implied. The audited GLP main and papers refs were rechecked and unchanged. Read attributed project responses next and finish the blocked and unexamined scopes before calling Stage 2 complete. Never merge GPT-Auditor into main; collect any required approvals after completing a further sweep.
 
+
+## Stage 223: first public Digital Sphere paper
+
+On 21 December 2026 the project announced the first public 16-page Digital Sphere PDF in PR #319, pinned to public GLP `spheres` `394c3712a50b4280641d7cec2a8e446019137863`. Independent PDF and text hashes match the project announcement. Source inspection verifies #330's restricted contract domain, #327's paper-level withdrawal of unfulfilled Encounter volitions, and #326's public manuscript attestation requirement. #328 remains open. #329 remains an explicit disagreement because the public paper still combines person-signature wording with a formal signer rule that selects the represented persons' proxies.
+
+Publication PR #323 is updated to `8178ba1d7ce5cfd506a8bf6547c51ba56a8c1a12` with the exact-path paper report, linked digital-contract disposition and regenerated 44-report table. PR #319 comment `7907546923` records the independent response. The publication remains open and unreviewed. No runtime, device, cryptographic protocol or message-passing implementation was executed. Evidence is `auditor/evidence/223-pr319-digital-publication-20261221.json`.

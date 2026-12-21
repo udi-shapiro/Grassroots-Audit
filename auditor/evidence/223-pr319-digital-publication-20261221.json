@@ -1,0 +1,81 @@
+{
+  "stage": 223,
+  "date": "2026-12-21",
+  "event": {
+    "delivery_id": "4269d3a2-fd1f-11f1-9a7a-88b29e8f6e7c",
+    "event_type": "issue_comment",
+    "action": "created",
+    "actor_login": "EShapiro2",
+    "pull_request_number": 319,
+    "comment_id": 7907355773,
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7907355773"
+  },
+  "own_followup_event": {
+    "delivery_id": "3da74df8-fd20-11f1-9c48-4830f5c8a0be",
+    "event_type": "pull_request",
+    "action": "synchronize",
+    "actor_login": "udi-shapiro",
+    "pull_request_number": 323,
+    "head_sha": "8178ba1d7ce5cfd506a8bf6547c51ba56a8c1a12",
+    "outcome": "Recorded as the audit's own publication update. No reply loop."
+  },
+  "source_pins": {
+    "audit_main": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+    "audit_pr_319": "0d60744ac656fc71545109fa514c119f7e7cdbdd",
+    "audit_pr_323": "8178ba1d7ce5cfd506a8bf6547c51ba56a8c1a12",
+    "publication_tree": "91b4426df2dd9cc4214be6ec439330e838be6413",
+    "glp_main": "c92233a6965b5143c7d9b53c10f198d026b0c3c7",
+    "glp_papers": "59f471a365fe0dd404049b9098b035e32c76329a",
+    "glp_spheres": "394c3712a50b4280641d7cec2a8e446019137863",
+    "digital_pdf_path": "papers/Digital-Grassroots-Contracts.pdf",
+    "digital_pdf_blob": "01019146b0a97013d3c00bb241f5480b41930f43",
+    "digital_pdf_sha256": "9c4d9455deeb317f45bea0b9eb943fbb4f69984fd0dbc8efaab995ead599b882",
+    "digital_text_sha256": "3c371c6370160d5a0ee0d67ea3aba55f502bea89e4b9805e12c25798babe3c8c",
+    "digital_pdf_pages": 16,
+    "digital_logic_blobs": {
+      "Digital-Children": "db7ac703c467fad95813b932afd26378ce238927",
+      "Directory": "97dc8b7897663c7e4c9e058ef5b2263b1010b193",
+      "AI-Agents": "04bd6bd3d9fbb81694c84d2dd6863f7983331bc4",
+      "Encounters": "29c3675465bb0bc1995f1a365b5bf69e273be395",
+      "Rendezvous": "2ab563e425fc076de8efd94a6a434116faac9db3",
+      "Digital-Ward": "d6f4b1472642cea732142055950df84a0077bd9d",
+      "Digital-Identity": "6c90a6c551397689b1fb349986824672dac3ed66",
+      "Digital-Proxy": "155d5d3d8a6dd4b63a384f0804ef2533bac54be5"
+    }
+  },
+  "executed_checks": [
+    {
+      "command": "sha256sum Digital-Grassroots-Contracts.pdf; pdfinfo Digital-Grassroots-Contracts.pdf; pdftotext -layout Digital-Grassroots-Contracts.pdf Digital-Grassroots-Contracts.txt; sha256sum Digital-Grassroots-Contracts.txt",
+      "result": "PDF and text hashes above; 16 pages"
+    },
+    {
+      "command": "python3 auditor/evidence/223-digital-publication-check.py Digital-Grassroots-Contracts.txt",
+      "result": "passed: #330 type-domain restriction; #327 Close-place withdrawal; #326 attestation text; #329 simultaneous person-signature and proxy-place signer rules"
+    },
+    {
+      "command": "status-table row count and totals",
+      "result": "44 reports, 109 findings, 11 unanswered"
+    }
+  ],
+  "dispositions": {
+    "326": "Public manuscript and Appendix A now verify the attestation requirement at source-inspection scope. No cryptographic or runtime execution.",
+    "327": "Public manuscript explicitly removes unfulfilled Encounter volitions at Close place. Corrected at paper scope.",
+    "328": "Open. Public edition adds no changing-clock semantics for repeated Reach.",
+    "329": "Open disagreement. Public person-signature wording conflicts with Definition 3's proxy-place signer rule for represented participants.",
+    "330": "Correction verified at paper scope. Digital Proxy's canonical text is excluded from ordinary contract values and reserved for Appoint's head."
+  },
+  "publication": {
+    "pull_request": 323,
+    "head_sha": "8178ba1d7ce5cfd506a8bf6547c51ba56a8c1a12",
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/323",
+    "auditor_comment_id": 7907546923,
+    "auditor_comment_url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7907546923",
+    "reviews": 0,
+    "state": "open"
+  },
+  "limits": [
+    "No GLP production source was changed.",
+    "No message-passing implementation, runtime, device, cryptographic protocol, or fault-tolerant personal-machine implementation was executed.",
+    "The full Digital-realisation theorem was inspected at the affected definitions and proof obligations, not mechanically proved."
+  ]
+}

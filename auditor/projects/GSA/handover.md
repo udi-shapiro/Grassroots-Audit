@@ -99,3 +99,7 @@ This is limited coverage, not an audit of GSA/GNA papers or the super-app. The e
 
 Publication: [PR #3](https://github.com/udi-shapiro/Grassroots-Audit/pull/3), verified main commit `0732dd6ad4fbb13611a75ece574e07ea463745aa`. Finding 1 is awaiting a project answer.
 
+
+## 21 December 2026: Digital application paper check
+
+The first public Digital paper now verifies the manuscript-level Encounter withdrawal statement in #327. The public source already distinguishes Encounter's effects. Close place is specified to remove every unfulfilled Encounter volition added while open. This is verified at paper scope only. No asynchronous cancellation implementation ran. Directory's registered-link wording remains consistent with the previously verified public pragmas. See Stage 223.
