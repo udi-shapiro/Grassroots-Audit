@@ -1,0 +1,22 @@
+#!/bin/bash
+# Audit's hourly sweep, steps 1, 2, 4 and 5 (Audit T12, 2026-12-23).  Usage: sweep.sh "<session name>"
+# L, the time of the last sweep, and B, the auditors' main last read, are read from the last "Next L=" line of the log.
+set -u
+NAME=$1; AUD=$(cd "$(dirname "$0")/.." && pwd); MAIL=${MAIL:-/home/user/Grassroots-Mail}; export GLP=${GLP:-/home/user/GLP}
+S=$(mktemp -d); R=repos/udi-shapiro/Grassroots-Audit; cd "$AUD"
+last=$(grep 'Next L=' docs/handover-2026-11-23.md | tail -1)
+L=$(sed -n 's/.*Next L=\([^ ]*\) .*/\1/p' <<<"$last"); B=$(sed -n 's/.* B=\([0-9a-f]*\).*/\1/p' <<<"$last")
+[ -n "$L" ] && [ -n "$B" ] || { echo "ERROR: no L or B in the log"; exit 1; }
+echo "now $(date -u +%Y-%m-%dT%H:%M:%SZ) L=$L B=$B"
+(git -C "$GLP" pull -q --ff-only 2>&1; cd "$MAIL" && bash bin/mail-read Audit "$NAME") > "$S/mail" 2>&1 &
+bash bin/pr-sweep.sh > "$S/pr" 2>&1 &
+{ for n in 1 2; do gh api "repos/EShapiro2/GLP-Networking-API/issues/$n/comments?per_page=100" --jq ".[]|select(.created_at>\"$L\")|\"$n \(.user.login) \(.created_at)\""; done
+  gh api "repos/EShapiro2/GLP-Networking-API/pulls?state=open&per_page=100" --jq '.[]|"open \(.number) \(.user.login) \(.updated_at) \(.title)"'; } > "$S/gna" 2>&1 &
+{ echo ---audit prs; gh api "$R/pulls?state=all&sort=updated&direction=desc&per_page=3" --jq '.[]|"\(.number) \(.state) \(.user.login) \(.updated_at) \(.head.sha[0:8]) \(.title)"'
+  echo ---audit issues updated; gh api "$R/issues?state=all&since=$L&per_page=100" --jq '.[]|select(.pull_request==null)|"\(.number) \(.state) \(.user.login) \(.created_at) \(.updated_at) \(.title) [\([.labels[].name]|join(","))]"'
+  echo ---audit comments not ours; gh api "$R/issues/comments?since=$L&per_page=100" --jq '.[]|select(.user.login!="EShapiro2")|"\(.issue_url|split("/")|last) \(.user.login) \(.created_at)"'
+  echo ---audit review comments; gh api "$R/pulls/comments?since=$L&per_page=100" --jq '.[]|"\(.pull_request_url|split("/")|last) \(.user.login) \(.created_at)"'; } > "$S/audit" 2>&1 &
+{ bash bin/feedback-sweep.sh; echo "---auditors' main"; git fetch -q --depth 50 origin main && git log --oneline "$B..origin/main"; } > "$S/fb" 2>&1 &
+wait
+echo ---feedback; cat "$S/fb" "$S/audit"; echo ---GNA; cat "$S/gna"; echo "---open pull requests"; cat "$S/pr"; echo ---mail; cat "$S/mail"
+rm -rf "$S"
