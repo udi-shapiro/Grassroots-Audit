@@ -375,3 +375,8 @@ GSC's GSN leader-delivery issue passes through into the generated platform and i
 
 [PR #5](https://github.com/udi-shapiro/Grassroots-Audit/pull/5) is merged and verified at `ab6fc2642f673d8993ea10bf32744574cf343b93`. Evidence is fixed at `f41ab3efdb7511e870452dd1b95df85e7b45ee14`. Main totals are 10 reports, 7 findings and 7 unanswered; these totals are not a count of completed component audits. No project correction has been verified in this batch. Read any subsequent response PRs before continuing. The first sweep is complete, with the unexamined work above still open.
 
+
+
+## Stage 229, 29 December 2026: compiler source boundary
+
+The vGLP response was recorded against PR #345. The public compiler template at GLP b20a023e contains the cited request, greeting/approval and meeting-peer logic at lines 423-430, 519-538 and 1287-1300. This source inspection does not establish generated-platform correctness or the adequacy of the voter test. Keep the report's execution limitations explicit.
