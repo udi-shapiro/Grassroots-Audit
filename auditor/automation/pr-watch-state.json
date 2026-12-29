@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-29T21:34:53.970Z",
-  "active_run": {
-    "id": "42c89f7a-03cf-11f2-88ad-9580808f2c57",
-    "delivery_id": "42c89f7a-03cf-11f2-88ad-9580808f2c57",
-    "started_at": "2026-12-29T21:39:55.269Z",
-    "expires_at": "2026-12-29T22:09:55.269Z",
-    "pull_request_numbers": [
-      344
-    ],
-    "stage": 226
-  },
+  "updated_at": "2026-12-29T21:40:36.938Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -7949,7 +7940,8 @@
       "comment_cursor": 8200536500,
       "review_cursor": null,
       "delivery_ids": [
-        "997334c6-03ce-11f2-8525-f4f1d512189d"
+        "997334c6-03ce-11f2-8525-f4f1d512189d",
+        "42c89f7a-03cf-11f2-88ad-9580808f2c57"
       ],
       "own_publication": false,
       "own_comment_ids": [
@@ -34821,6 +34813,44 @@
       },
       "own_publication": true,
       "outcome": "Published the independent public CVA compiler comparison on a new branch off main. Await review. Coalesced own opening event.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json"
+    },
+    {
+      "delivery_id": "42c89f7a-03cf-11f2-88ad-9580808f2c57",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 344,
+      "comment_id": 8200536500,
+      "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+      "head_scope": "GitHub head and discussion read back",
+      "processed_at": "2026-12-29T21:40:36.938Z",
+      "stage": 226,
+      "discussion_version": {
+        "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8200536500
+        ],
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8200536500,
+            "updated_at": "2026-12-29T21:31:51Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-29T21:31:51Z",
+        "observed_at": "2026-12-29T21:34:53.970Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Skipped duplicate of the already-recorded auditor publication comment at the same head and discussion version. No reply posted.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json"
     }
   ],
