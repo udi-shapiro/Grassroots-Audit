@@ -16,7 +16,12 @@ bash bin/pr-sweep.sh > "$S/pr" 2>&1 &
   echo ---audit issues updated; gh api "$R/issues?state=all&since=$L&per_page=100" --jq '.[]|select(.pull_request==null)|"\(.number) \(.state) \(.user.login) \(.created_at) \(.updated_at) \(.title) [\([.labels[].name]|join(","))]"'
   echo ---audit comments not ours; gh api "$R/issues/comments?since=$L&per_page=100" --jq '.[]|select(.user.login!="EShapiro2")|"\(.issue_url|split("/")|last) \(.user.login) \(.created_at)"'
   echo ---audit review comments; gh api "$R/pulls/comments?since=$L&per_page=100" --jq '.[]|"\(.pull_request_url|split("/")|last) \(.user.login) \(.created_at)"'; } > "$S/audit" 2>&1 &
+# The issues of GLP and of GNA (Audit T13, 2026-12-29: no sweep read them until then, and 67 of GLP's 93 open ones had no answer).
+{ for r in GLP GLP-Networking-API; do Q=repos/EShapiro2/$r
+    gh api "$Q/issues?state=all&since=$L&per_page=100" --jq ".[]|select(.pull_request==null)|\"$r \(.number) \(.state) \(.user.login) opened \(.created_at) updated \(.updated_at) comments \(.comments) \(.title)\""
+    gh api "$Q/issues/comments?since=$L&per_page=100" --jq ".[]|select(.user.login!=\"EShapiro2\")|\"$r \(.issue_url|split(\"/\")|last) comment \(.id) \(.user.login) \(.created_at)\""; done
+  for p in 1 2; do gh api "repos/EShapiro2/GLP/issues?state=open&per_page=100&page=$p"; done | jq -rs 'add|map(select(.pull_request==null and .user.login!="EShapiro2"))|"open \(length), with no comment \(map(select(.comments==0))|length): \(map(select(.comments==0).number|tostring)|sort_by(tonumber)|join(" "))"'; } > "$S/glpi" 2>&1 &
 { bash bin/feedback-sweep.sh; echo "---auditors' main"; git fetch -q --depth 50 origin main && git log --oneline "$B..origin/main"; } > "$S/fb" 2>&1 &
 wait
-echo ---feedback; cat "$S/fb" "$S/audit"; echo ---GNA; cat "$S/gna"; echo "---open pull requests"; cat "$S/pr"; echo ---mail; cat "$S/mail"
+echo ---feedback; cat "$S/fb" "$S/audit"; echo ---GNA; cat "$S/gna"; echo "---open pull requests"; cat "$S/pr"; echo "---issues of GLP and GNA"; cat "$S/glpi"; echo ---mail; cat "$S/mail"
 rm -rf "$S"
