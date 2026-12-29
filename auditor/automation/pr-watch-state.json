@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-29T23:24:30Z",
+  "updated_at": "2026-12-29T23:25:00Z",
   "active_run": {
     "delivery_id": "f423e630-03de-11f2-8925-0c2ce85c16cd",
     "started_at": "2026-12-29T23:24:30Z",
@@ -8050,29 +8050,31 @@
       "number": 354,
       "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
       "state": "closed",
-      "updated_at": "2026-12-29T23:03:00Z",
+      "updated_at": "2026-12-29T23:25:00Z",
       "merged_at": "2026-12-29T22:11:11Z",
       "merge_commit_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
-      "comment_cursor": 8202714533,
+      "comment_cursor": 8203307618,
       "review_cursor": null,
-      "notes": "Recorded attributed response 8202326419 and auditor boundary comment 8202714533. Public GLP commit 5334ec1ce and relevant tree are independently pinned. The 30-observation run and private CSSN/Childhood corrections remain unexecuted or unverified. Publication remains merged; no additional closure.",
+      "notes": "Recorded attributed response 8203261185 and auditor boundary comment 8203307618. Public GLP c2400604 exists but changes only Stays pragmas, not the claimed Childhood/Growing Up correction. The 123-observation run and private correction remain unverified. Publication remains merged; no finding closed.",
       "own_publication": true,
       "own_merge": true,
       "discussion_version": {
-        "comments": 2,
+        "comments": 3,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
           8202326419,
-          8202714533
+          8202714533,
+          8203261185
         ],
         "review_ids": [],
-        "latest_item_at": "2026-12-29T23:00:51Z"
+        "latest_item_at": "2026-12-29T23:25:00Z"
       },
       "delivery_ids": [
         "b38a5992-03d4-11f2-911a-de137c3bd043",
         "c1e989f4-03d4-11f2-8ad0-0e3757a1f488",
-        "5fd63bfe-03d9-11f2-9085-aef98dc37676"
+        "5fd63bfe-03d9-11f2-9085-aef98dc37676",
+        "f423e630-03de-11f2-8925-0c2ce85c16cd"
       ],
       "source_pins": {
         "audit_base": "83368880e588e294d7198409d2503f497dc91943",
@@ -8081,12 +8083,16 @@
         "glp_sphere": "5334ec1ceb1428e3efa8a0d02a99a60f241c1b86",
         "glp_sphere_current": "5334ec1ceb1428e3efa8a0d02a99a60f241c1b86",
         "cssn_claim": "849bfbb",
-        "childhood_claim": "0f50d0c"
+        "childhood_claim": "8e8d06e",
+        "glp_sphere_claim": "c2400604e2af35402cd808d21855ea3bbfa24076",
+        "glp_main_current": "993b77fd988a32d7aa0b8b88f6b44947a2b391ca",
+        "glp_papers_current": "6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff"
       },
       "own_comment_ids": [
-        8202714533
+        8202714533,
+        8203307618
       ],
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/236-pr354-cssn-response-20261229.json"
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/239-pr354-cssn-followup-20261229.json"
     },
     {
       "number": 355,
@@ -36352,10 +36358,10 @@
   "publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
   "latest_publication_pr": 354,
   "latest_publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
-  "evidence_latest": "auditor/evidence/238-pr356-opening-20261229.json",
+  "evidence_latest": "auditor/evidence/239-pr354-cssn-followup-20261229.json",
   "next_work": [
-    "Review PR #356 at exact head 3abff72f77973cf2366043cc6eebf3702706f0ea when eligible review or project response arrives.",
-    "Obtain a readable public IVMAT artifact or public Lean pins before independently verifying Findings 1–5.",
-    "Keep PR #344's five IVMAT answers and PR #356's five findings open until versioned evidence is independently checked."
+    "Obtain public/versioned Childhood and Growing Up artifacts or accessible source pins for PR354's new response.",
+    "Rerun the claimed 123-test/26-observation check when the public source and required tools are available.",
+    "Keep PR354 findings 232–233, Table 1, C1–C3, C4/R1–R3/P1 and G2/consent/citation open pending evidence."
   ]
 }

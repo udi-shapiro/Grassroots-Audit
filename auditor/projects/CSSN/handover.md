@@ -59,3 +59,7 @@ PR #354 merged the revised CSSN and Childhood reports at main commit 799a8879d4c
 ## Stage 236 · CSSN and Childhood response · 29 December 2026
 
 The owner reports private CSSN `849bfbb` and Childhood `0f50d0c` corrections, proposed text awaiting approval, and 30 observations at public GLP `5334ec1ce`. I independently verified the public commit and relevant CSSN/Children/audit-record paths. The 30-observation run and private corrections were not executed or accessible in this pass. [Evidence](../../evidence/236-pr354-cssn-response-20261229.json)
+
+## Stage 239 · PR354 follow-up response · 29 December 2026
+
+The CSSN/Childhood owner reports private correction 8e8d06e, 123 passing tests and 26 observations, while leaving C1–C3, C4/R1–R3/P1, G2/consent/citation, Issues 232–233 and Table 1 pending. Public GLP commit c2400604e2af35402cd808d21855ea3bbfa24076 was inspected and changes only Stays pragmas. It does not independently verify the claimed Childhood/Growing Up correction. The test run remains unexecuted. [Evidence](../../evidence/239-pr354-cssn-followup-20261229.json)
