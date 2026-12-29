@@ -24,4 +24,6 @@ bash bin/pr-sweep.sh > "$S/pr" 2>&1 &
 { bash bin/feedback-sweep.sh; echo "---auditors' main"; git fetch -q --depth 50 origin main && git log --oneline "$B..origin/main"; } > "$S/fb" 2>&1 &
 wait
 echo ---feedback; cat "$S/fb" "$S/audit"; echo ---GNA; cat "$S/gna"; echo "---open pull requests"; cat "$S/pr"; echo "---issues of GLP and GNA"; cat "$S/glpi"; echo ---mail; cat "$S/mail"
+# Coordination T25, 2026-12-29 14:13 UTC: if Coordination is in this list, nudge its thread.
+echo "---unread inboxes"; (cd "$MAIL" && bash bin/mail-unread)
 rm -rf "$S"
