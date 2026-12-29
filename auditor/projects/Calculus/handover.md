@@ -256,3 +256,10 @@ Public GLP `spheres` `394c3712a50b4280641d7cec2a8e446019137863` contains the 16-
 
 At GLP spheres `394c3712a50b4280641d7cec2a8e446019137863`, independently regenerated and reran #331 and #332 on the generated schemas. The two 21-step cycle replays and the 12-step Digital Children replay passed. Check reverse-path rejection and post-Unfriend membership invalidation on a future public revision. The public Calculus at papers `fcaf310937e716964cbfa160b53717fd9d80a3a2` combines unchanged and augmented copies under Definition 17(4). The public text still omits unused declarations from the operations for one parent, so Finding 10/#318 remains open. Calculus T30 acknowledges #329 and proposes a proxy-signer clarification awaiting approval and publication.
 
+
+
+## Stage 227, 29 December 2026: attributed response to the joint review
+
+Maths' response in PR #343 comment 8201248908 attributes the Calculus repairs to private commit 28fda252, including Proposition 25, Proposition 29, Lemma 31 and the permitted-activities wording. These claims are preserved against their original findings. The private commit was not independently accessible through the authorized public GLP connection, so the findings remain open pending public artifact review.
+
+The same response attributes Digital manuscript repairs to private commit 272835f, including contract constants, Encounter withdrawal, Use-link registration and expiry. The public source check at GLP ee2cdb2e5 independently confirmed the registered-link guard and now/1 plus expiry handling in the Rendezvous rules. The papers branch ffdc27387029274c326656c46b7331c897341cf5 has no Digital Realisation PDF, so the manuscript claims remain pending.

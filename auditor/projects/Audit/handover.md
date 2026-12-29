@@ -256,3 +256,8 @@ Processed PR #319 comment `7907355773` at unchanged review head `0d60744ac656fc7
 [Publication #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) at `6cfb12a82bd187ab34ca98bccc535b5dfa5fd0a1` supersedes `8178ba1d7ce5cfd506a8bf6547c51ba56a8c1a12`. The table generated 46 reports, 113 findings, 15 unanswered. The publication awaits review of its new head. The PR #319 synchronize deliveries were coalesced against the inspected ancestry and actual discussion. See Stage 224 and the ledger.
 
 The full replay matched the 172-row catalogue byte for byte. The latest #319 head is `f503a7439c7151a1b52e50f36705163438add5ac` and adds the source-alignment check #334.
+
+
+## Stage 227, 29 December 2026: PR343 response
+
+PR #343 comment 8201248908 from EShapiro2 is an attributed response by the Maths owner of Calculus and the Digital paper. It claims Calculus corrections at 28fda252 and Digital manuscript corrections at 272835f. The response is preserved with its dated source and the original identifiers. Public GLP verification at ee2cdb2e5 confirmed the registered-link guard and expiry/clock pragmas. The current papers branch has no public Digital Realisation PDF, so the manuscript claims remain pending. Publication PR #346 records this boundary. No finding was closed.

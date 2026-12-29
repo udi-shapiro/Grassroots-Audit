@@ -114,3 +114,8 @@ The first public Digital paper now verifies the manuscript-level Encounter withd
 
 The public Rendezvous rule at `394c3712a50b4280641d7cec2a8e446019137863` uses fresh Req instead of now. Independent generated-schema controls accept two distinct fresh requests under one permission and reject reuse and withdrawal. This verifies #328 at paper and schema scope. Expiry of Use link is a separate observation model. The correction is pending review in [PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323).
 
+
+
+## Stage 227, 29 December 2026: public Digital rules
+
+At public GLP commit ee2cdb2e5, the Rendezvous logic pragmas include a registered-link guard, and the implementation pragmas include now/1 and expiry handling. These assertions passed. The result is source inspection only. No runtime, device protocol or full Digital Realisation theorem was executed. The public papers branch ffdc27387029274c326656c46b7331c897341cf5 contains no Digital Realisation PDF, so private manuscript claims remain pending.

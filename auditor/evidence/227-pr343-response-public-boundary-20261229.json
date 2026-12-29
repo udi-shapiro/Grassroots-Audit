@@ -1,0 +1,48 @@
+{
+  "stage": 227,
+  "date": "2026-12-29",
+  "trigger": {
+    "delivery_id": "307f0df0-03d3-11f2-8698-faafff592d4a",
+    "pr": 343,
+    "comment_id": 8201248908,
+    "actor": "EShapiro2"
+  },
+  "source_pins": {
+    "audit_pr343_head": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+    "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+    "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
+    "glp_public_rules_commit": "ee2cdb2e5",
+    "glp_papers": "ffdc27387029274c326656c46b7331c897341cf5",
+    "project_calculus": "28fda252",
+    "project_digital": "272835f",
+    "publication_pr346": "be9e0b7c6ae783846ca40e5f7a0861a4b662bdf0"
+  },
+  "attributed_response": {
+    "author": "EShapiro2",
+    "role": "Maths owner of Calculus and Digital paper",
+    "comment_id": 8201248908,
+    "dated": "2026-12-29",
+    "claims": [
+      "Calculus corrections at 28fda252 address Proposition 25, Proposition 29, Lemma 31 and permitted-activities wording.",
+      "Digital manuscript corrections at 272835f address contract constants, Encounter withdrawal, Use-link registration and expiry."
+    ]
+  },
+  "public_source_inspection": {
+    "checked_paths": [
+      "calculus/digital/Rendezvous/logic-pragmas.txt",
+      "calculus/digital/Rendezvous/implementation-pragmas.txt"
+    ],
+    "assertions": [
+      "logic contains registered link guard",
+      "implementation contains now/1",
+      "implementation contains expiry handling"
+    ],
+    "result": "passed"
+  },
+  "limitations": [
+    "Private project commits and revised Digital manuscript were not independently accessible through public GLP connection.",
+    "Current public papers branch has no Digital Realisation PDF.",
+    "No runtime, device protocol or full realisation theorem was executed."
+  ],
+  "outcome": "Preserved the dated response without closing findings. Published the public-source boundary and assertions in PR #346."
+}

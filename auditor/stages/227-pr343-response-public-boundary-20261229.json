@@ -1,0 +1,68 @@
+{
+  "stage": 227,
+  "date": "2026-12-29",
+  "title": "PR343 Maths response and public Digital source boundary",
+  "summary": "Recorded EShapiro2's dated response to the merged Calculus/Digital review, independently checked the public GLP Digital rules, and published the response boundary from main.",
+  "prs": {
+    "343": {
+      "number": 343,
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "state": "closed",
+      "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "discussion_version": {
+        "comments": 2,
+        "reviews": 0,
+        "comment_ids": [
+          8199432061,
+          8201248908
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T21:59:58Z"
+      },
+      "source_pins": {
+        "audit_pr343_head": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+        "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+        "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
+        "glp_public_rules_commit": "ee2cdb2e5",
+        "glp_papers": "ffdc27387029274c326656c46b7331c897341cf5",
+        "project_calculus": "28fda252",
+        "project_digital": "272835f",
+        "publication_pr346": "be9e0b7c6ae783846ca40e5f7a0861a4b662bdf0"
+      },
+      "evidence": "auditor/evidence/227-pr343-response-public-boundary-20261229.json",
+      "outcome": "Attributed response preserved; public rule check passed; private manuscript claims remain pending."
+    },
+    "346": {
+      "number": 346,
+      "head_sha": "be9e0b7c6ae783846ca40e5f7a0861a4b662bdf0",
+      "state": "open",
+      "base_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0
+      },
+      "own_publication": true,
+      "evidence": "auditor/evidence/227-pr343-response-public-boundary-20261229.json",
+      "outcome": "Awaiting independent review before merge."
+    }
+  },
+  "source_pins": {
+    "audit_pr343_head": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+    "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+    "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
+    "glp_public_rules_commit": "ee2cdb2e5",
+    "glp_papers": "ffdc27387029274c326656c46b7331c897341cf5",
+    "project_calculus": "28fda252",
+    "project_digital": "272835f",
+    "publication_pr346": "be9e0b7c6ae783846ca40e5f7a0861a4b662bdf0"
+  },
+  "executed_checks": {
+    "public_rule_assertions": "passed",
+    "status_table": "not regenerated because report totals and findings were unchanged"
+  },
+  "next_work": [
+    "Obtain public Calculus/Digital artifacts or retain the private claims as pending.",
+    "Review PR #346 at its exact head before merge.",
+    "Keep #84, #318 and digital findings open until independently verified."
+  ]
+}
