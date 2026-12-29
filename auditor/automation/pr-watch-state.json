@@ -8147,6 +8147,48 @@
       },
       "notes": "Own comment 8202809353 delivery coalesced as already-recorded publication activity. No reply loop. Private Lean response remains preserved and unverified.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/237-pr355-lean-response-20261229.json"
+    },
+    {
+      "number": 356,
+      "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+      "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+      "state": "open",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "updated_at": "2026-12-29T23:12:00Z",
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+        "state": "open",
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-29T23:12:00Z"
+      },
+      "delivery_ids": [
+        "ed40fb0c-03dc-11f2-8e40-834245cf8a07"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "source_pins": {
+        "audit_main": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+        "glp_review_commit": "c1de40c8b0fffc4a468cfdf2a7b94f1004de6c12",
+        "glp_main_observed": "15ea2486be9e44089c3476fa29db45e679f7149a",
+        "glp_papers_observed": "c5fff169d620a4ac9c029751c6d38b246efe0241",
+        "review_paper_papers_ref": "768d26bc6125cdeaf64da3f0b6d058450d2a24f6",
+        "ivmat_claim": "1b3d7198e4d68e3f34e68dc9557e4d73671740f1",
+        "lean_claim": "e094d93942c19e126c99f55bdd1bc0aae036d419",
+        "lean_followup_claim": "8f25c6ceb79b2f66d067f93d96f2eab464249e2e"
+      },
+      "notes": "Own IVMAT audit publication opening recorded. Three-file diff inspected. No project discussion or review, no reply loop. Claimed GLP/Lean checks remain unexecuted in this run.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/238-pr356-opening-20261229.json"
     }
   ],
   "source_observed_after_tests": {
@@ -36310,10 +36352,10 @@
   "publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
   "latest_publication_pr": 354,
   "latest_publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
-  "evidence_latest": "auditor/evidence/237-pr355-lean-response-20261229.json",
+  "evidence_latest": "auditor/evidence/238-pr356-opening-20261229.json",
   "next_work": [
-    "Obtain readable/public Lean pins for C3 and wf_inherited before verification.",
-    "Review PR #355 at exact head c574813ede3d2139e53a7b554bb675284276d422.",
-    "Keep the acknowledged unproved algorithm, citation expansion and Section 4 claims open."
+    "Review PR #356 at exact head 3abff72f77973cf2366043cc6eebf3702706f0ea when eligible review or project response arrives.",
+    "Obtain a readable public IVMAT artifact or public Lean pins before independently verifying Findings 1–5.",
+    "Keep PR #344's five IVMAT answers and PR #356's five findings open until versioned evidence is independently checked."
   ]
 }

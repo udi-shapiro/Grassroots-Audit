@@ -1,0 +1,41 @@
+{
+  "stage": 238,
+  "recorded_at": "2026-12-29T23:12:00Z",
+  "pr_number": 356,
+  "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+  "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+  "own_publication": true,
+  "discussion": {
+    "comments": [],
+    "reviews": []
+  },
+  "checks": {
+    "executed": [],
+    "claimed_in_report": [
+      "30 CVGI checks",
+      "12 sample runs",
+      "two additional safety reproductions",
+      "Lean module and axiom checks"
+    ],
+    "status": "not executed in this run"
+  },
+  "source_inspection": {
+    "audit_main_read": [
+      "README.md",
+      "CONTRIBUTING.md"
+    ],
+    "audit_main_pins": {
+      "README": "1d0e68c7188d7dc0e1d9f320b3e4c7e9702653d1",
+      "CONTRIBUTING": "a2703ea9b1fe4301fea54d0d8d969cd7afadbf73"
+    },
+    "glp_main": "15ea2486be9e44089c3476fa29db45e679f7149a",
+    "glp_papers": "c5fff169d620a4ac9c029751c6d38b246efe0241",
+    "ivmat_pdf_present": false
+  },
+  "limits": [
+    "No private repository inspection",
+    "Binary PDF availability does not verify the private IVMAT manuscript",
+    "No test or Lean execution claimed"
+  ],
+  "next_action": "Obtain a readable public IVMAT artifact or project-provided public pins, then independently rerun the listed GLP and Lean checks before closing findings."
+}

@@ -306,3 +306,7 @@ Recorded response `8202326419` from the CSSN/Childhood owner. Public GLP `5334ec
 ## Stage 237 · PR355 Lean response · 29 December 2026
 
 Recorded response `8202532808` from the Lean formalisation owner. Private pins `8f25c6c` and `afc967c` and the full-check claim remain unverified. The response explicitly keeps the computable-predicate algorithm, citation expansion and Section 4 commutation theorem unproved. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/355#issuecomment-8202809353) · [Evidence](../../evidence/237-pr355-lean-response-20261229.json)
+
+## Stage 238 · PR356 own IVMAT review publication · 29 December 2026
+
+Recorded own [PR #356](https://github.com/udi-shapiro/Grassroots-Audit/pull/356) at head `3abff72f77973cf2366043cc6eebf3702706f0ea` with a three-file IVMAT review scope. The publication has no project discussion or review. Its GLP/Lean check results remain report claims until executed. Public GLP main `15ea2486be9e44089c3476fa29db45e679f7149a` and papers `c5fff169d620a4ac9c029751c6d38b246efe0241` were pinned, and no public `papers/IVMAT.pdf` was found. [Evidence](../../evidence/238-pr356-opening-20261229.json)

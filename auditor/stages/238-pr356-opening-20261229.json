@@ -1,0 +1,50 @@
+{
+  "stage": 238,
+  "title": "PR356 own IVMAT review publication",
+  "recorded_at": "2026-12-29T23:12:00Z",
+  "event": {
+    "delivery_id": "ed40fb0c-03dc-11f2-8e40-834245cf8a07",
+    "action": "opened",
+    "pr_number": 356,
+    "actor": "udi-shapiro",
+    "repository": "udi-shapiro/Grassroots-Audit"
+  },
+  "pr": {
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/356",
+    "state": "open",
+    "base": "main",
+    "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "head_branch": "review/ivmat-1b3d719-20261230",
+    "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+    "title": "Review IVMAT at 1b3d719, the Lean proofs and the generated GLP agents",
+    "author": "udi-shapiro",
+    "own_publication": true
+  },
+  "scope": {
+    "files": [
+      "papers/.review-files/2026-12-30-ivmat/IVMATReview.lean",
+      "papers/.review-files/2026-12-30-ivmat/probes.py",
+      "papers/.review-files/2026-12-30-ivmat/review.md"
+    ],
+    "comments": 0,
+    "reviews": 0
+  },
+  "source_pins": {
+    "audit_main": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "glp_review_commit": "c1de40c8b0fffc4a468cfdf2a7b94f1004de6c12",
+    "glp_main_observed": "15ea2486be9e44089c3476fa29db45e679f7149a",
+    "glp_papers_observed": "c5fff169d620a4ac9c029751c6d38b246efe0241",
+    "review_paper_papers_ref": "768d26bc6125cdeaf64da3f0b6d058450d2a24f6",
+    "ivmat_claim": "1b3d7198e4d68e3f34e68dc9557e4d73671740f1",
+    "lean_claim": "e094d93942c19e126c99f55bdd1bc0aae036d419",
+    "lean_followup_claim": "8f25c6ceb79b2f66d067f93d96f2eab464249e2e"
+  },
+  "observations": [
+    "Exact three-file diff and PR metadata were inspected through the authorized GitHub connection.",
+    "No project comments or reviews were present.",
+    "The report claims 30 CVGI checks, 12 sample runs, two safety reproductions and Lean checks, but this pass did not execute those commands.",
+    "Public GLP papers branch c5fff169 has no papers/IVMAT.pdf. Existing Calculus.pdf and Digital.pdf are outside this IVMAT scope.",
+    "Private IVMAT and Lean pins remain claims under the public-source boundary."
+  ],
+  "disposition": "Own publication recorded as open and pending eligible review. No auditor reply was posted and no finding status changed."
+}

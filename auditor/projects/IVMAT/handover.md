@@ -16,3 +16,7 @@ PR #344 comment `8201753047` says the Calculus correction is private `29b5f61d` 
 ## Stage 231 · Distributed response · 29 December 2026
 
 The IVMAT owner accepted all five findings and attributed eight corrections, including liveness, compiler, voter, meeting and eventual-consistency text, to private `1b3d719`, plus a new Appendix B since `8776e98`. Public GLP papers `43ccf4253329d966bc79958e7240f0332b3f4f3a` has no IVMAT PDF, so the corrections remain unverified. The earlier seven local checks are preserved separately. PR #344 remains open pending independent eligible review and public artifact inspection. [Evidence](../../evidence/231-pr344-ivmat-response-20261229.json)
+
+## Stage 238 · PR356 IVMAT review publication · 29 December 2026
+
+Own [PR #356](https://github.com/udi-shapiro/Grassroots-Audit/pull/356) adds the dated review, `IVMATReview.lean`, and `probes.py` at head `3abff72f77973cf2366043cc6eebf3702706f0ea`, based on audit main `799a8879d4cb113cb0d27d32533774ade83cc25f`. Its claimed 30 CVGI checks, 12 sample runs, two safety reproductions and Lean checks were not executed in this run. Public GLP main `15ea2486be9e44089c3476fa29db45e679f7149a` and papers `c5fff169d620a4ac9c029751c6d38b246efe0241` were observed. The papers branch has no `papers/IVMAT.pdf`. Private IVMAT/Lean pins remain project claims. PR #356 is open pending eligible review and versioned public evidence. [Evidence](../../evidence/238-pr356-opening-20261229.json)
