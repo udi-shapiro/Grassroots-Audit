@@ -290,3 +290,7 @@ Recorded own publication PR #355 at `c574813ede3d2139e53a7b554bb675284276d422` o
 ## Stage 233 · PR355 Rendezvous response · 29 December 2026
 
 The new response `8202354026` cites public GLP `calculus-rendezvous` `3bc14f0f4268d0bee77d9488887748aa515716ec`. I independently inspected the Use-link guard and `calculus/contracts/VERDICTS.txt`. The guard excludes Dave having the link registered for Bob, and four named contracts are marked syntactically grassroots. No-fault, compiler, Lean or manuscript execution was performed. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/355#issuecomment-8202411814) · [Evidence](../../evidence/233-pr355-rendezvous-response-20261229.json)
+
+## Stage 234 · PR355 Calculus proposals · 29 December 2026
+
+Recorded response `8202462792` as an attributed proposal. Acquaint/Lean C3, Union and Theorem 32 changes await public pins. Rendezvous is already source-verified at public branch `3bc14f0f`. The claimed zero-fault run over 104 contracts was not executed. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/355#issuecomment-8202511479) · [Evidence](../../evidence/234-pr355-calculus-proposals-20261229.json)

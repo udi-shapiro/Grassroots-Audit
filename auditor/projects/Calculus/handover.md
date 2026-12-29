@@ -280,3 +280,7 @@ Own PR #355 adds a dated review section against Calculus `29b5f61d`, Digital `ea
 ## Stage 233 · Public Rendezvous correction · 29 December 2026
 
 At public GLP branch `calculus-rendezvous` `3bc14f0f4268d0bee77d9488887748aa515716ec`, the Digital Rendezvous Use-link pragma now requires that Dave does not have the link registered for Bob. The contract verdict file marks Rendezvous, Anonymous Rendezvous, Anonymous Matching and Directory syntactically grassroots. This is a source-scope verification. The no-fault claim, compiler replay and remaining Lean C3 question stay open. [Evidence](../../evidence/233-pr355-rendezvous-response-20261229.json)
+
+## Stage 234 · Acquaint, Union and Theorem 32 proposals · 29 December 2026
+
+The new Calculus response proposes a revised origin definition for Acquaint and Lean C3, a Union rule retaining one inherited introductory act, and “two distinct persons” for Theorem 32. It also repeats the public Rendezvous guard. The first three changes have no public commit pins in the response. The reported zero-fault result for 104 digital-sphere contracts remains an unexecuted project claim. [Evidence](../../evidence/234-pr355-calculus-proposals-20261229.json)

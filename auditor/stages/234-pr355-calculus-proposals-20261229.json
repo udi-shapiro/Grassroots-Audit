@@ -1,0 +1,63 @@
+{
+  "stage": 234,
+  "date": "2026-12-29",
+  "title": "PR355 further Calculus proposals",
+  "summary": "Recorded a new attributed response proposing Acquaint/Lean C3, Union, Rendezvous and Theorem 32 changes. The public Rendezvous correction remains source-verified. The other proposals lack public commit pins, and the reported 104-contract zero-fault run was not executed.",
+  "prs": {
+    "355": {
+      "number": 355,
+      "head_sha": "c574813ede3d2139e53a7b554bb675284276d422",
+      "state": "open",
+      "discussion_version": {
+        "comments": 4,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8202354026,
+          8202411814,
+          8202462792,
+          8202511479
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T22:52:07Z"
+      },
+      "source_pins": {
+        "audit_pr355_head": "c574813ede3d2139e53a7b554bb675284276d422",
+        "glp_rendezvous_branch": "3bc14f0f4268d0bee77d9488887748aa515716ec",
+        "calculus_claim": "pending_public_pin"
+      },
+      "evidence": "auditor/evidence/234-pr355-calculus-proposals-20261229.json",
+      "outcome": "Proposals preserved. Rendezvous guard remains source-verified; remaining claims pending."
+    }
+  },
+  "source_pins": {
+    "audit_pr355_head": "c574813ede3d2139e53a7b554bb675284276d422",
+    "glp_rendezvous_branch": "3bc14f0f4268d0bee77d9488887748aa515716ec",
+    "rendezvous_file": "calculus/digital/Rendezvous/logic-pragmas.txt",
+    "verdicts": "calculus/contracts/VERDICTS.txt"
+  },
+  "attributed_response": {
+    "comment_id": 8202462792,
+    "author": "EShapiro2",
+    "role": "Calculus T32",
+    "dated": "2026-12-29",
+    "claims": [
+      "Acquaint and Lean C3 proposal",
+      "Union inherited introductory act proposal",
+      "Rendezvous correction",
+      "Theorem 32 two-person wording",
+      "104-contract zero-fault claim"
+    ]
+  },
+  "public_source_inspection": {
+    "rendezvous_guard": "verified at public source scope",
+    "other_proposals": "no public commit supplied"
+  },
+  "executed_checks": {
+    "source_inspection": "prior public Rendezvous inspection retained",
+    "zero_fault_104_contracts": "not run",
+    "Lean_C3": "not run",
+    "compiler_replay": "not run"
+  },
+  "outcome": "No finding closed. Recheck after public pins and reproducible tools are available."
+}
