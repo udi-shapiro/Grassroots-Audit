@@ -20,7 +20,12 @@ bash bin/pr-sweep.sh > "$S/pr" 2>&1 &
 { for r in GLP GLP-Networking-API; do Q=repos/EShapiro2/$r
     gh api "$Q/issues?state=all&since=$L&per_page=100" --jq ".[]|select(.pull_request==null)|\"$r \(.number) \(.state) \(.user.login) opened \(.created_at) updated \(.updated_at) comments \(.comments) \(.title)\""
     gh api "$Q/issues/comments?since=$L&per_page=100" --jq ".[]|select(.user.login!=\"EShapiro2\")|\"$r \(.issue_url|split(\"/\")|last) comment \(.id) \(.user.login) \(.created_at)\""; done
-  for p in 1 2; do gh api "repos/EShapiro2/GLP/issues?state=open&per_page=100&page=$p"; done | jq -rs 'add|map(select(.pull_request==null and .user.login!="EShapiro2"))|"open \(length), with no comment \(map(select(.comments==0))|length): \(map(select(.comments==0).number|tostring)|sort_by(tonumber)|join(" "))"'; } > "$S/glpi" 2>&1 &
+  for p in 1 2; do gh api "repos/EShapiro2/GLP/issues?state=open&per_page=100&page=$p"; done | jq -rs 'add|map(select(.pull_request==null and .user.login!="EShapiro2"))|"open \(length), with no comment \(map(select(.comments==0))|length): \(map(select(.comments==0).number|tostring)|sort_by(tonumber)|join(" "))"'
+  # The last comment is another's: an open issue may have a comment and no answer of ours (GLP 189, 135, 95 and 83, 2026-12-29).
+  for r in EShapiro2/GLP udi-shapiro/Grassroots-Audit; do T=$(mktemp -d)
+    for p in 1 2 3 4; do gh api "repos/$r/issues?state=open&per_page=100&page=$p"; done | jq -s 'add|map(select(.pull_request==null)|.number)' > "$T/o"
+    p=1; while gh api "repos/$r/issues/comments?sort=created&direction=asc&per_page=100&page=$p" > "$T/c$p" && [ "$(jq length "$T/c$p")" = 100 ]; do p=$((p+1)); done
+    jq -rs --slurpfile o "$T/o" --arg r "$r" 'add|map({n:(.issue_url|split("/")|last|tonumber),u:.user.login,d:.created_at})|group_by(.n)|map(max_by(.d))|map(select(.u!="EShapiro2" and (.n as $n|$o[0]|index($n))))|"\($r): open, the last comment not ours: \(map("\(.n) (\(.u) \(.d[0:10]))")|join(", "))"' "$T"/c*; rm -rf "$T"; done; } > "$S/glpi" 2>&1 &
 { bash bin/feedback-sweep.sh; echo "---auditors' main"; git fetch -q --depth 50 origin main && git log --oneline "$B..origin/main"; } > "$S/fb" 2>&1 &
 wait
 echo ---feedback; cat "$S/fb" "$S/audit"; echo ---GNA; cat "$S/gna"; echo "---open pull requests"; cat "$S/pr"; echo "---issues of GLP and GNA"; cat "$S/glpi"; echo ---mail; cat "$S/mail"
