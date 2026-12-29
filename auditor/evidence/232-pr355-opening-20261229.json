@@ -1,0 +1,47 @@
+{
+  "stage": 232,
+  "date": "2026-12-29",
+  "trigger": {
+    "delivery_id": "8e60f43e-03d7-11f2-8ce9-93e2c7cb9836",
+    "pr": 355,
+    "action": "opened",
+    "actor": "udi-shapiro"
+  },
+  "publication": {
+    "head": "c574813ede3d2139e53a7b554bb675284276d422",
+    "base": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "files": [
+      "ISSUES.md",
+      "calculus/contracts.md",
+      "papers/.review-files/2026-12-30-calculus-digital/checks.py",
+      "papers/Calculus.pdf.md"
+    ]
+  },
+  "source_pins": {
+    "audit_base": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "pr_head": "c574813ede3d2139e53a7b554bb675284276d422",
+    "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+    "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+    "glp_spheres": "cd20b0ee1bdc42ea781ed0d32d89355c5245d253",
+    "calculus_claim": "29b5f61d",
+    "digital_claim": "eadb478"
+  },
+  "project_claims": [
+    "15 selected contracts",
+    "34 syntax self-tests",
+    "Tag variants",
+    "link cases",
+    "29 imported Lean modules",
+    "status table unchanged"
+  ],
+  "executed": {
+    "diff_inspection": "completed",
+    "checks_from_pr_body": "not rerun",
+    "lean_or_lake": "unavailable"
+  },
+  "next_work": [
+    "Obtain independent eligible review at exact head",
+    "Inspect any review against current head before merge",
+    "Keep project claims separate from executed checks"
+  ]
+}

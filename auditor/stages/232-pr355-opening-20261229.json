@@ -1,0 +1,71 @@
+{
+  "stage": 232,
+  "date": "2026-12-29",
+  "title": "PR355 audit follow-up opening",
+  "summary": "Recorded the auditor-authored follow-up publication at its exact head. The four-file diff adds a dated Calculus/Digital report section, a contracts note, an issues-table update and a 161-line check script. Project-reported checks were not rerun in this event.",
+  "prs": {
+    "355": {
+      "number": 355,
+      "head_sha": "c574813ede3d2139e53a7b554bb675284276d422",
+      "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+      "state": "open",
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "latest_item_at": null
+      },
+      "files": [
+        "ISSUES.md",
+        "calculus/contracts.md",
+        "papers/.review-files/2026-12-30-calculus-digital/checks.py",
+        "papers/Calculus.pdf.md"
+      ],
+      "source_pins": {
+        "audit_base": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+        "pr_head": "c574813ede3d2139e53a7b554bb675284276d422",
+        "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+        "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+        "glp_spheres": "cd20b0ee1bdc42ea781ed0d32d89355c5245d253",
+        "calculus_claim": "29b5f61d",
+        "digital_claim": "eadb478"
+      },
+      "outcome": "Own publication opening recorded. Await independent eligible review. No merge or reply."
+    }
+  },
+  "source_pins": {
+    "audit_base": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "pr_head": "c574813ede3d2139e53a7b554bb675284276d422",
+    "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+    "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+    "glp_spheres": "cd20b0ee1bdc42ea781ed0d32d89355c5245d253",
+    "calculus_claim": "29b5f61d",
+    "digital_claim": "eadb478"
+  },
+  "diff_inspection": {
+    "result": "completed",
+    "file_count": 4,
+    "files": [
+      "ISSUES.md",
+      "calculus/contracts.md",
+      "papers/.review-files/2026-12-30-calculus-digital/checks.py",
+      "papers/Calculus.pdf.md"
+    ]
+  },
+  "project_claims": [
+    "15 selected contracts regenerated",
+    "34 syntax self-tests passed",
+    "Tag variants and link cases replayed",
+    "29 imported Calculus and Digital Lean modules inspected",
+    "Lean and Lake unavailable for independent kernel build",
+    "status table byte-for-byte unchanged"
+  ],
+  "executed_checks": {
+    "diff_inspection": "passed",
+    "project_checks": "not rerun in this event",
+    "lean_kernel": "unavailable"
+  },
+  "outcome": "Publication remains open pending independent eligible review."
+}

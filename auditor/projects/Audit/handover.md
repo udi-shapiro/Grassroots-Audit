@@ -282,3 +282,7 @@ Recorded EShapiro2 comments `8201752746` on PR #343 and `8201753047` on PR #344 
 ## Stage 231 · PR344 IVMAT response · 29 December 2026
 
 Recorded comment `8201876796` as a dated response from the IVMAT owner. It accepts all five findings and lists eight corrections at private `1b3d719`, with Calculus `29b5f61d` and Appendix B since `8776e98`. Public GLP papers `43ccf4253329d966bc79958e7240f0332b3f4f3a` has no IVMAT PDF. The claims remain unverified. Auditor comment `8202025780` preserves this boundary. [Evidence](../../evidence/231-pr344-ivmat-response-20261229.json)
+
+## Stage 232 · PR355 opening · 29 December 2026
+
+Recorded own publication PR #355 at `c574813ede3d2139e53a7b554bb675284276d422` on main `799a8879d4cb113cb0d27d32533774ade83cc25f`. The four-file diff preserves the prior response records and adds the follow-up Calculus/Digital review, its check script, a contracts note and the status-table date. The PR-body test results remain project claims until independently rerun. PR #355 is open pending eligible review. [Evidence](../../evidence/232-pr355-opening-20261229.json)

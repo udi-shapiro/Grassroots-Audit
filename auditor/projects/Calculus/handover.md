@@ -272,3 +272,7 @@ The new responses cite private Calculus `29b5f61d` and report a Truth-definition
 ## Stage 231 · IVMAT response's Calculus pin · 29 December 2026
 
 The IVMAT owner cites private Calculus `29b5f61d` for the Truth-definition correction. The public papers branch has only its published `Calculus.pdf`, so this private correction remains unverified. Preserve it alongside the IVMAT response and recheck when publicly published. [Evidence](../../evidence/231-pr344-ivmat-response-20261229.json)
+
+## Stage 232 · PR355 follow-up review · 29 December 2026
+
+Own PR #355 adds a dated review section against Calculus `29b5f61d`, Digital `eadb478`, public papers `43ccf425` and spheres `cd20b0ee`. It records the inherited-Acquaint Lean C3 discrepancy and issuer self-presentation in Rendezvous as remaining follow-ups. The 161-line Python check script is preserved, while the PR-body test claims remain unrerun in this opening pass. [Evidence](../../evidence/232-pr355-opening-20261229.json)
