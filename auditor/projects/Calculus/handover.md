@@ -267,4 +267,4 @@ The same response attributes Digital manuscript repairs to private commit 272835
 
 ## Stage 230 · New Calculus response pins · 29 December 2026
 
-The new responses cite private Calculus `29b5f61d` and report a Truth-definition repair plus Lean-check changes since `28fda252`. I preserved those claims with their dates. Public GLP papers `43ccf4253329d966bc79958e7240f0332b3f4f3a` exposes `papers/Calculus.pdf` but not the cited private commit, so no independent manuscript verification or finding closure was made. Recheck after a public artifact is published. [Evidence] (../../evidence/230-pr343-344-attributed-responses-20261229.json)
+The new responses cite private Calculus `29b5f61d` and report a Truth-definition repair plus Lean-check changes since `28fda252`. I preserved those claims with their dates. Public GLP papers `43ccf4253329d966bc79958e7240f0332b3f4f3a` exposes `papers/Calculus.pdf` but not the cited private commit, so no independent manuscript verification or finding closure was made. Recheck after a public artifact is published. [Evidence](../../evidence/230-pr343-344-attributed-responses-20261229.json)
