@@ -1,0 +1,30 @@
+{
+  "stage": 235,
+  "date": "2026-12-29",
+  "trigger": {
+    "delivery_id": "5d602690-03da-11f2-8bfd-79cff85db672",
+    "pr": 343,
+    "comment_id": 8202492600,
+    "actor": "EShapiro2"
+  },
+  "source_pins": {
+    "papers_branch": "160dad1adb0aeca3dea9081954594285816ab141",
+    "calculus_pdf": "1ab28339a4c32117202620a88d8d9c4e1ed6c42e",
+    "digital_pdf": "a8b51cd33a15ad29486a5839f60eca154323ab9e"
+  },
+  "inspection": {
+    "branch": "passed",
+    "paths": "passed",
+    "binary_contents": "connector rejected binary PDF decoding"
+  },
+  "attributed_claims": [
+    "prior corrections are in PDFs",
+    "PR355 corrections are absent"
+  ],
+  "verification_boundary": "Public artifacts are pinned but their contents are not independently reviewed in this run.",
+  "next_work": [
+    "Obtain readable PDF artifacts",
+    "Compare contents to prior findings and PR355",
+    "Do not close manuscript findings from availability alone"
+  ]
+}

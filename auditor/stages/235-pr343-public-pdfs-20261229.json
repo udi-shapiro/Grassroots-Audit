@@ -1,0 +1,67 @@
+{
+  "stage": 235,
+  "date": "2026-12-29",
+  "title": "PR343 public PDF availability",
+  "summary": "Recorded a new public-artifact response. Papers branch 160dad1 contains Calculus.pdf and Digital.pdf with exact blobs pinned. The connector could verify branch and blobs but could not decode binary contents, so manuscript verification remains pending.",
+  "prs": {
+    "343": {
+      "number": 343,
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "state": "closed",
+      "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "discussion_version": {
+        "comments": 9,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8199432061,
+          8201248908,
+          8201496620,
+          8201406416,
+          8201570143,
+          8201752746,
+          8201867911,
+          8202492600,
+          8202588335
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T22:55:26Z"
+      },
+      "source_pins": {
+        "audit_pr343_head": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+        "glp_papers": "160dad1adb0aeca3dea9081954594285816ab141",
+        "calculus_pdf": "1ab28339a4c32117202620a88d8d9c4e1ed6c42e",
+        "digital_pdf": "a8b51cd33a15ad29486a5839f60eca154323ab9e"
+      },
+      "evidence": "auditor/evidence/235-pr343-public-pdfs-20261229.json",
+      "outcome": "Public PDFs now present and pinned; contents pending readable inspection."
+    }
+  },
+  "source_pins": {
+    "glp_papers": "160dad1adb0aeca3dea9081954594285816ab141",
+    "calculus_pdf": "1ab28339a4c32117202620a88d8d9c4e1ed6c42e",
+    "digital_pdf": "a8b51cd33a15ad29486a5839f60eca154323ab9e"
+  },
+  "attributed_response": {
+    "comment_id": 8202492600,
+    "author": "EShapiro2",
+    "dated": "2026-12-29",
+    "claims": [
+      "Both PDFs public",
+      "Earlier corrections present",
+      "PR355 corrections absent"
+    ]
+  },
+  "public_source_inspection": {
+    "branch": "verified",
+    "paths": "verified",
+    "blobs": "verified",
+    "binary_content": "unreadable through authorized connector"
+  },
+  "executed_checks": {
+    "branch_and_tree_refresh": "passed",
+    "pdf_content_review": "not run",
+    "manuscript_verification": "not run"
+  },
+  "outcome": "No finding closed. Recheck PDF contents via readable artifact."
+}

@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-29T22:54:00Z",
-  "active_run": {
-    "delivery_id": "5d602690-03da-11f2-8bfd-79cff85db672",
-    "started_at": "2026-12-29T22:56:30Z",
-    "owner": "Grassroots GPT auditor",
-    "event_type": "issue_comment",
-    "pr_number": 343
-  },
+  "updated_at": "2026-12-29T22:58:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -7866,9 +7860,9 @@
       "state": "closed",
       "merged_at": "2026-12-29T20:49:25Z",
       "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
-      "updated_at": "2026-12-29T22:44:30Z",
+      "updated_at": "2026-12-29T22:58:00Z",
       "discussion_version": {
-        "comments": 7,
+        "comments": 9,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -7878,12 +7872,14 @@
           8201406416,
           8201570143,
           8201752746,
-          8201867911
+          8201867911,
+          8202492600,
+          8202588335
         ],
         "review_ids": [],
-        "latest_item_at": "2026-12-29T22:25:01Z"
+        "latest_item_at": "2026-12-29T22:55:26Z"
       },
-      "comment_cursor": 8201867911,
+      "comment_cursor": 8202588335,
       "review_cursor": null,
       "delivery_ids": [
         "4a2932cc-03c8-11f2-82fb-88c90f01c215",
@@ -7894,7 +7890,8 @@
         "12d90bec-03d4-11f2-96f7-20a158a86402",
         "fd6b6eb6-03d4-11f2-9a97-c216c16e8026",
         "05a945c0-03d6-11f2-902a-f61f036ac178",
-        "b0607574-03d6-11f2-81af-15c5434bede8"
+        "b0607574-03d6-11f2-81af-15c5434bede8",
+        "5d602690-03da-11f2-8bfd-79cff85db672"
       ],
       "own_publication": false,
       "own_merge": true,
@@ -7902,7 +7899,8 @@
         8199432061,
         8201406416,
         8201570143,
-        8201867911
+        8201867911,
+        8202588335
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -7913,12 +7911,14 @@
           "tree": "2d86b6cdc92a1248466669ababd5de55eb1437bc"
         },
         "glp_main_current": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
-        "glp_papers_current": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+        "glp_papers_current": "160dad1adb0aeca3dea9081954594285816ab141",
         "calculus_claim": "29b5f61d",
-        "digital_claim": "eadb478"
+        "digital_claim": "eadb478",
+        "calculus_pdf_blob": "1ab28339a4c32117202620a88d8d9c4e1ed6c42e",
+        "digital_pdf_blob": "a8b51cd33a15ad29486a5839f60eca154323ab9e"
       },
-      "notes": "Own comment 8201867911 delivery coalesced as already-recorded publication activity. No reply loop. Attributed response and public-source boundary remain preserved.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/230-pr343-344-attributed-responses-20261229.json"
+      "notes": "Recorded attributed response 8202492600 and auditor artifact-boundary comment 8202588335. Public papers branch 160dad1 contains Calculus and Digital PDFs, with exact blobs pinned. Binary PDF contents were not readable through the authorized connector in this run. No manuscript finding closed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/235-pr343-public-pdfs-20261229.json"
     },
     {
       "number": 344,
@@ -36283,10 +36283,10 @@
   "publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
   "latest_publication_pr": 354,
   "latest_publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
-  "evidence_latest": "auditor/evidence/234-pr355-calculus-proposals-20261229.json",
+  "evidence_latest": "auditor/evidence/235-pr343-public-pdfs-20261229.json",
   "next_work": [
-    "Obtain independent eligible review of PR #355 at exact head c574813ede3d2139e53a7b554bb675284276d422.",
-    "Recheck Acquaint/Lean C3, Union and Theorem 32 after public commit pins are supplied.",
-    "Reproduce the 104-contract zero-fault claim only with the required public checkout and tools."
+    "Inspect public Calculus and Digital PDF contents from readable artifacts at papers branch 160dad1.",
+    "Reconcile PR355 corrections against the newly published PDFs before considering closure.",
+    "Obtain independent eligible review of PR #355 at exact head c574813ede3d2139e53a7b554bb675284276d422."
   ]
 }

@@ -294,3 +294,7 @@ The new response `8202354026` cites public GLP `calculus-rendezvous` `3bc14f0f42
 ## Stage 234 · PR355 Calculus proposals · 29 December 2026
 
 Recorded response `8202462792` as an attributed proposal. Acquaint/Lean C3, Union and Theorem 32 changes await public pins. Rendezvous is already source-verified at public branch `3bc14f0f`. The claimed zero-fault run over 104 contracts was not executed. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/355#issuecomment-8202511479) · [Evidence](../../evidence/234-pr355-calculus-proposals-20261229.json)
+
+## Stage 235 · PR343 public PDF availability · 29 December 2026
+
+The response `8202492600` announces public Calculus and Digital PDFs at papers branch `160dad1adb0aeca3dea9081954594285816ab141`. I pinned both blobs but could not decode the binary contents through the authorized connector. The claims that earlier corrections are present and PR355 corrections are absent remain attributed until readable inspection. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/343#issuecomment-8202588335) · [Evidence](../../evidence/235-pr343-public-pdfs-20261229.json)

@@ -284,3 +284,7 @@ At public GLP branch `calculus-rendezvous` `3bc14f0f4268d0bee77d9488887748aa5157
 ## Stage 234 · Acquaint, Union and Theorem 32 proposals · 29 December 2026
 
 The new Calculus response proposes a revised origin definition for Acquaint and Lean C3, a Union rule retaining one inherited introductory act, and “two distinct persons” for Theorem 32. It also repeats the public Rendezvous guard. The first three changes have no public commit pins in the response. The reported zero-fault result for 104 digital-sphere contracts remains an unexecuted project claim. [Evidence](../../evidence/234-pr355-calculus-proposals-20261229.json)
+
+## Stage 235 · Public Calculus PDF availability · 29 December 2026
+
+A public Calculus PDF is now pinned at papers branch `160dad1adb0aeca3dea9081954594285816ab141`, blob `1ab28339a4c32117202620a88d8d9c4e1ed6c42e`. The connector could verify its existence but not decode the binary in this run. Preserve prior source claims until readable PDF inspection compares the corrections with the findings and PR355. [Evidence](../../evidence/235-pr343-public-pdfs-20261229.json)
