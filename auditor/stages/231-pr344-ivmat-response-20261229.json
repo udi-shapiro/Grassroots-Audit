@@ -1,0 +1,76 @@
+{
+  "stage": 231,
+  "date": "2026-12-29",
+  "title": "PR344 IVMAT response",
+  "summary": "Recorded a new attributed IVMAT response preserving eight numbered corrections and private manuscript pins. The public GLP papers branch still has no IVMAT PDF, so the claims remain unverified.",
+  "prs": {
+    "344": {
+      "number": 344,
+      "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+      "state": "open",
+      "discussion_version": {
+        "comments": 5,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8200536500,
+          8201753047,
+          8201869774,
+          8201876796,
+          8202025780
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T22:31:33Z"
+      },
+      "source_pins": {
+        "audit_pr344_head": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+        "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+        "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+        "ivmat_claim": "1b3d719",
+        "calculus_claim": "29b5f61d"
+      },
+      "evidence": "auditor/evidence/231-pr344-ivmat-response-20261229.json",
+      "outcome": "Response preserved. No public IVMAT artifact was found. Prior local checks remain separate. PR open pending eligible review."
+    }
+  },
+  "source_pins": {
+    "audit_pr344_head": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+    "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+    "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+    "ivmat_claim": "1b3d719",
+    "calculus_claim": "29b5f61d"
+  },
+  "attributed_response": {
+    "pr": 344,
+    "comment_id": 8201876796,
+    "author": "EShapiro2",
+    "role": "Distributed #20, owner of IVMAT",
+    "dated": "2026-12-29",
+    "claims": [
+      "All five findings are right",
+      "Eight numbered corrections at private 1b3d719",
+      "Calculus Truth correction at private 29b5f61d",
+      "New Appendix B since 8776e98"
+    ]
+  },
+  "public_source_inspection": {
+    "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+    "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+    "checked": "papers branch artifact listing",
+    "found": [
+      "papers/Calculus.pdf"
+    ],
+    "absent": [
+      "IVMAT PDF"
+    ],
+    "result": "No public IVMAT manuscript artifact available"
+  },
+  "executed_checks": {
+    "public_ref_refresh": "passed",
+    "papers_artifact_listing": "passed",
+    "ivmat_build": "not run",
+    "private_manuscript_review": "not run",
+    "prior_local_pr344_checks": "preserved separately"
+  },
+  "outcome": "Response preserved with exact pins. No finding closed. Recheck after publication of a public IVMAT artifact."
+}

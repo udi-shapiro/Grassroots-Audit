@@ -12,3 +12,7 @@ Status: queued; no substantive coverage claimed and no active dedicated session.
 ## Stage 230 · New IVMAT-thread response · 29 December 2026
 
 PR #344 comment `8201753047` says the Calculus correction is private `29b5f61d` and that the IVMAT answers are in the thread. The public GLP papers branch `43ccf4253329d966bc79958e7240f0332b3f4f3a` has no IVMAT PDF. I preserved the response without treating it as independent verification. The prior seven local PR checks remain separate, and PR #344 stays open pending eligible review and a public artifact. [Evidence](../../evidence/230-pr343-344-attributed-responses-20261229.json)
+
+## Stage 231 · Distributed response · 29 December 2026
+
+The IVMAT owner accepted all five findings and attributed eight corrections, including liveness, compiler, voter, meeting and eventual-consistency text, to private `1b3d719`, plus a new Appendix B since `8776e98`. Public GLP papers `43ccf4253329d966bc79958e7240f0332b3f4f3a` has no IVMAT PDF, so the corrections remain unverified. The earlier seven local checks are preserved separately. PR #344 remains open pending independent eligible review and public artifact inspection. [Evidence](../../evidence/231-pr344-ivmat-response-20261229.json)
