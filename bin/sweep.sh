@@ -28,7 +28,7 @@ bash bin/pr-sweep.sh > "$S/pr" 2>&1 &
     jq -rs --slurpfile o "$T/o" --arg r "$r" 'add|map({n:(.issue_url|split("/")|last|tonumber),u:.user.login,d:.created_at})|group_by(.n)|map(max_by(.d))|map(select(.u!="EShapiro2" and (.n as $n|$o[0]|index($n))))|"\($r): open, the last comment not ours: \(map("\(.n) (\(.u) \(.d[0:10]))")|join(", "))"' "$T"/c*; rm -rf "$T"; done; } > "$S/glpi" 2>&1 &
 { bash bin/feedback-sweep.sh; echo "---auditors' main"; git fetch -q --depth 50 origin main && git log --oneline "$B..origin/main"; } > "$S/fb" 2>&1 &
 wait
-echo ---feedback; cat "$S/fb" "$S/audit"; echo ---GNA; cat "$S/gna"; echo "---open pull requests"; cat "$S/pr"; echo "---issues of GLP and GNA"; cat "$S/glpi"; echo ---mail; cat "$S/mail"
+echo "---rule: mail each new review, finding or pull request on the text of a paper to Papers_inbox at once (CLAUDE.md)"; echo ---feedback; cat "$S/fb" "$S/audit"; echo ---GNA; cat "$S/gna"; echo "---open pull requests"; cat "$S/pr"; echo "---issues of GLP and GNA"; cat "$S/glpi"; echo ---mail; cat "$S/mail"
 # Coordination T25, 2026-12-29 14:13 UTC: if Coordination is in this list, nudge its thread.
 echo "---unread inboxes"; (cd "$MAIL" && bash bin/mail-unread)
 rm -rf "$S"
