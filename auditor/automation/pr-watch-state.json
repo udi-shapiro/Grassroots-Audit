@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-29T21:05:11.008Z",
-  "active_run": {
-    "delivery_id": "49ccccc0-03c9-11f2-9099-2a89585ccc7c",
-    "started_at": "2026-12-29T21:05:11.008Z",
-    "expires_at": "2026-12-29T21:35:11.008Z",
-    "pull_request_numbers": [
-      343
-    ],
-    "stage": 225
-  },
+  "updated_at": "2026-12-29T21:05:50.227Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -7895,7 +7887,8 @@
       "review_cursor": null,
       "delivery_ids": [
         "4a2932cc-03c8-11f2-82fb-88c90f01c215",
-        "55430ca4-03c9-11f2-80cc-c6c19b3ae139"
+        "55430ca4-03c9-11f2-80cc-c6c19b3ae139",
+        "49ccccc0-03c9-11f2-9099-2a89585ccc7c"
       ],
       "own_publication": false,
       "own_merge": true,
@@ -34617,6 +34610,44 @@
       "own_publication": true,
       "own_merge": false,
       "outcome": "Coalesced own synchronize after read-back. No further action.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
+    },
+    {
+      "delivery_id": "49ccccc0-03c9-11f2-9099-2a89585ccc7c",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 343,
+      "comment_id": 8199432061,
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "head_scope": "Live GitHub head with discussion read back",
+      "processed_at": "2026-12-29T21:05:50.227Z",
+      "stage": 225,
+      "discussion_version": {
+        "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+        "state": "closed",
+        "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8199432061
+        ],
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8199432061,
+            "updated_at": "2026-12-29T20:49:05Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-29T20:49:05Z",
+        "observed_at": "2026-12-29T20:57:42.887Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Skipped duplicate of the already-recorded auditor publication comment at the same head and discussion version. No reply posted.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
     }
   ],
