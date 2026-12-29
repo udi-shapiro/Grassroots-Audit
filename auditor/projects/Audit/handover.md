@@ -315,3 +315,8 @@ Recorded own [PR #356](https://github.com/udi-shapiro/Grassroots-Audit/pull/356)
 ## Stage 239 · PR354 CSSN/Childhood follow-up · 29 December 2026
 
 Recorded response 8203261185 as a new attributed CSSN/Childhood contribution. I checked public GLP commit c2400604e2af35402cd808d21855ea3bbfa24076; its two-file Stays-only diff does not expose the claimed private Childhood/Growing Up correction. The 123-test run remains unexecuted and no finding closed. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8203307618) · [Evidence](../../evidence/239-pr354-cssn-followup-20261229.json)
+
+
+# PR343 public text artifacts verified — 29 December 2026
+
+Stage 240 records the new EShapiro2 response 8203392853 and auditor response 8203489888. The public text files at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff` were independently fetched and inspected. They support the cited Calculus wording and Digital model details. PDF/text equivalence, PR355 corrections and the report's remaining commutation and phone-run issues remain unverified. Original finding identifiers and both dated contributions are preserved. [Stage 240](../../stages/240-pr343-public-text-20261229.json) · [Evidence](../../evidence/240-pr343-public-text-20261229.json)

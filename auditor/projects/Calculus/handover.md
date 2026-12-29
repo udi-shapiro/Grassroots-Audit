@@ -292,3 +292,7 @@ A public Calculus PDF is now pinned at papers branch `160dad1adb0aeca3dea9081954
 ## Stage 237 · Lean C3 response · 29 December 2026
 
 The Lean owner attributes C3 and inherited-contract corrections to private branch `claude/project-thread-1qengv`, commits `8f25c6c` and `afc967c`, and reports a full check. Those files were unavailable through the public GLP connection, so no independent Lean verification was made. The response keeps the computable-predicate algorithm, citation expansion and Section 4 commutation theorem explicitly unproved. [Evidence](../../evidence/237-pr355-lean-response-20261229.json)
+
+## Stage 240 · public text artifact verification · 29 December 2026
+
+The new PR343 response placed `Calculus.txt` and `Digital.txt` beside the public PDFs at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff`. I inspected both texts directly. The revised Calculus wording for Definition 24 inheritance/additions, possibly-one/origin and permitted activities is present. Digital contains the person-plus-personal-machine single-agent model, no machine will, Close-place removal of unfulfilled wills and the invitation-link sequence. This supports those narrow text claims. It does not verify PDF/text equality, PR355 corrections or the remaining commutation and exact-run issues. No finding closed. [Evidence](../../evidence/240-pr343-public-text-20261229.json)

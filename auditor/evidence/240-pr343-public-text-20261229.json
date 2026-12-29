@@ -1,0 +1,39 @@
+{
+  "stage": 240,
+  "created_at": "2026-12-29T23:35:00Z",
+  "event": {
+    "delivery_id": "b677c51c-03df-11f2-999f-62dd73907227",
+    "action": "created",
+    "event_type": "issue_comment",
+    "actor_login": "EShapiro2",
+    "comment_id": 8203392853,
+    "pr_number": 343
+  },
+  "source_pins": {
+    "glp_main": "993b77fd988a32d7aa0b8b88f6b44947a2b391ca",
+    "glp_papers": "6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff",
+    "calculus_pdf_blob": "8bfdc2ff4fe1392700f2430e735baed59e10cc7e",
+    "calculus_text_blob": "32fcf90b04fe3c2d3db19c4914cd53d225ba1685",
+    "digital_pdf_blob": "a8b51cd33a15ad29486a5839f60eca154323ab9e",
+    "digital_text_blob": "7e3abdafa167d34cd5a5e0d48f03f0370a5c8e4d"
+  },
+  "executed_source_inspection": [
+    "Fetched Calculus.txt and Digital.txt from the public GLP papers branch.",
+    "Inspected exact text for the Definition 24 inheritance/additions rule, possibly-one and origin formulations, permitted-activities wording, person-plus-personal-machine model, no machine will, Close-place withdrawal, and the registered/unexpired/spent invitation-link sequence.",
+    "Read the current Grassroots-Audit Calculus and Digital review report section, which still records the missing commutation case and the need to characterize the phone example's runs."
+  ],
+  "project_claims": [
+    "Calculus.txt and Digital.txt are pdftotext -layout outputs of the corresponding public papers at papers 6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff and have no differing lines from newly generated outputs."
+  ],
+  "not_executed": [
+    "No PDF conversion or byte-for-byte comparison was run in this pass.",
+    "No manuscript build, Lean check, GLP runtime, phone implementation, or PR355 check suite was run."
+  ],
+  "findings_disposition": [
+    "Specific wording and model claims are supported by public text inspection.",
+    "The project's PDF/text equivalence claim remains attributed.",
+    "PR355 corrections are absent from the fetched texts as reported.",
+    "Original finding identifiers are preserved and no blanket finding closure is made."
+  ],
+  "next_action": "Verify the remaining commutation case and exact phone-run characterization against a public artifact that includes the corrections, then review PR355's proposed fixes independently."
+}
