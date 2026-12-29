@@ -1,5 +1,121 @@
 # Child-Safe Social Networking in light of Grassroots Contracts Calculus
 
+## CSSN and Childhood review, 29 December 2026
+
+Project: CSSN
+
+Auditor: OpenAI Codex, Grassroots Review
+
+Date: 2026-12-29
+
+GLP commit: 5334ec1ceb1428e3efa8a0d02a99a60f241c1b86
+
+Other source versions: [CSSN `fa9e3fae`](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/main_CSSN.tex) · [Children `27914b8d`](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt) · [GLP papers, key CSSN](https://github.com/EShapiro2/GLP/blob/ffdc27387029274c326656c46b7331c897341cf5/papers/CSSN.pdf)
+
+**Recommendation.** Keep the revised consent model. Revise Proposition 4.3(4), the account of machine state in Appendix C and the browsing privacy claim before relying on them in the app. A child can still receive a post created after retirement. This is stronger than the earlier example of a queued delivery. The [companion Childhood review](Children.pdf.md) gives a separate case where fresh delivery can follow withdrawal of consent.
+
+**Scope and coverage.** I compared the changes since [CSSN `fb81e7a6`](https://github.com/EShapiro2/SGLP/tree/fb81e7a6afdf19c1fd32fbd89e3a890794dad4eb) and [Childhood `6d3f9021`](https://github.com/EShapiro2/Children/tree/6d3f90213c092a7a3232c7d4413b54c37c8f3abe). I checked the revised manuscripts, generated contracts and operative schemas, both sets of manuscript claims against the Calculus, and the scope of relevant Lean results. The [reproduction record](Children.pdf.md#reproduction) covers both reports. [GLP spheres](https://github.com/EShapiro2/GLP/blob/5334ec1ceb1428e3efa8a0d02a99a60f241c1b86/calculus/abstract) is pinned by [MASTER.txt](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/MASTER.txt). I used the [Calculus](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/b2c529bd70e68b254b51524faac488fa3c57aaca/sections/01b-contract-object.tex) at `0f862849` and rechecked R1, W7, the induced protocol and the Grassroots theorem at `b2c529bd` and inspected [Lean main](https://github.com/EShapiro2/Lean-Grassroots/blob/b8ca349284ca8f125a35afd111b62264b5a41630/README.md) and the [newer proof branch](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/README.md) at `7dc7425b`. The [publisher](https://github.com/EShapiro2/GLP/blob/fbf54ec9ac9e61f4f751081b7bc4013ed7858f0e/servers/peoplesweb/tools/papers.py) and the GLP papers branch at `ffdc2738` identify the publication paths. The assessment uses the repository manuscripts built locally. I did not assume byte identity with the published PDFs or substitute an arXiv version. Some source links require repository access.
+
+### What the revision settles
+
+* The creator, a common guardian and two separate guardians now appear explicitly in the [proof of 4.3(1–3)](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/appendix-cascade.tex#L27-L31). The child guards the new friendships after Enter. The dedicated [Guardian join](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L65-L69) works when the child's only guardian leads the group. Tests 77–79 also preserve the separate admission rule for a class.
+* Requiring the guardian to know the friend or leader makes the unilateral ending claim more precise. The two [unguarded introductions](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L80-L84) supply the missing knowledge. Once `made_known` records a pair, the corresponding knowledge persists. The supplied tests 62–65 check the powers before and after introduction. See finding 13 for the quantifier and the missing case.
+* [Resign, End guardian and Guardian unfriend](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L36-L39) need another guardian. Of age can be taken by a current guardian. This addresses the former last-guardian premise in [#229](https://github.com/udi-shapiro/Grassroots-Audit/issues/229). [Create](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L12-L15) and [Child create](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L61-L63) retain a used name across closure, excluding the old name-reuse trace of [#245](https://github.com/udi-shapiro/Grassroots-Audit/issues/245) in this source. The earlier tickets also concern the published edition.
+* The [guardian-consent clauses](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L88-L93) and computed conditions give the other guardians a say without making each a participant in the final act. The simple approval and withdrawal cases work. **G1** finds a remaining duration question. Dave agrees to appoint Carol, resigns, and is appointed again. His old agreement still suffices. If the decision belongs to one period of guardianship, expire the outgoing guardian's pending agreements at exit. If it is durable, explain that to the returning guardian.
+
+### Retirement and delivery · existing finding 3
+
+**Open.** [Ticket #230](https://github.com/udi-shapiro/Grassroots-Audit/issues/230) · [earlier finding](#cssn-3) · [checks S1–S5](.review-files/2026-12-29-cssn-childhood/checks.py)
+
+1. Alice enters Wendy. Wendy creates G. Alice enters Will. The children get acquainted, befriend and admit Will to Wendy's G under their common guardian.
+2. Alice takes [Of age](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L29-L30) for Wendy. Wendy is retired. G still has its leader and Will still has his membership.
+3. Now Will takes [Child post](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L57-L59) with new text. [Deliver leader](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L23-L24) creates a message at Wendy. Neither an old post nor an environmental audience fact is needed in **Children**. Wendy need never will a new act.
+4. Run [Retired leader](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L73-L74) first and delivery stops. Will can still post to the closed group until [Close member](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L14-L15). The [adult Message rule](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L10) also lets the former guardian send to the retired child until Retired friend.
+
+This separates a claim about what a retired child can **guard** from a claim about what can reach that identity. The tests of the former cannot establish the latter. The paper should decide whether retirement cuts off new traffic immediately. If so, require a live recipient on all delivery routes and an active group and leader on new posts. Reserve the later acts for removing obsolete facts. If the interval is intentional, state exactly what can still arrive. A fair continuation can remove all the obsolete facts after the delivery.
+
+<a id="cssn-lean"></a>
+
+### What the Lean proofs establish · existing finding 4
+
+**Open, with a narrower question.** [Ticket #231](https://github.com/udi-shapiro/Grassroots-Audit/issues/231) · [earlier finding](#cssn-4) · [Proposition 4.5 proof](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/appendix-cascade.tex#L51-L56)
+
+The old objection about a single transaction changing the state of every friend and group member has lost its main example. The new term splits retirement and closure into local acts. Children passes both syntax checks. The remaining task is to state exactly what is transferred from the Calculus to the transactions described here.
+
+| Source inspected | Consequence for the papers |
+| --- | --- |
+| [Calculus, Grassroots](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/b2c529bd70e68b254b51524faac488fa3c57aaca/sections/01d-grassroots.tex#L35-L45) and [Lean, grassroots_item2](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/Grassroots/Calculus/Meeting.lean#L491-L514) | The [earlier theorem](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/0f862849028a021b06a05dda30908b10e152a316/sections/01d-grassroots.tex#L35-L41) and Lean require that neither person records the other. The revised paper at `b2c529bd` drops that hypothesis. Lean proves the restricted case. For two distinct persons in Children, Acquaint has no absence test, so repeated knowledge is allowed under R1. Give this argument for the stronger case. Keep the finite prefix, the joint act with both undertakings and the creation alternative for a first cross-population act. Compare the [shortened CSSN definition](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/atomic-transactions.tex#L12). |
+| [Lean, wards](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/Grassroots/Calculus/Wards.lean#L866-L879) | This is an extension to interaction for an interleaving of two finite projections, with specified acquaintance implications and participants who are persons or satisfy `WardAtEnd`. The actual Child acquaint and Children acquaint impose further knowledge, status and guard conditions. Exhibit the required implications or prove an equivalent path before using the result for these children. |
+| [Lean, InducesT](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/Grassroots/Calculus/VolitionGuarded.lean#L19-L36), [safety](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/Grassroots/Calculus/VolitionGuarded.lean#L623) and [correctness](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/Grassroots/Calculus/VolitionGuarded.lean#L669) | The induced machine remembers volitions. The result connects Calculus runs to transactions with that history. It does not discharge an application invariant, a browser implementation or compilation to phones. See finding 12. |
+| [Lean W7](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/Grassroots/Calculus/Syntax.lean#L169-L192), [current W7](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/b2c529bd70e68b254b51524faac488fa3c57aaca/sections/01b-contract-object.tex#L28) and [formalisation notes](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/docs/calculus-findings-2026-12-29.md#L5-L12) | Lean's head rule gives a guard every head variable. The revised paper restricts agent variables to creation or introduction there. The notes also flag missing derived predicates and operated agents. A proof about the Lean fragment requires a translation or a compatibility argument for the actual language. A difference in definitions alone does not refute the paper theorem. |
+
+I found no instantiation establishing CSSN 4.3–4.5 or the Childhood safeguards in the [imported developments](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/Grassroots.lean). This was a source review. Lean and Lake were unavailable for an independent build. For 4.5 I would first state a result for **persons** under the exact hypotheses of the theorem, identify the generated implications and the induced protocol, and separately justify any strengthening to operated children. For mechanisation, start with the invariant that a recorded introduction implies guardian knowledge, then prove that a retired identity receives no fresh delivery once that rule is fixed.
+
+### Manuscript and implementation checks
+
+* **Appendix C.** [The opening paragraph](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/appendix-cascade.tex#L6) still counts 48 implications and describes simultaneous participation by all guardians, friends or group members. I counted 57 clause implications in the [expanded text](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt), including the ward's Undertake. With the person's implicit undertaking this gives 58. The generated GLP term also has 58 entries, with [`be_a_person`](https://github.com/EShapiro2/GLP/blob/5334ec1ceb1428e3efa8a0d02a99a60f241c1b86/calculus/tools/toglp.py#L706) as the extra entry. Distinguish these conventions. The [pending changes](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/docs/marked-changes-2026-12-29-cssn-all.md#L129) address the count and the old participant lists. Include `ward`, `agreed_guardian` and `agreed_end` in the [state table](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/artefact-local-state.tex), identify the computed tests and describe the history component separately.
+* **Consent language.** “A person consents” in [§4](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/child-safe.tex#L8) needs to cover the minor operating a ward that guards the act. [The paragraph about children with no friends](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/cssn.tex#L37) overlooks the creator and earlier friendships. Say that, while every guardian refuses, Children allows no new friendship beyond Enter. Restrict the two-family claim to children without a common guardian. Keep the exceptions introduced by Childhood out of the base theorem.
+* **Modalities.** [The revised paragraph](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/modalities.tex#L6) drops the earlier broad breach test. Separate evidence of a declaration from evidence that the declaration is false. For an early Of age, identify who retains which evidence and what external age information would establish the breach. Give the same explanation for a person knowingly befriending a minor operating a person identity. This matters to [#244](https://github.com/udi-shapiro/Grassroots-Audit/issues/244).
+* **Cascade and replay.** CSSN built to 19 pages with one unresolved citation, `shapiro2026compiling` at [Theorem Cascade](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/implementation.tex#L9). State the compiler's precise input, target and fairness assumptions. The [project's app record](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/docs/handover-2026-12-28-cssn-t24.md#L9) reports **101/193** passing on branch revision `4fa036f00` over older spheres `806158496`. It attributes 91 failures to two plays stopping at Make guardian because the compiler expects `all_agreed_guardian` as a supplied fact. The [Python fixture](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/docs/w7-2026-12-28/checks-w7.py#L26-L49) computes that condition. Its success cannot verify the compiler. Repeat the two plays with derivation, withdrawal and reappointment at the same source version before relying on [#232](https://github.com/udi-shapiro/Grassroots-Audit/issues/232) or [#233](https://github.com/udi-shapiro/Grassroots-Audit/issues/233).
+* **Evaluation.** Label [Table 1](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/simulation.tex#L7-L33) with the October build and distinguish monitoring four runs from a proof over runs. The [project record](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/docs/known-faults-2026-12-29.md) identifies this as historical evidence. I did not run the app or simulations. Historical issue dispositions remain as recorded below.
+
+<a id="cssn-12"></a>
+
+## Finding 12. A site decision remains in the guardian's machine history
+
+Severity: medium
+
+Tracking: [#347](https://github.com/udi-shapiro/Grassroots-Audit/issues/347)
+
+[§4.7](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/browsing.tex#L12-L19) correctly puts the set of permitted sites at the child. It goes further and deduces that the guardian retains no record of those sites because the guardian's state is unchanged. This inference fails for the protocol the paper invokes.
+
+Take Allow for Wendy, Alice and domain D. The head adds `site(Wendy,D)`. Alice participates, so the [volition](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/b2c529bd70e68b254b51524faac488fa3c57aaca/sections/01b-contract-object.tex#L73) appended to her [machine history](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/b2c529bd70e68b254b51524faac488fa3c57aaca/sections/01b-contract-object.tex#L141) names D. Disallow appends a second decision with a negative head. Neither removes the earlier entry. The [Lean definition](https://github.com/EShapiro2/Lean-Grassroots/blob/7dc7425b0d9a56852f38132177b186c4243dc5e5/Grassroots/Calculus/VolitionGuarded.lean#L19-L36) makes this explicit. This establishes a record in the model. It says nothing about a displayed log or retention on an actual phone.
+
+The distinction also matters for [transactions](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/atomic-transactions.tex#L8-L15). Send identical text twice between the same friends, with fresh willingness for the second act. [Message](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L10) has no freshness condition. Under [R1](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/b2c529bd70e68b254b51524faac488fa3c57aaca/sections/01b-contract-object.tex#L64-L73) the second act can leave all local facts unchanged. The longer machine history still makes the transaction nontrivial. State explicitly that all displayed local updates omit this common effect.
+
+**Suggested replacement for §4.7.** “The child's local state holds the current set of permitted sites. A guardian's local site set is unchanged by Allow and Disallow. The induced protocol records the decisions in which that guardian participates. Reading a page is not a contract act and supplies the guardian with no page history.”
+
+Use the same distinction in [Related Work](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/related-work.tex#L39) and [principle 7](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/child-rights.tex#L19). Limit the institutional claim to data the network requires a central operator to hold. The destination can record visits, as the paper itself observes. A stronger claim about device retention needs a storage or erasure rule and a proof that the implementation preserves the specified behaviour.
+
+**Safe browsing.** The [contract](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Child-Browsing/contract.txt#L3-L7) distinguishes a domain from each subdomain and covers embedded pages. The revised comparison now covers approval, list storage and rechecking open pages. The contribution worth isolating is joint addition, unilateral revocation by any current guardian and a child-held current set. The guardian undertakes to assess suitability. The permission test alone cannot assess future site content or contacts.
+
+* **G2.** The permission survives the approving guardian's resignation. The former guardian cannot revoke it. A replacement can. Thus approval is historical. Say whether succession should trigger review.
+* Resolve “no link to another site” versus “only of one of her sites” for links between two already approved domains. Test subdomains, redirects, embedded frames, restored tabs and permission removal while a tab is open. Distinguish loss of connectivity before Disallow commits from enforcement after it commits. Reading lies outside the act relation, so these remain browser acceptance criteria.
+
+### Answer
+
+Awaiting the project's response.
+
+### Verification
+
+29 December 2026. Open. Checked the manuscript, the definition of the induced protocol and the Lean target equation. G2 checks succession only. No browser was run.
+
+<a id="cssn-13"></a>
+
+## Finding 13. Proposition 4.3(4) misses a guardian who leads the child's group
+
+Severity: medium
+
+Tracking: [#348](https://github.com/udi-shapiro/Grassroots-Audit/issues/348)
+
+[Proposition 4.3(4)](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/child-safe.tex#L16) promises a guardian a unilateral act ending any membership whose leader they know. [Appendix C](https://github.com/EShapiro2/SGLP/blob/fa9e3faef9126f69bf28793136ff5e7a05700eb7/sections/appendix-cascade.tex#L33) uses Child withdraw for the external leader. When the guardian is that leader, the two roles of [Child withdraw](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L69) must be distinct. Reflexive knowledge does not identify them.
+
+**S6–S7.** Alice enters Wendy, creates G, and admits Wendy by Guardian join. With G open, Alice can use [Remove](https://github.com/EShapiro2/Children/blob/27914b8df15a67e0cdd7b1dd4972e1022d6048bf/contracts/Children/full-schemas.txt#L18) alone. This is a missing proof case. Alternatively, Alice closes G. Wendy's `member` and Alice's `listed` remain until Close member. Remove now needs the absent leader fact. Child withdraw still rejects the identification. Close member has no guard. It can remove this residue, but the statement promises an act guarded by Alice herself.
+
+**Repair.** Define an effective membership using an active group. Prove the claim for it by three cases. Use Guardian close when the child leads, Remove when the guardian leads, and Child withdraw for another known leader. If raw membership is intended throughout the paper, supply a guardian-guarded deletion for the residual case and say what other operations may use it. Keep the distinction consistent with the mutuality lemma and Proposition 4.4. The child's own Leave route has different guards.
+
+**The adjacent introduction claim.** A new guardian may be missing a friend. Before the unguarded introduction, the child may end that friendship. The body can cease to hold and the introduction need never occur. The proof establishes enabledness for an unknown current friend or leader. Assert eventual knowledge only for a persistent relation and continuing guardianship under the applicable progress condition. For someone the guardian already knows, state the knowledge conclusion directly.
+
+### Answer
+
+Awaiting the project's response.
+
+### Verification
+
+29 December 2026. Open. S6 and S7 check the role identification, the successful alternative while open and the interval between Close and Close member. A proof about effective membership would need a matching change to the proposition.
+
+## Earlier CSSN reviews and responses
+
 Project: CSSN  
 Auditor: OpenAI Codex, Grassroots Review  
 Date: 2026-11-29  
