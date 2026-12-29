@@ -1,0 +1,173 @@
+sphere,name,source,relation,parents,short clauses,expanded rows with arrow,commute / return / recover,syntax check,wildcard head rows,short page note,checker detail
+abstract,Acquaintance,held,subcontract,Identity,2,2,yes; return yes; recover same,pass,0,,
+abstract,Ads,main,inherits,Overlay | Backed Community Bank,3,162,yes; return equivalent; recover equivalent,pass,52,,
+abstract,Agora,main,inherits,Bonds,6,31,yes; return yes; recover same,pass,2,,
+abstract,Appointments,main,inherits,Booking,0,35,yes; return equivalent; recover same,pass,6,,
+abstract,Auction,main,subcontract,Local Overlay,7,11,yes; return yes; recover equivalent,pass,3,,
+abstract,Backchannel Feeds,main,inherits,Resilient Feeds,1,11,yes; return equivalent; recover same,pass,0,,
+abstract,Backed Community Bank,main,inherits,Community Bank,4,153,yes; return equivalent; recover same,pass,52,,
+abstract,Bank,main,inherits,Organisation | Denominated Currencies,0,151,yes; return equivalent; recover same,pass,52,,
+abstract,Basic Democratic Organ,held,inherits,Guardians,5,0,-,no pragmas,0,,
+abstract,Bonds,main,inherits,Coins,1,13,yes; return yes; recover same,pass,0,,
+abstract,Booking,main,inherits,Organisation,2,35,yes; return equivalent; recover equivalent,pass,6,,
+abstract,Central Bank,main,inherits,Bank,5,155,yes; return equivalent; recover equivalent,W7,54,,"Central Bank:2 Set policy rate: W7, no initiator: Alice is not given Double, Votes | Central Bank:3 Lend: W7, no initiator: Alice is not given Double, Interest, Rate, Votes; Bob is not given Alice, Double, Interest, Rate, Votes"
+abstract,Chess,main,subcontract,Friendship,7,9,yes; return yes; recover equivalent,W7,0,,"Chess:4 Time: W7, no initiator: Alice is not given Due, Limit"
+abstract,Coins,main,inherits,Notes,3,10,yes; return yes; recover same,pass,0,,
+abstract,Commercial Bank,main,inherits,Bank,4,158,yes; return equivalent; recover equivalent,W7,55,,"Commercial Bank:3 Loan by the directors: W7, no initiator: Alice is not given Double, Votes; Bob is not given Alice, Double, Votes | Commercial Bank:4 Set lending limit: W7, no initiator: Alice is not given Double, Votes"
+abstract,Community Bank,main,inherits,Bank,2,152,yes; return equivalent; recover same,pass,52,,
+abstract,Community Market,main,inherits,Community Network | Overlay | Recommendations,5,182,yes; return equivalent; recover equivalent,Q,55,,"Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+abstract,Community Network,main,inherits,Backed Community Bank,4,164,yes; return equivalent; recover equivalent,pass,54,,
+abstract,Constitution,held,inherits,Organisation,3,41,yes; return equivalent; recover equivalent,W7,9,,"Guardians:2+Organisation:3+Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Organisation:3+Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Organisation:3+Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Organisation:5+Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+abstract,Consumers' Cooperative,main,inherits,Cooperative | Trading Company,2,164,yes; return equivalent; recover same,W7,56,,"Guardians:2+Organisation:3+Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Organisation:3+Constitution:1+Consumers' Cooperative:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Organisation:3+Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Organisation:5+Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+abstract,Cooperative,main,inherits,Constitution | Denominated Currencies,0,159,yes; return equivalent; recover same,W7,55,,"Guardians:2+Organisation:3+Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Organisation:3+Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Organisation:3+Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Organisation:5+Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+abstract,Cooperative DAO,main,inherits,Cooperative,0,159,yes; return equivalent; recover same,W7,55,,"Guardians:2+Organisation:3+Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Organisation:3+Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Organisation:3+Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Organisation:5+Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+abstract,Corporation,main,inherits,Organisation | Denominated Currencies,0,151,yes; return equivalent; recover same,pass,52,,
+abstract,DAO,main,subcontract,Acquaintance,6,15,yes; return yes; recover same,pass,0,,
+abstract,Democratic Community,main,inherits,Community Bank | Constitution,0,160,yes; return equivalent; recover equivalent,W7,55,,"Guardians:2+Organisation:3+Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Organisation:3+Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Organisation:3+Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Organisation:5+Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+abstract,Denominated Coins,main,inherits,Coins,3,11,yes; return yes; recover equivalent,pass,0,,
+abstract,Denominated Currencies,main,inherits,Bonds | Denominated Coins,4,26,yes; return equivalent; recover equivalent,pass,0,,
+abstract,Disputes,main,inherits,Organisation,3,35,yes; return equivalent; recover same,Q,6,,"Disputes:1 Raise: Q, the guard Alice is the agent of no literal"
+abstract,Distrust,main,subcontract,Friendship,3,4,yes; return equivalent; recover same,pass,0,,
+abstract,Feeds,main,inherits,Labelled Overlay,3,9,yes; return equivalent; recover same,pass,0,,
+abstract,Foundation,main,inherits,Nonprofit,3,151,yes; return equivalent; recover same,pass,52,,
+abstract,Friendship,main,subcontract,Acquaintance,3,2,yes; return equivalent; recover same,pass,0,,
+abstract,Funded DAO,main,inherits,DAO | Coins,3,27,yes; return yes; recover same,pass,0,,
+abstract,Gigs,main,inherits,Community Network | Overlay | Recommendations,6,185,yes; return equivalent; recover equivalent,Q,55,,"Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+abstract,Gossip,main,subcontract,Friendship,2,2,yes; return yes; recover same,pass,0,,
+abstract,Groups,main,subcontract,Friendship,4,11,yes; return equivalent; recover equivalent,pass,1,,
+abstract,Guardians,held,inherits,Ward | Friendship,6,22,yes; return equivalent; recover equivalent,pass,1,,
+abstract,Identity,held,root,,1,0,yes; return yes; recover same,no introduction,0,,not syntactically grassroots: no introductory implication in it or in a supercontract
+abstract,Joint Accounts,main,inherits,Coins,3,15,yes; return yes; recover same,Q,0,,"Joint Accounts:3 Withdraw: Q, the guard Bob is the agent of no literal"
+abstract,Labelled Overlay,main,subcontract,Overlay,3,7,yes; return equivalent; recover equivalent,pass,0,,
+abstract,Library,main,subcontract,Acquaintance,4,3,yes; return yes; recover same,pass,0,,
+abstract,Liquid Cooperative,held,inherits,Cooperative DAO,2,166,yes; return equivalent; recover same,W7,55,,"Guardians:2+Organisation:3+Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Organisation:3+Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Organisation:3+Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Organisation:5+Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+abstract,Liquid DAO,main,inherits,DAO,3,24,yes; return yes; recover same,pass,0,,
+abstract,Local Overlay,main,inherits,Overlay,3,3,yes; return yes; recover same,pass,0,,
+abstract,Lodging,main,inherits,Community Network | Overlay | Recommendations,6,184,yes; return equivalent; recover equivalent,Q,55,,"Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+abstract,Matching,main,inherits,Gossip,2,4,yes; return yes; recover same,pass,0,,
+abstract,Meeting Rooms,main,inherits,Booking,0,35,yes; return equivalent; recover same,pass,6,,
+abstract,Mutual Credit,main,inherits,Bank,3,154,yes; return equivalent; recover same,pass,53,,
+abstract,Nonprofit,main,inherits,Corporation,1,151,yes; return equivalent; recover same,pass,52,,
+abstract,Notes,main,inherits,Acquaintance,4,8,yes; return yes; recover same,pass,0,,
+abstract,Organisation,held,inherits,Guardians,6,33,yes; return equivalent; recover equivalent,pass,6,,
+abstract,Overlay,main,subcontract,Friendship,3,3,yes; return yes; recover same,pass,0,,
+abstract,Partnership,main,inherits,Corporation,2,151,yes; return equivalent; recover same,pass,52,,
+abstract,Programs,main,subcontract,Signing,6,8,yes; return equivalent; recover same,pass,1,,
+abstract,Promoted Gossip,main,inherits,Gossip | Community Bank,3,155,yes; return equivalent; recover same,pass,52,,
+abstract,Recommendations,main,subcontract,Acquaintance,3,3,yes; return yes; recover same,Q,1,,"Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+abstract,Resilient Feeds,main,inherits,Feeds,1,10,yes; return equivalent; recover same,pass,0,,
+abstract,Rides,main,inherits,Community Network | Second-Score Auction,1,181,yes; return equivalent; recover equivalent,pass,60,,
+abstract,Second-Score Auction,main,inherits,Local Overlay | Auction,4,14,yes; return yes; recover same,pass,3,,
+abstract,Separating Distrust,main,inherits,Distrust | Friendship,2,6,yes; return equivalent; recover same,pass,0,,
+abstract,Shareholding Corporation,main,inherits,Corporation | Shares,1,156,yes; return equivalent; recover same,W7,53,,"Shareholding Corporation:1 Set dividend: W7, no initiator: Alice is not given Double, Votes"
+abstract,Shares,main,inherits,Organisation | Notes,0,77,yes; return equivalent; recover same,pass,22,,
+abstract,Short Feeds,main,inherits,Feeds,1,10,yes; return equivalent; recover same,pass,0,,
+abstract,Signing,"main, where it is Forwarding",subcontract,Friendship,2,2,yes; return yes; recover same,pass,0,,
+abstract,Single-Person Company,main,inherits,Corporation,1,151,yes; return equivalent; recover same,pass,52,,
+abstract,Stays,main,subcontract,Coins,4,4,yes; return yes; recover same,pass,0,,
+abstract,Trading Company,main,inherits,Corporation,4,154,yes; return equivalent; recover same,pass,52,,
+abstract,Ward,held,inherits,Acquaintance,3,5,yes; return equivalent; recover equivalent,pass,0,,
+abstract,Warded Groups,main,inherits,Groups | Guardians,3,46,yes; return equivalent; recover equivalent,pass,8,,
+abstract,Warded Signing,held,inherits,Guardians | Signing,3,27,yes; return equivalent; recover equivalent,pass,1,,
+abstract,Warnings,main,inherits,Organisation,4,37,yes; return equivalent; recover equivalent,"Q, W7",6,,"Guardians:2+Organisation:3+Warnings:4 Officer expel: W7, no initiator: Carol is not given Enough | Organisation:3+Warnings:4 Expel: W7, no initiator: Alice is not given Enough | Warnings:2 Answer: Q, the guard Bob is the agent of no literal | Warnings:3 Withdraw: Q, the guard Alice is the agent of no literal"
+abstract,Websites,main,subcontract,Friendship,3,7,yes; return yes; recover equivalent,pass,0,,
+abstract,Workers' Cooperative,main,inherits,Cooperative,2,163,yes; return equivalent; recover same,W7,57,,"Guardians:2+Organisation:3+Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Organisation:3+Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Organisation:3+Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Organisation:5+Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes | Workers' Cooperative:1 Pay for work: W7, no initiator: Alice is not given Double, Votes | Workers' Cooperative:2 Distribute: W7, no initiator: Alice is not given Double, Votes"
+digital,AI Agents,main,inherits,Digital Warded Signing,2,27,yes; return equivalent; recover same,pass,1,,
+digital,Anonymous Matching,main,inherits,Digital Matching | Anonymous Rendezvous,1,35,yes; return equivalent; recover same,pass,1,,
+digital,Anonymous Rendezvous,main,inherits,Rendezvous,1,31,yes; return equivalent; recover same,pass,1,,
+digital,App,main,inherits,Encounters | AppStore | Directory,0,55,yes; return equivalent; recover same,pass,3,,
+digital,AppStore,main,inherits,Digital Programs | Services,4,36,yes; return equivalent; recover same,pass,3,,
+digital,Carpool,main,inherits,Free Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Dating,main,inherits,Free Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Digital Acquaintance,digital of Acquaintance,subcontract,Digital Proxy,2,2,yes; return yes; recover same,pass,0,,
+digital,Digital Ads,digital of Ads,inherits,Digital Overlay | Digital Backed Community Bank,3,162,yes; return equivalent; recover equivalent,pass,52,,
+digital,Digital Agora,digital of Agora,inherits,Digital Bonds,6,31,yes; return yes; recover same,pass,2,2 renamed references in tool text only,
+digital,Digital Appointments,digital of Appointments,inherits,Digital Booking,0,35,yes; return equivalent; recover same,pass,6,,
+digital,Digital Auction,digital of Auction,subcontract,Digital Local Overlay,7,11,yes; return yes; recover equivalent,pass,3,,
+digital,Digital Backchannel Feeds,digital of Backchannel Feeds,inherits,Digital Resilient Feeds,1,11,yes; return equivalent; recover same,pass,0,,
+digital,Digital Backed Community Bank,digital of Backed Community Bank,inherits,Digital Community Bank,4,153,yes; return equivalent; recover same,pass,52,12 renamed references in tool text only,
+digital,Digital Bank,digital of Bank,inherits,Digital Organisation | Digital Denominated Currencies,0,151,yes; return equivalent; recover same,pass,52,,
+digital,Digital Basic Democratic Organ,digital of Basic Democratic Organ,inherits,Digital Guardians,5,0,-,no pragmas,0,3 renamed references in tool text only,
+digital,Digital Bonds,digital of Bonds,inherits,Digital Coins,1,13,yes; return yes; recover same,pass,0,,
+digital,Digital Booking,digital of Booking,inherits,Digital Organisation,2,35,yes; return equivalent; recover equivalent,pass,6,,
+digital,Digital Central Bank,digital of Central Bank,inherits,Digital Bank,5,155,yes; return equivalent; recover equivalent,W7,54,3 renamed references in tool text only,"Digital Central Bank:2 Set policy rate: W7, no initiator: Alice is not given Double, Votes | Digital Central Bank:3 Lend: W7, no initiator: Alice is not given Double, Interest, Rate, Votes; Bob is not given Alice, Double, Interest, Rate, Votes"
+digital,Digital Chess,digital of Chess,subcontract,Digital Friendship,7,9,yes; return yes; recover equivalent,W7,0,,"Digital Chess:4 Time: W7, no initiator: Alice is not given Due, Limit"
+digital,Digital Children,held,inherits,Digital Acquaintance | Digital Friendship | Digital Groups,7,34,yes; return equivalent; recover equivalent,pass,4,,
+digital,Digital Coins,digital of Coins,inherits,Digital Notes,3,10,yes; return yes; recover same,pass,0,,
+digital,Digital Commercial Bank,digital of Commercial Bank,inherits,Digital Bank,4,158,yes; return equivalent; recover equivalent,W7,55,1 renamed references in tool text only,"Digital Commercial Bank:3 Loan by the directors: W7, no initiator: Alice is not given Double, Votes; Bob is not given Alice, Double, Votes | Digital Commercial Bank:4 Set lending limit: W7, no initiator: Alice is not given Double, Votes"
+digital,Digital Community Bank,digital of Community Bank,inherits,Digital Bank,2,152,yes; return equivalent; recover same,pass,52,,
+digital,Digital Community Market,digital of Community Market,inherits,Digital Community Network | Digital Overlay | Digital Recommendations,5,182,yes; return equivalent; recover equivalent,Q,55,1 renamed references in tool text only,"Digital Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+digital,Digital Community Network,digital of Community Network,inherits,Digital Backed Community Bank,4,164,yes; return equivalent; recover equivalent,pass,54,2 renamed references in tool text only,
+digital,Digital Constitution,digital of Constitution,inherits,Digital Organisation,3,41,yes; return equivalent; recover equivalent,W7,9,3 renamed references in tool text only,"Digital Guardians:2+Digital Organisation:3+Digital Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Digital Organisation:3+Digital Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Digital Organisation:3+Digital Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Digital Organisation:5+Digital Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+digital,Digital Consumers' Cooperative,digital of Consumers' Cooperative,inherits,Digital Cooperative | Digital Trading Company,2,164,yes; return equivalent; recover same,W7,56,2 renamed references in tool text only,"Digital Guardians:2+Digital Organisation:3+Digital Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Digital Organisation:3+Digital Constitution:1+Digital Consumers' Cooperative:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Digital Organisation:3+Digital Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Digital Organisation:5+Digital Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+digital,Digital Cooperative,digital of Cooperative,inherits,Digital Constitution | Digital Denominated Currencies,0,159,yes; return equivalent; recover same,W7,55,,"Digital Guardians:2+Digital Organisation:3+Digital Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Digital Organisation:3+Digital Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Digital Organisation:3+Digital Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Digital Organisation:5+Digital Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+digital,Digital Cooperative DAO,digital of Cooperative DAO,inherits,Digital Cooperative,0,159,yes; return equivalent; recover same,W7,55,,"Digital Guardians:2+Digital Organisation:3+Digital Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Digital Organisation:3+Digital Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Digital Organisation:3+Digital Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Digital Organisation:5+Digital Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+digital,Digital Corporation,digital of Corporation,inherits,Digital Organisation | Digital Denominated Currencies,0,151,yes; return equivalent; recover same,pass,52,,
+digital,Digital DAO,digital of DAO,subcontract,Digital Acquaintance,6,15,yes; return yes; recover same,pass,0,,
+digital,Digital Democratic Community,digital of Democratic Community,inherits,Digital Community Bank | Digital Constitution,0,160,yes; return equivalent; recover equivalent,W7,55,,"Digital Guardians:2+Digital Organisation:3+Digital Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Digital Organisation:3+Digital Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Digital Organisation:3+Digital Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Digital Organisation:5+Digital Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+digital,Digital Denominated Coins,digital of Denominated Coins,inherits,Digital Coins,3,11,yes; return yes; recover equivalent,pass,0,,
+digital,Digital Denominated Currencies,digital of Denominated Currencies,inherits,Digital Bonds | Digital Denominated Coins,4,26,yes; return equivalent; recover equivalent,pass,0,4 renamed references in tool text only,
+digital,Digital Disputes,digital of Disputes,inherits,Digital Organisation,3,35,yes; return equivalent; recover same,Q,6,,"Digital Disputes:1 Raise: Q, the guard Alice is the agent of no literal"
+digital,Digital Distrust,digital of Distrust,subcontract,Digital Friendship,3,4,yes; return equivalent; recover same,pass,0,,
+digital,Digital Feeds,digital of Feeds,inherits,Digital Labelled Overlay,3,9,yes; return equivalent; recover same,pass,0,1 renamed references in tool text only,
+digital,Digital Foundation,digital of Foundation,inherits,Digital Nonprofit,3,151,yes; return equivalent; recover same,pass,52,2 renamed references in tool text only,
+digital,Digital Friendship,digital of Friendship,subcontract,Digital Acquaintance,3,2,yes; return equivalent; recover same,pass,0,,
+digital,Digital Funded DAO,digital of Funded DAO,inherits,Digital DAO | Digital Coins,3,27,yes; return yes; recover same,pass,0,,
+digital,Digital Gigs,digital of Gigs,inherits,Digital Community Network | Digital Overlay | Digital Recommendations,6,185,yes; return equivalent; recover equivalent,Q,55,2 renamed references in tool text only,"Digital Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+digital,Digital Gossip,digital of Gossip,subcontract,Digital Friendship,2,2,yes; return yes; recover same,pass,0,,
+digital,Digital Groups,digital of Groups,subcontract,Digital Friendship,4,11,yes; return equivalent; recover equivalent,pass,1,,
+digital,Digital Guardians,digital of Guardians,inherits,Digital Ward | Digital Friendship,6,22,yes; return equivalent; recover equivalent,pass,1,3 renamed references in tool text only,
+digital,Digital Identity,held,root,,2,0,yes; return yes; recover same,no introduction,0,,not syntactically grassroots: no introductory implication in it or in a supercontract
+digital,Digital Joint Accounts,digital of Joint Accounts,inherits,Digital Coins,3,15,yes; return yes; recover same,Q,0,,"Digital Joint Accounts:3 Withdraw: Q, the guard Bob is the agent of no literal"
+digital,Digital Labelled Overlay,digital of Labelled Overlay,subcontract,Digital Overlay,3,7,yes; return equivalent; recover equivalent,pass,0,,
+digital,Digital Library,digital of Library,subcontract,Digital Acquaintance,4,3,yes; return yes; recover same,pass,0,,
+digital,Digital Liquid Cooperative,digital of Liquid Cooperative,inherits,Digital Cooperative DAO,2,166,yes; return equivalent; recover same,W7,55,,"Digital Guardians:2+Digital Organisation:3+Digital Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Digital Organisation:3+Digital Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Digital Organisation:3+Digital Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Digital Organisation:5+Digital Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes"
+digital,Digital Liquid DAO,digital of Liquid DAO,inherits,Digital DAO,3,24,yes; return yes; recover same,pass,0,,
+digital,Digital Local Overlay,digital of Local Overlay,inherits,Digital Overlay,3,3,yes; return yes; recover same,pass,0,3 renamed references in tool text only,
+digital,Digital Lodging,digital of Lodging,inherits,Digital Community Network | Digital Overlay | Digital Recommendations,6,184,yes; return equivalent; recover equivalent,Q,55,2 renamed references in tool text only,"Digital Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+digital,Digital Matching,digital of Matching,inherits,Digital Gossip,2,4,yes; return yes; recover same,pass,0,,
+digital,Digital Meeting Rooms,digital of Meeting Rooms,inherits,Digital Booking,0,35,yes; return equivalent; recover same,pass,6,,
+digital,Digital Mutual Credit,digital of Mutual Credit,inherits,Digital Bank,3,154,yes; return equivalent; recover same,pass,53,5 renamed references in tool text only,
+digital,Digital Nonprofit,digital of Nonprofit,inherits,Digital Corporation,1,151,yes; return equivalent; recover same,pass,52,3 renamed references in tool text only,
+digital,Digital Notes,digital of Notes,inherits,Digital Acquaintance,4,8,yes; return yes; recover same,pass,0,,
+digital,Digital Organisation,digital of Organisation,inherits,Digital Guardians,6,33,yes; return equivalent; recover equivalent,pass,6,3 renamed references in tool text only,
+digital,Digital Overlay,digital of Overlay,subcontract,Digital Friendship,3,3,yes; return yes; recover same,pass,0,,
+digital,Digital Partnership,digital of Partnership,inherits,Digital Corporation,2,151,yes; return equivalent; recover same,pass,52,1 renamed references in tool text only,
+digital,Digital Programs,digital of Programs,subcontract,Digital Signing,6,8,yes; return equivalent; recover same,pass,1,,
+digital,Digital Promoted Gossip,digital of Promoted Gossip,inherits,Digital Gossip | Digital Community Bank,3,155,yes; return equivalent; recover same,pass,52,2 renamed references in tool text only,
+digital,Digital Proxy,held,subcontract,Digital Identity,1,1,yes; return yes; recover equivalent,no introduction,0,,not syntactically grassroots: no introductory implication in it or in a supercontract
+digital,Digital Recommendations,digital of Recommendations,subcontract,Digital Acquaintance,3,3,yes; return yes; recover same,Q,1,,"Digital Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+digital,Digital Resilient Feeds,digital of Resilient Feeds,inherits,Digital Feeds,1,10,yes; return equivalent; recover same,pass,0,,
+digital,Digital Rides,digital of Rides,inherits,Digital Community Network | Digital Second-Score Auction,1,181,yes; return equivalent; recover equivalent,pass,60,2 renamed references in tool text only,
+digital,Digital Second-Score Auction,digital of Second-Score Auction,inherits,Digital Local Overlay | Digital Auction,4,14,yes; return yes; recover same,pass,3,4 renamed references in tool text only,
+digital,Digital Separating Distrust,digital of Separating Distrust,inherits,Digital Distrust | Digital Friendship,2,6,yes; return equivalent; recover same,pass,0,1 renamed references in tool text only,
+digital,Digital Shareholding Corporation,digital of Shareholding Corporation,inherits,Digital Corporation | Digital Shares,1,156,yes; return equivalent; recover same,W7,53,,"Digital Shareholding Corporation:1 Set dividend: W7, no initiator: Alice is not given Double, Votes"
+digital,Digital Shares,digital of Shares,inherits,Digital Organisation | Digital Notes,0,77,yes; return equivalent; recover same,pass,22,,
+digital,Digital Short Feeds,digital of Short Feeds,inherits,Digital Feeds,1,10,yes; return equivalent; recover same,pass,0,,
+digital,Digital Signing,digital of Signing,subcontract,Digital Friendship,2,2,yes; return yes; recover same,pass,0,,
+digital,Digital Single-Person Company,digital of Single-Person Company,inherits,Digital Corporation,1,151,yes; return equivalent; recover same,pass,52,1 renamed references in tool text only,
+digital,Digital Stays,digital of Stays,subcontract,Digital Coins,4,4,yes; return yes; recover same,pass,0,,
+digital,Digital Trading Company,digital of Trading Company,inherits,Digital Corporation,4,154,yes; return equivalent; recover same,pass,52,,
+digital,Digital Ward,digital of Ward,inherits,Digital Acquaintance,3,5,yes; return equivalent; recover equivalent,pass,0,,
+digital,Digital Warded Groups,digital of Warded Groups,inherits,Digital Groups | Digital Guardians,3,46,yes; return equivalent; recover equivalent,pass,8,6 renamed references in tool text only,
+digital,Digital Warded Signing,digital of Warded Signing,inherits,Digital Guardians | Digital Signing,3,27,yes; return equivalent; recover equivalent,pass,1,4 renamed references in tool text only,
+digital,Digital Warnings,digital of Warnings,inherits,Digital Organisation,4,37,yes; return equivalent; recover equivalent,"Q, W7",6,2 renamed references in tool text only,"Digital Guardians:2+Digital Organisation:3+Digital Warnings:4 Officer expel: W7, no initiator: Carol is not given Enough | Digital Organisation:3+Digital Warnings:4 Expel: W7, no initiator: Alice is not given Enough | Digital Warnings:2 Answer: Q, the guard Bob is the agent of no literal | Digital Warnings:3 Withdraw: Q, the guard Alice is the agent of no literal"
+digital,Digital Websites,digital of Websites,subcontract,Digital Friendship,3,7,yes; return yes; recover equivalent,pass,0,,
+digital,Digital Workers' Cooperative,digital of Workers' Cooperative,inherits,Digital Cooperative,2,163,yes; return equivalent; recover same,W7,57,,"Digital Guardians:2+Digital Organisation:3+Digital Constitution:2 Officer expel: W7, no initiator: Carol is not given Double, Votes | Digital Organisation:3+Digital Constitution:1 Join: W7, no initiator: Bob is not given Double, Votes; Alice is not given Double, Votes | Digital Organisation:3+Digital Constitution:2 Expel: W7, no initiator: Alice is not given Double, Votes | Digital Organisation:5+Digital Constitution:3 Amend: W7, no initiator: Alice is not given Double, Votes | Digital Workers' Cooperative:1 Pay for work: W7, no initiator: Alice is not given Double, Votes | Digital Workers' Cooperative:2 Distribute: W7, no initiator: Alice is not given Double, Votes"
+digital,Directory,main,inherits,Rendezvous,3,38,yes; return equivalent; recover equivalent,pass,1,,
+digital,Encounters,main,inherits,Digital Acquaintance,2,5,yes; return equivalent; recover equivalent,pass,0,,
+digital,Free Matching,main,inherits,Anonymous Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Help,main,inherits,Free Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Home Exchange,main,inherits,Free Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Jobs,main,inherits,Free Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Lending,main,inherits,Free Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Lost and Found,main,inherits,Free Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Partners,main,inherits,Free Matching,0,35,yes; return equivalent; recover same,pass,1,,
+digital,Promoted Community Market,main,inherits,Promoted Matching | Digital Community Market,1,197,yes; return equivalent; recover same,Q,55,,"Digital Recommendations:3 Withdraw: Q, the guard Alice is the agent of no literal"
+digital,Promoted Matching,main,inherits,Anonymous Matching | Digital Promoted Gossip,1,167,yes; return equivalent; recover same,pass,52,,
+digital,Provenance Groups,main,inherits,Digital Groups | AI Agents,2,41,yes; return equivalent; recover equivalent,pass,2,,
+digital,Public Websites,main,inherits,Digital Websites | Services,2,34,yes; return equivalent; recover equivalent,pass,1,,
+digital,Rehearsal Rooms,main,inherits,Digital Booking | Partners,1,49,yes; return equivalent; recover same,pass,6,,
+digital,Rendezvous,main,inherits,Services,4,29,yes; return equivalent; recover same,pass,1,,
+digital,Services,main,inherits,Digital Guardians,0,22,yes; return equivalent; recover same,pass,1,,
+digital,Tennis Courts,main,inherits,Digital Booking | Partners,5,51,yes; return equivalent; recover same,pass,7,,
