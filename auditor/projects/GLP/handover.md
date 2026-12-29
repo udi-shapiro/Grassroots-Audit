@@ -1,3 +1,9 @@
+## Stage 225 · 29 December 2026 UTC
+
+GLP-Spec Definitions 2.6 and 2.11 exclude local and composed cycles. Implementation scope allows circular terms. IGLP Definitions 2.2–3 and Lemma 3.29 retain non-completeness and Reduce followed by Communicate for acyclic runs. Corroborates #171 and #78 on these points only. Public papers `cf780243be81f2fb83ab20b67dd440f7f4fb005c` refreshed at `1e6b588900655bb40cf1a3546e0bcb381647c517`. All six answers are present. Recheck TGLP and runtime scope in the existing review queue.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/225-pr343-public-review-20261229.json)
+
 ## Stage 128 — TGLP/runtime reconciliation verified — 26 November 2026 UTC
 
 Public TGLP `e525981d` / blob `decffb8c` now explicitly admits the typed cyclic writer mgu, treats the corresponding cGLP state as a terminal deadlock allowed by soundness, and documents the implementation's circular-term step. GLP main `37d31ca9` adds the focused A44 source regression. [PR #171](https://github.com/udi-shapiro/Grassroots-Audit/pull/171), head `afcd9046`, preserves GLP #19’s dated answer and the independent paper/source verification. No Dart executable was available, so the new A44 and aggregate suite were not rerun. After independent review, merge the exact head and close [#31](https://github.com/udi-shapiro/Grassroots-Audit/issues/31). [Stage record](../../stages/128-pr171-tglp-runtime-reconciliation-20261126.json)

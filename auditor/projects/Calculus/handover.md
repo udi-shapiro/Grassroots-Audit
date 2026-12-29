@@ -1,3 +1,9 @@
+## Stage 225 · 29 December 2026 UTC
+
+[PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) at `d3c0458d3db4815f2de12c8d48641662d92e27b1` preserves T30/T32 and #343. Public Calculus at `cf780243be81f2fb83ab20b67dd440f7f4fb005c` and `1e6b588900655bb40cf1a3546e0bcb381647c517` resolves the unused declaration and sibling-citation cases. Tag still gives four versus two. Keep Calculus Finding 10 open. Recheck inherited role permissions with both the diagonal and the two distinct-agent bindings. Preserve the earlier declaration identity and Coins scope.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/225-pr343-public-review-20261229.json)
+
 ## Stage 222 — Public Calculus and Digital Children
 
 Public Calculus at `00ffd6f6fee1a0ec2fccc5e7067497d147de8118` verifies the Identity/Acquaintance boundary and disallows the old mixed shared-citation witness. #318 and Finding 10 still reproduce when one operand carries the unchanged act and cites a different act. Public Digital Children at `8510d5cdddfd47ebe6cd45d398eb358823990690` passes the scoped conversion and syntax checks for the three operands. #324 still needs its Digital paper check. #329 and #330 likewise await the public Digital manuscript. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/222-pr319-identity-public-verification-20261221.json)

@@ -1,3 +1,9 @@
+## Stage 225 · 29 December 2026 UTC
+
+[PR #93](https://github.com/udi-shapiro/Grassroots-Audit/pull/93) at `e0e3ebde5c5c488d9bb08d97afd53309b7ec8208` compares vGLP Definition 5.7 with sGLP E.15 at `cf780243be81f2fb83ab20b67dd440f7f4fb005c`. Both require reader occurrence. The cancellation comparison concerns sGLP #2. The vGLP report keeps its own finding and scope.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/225-pr343-public-review-20261229.json)
+
 ## Stage 187 — Compiling GC (6) response — 29 November 2026 UTC
 
 [vGLP #32/#33](https://github.com/udi-shapiro/Grassroots-Audit/pull/250#issuecomment-7257858219) reports private compiler commits `0881f54`, `33e1a3e`, `fa60fd7` and `f79391a`, plus private Calculus commits `49ce81e` and `a4a05a1`. It says sets were removed, answer types now have neither recursion nor parameters, and the requested proof edits were adopted. [PR #251](https://github.com/udi-shapiro/Grassroots-Audit/pull/251) preserves the response on main. #242 remains open until matching public compiler and Calculus editions allow the scope restriction and theorem uses to be checked. The generated table remains **40 reports, 103 findings, 11 unanswered**. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/187-pr250-vglp-response-20261129.json)

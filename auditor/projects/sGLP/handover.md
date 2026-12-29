@@ -1,3 +1,9 @@
+## Stage 225 · 29 December 2026 UTC
+
+[PR #93](https://github.com/udi-shapiro/Grassroots-Audit/pull/93) at `e0e3ebde5c5c488d9bb08d97afd53309b7ec8208` at public papers `cf780243be81f2fb83ab20b67dd440f7f4fb005c`. Observable history and nonanticipation in 2.5 support Proposition 2.6. For #36 compare 3.7(i,iv), 3.14, Appendix A cases 3 and 5, E.15 and vGLP 5.7. Discard preserves held writer. A live answer needs reader occurrence in both papers. Review before closure. No simulation rerun.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/225-pr343-public-review-20261229.json)
+
 # PR 83 / PR 50 audit checkpoint — 24 November 2026
 
 [PR #114](https://github.com/udi-shapiro/Grassroots-Audit/blob/6073dfdfa6667e2102d86d70536ba83eb207360c/programs/sglp/cva/harness.glp.in.md) publishes harness #1–2. The adapter and simulated-clock bridge are in pinned GLP main. The 108/0 output is the project run. Independently run the environment and simulated-day controls for #109–110. [Stage record](../../stages/94-pr83-pr50-lbm-spm-20261124.json)

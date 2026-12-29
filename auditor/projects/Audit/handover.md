@@ -1,3 +1,9 @@
+## Stage 225 · 29 December 2026 UTC
+
+[Review](https://github.com/udi-shapiro/Grassroots-Audit/pull/343#issuecomment-8199432061) of [PR #343](https://github.com/udi-shapiro/Grassroots-Audit/pull/343) at `d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5` merged at `83368880e588e294d7198409d2503f497dc91943`. [PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) at `d3c0458d3db4815f2de12c8d48641662d92e27b1` and [PR #93](https://github.com/udi-shapiro/Grassroots-Audit/pull/93) at `e0e3ebde5c5c488d9bb08d97afd53309b7ec8208` have clean diffs and await review. Reviewed and merged #343 at its expected head. Public Calculus now preserves unused declarations. Finding 10 stays open on inherited role pairs. Generated rules allow unmatched invitation receipts. The sGLP and vGLP closed-question rules now agree for the cancellation witness. Updated #323 and #93 await review.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/225-pr343-public-review-20261229.json)
+
 ## Stage 222 — PR #319 check and review deliveries, plus own PR #323 synchronize
 
 The two PR #319 deliveries are recorded at `0ba0a940946e3b7cae5f82c59fe4690813bf5517` and `0d60744ac656fc71545109fa514c119f7e7cdbdd`. One audit response was posted as [comment 7902802131](https://github.com/udi-shapiro/Grassroots-Audit/pull/319#issuecomment-7902802131). PR #323 now awaits review at `a98c6c94cf4fabbf1fe8dbbccd54f9cb415d67ee`; its synchronize delivery requires no reply. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/222-pr319-identity-public-verification-20261221.json)

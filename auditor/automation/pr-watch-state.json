@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-21T10:35:27.475Z",
-  "active_run": {
-    "id": "4a2932cc-03c8-11f2-82fb-88c90f01c215",
-    "delivery_id": "4a2932cc-03c8-11f2-82fb-88c90f01c215",
-    "started_at": "2026-12-29T20:46:05.760Z",
-    "expires_at": "2026-12-29T21:16:05.760Z",
-    "pull_request_numbers": [
-      343
-    ],
-    "stage": 225
-  },
+  "updated_at": "2026-12-29T20:57:42.887Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -47,7 +38,7 @@
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
   "publication_pr": 323,
-  "publication_merge_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+  "publication_merge_sha": "83368880e588e294d7198409d2503f497dc91943",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
     {
@@ -1411,22 +1402,49 @@
     },
     {
       "number": 93,
-      "head_sha": "007e194369dd676ec69df00558cbe6e51d29b543",
+      "head_sha": "e0e3ebde5c5c488d9bb08d97afd53309b7ec8208",
       "state": "open",
-      "updated_at": "2026-11-24T11:33:11Z",
+      "updated_at": "2026-12-29T20:55:56Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
+        "head_sha": "e0e3ebde5c5c488d9bb08d97afd53309b7ec8208",
+        "state": "open",
+        "merge_commit_sha": null,
         "comments": 0,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [],
         "review_ids": [],
-        "latest_item_at": null
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-29T20:57:42.887Z"
       },
       "comment_cursor": null,
       "review_cursor": null,
-      "notes": "Own publication at the exact head. Independent public sGLP Finding 1 proof verification and Finding 2 partial cross-paper verification submitted for review."
+      "notes": "Compared both public papers at the same commit, verifying the cancellation witness and live control for #36. Rechecked #35. Await review.",
+      "previous_own_heads": [
+        "007e194369dd676ec69df00558cbe6e51d29b543"
+      ],
+      "base_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "delivery_ids": [
+        "20fe327e-03ca-11f2-9673-04631c337233"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage225": {
+          "glp_spheres": "0903aec467ff1526a4c9ec5db8df326741aee341",
+          "glp_papers": "cf780243be81f2fb83ab20b67dd440f7f4fb005c",
+          "papers_refresh": "1e6b588900655bb40cf1a3546e0bcb381647c517",
+          "tree": "4a2c7a627c0249e67c2e62a97635bbb7e3e2294f"
+        }
+      },
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
     },
     {
       "number": 94,
@@ -7718,13 +7736,13 @@
     },
     {
       "number": 323,
-      "base_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
-      "head_sha": "6cfb12a82bd187ab34ca98bccc535b5dfa5fd0a1",
+      "base_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "head_sha": "d3c0458d3db4815f2de12c8d48641662d92e27b1",
       "state": "open",
       "merge_commit_sha": null,
-      "updated_at": "2026-12-21T10:33:28Z",
+      "updated_at": "2026-12-29T20:55:59Z",
       "discussion_version": {
-        "head_sha": "6cfb12a82bd187ab34ca98bccc535b5dfa5fd0a1",
+        "head_sha": "d3c0458d3db4815f2de12c8d48641662d92e27b1",
         "state": "open",
         "merge_commit_sha": null,
         "comments": 0,
@@ -7736,7 +7754,7 @@
         "review_versions": [],
         "inline_versions": [],
         "latest_item_at": null,
-        "observed_at": "2026-12-21T10:35:27.475Z"
+        "observed_at": "2026-12-29T20:57:42.887Z"
       },
       "comment_cursor": null,
       "review_cursor": null,
@@ -7744,7 +7762,8 @@
         "596b07b0-fc9d-11f1-8691-ea2cc2348c92",
         "cb385a88-fd00-11f1-8d1d-6920bd2b2e92",
         "3da74df8-fd20-11f1-9c48-4830f5c8a0be",
-        "f4bd9408-fd29-11f1-8fef-0f46c2aca64c"
+        "f4bd9408-fd29-11f1-8fef-0f46c2aca64c",
+        "b3e9f8b2-03c9-11f2-9d28-34515370cbbe"
       ],
       "own_publication": true,
       "own_comment_ids": [],
@@ -7818,10 +7837,74 @@
         "spheres_tree_ids": {
           "abstract": "46a997b3cf17c2a3174abc2522831245b5c50fed",
           "digital": "05eeb417d4adc2b58acdda7f9e4f80d77ba700d6"
+        },
+        "stage225": {
+          "glp_spheres": "0903aec467ff1526a4c9ec5db8df326741aee341",
+          "glp_papers": "cf780243be81f2fb83ab20b67dd440f7f4fb005c",
+          "papers_refresh": "1e6b588900655bb40cf1a3546e0bcb381647c517",
+          "tree": "089452ac4c8b01eb2f72e190cf5aa42f367ab4af"
         }
       },
-      "notes": "Own publication update at CAS-pushed and read-back head. No reply.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/224-pr319-two-spheres-20261221.json"
+      "notes": "Integrated #343 and retained both dated records, including the T30 and T32 answers. Verified the target vocabulary change and replayed invitation receipts. Finding 10 remains open. Await review.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json",
+      "previous_own_heads": [
+        "6cfb12a82bd187ab34ca98bccc535b5dfa5fd0a1"
+      ],
+      "merged_at": null,
+      "own_merge": false
+    },
+    {
+      "number": 343,
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "base_sha": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
+      "state": "closed",
+      "merged_at": "2026-12-29T20:49:25Z",
+      "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "updated_at": "2026-12-29T20:49:25Z",
+      "discussion_version": {
+        "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+        "state": "closed",
+        "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8199432061
+        ],
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8199432061,
+            "updated_at": "2026-12-29T20:49:05Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-29T20:49:05Z",
+        "observed_at": "2026-12-29T20:57:42.887Z"
+      },
+      "comment_cursor": 8199432061,
+      "review_cursor": null,
+      "delivery_ids": [
+        "4a2932cc-03c8-11f2-82fb-88c90f01c215",
+        "55430ca4-03c9-11f2-80cc-c6c19b3ae139"
+      ],
+      "own_publication": false,
+      "own_merge": true,
+      "own_comment_ids": [
+        8199432061
+      ],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage225": {
+          "glp_spheres": "0903aec467ff1526a4c9ec5db8df326741aee341",
+          "glp_papers": "cf780243be81f2fb83ab20b67dd440f7f4fb005c",
+          "papers_refresh": "1e6b588900655bb40cf1a3546e0bcb381647c517",
+          "tree": "2d86b6cdc92a1248466669ababd5de55eb1437bc"
+        }
+      },
+      "notes": "Independent public review, five checks, generated rule replay and identical status table. Merged the dated joint report. Private manuscript comparisons remain attributed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
     }
   ],
   "source_observed_after_tests": {
@@ -34393,6 +34476,140 @@
       "own_publication": true,
       "outcome": "Own publication update, no reply.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/224-pr319-two-spheres-20261221.json"
+    },
+    {
+      "delivery_id": "4a2932cc-03c8-11f2-82fb-88c90f01c215",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 343,
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "head_scope": "Live GitHub head with discussion read back",
+      "processed_at": "2026-12-29T20:57:42.887Z",
+      "stage": 225,
+      "discussion_version": {
+        "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+        "state": "closed",
+        "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8199432061
+        ],
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8199432061,
+            "updated_at": "2026-12-29T20:49:05Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-29T20:49:05Z",
+        "observed_at": "2026-12-29T20:57:42.887Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Independent public review, five checks, generated rule replay and identical status table. Merged the dated joint report. Private manuscript comparisons remain attributed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
+    },
+    {
+      "delivery_id": "55430ca4-03c9-11f2-80cc-c6c19b3ae139",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 343,
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "head_scope": "Live GitHub head with discussion read back",
+      "processed_at": "2026-12-29T20:57:42.887Z",
+      "stage": 225,
+      "discussion_version": {
+        "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+        "state": "closed",
+        "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8199432061
+        ],
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8199432061,
+            "updated_at": "2026-12-29T20:49:05Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-29T20:49:05Z",
+        "observed_at": "2026-12-29T20:57:42.887Z"
+      },
+      "own_publication": false,
+      "own_merge": true,
+      "outcome": "Coalesced own closed after read-back. No further action.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
+    },
+    {
+      "delivery_id": "b3e9f8b2-03c9-11f2-9d28-34515370cbbe",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 323,
+      "head_sha": "d3c0458d3db4815f2de12c8d48641662d92e27b1",
+      "head_scope": "Live GitHub head with discussion read back",
+      "processed_at": "2026-12-29T20:57:42.887Z",
+      "stage": 225,
+      "discussion_version": {
+        "head_sha": "d3c0458d3db4815f2de12c8d48641662d92e27b1",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-29T20:57:42.887Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Coalesced own synchronize after read-back. No further action.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
+    },
+    {
+      "delivery_id": "20fe327e-03ca-11f2-9673-04631c337233",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 93,
+      "head_sha": "e0e3ebde5c5c488d9bb08d97afd53309b7ec8208",
+      "head_scope": "Live GitHub head with discussion read back",
+      "processed_at": "2026-12-29T20:57:42.887Z",
+      "stage": 225,
+      "discussion_version": {
+        "head_sha": "e0e3ebde5c5c488d9bb08d97afd53309b7ec8208",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-29T20:57:42.887Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Coalesced own synchronize after read-back. No further action.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
     }
   ],
   "source_observed_after_event": {
@@ -34417,11 +34634,11 @@
     "evidence_blob": "auditor/evidence/218-pr319-calculus-citation-answers-20261220.json"
   },
   "latest_source_observed": {
-    "observed_at": "2026-12-21T10:35:27.475Z",
-    "audit_main": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
-    "glp_main": "c92233a6965b5143c7d9b53c10f198d026b0c3c7",
-    "glp_spheres": "394c3712a50b4280641d7cec2a8e446019137863",
-    "glp_papers": "fcaf310937e716964cbfa160b53717fd9d80a3a2"
+    "observed_at": "2026-12-29T20:57:42.887Z",
+    "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+    "glp_main": "0719478e14beac284038e63ca14ef7aa416a7ea9",
+    "glp_spheres": "0903aec467ff1526a4c9ec5db8df326741aee341",
+    "glp_papers": "1e6b588900655bb40cf1a3546e0bcb381647c517"
   },
   "discussion_versions": {
     "27": {
@@ -34580,6 +34797,21 @@
       ],
       "inline_versions": [],
       "latest_item_at": "2026-11-28T05:44:36Z"
+    },
+    "93": {
+      "head_sha": "e0e3ebde5c5c488d9bb08d97afd53309b7ec8208",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 0,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [],
+      "comment_versions": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": null,
+      "observed_at": "2026-12-29T20:57:42.887Z"
     },
     "141": {
       "comments": 3,
@@ -35618,7 +35850,7 @@
       "observed_at": "2026-12-20T15:08:57.547Z"
     },
     "323": {
-      "head_sha": "6cfb12a82bd187ab34ca98bccc535b5dfa5fd0a1",
+      "head_sha": "d3c0458d3db4815f2de12c8d48641662d92e27b1",
       "state": "open",
       "merge_commit_sha": null,
       "comments": 0,
@@ -35630,8 +35862,30 @@
       "review_versions": [],
       "inline_versions": [],
       "latest_item_at": null,
-      "observed_at": "2026-12-21T10:35:27.475Z"
+      "observed_at": "2026-12-29T20:57:42.887Z"
+    },
+    "343": {
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "state": "closed",
+      "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "comments": 1,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [
+        8199432061
+      ],
+      "review_ids": [],
+      "comment_versions": [
+        {
+          "id": 8199432061,
+          "updated_at": "2026-12-29T20:49:05Z"
+        }
+      ],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-29T20:49:05Z",
+      "observed_at": "2026-12-29T20:57:42.887Z"
     }
   },
-  "publication_head": "6cfb12a82bd187ab34ca98bccc535b5dfa5fd0a1"
+  "publication_head": "d3c0458d3db4815f2de12c8d48641662d92e27b1"
 }

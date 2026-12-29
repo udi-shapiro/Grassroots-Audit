@@ -1,3 +1,9 @@
+## Stage 225 · 29 December 2026 UTC
+
+[PR #323](https://github.com/udi-shapiro/Grassroots-Audit/pull/323) at `d3c0458d3db4815f2de12c8d48641662d92e27b1` records the ten-contract generation and replay at spheres `0903aec467ff1526a4c9ec5db8df326741aee341`. Two receipts, one release, one stranded receipt. For Rendezvous check receipt lifetime, pre-registration policy, a visible clock at the deadline and serial freshness. Check standing request cancellation on closing and loss of range.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/225-pr343-public-review-20261229.json)
+
 ## Stage 222 — Directory, Rendezvous and Encounters
 
 At public spheres `8510d5cdddfd47ebe6cd45d398eb358823990690`, both Supply bodies check registration and generate with the required inputs. Encounter and Acquaint now have different effects. Verify withdrawal on Close separately. The fixed functional clock still blocks repeated Reach with one permission. Review this residual with GNA and Maths. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/222-pr319-identity-public-verification-20261221.json)
