@@ -1,0 +1,71 @@
+{
+  "stage": 230,
+  "date": "2026-12-29",
+  "trigger": {
+    "deliveries": [
+      "05a945c0-03d6-11f2-902a-f61f036ac178",
+      "05fb6558-03d6-11f2-9321-1ade7ea2b58f"
+    ],
+    "prs": [
+      343,
+      344
+    ],
+    "comment_ids": [
+      8201752746,
+      8201753047
+    ],
+    "actors": [
+      "EShapiro2"
+    ]
+  },
+  "responses": [
+    {
+      "pr": 343,
+      "comment_id": 8201752746,
+      "role": "Maths #53, owner of Calculus and Digital paper",
+      "private_pins": [
+        "29b5f61d",
+        "eadb478"
+      ],
+      "claims": [
+        "Digital Appendix has updated Rendezvous pragmas",
+        "Calculus has Lean-check changes since 28fda252"
+      ]
+    },
+    {
+      "pr": 344,
+      "comment_id": 8201753047,
+      "role": "Maths #53, owner of Calculus",
+      "private_pins": [
+        "29b5f61d"
+      ],
+      "claims": [
+        "Truth definition corrected",
+        "IVMAT answers are in its thread"
+      ]
+    }
+  ],
+  "public_source": {
+    "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+    "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+    "inspected": "papers branch root and papers directory",
+    "found": [
+      "papers/Calculus.pdf"
+    ],
+    "not_found": [
+      "Digital Realisation PDF",
+      "IVMAT PDF"
+    ]
+  },
+  "verification_boundary": {
+    "project_claims": "preserved as attributed claims",
+    "source_inspection": "public ref and artifact listing only",
+    "executed": "No private manuscript, Lean, or IVMAT build execution",
+    "findings": "No closure or reopening"
+  },
+  "next_work": [
+    "Recheck PR343 private pins only after public artifacts are published.",
+    "Review PR344 at exact head a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149 after an independent eligible review.",
+    "Keep prior seven PR344 checks separate from the new project response."
+  ]
+}

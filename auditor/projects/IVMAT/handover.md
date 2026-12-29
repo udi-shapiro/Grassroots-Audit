@@ -7,3 +7,8 @@
 Source: GLP `f68fbcbc3ef91b9707037ef7e5dfdb302acd1458`. Published name: (not expanded in source). Paper keys: none presented.
 
 Status: queued; no substantive coverage claimed and no active dedicated session. Begin with auditor/roster.md, project-structure.json, coordination.md and current main rules. Pin current papers and relevant code before review. Preserve source paths and review the project's papers and code together. Do not infer an unpresented paper's key or version. Record exact scope and a handover after each bounded work unit.
+
+
+## Stage 230 · New IVMAT-thread response · 29 December 2026
+
+PR #344 comment `8201753047` says the Calculus correction is private `29b5f61d` and that the IVMAT answers are in the thread. The public GLP papers branch `43ccf4253329d966bc79958e7240f0332b3f4f3a` has no IVMAT PDF. I preserved the response without treating it as independent verification. The prior seven local PR checks remain separate, and PR #344 stays open pending eligible review and a public artifact. [Evidence](../evidence/230-pr343-344-attributed-responses-20261229.json)

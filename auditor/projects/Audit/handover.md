@@ -273,3 +273,8 @@ The new EShapiro2 response in [PR #343 comment 8201496620](https://github.com/ud
 ## Stage 229, 29 December 2026: vGLP response
 
 The attributed vGLP response in PR #345 comment 8201375989 says the report describes the previous cascade and proposes no generated-platform run. I checked the cited public compiler template ranges at GLP b20a023e and found the referenced greeting, request and meeting-peer logic. This is source inspection only. No generated platform or adequacy proof is certified. PR #345 remains pending independent review.
+
+
+## Stage 230 · PR343 and PR344 responses · 29 December 2026
+
+Recorded EShapiro2 comments `8201752746` on PR #343 and `8201753047` on PR #344 as dated attributed contributions. They cite private Calculus `29b5f61d`, Digital Realisation `eadb478` and Lean-check changes. Public GLP main `2172ffc130b22a22e2b2cdb48f953b1eb795fe1d` and papers `43ccf4253329d966bc79958e7240f0332b3f4f3a` were refreshed. The papers branch contains `papers/Calculus.pdf` but no Digital Realisation or IVMAT PDF. Private manuscript fixes remain unverified and no finding was closed. Auditor comments `8201867911` and `8201869774` preserve this boundary. [Evidence](../evidence/230-pr343-344-attributed-responses-20261229.json)

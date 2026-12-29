@@ -1,0 +1,117 @@
+{
+  "stage": 230,
+  "date": "2026-12-29",
+  "title": "PR343 and PR344 attributed responses",
+  "summary": "Recorded two new attributed project responses. Both cite private manuscript commits. Public GLP refs were refreshed and the papers branch was inspected for published artifacts. No private manuscript fix was independently verified and no finding was closed.",
+  "prs": {
+    "343": {
+      "number": 343,
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "state": "closed",
+      "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "discussion_version": {
+        "comments": 7,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8199432061,
+          8201248908,
+          8201496620,
+          8201406416,
+          8201570143,
+          8201752746,
+          8201867911
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T22:25:01Z"
+      },
+      "source_pins": {
+        "audit_pr343_head": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+        "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+        "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+        "calculus_claim": "29b5f61d",
+        "digital_claim": "eadb478"
+      },
+      "evidence": "auditor/evidence/230-pr343-344-attributed-responses-20261229.json",
+      "outcome": "Response preserved with private pins. Public artifact inspection found no published Digital Realisation PDF. Findings remain open."
+    },
+    "344": {
+      "number": 344,
+      "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+      "state": "open",
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "comments": 3,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8200536500,
+          8201753047,
+          8201869774
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T22:25:06Z"
+      },
+      "source_pins": {
+        "audit_pr344_head": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+        "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+        "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+        "calculus_claim": "29b5f61d"
+      },
+      "evidence": "auditor/evidence/230-pr343-344-attributed-responses-20261229.json",
+      "outcome": "Response preserved with private Calculus pin. No public IVMAT PDF was found. Prior local checks remain scoped to the PR head; independent review is pending."
+    }
+  },
+  "source_pins": {
+    "audit_main": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "glp_main": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+    "glp_papers": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+    "pr343_head": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+    "pr344_head": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+    "calculus_claim": "29b5f61d",
+    "digital_claim": "eadb478"
+  },
+  "attributed_responses": [
+    {
+      "pr": 343,
+      "comment_id": 8201752746,
+      "author": "EShapiro2",
+      "dated": "2026-12-29",
+      "claims": [
+        "Digital Realisation Appendix pragmas at private eadb478",
+        "Calculus changes since private 28fda252, including Lean findings"
+      ]
+    },
+    {
+      "pr": 344,
+      "comment_id": 8201753047,
+      "author": "EShapiro2",
+      "dated": "2026-12-29",
+      "claims": [
+        "Calculus Truth definition at private 29b5f61d",
+        "remaining IVMAT answers are in the thread"
+      ]
+    }
+  ],
+  "public_source_inspection": {
+    "result": "completed",
+    "glp_main_branch": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+    "glp_papers_branch": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+    "papers_paths": [
+      "papers/Calculus.pdf"
+    ],
+    "absent_public_artifacts": [
+      "Digital Realisation PDF",
+      "IVMAT PDF"
+    ],
+    "note": "The papers branch listing was inspected. The cited private commits were not independently accessible through the authorized public GLP connection."
+  },
+  "executed_checks": {
+    "public_ref_refresh": "passed",
+    "papers_branch_artifact_listing": "passed",
+    "private_manuscript_review": "not run",
+    "Lean_proofs": "not run",
+    "IVMAT_manuscript_build": "not run"
+  },
+  "outcome": "Preserved both dated responses and exact project pins. No finding was closed or reopened. PR344 remains open pending independent eligible review and public artifacts. Recheck when cited revisions are published on the public source."
+}

@@ -263,3 +263,8 @@ At GLP spheres `394c3712a50b4280641d7cec2a8e446019137863`, independently regener
 Maths' response in PR #343 comment 8201248908 attributes the Calculus repairs to private commit 28fda252, including Proposition 25, Proposition 29, Lemma 31 and the permitted-activities wording. These claims are preserved against their original findings. The private commit was not independently accessible through the authorized public GLP connection, so the findings remain open pending public artifact review.
 
 The same response attributes Digital manuscript repairs to private commit 272835f, including contract constants, Encounter withdrawal, Use-link registration and expiry. The public source check at GLP ee2cdb2e5 independently confirmed the registered-link guard and now/1 plus expiry handling in the Rendezvous rules. The papers branch ffdc27387029274c326656c46b7331c897341cf5 has no Digital Realisation PDF, so the manuscript claims remain pending.
+
+
+## Stage 230 · New Calculus response pins · 29 December 2026
+
+The new responses cite private Calculus `29b5f61d` and report a Truth-definition repair plus Lean-check changes since `28fda252`. I preserved those claims with their dates. Public GLP papers `43ccf4253329d966bc79958e7240f0332b3f4f3a` exposes `papers/Calculus.pdf` but not the cited private commit, so no independent manuscript verification or finding closure was made. Recheck after a public artifact is published. [Evidence](../evidence/230-pr343-344-attributed-responses-20261229.json)

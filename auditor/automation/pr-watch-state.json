@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-29T22:20:00Z",
-  "active_run": {
-    "delivery_id": "05a945c0-03d6-11f2-902a-f61f036ac178",
-    "started_at": "2026-12-29T22:22:30Z",
-    "owner": "Grassroots GPT auditor",
-    "event_type": "issue_comment",
-    "pr_number": 343
-  },
+  "updated_at": "2026-12-29T22:25:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -7866,9 +7860,9 @@
       "state": "closed",
       "merged_at": "2026-12-29T20:49:25Z",
       "merge_commit_sha": "83368880e588e294d7198409d2503f497dc91943",
-      "updated_at": "2026-12-29T22:15:00Z",
+      "updated_at": "2026-12-29T22:25:00Z",
       "discussion_version": {
-        "comments": 5,
+        "comments": 7,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -7876,12 +7870,14 @@
           8201248908,
           8201496620,
           8201406416,
-          8201570143
+          8201570143,
+          8201752746,
+          8201867911
         ],
         "review_ids": [],
-        "latest_item_at": "2026-12-29T20:49:05Z"
+        "latest_item_at": "2026-12-29T22:25:01Z"
       },
-      "comment_cursor": 8201570143,
+      "comment_cursor": 8201867911,
       "review_cursor": null,
       "delivery_ids": [
         "4a2932cc-03c8-11f2-82fb-88c90f01c215",
@@ -7890,14 +7886,16 @@
         "307f0df0-03d3-11f2-8698-faafff592d4a",
         "94076092-03d4-11f2-8cc7-c095cc7e4944",
         "12d90bec-03d4-11f2-96f7-20a158a86402",
-        "fd6b6eb6-03d4-11f2-9a97-c216c16e8026"
+        "fd6b6eb6-03d4-11f2-9a97-c216c16e8026",
+        "05a945c0-03d6-11f2-902a-f61f036ac178"
       ],
       "own_publication": false,
       "own_merge": true,
       "own_comment_ids": [
         8199432061,
         8201406416,
-        8201570143
+        8201570143,
+        8201867911
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -7906,10 +7904,14 @@
           "glp_papers": "cf780243be81f2fb83ab20b67dd440f7f4fb005c",
           "papers_refresh": "1e6b588900655bb40cf1a3546e0bcb381647c517",
           "tree": "2d86b6cdc92a1248466669ababd5de55eb1437bc"
-        }
+        },
+        "glp_main_current": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+        "glp_papers_current": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+        "calculus_claim": "29b5f61d",
+        "digital_claim": "eadb478"
       },
-      "notes": "Own comment 8201570143 coalesced as already-recorded publication activity. No new project evidence and no reply loop.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
+      "notes": "Recorded attributed response 8201752746 and auditor boundary comment 8201867911. Private Calculus and Digital commits remain unverified. Public papers branch has Calculus.pdf but no Digital Realisation PDF. No finding closed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/230-pr343-344-attributed-responses-20261229.json"
     },
     {
       "number": 344,
@@ -7918,38 +7920,30 @@
       "state": "open",
       "merged_at": null,
       "merge_commit_sha": null,
-      "updated_at": "2026-12-29T21:31:51Z",
+      "updated_at": "2026-12-29T22:25:00Z",
       "discussion_version": {
-        "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
-        "state": "open",
-        "merge_commit_sha": null,
-        "comments": 1,
+        "comments": 3,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
-          8200536500
+          8200536500,
+          8201753047,
+          8201869774
         ],
         "review_ids": [],
-        "comment_versions": [
-          {
-            "id": 8200536500,
-            "updated_at": "2026-12-29T21:31:51Z"
-          }
-        ],
-        "review_versions": [],
-        "inline_versions": [],
-        "latest_item_at": "2026-12-29T21:31:51Z",
-        "observed_at": "2026-12-29T21:34:53.970Z"
+        "latest_item_at": "2026-12-29T22:25:06Z"
       },
-      "comment_cursor": 8200536500,
+      "comment_cursor": 8201869774,
       "review_cursor": null,
       "delivery_ids": [
         "997334c6-03ce-11f2-8525-f4f1d512189d",
-        "42c89f7a-03cf-11f2-88ad-9580808f2c57"
+        "42c89f7a-03cf-11f2-88ad-9580808f2c57",
+        "05fb6558-03d6-11f2-9321-1ade7ea2b58f"
       ],
       "own_publication": false,
       "own_comment_ids": [
-        8200536500
+        8200536500,
+        8201869774
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -7961,10 +7955,13 @@
         "vGLP_pdf": "072625c8ce8f583e183c5585ebaaaf488057282f",
         "compiler_text": "3df23aec76b24f30882a344a6de3ed61778cfb82",
         "compiler_voters": "aebffb880de6f5235ce97a4c409cd4ac46023fcc",
-        "body_kernels": "03d49dad7b91cff5cbaaa04f574cd9566b1ddadb"
+        "body_kernels": "03d49dad7b91cff5cbaaa04f574cd9566b1ddadb",
+        "glp_main_current": "2172ffc130b22a22e2b2cdb48f953b1eb795fe1d",
+        "glp_papers_current": "43ccf4253329d966bc79958e7240f0332b3f4f3a",
+        "calculus_claim": "29b5f61d"
       },
-      "notes": "Reviewed the dated IVMAT submission. All seven focused checks passed. Automatic approval review rejected the expected-head merge for lack of an independent eligible review. PR open. Preserve the five local identifiers.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json"
+      "notes": "Recorded attributed response 8201753047 and auditor boundary comment 8201869774. No public IVMAT PDF or private Calculus artifact was available through the authorized public source. Prior local checks remain scoped to the PR head; PR open pending review.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/230-pr343-344-attributed-responses-20261229.json"
     },
     {
       "number": 345,
@@ -36220,8 +36217,11 @@
   "publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
   "latest_publication_pr": 354,
   "latest_publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
-  "evidence_latest": "auditor/evidence/227-pr343-response-public-boundary-20261229.json",
+  "evidence_latest": "auditor/evidence/230-pr343-344-attributed-responses-20261229.json",
   "next_work": [
-    "Review audit publication PR #346 at be9e0b7c6ae783846ca40e5f7a0861a4b662bdf0 before merge."
+    "Recheck PR #343's Calculus and Digital pins when public artifacts are published.",
+    "Obtain an independent eligible review of PR #344 at exact head a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149.",
+    "Review PR #345 at exact head 599c3d84f176a198f9c0653c4babb6afde9116d4 before merge.",
+    "Review audit publication PR #346 against current main 799a8879d4cb113cb0d27d32533774ade83cc25f."
   ]
 }
