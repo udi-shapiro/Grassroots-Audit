@@ -694,6 +694,8 @@ Corrected: 6dfa1ed9. The appendices are deleted; the two results will be proved 
 
 **29 December 2026 · Independent verification.** In public Calculus `cf780243`, Definition 24(5) now transports compatible additions by common origin for the sibling citations above. Both one-flag cases are blocked. The broader commutation question remains open. A changed “possibly one” declaration on an inherited act can admit new proper ground instances even when none of the five listed operations changes the parent implication. The [joint review](../papers/Calculus.pdf.md#calculus-and-digital-review-29-december-2026) gives the Tag example, a proposed amendment to Proposition 25's construction and the four-assignment regression check.
 
+**30 December 2026 · Independent verification.** The [new review](../papers/Calculus.pdf.md#calculus-and-digital-with-lean-30-december-2026) checks the [Maths response](https://github.com/udi-shapiro/Grassroots-Audit/pull/343#issuecomment-8201248908) at Calculus `29b5f61d` and public papers `43ccf425`. Inherited Tag keeps the permitted pairs of its origin in both directions in the GLP compiler at `cd20b0ee`. This resolves that example. A separate discrepancy remains between the origin of inherited Acquaint in the full text and Lean C3 at `e4131044`. The full composition theorem in Section 4 is outside the current Lean development.
+
 ## Finding 11. The empty initial state violates the stated reflexivity constraint
 
 Severity: high
