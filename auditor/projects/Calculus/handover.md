@@ -276,3 +276,7 @@ The IVMAT owner cites private Calculus `29b5f61d` for the Truth-definition corre
 ## Stage 232 · PR355 follow-up review · 29 December 2026
 
 Own PR #355 adds a dated review section against Calculus `29b5f61d`, Digital `eadb478`, public papers `43ccf425` and spheres `cd20b0ee`. It records the inherited-Acquaint Lean C3 discrepancy and issuer self-presentation in Rendezvous as remaining follow-ups. The 161-line Python check script is preserved, while the PR-body test claims remain unrerun in this opening pass. [Evidence](../../evidence/232-pr355-opening-20261229.json)
+
+## Stage 233 · Public Rendezvous correction · 29 December 2026
+
+At public GLP branch `calculus-rendezvous` `3bc14f0f4268d0bee77d9488887748aa515716ec`, the Digital Rendezvous Use-link pragma now requires that Dave does not have the link registered for Bob. The contract verdict file marks Rendezvous, Anonymous Rendezvous, Anonymous Matching and Directory syntactically grassroots. This is a source-scope verification. The no-fault claim, compiler replay and remaining Lean C3 question stay open. [Evidence](../../evidence/233-pr355-rendezvous-response-20261229.json)

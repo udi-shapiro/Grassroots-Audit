@@ -1,0 +1,60 @@
+{
+  "stage": 233,
+  "date": "2026-12-29",
+  "title": "PR355 public Rendezvous correction",
+  "summary": "Recorded a new attributed response and independently inspected the cited public GLP correction. The Use link guard and four syntax verdict entries are verified at source scope. Broader no-fault, compiler, Lean and manuscript claims remain unexecuted.",
+  "prs": {
+    "355": {
+      "number": 355,
+      "head_sha": "c574813ede3d2139e53a7b554bb675284276d422",
+      "state": "open",
+      "discussion_version": {
+        "comments": 2,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8202354026,
+          8202411814
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T22:47:54Z"
+      },
+      "source_pins": {
+        "audit_pr355_head": "c574813ede3d2139e53a7b554bb675284276d422",
+        "glp_branch": "3bc14f0f4268d0bee77d9488887748aa515716ec",
+        "rendezvous_file": "calculus/digital/Rendezvous/logic-pragmas.txt",
+        "verdicts": "calculus/contracts/VERDICTS.txt"
+      },
+      "evidence": "auditor/evidence/233-pr355-rendezvous-response-20261229.json",
+      "outcome": "Public correction verified at source scope. PR remains open pending review."
+    }
+  },
+  "source_pins": {
+    "audit_pr355_head": "c574813ede3d2139e53a7b554bb675284276d422",
+    "glp_branch": "3bc14f0f4268d0bee77d9488887748aa515716ec",
+    "rendezvous_file": "calculus/digital/Rendezvous/logic-pragmas.txt",
+    "verdicts": "calculus/contracts/VERDICTS.txt"
+  },
+  "attributed_response": {
+    "comment_id": 8202354026,
+    "author": "EShapiro2",
+    "role": "Calculus T32",
+    "dated": "2026-12-29",
+    "claim": "Issuer self-presentation correction at public GLP branch 3bc14f0f"
+  },
+  "public_source_inspection": {
+    "result": "passed",
+    "assertions": [
+      "Use link guard contains Dave does not have Link registered for Bob",
+      "VERDICTS.txt marks Rendezvous, Anonymous Rendezvous, Anonymous Matching and Directory syntactically grassroots"
+    ]
+  },
+  "executed_checks": {
+    "source_fetch_and_inspection": "passed",
+    "no_fault_tools": "not run",
+    "compiler_replay": "not run",
+    "lean_build": "not run",
+    "digital_manuscript": "not inspected"
+  },
+  "outcome": "Correction recorded as source-scope verification. Remaining questions stay open."
+}
