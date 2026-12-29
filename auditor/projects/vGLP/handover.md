@@ -1,3 +1,7 @@
+## Stage 226 · 29 December 2026 UTC
+
+[Compiler report](https://github.com/udi-shapiro/Grassroots-Audit/pull/345) at `599c3d84f176a198f9c0653c4babb6afde9116d4` awaits review. GLP `b20a023e42ab3505335b9be0b6992869e4b2cc41`. Definition 5.16 explicitly requires computable finite eligible parts. Theorem 5.14 reserves answers for the person. Section 5.4 separates computing conditions from dispatch. Compiler text.glp 423–430, 519–538, 1287–1300 and 7876–7878 show the common check. voters.glp 40–51, 462–480 and 517–518 work per schema. Day input at text.glp 500–507 reads now/1, body_kernels.dart 590–595. These comparisons do not verify a manuscript fix. Run the generated meeting platform with a pending approval then an independent request and a late yes. Check both send orders and early input separately. Dart unavailable in this run. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/226-pr344-ivmat-cva-20261229.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json)
+
 ## Stage 225 · 29 December 2026 UTC
 
 [PR #93](https://github.com/udi-shapiro/Grassroots-Audit/pull/93) at `e0e3ebde5c5c488d9bb08d97afd53309b7ec8208` compares vGLP Definition 5.7 with sGLP E.15 at `cf780243be81f2fb83ab20b67dd440f7f4fb005c`. Both require reader occurrence. The cancellation comparison concerns sGLP #2. The vGLP report keeps its own finding and scope.

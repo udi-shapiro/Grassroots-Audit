@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-29T21:05:50.227Z",
-  "active_run": {
-    "id": "997334c6-03ce-11f2-8525-f4f1d512189d",
-    "delivery_id": "997334c6-03ce-11f2-8525-f4f1d512189d",
-    "started_at": "2026-12-29T21:30:55.942Z",
-    "expires_at": "2026-12-29T22:00:55.942Z",
-    "pull_request_numbers": [
-      344
-    ],
-    "stage": 226
-  },
+  "updated_at": "2026-12-29T21:34:53.970Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -46,7 +37,7 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 323,
+  "publication_pr": 345,
   "publication_merge_sha": "83368880e588e294d7198409d2503f497dc91943",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
@@ -7915,6 +7906,105 @@
       },
       "notes": "Independent public review, five checks, generated rule replay and identical status table. Merged the dated joint report. Private manuscript comparisons remain attributed.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
+    },
+    {
+      "number": 344,
+      "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+      "base_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "state": "open",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "updated_at": "2026-12-29T21:31:51Z",
+      "discussion_version": {
+        "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8200536500
+        ],
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8200536500,
+            "updated_at": "2026-12-29T21:31:51Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-29T21:31:51Z",
+        "observed_at": "2026-12-29T21:34:53.970Z"
+      },
+      "comment_cursor": 8200536500,
+      "review_cursor": null,
+      "delivery_ids": [
+        "997334c6-03ce-11f2-8525-f4f1d512189d"
+      ],
+      "own_publication": false,
+      "own_comment_ids": [
+        8200536500
+      ],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+        "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
+        "glp_papers": "72d4302a4c0eeaa48e8614e3bab5ca0b7cd3f834",
+        "papers_catalogue": "3391d5ab89a56143c5c504799fa7567eba5b3843",
+        "Calculus_pdf": "b5a6ba233b32f4a150ae9bb41598fb0f23850809",
+        "vGLP_pdf": "072625c8ce8f583e183c5585ebaaaf488057282f",
+        "compiler_text": "3df23aec76b24f30882a344a6de3ed61778cfb82",
+        "compiler_voters": "aebffb880de6f5235ce97a4c409cd4ac46023fcc",
+        "body_kernels": "03d49dad7b91cff5cbaaa04f574cd9566b1ddadb"
+      },
+      "notes": "Reviewed the dated IVMAT submission. All seven focused checks passed. Automatic approval review rejected the expected-head merge for lack of an independent eligible review. PR open. Preserve the five local identifiers.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json"
+    },
+    {
+      "number": 345,
+      "head_sha": "599c3d84f176a198f9c0653c4babb6afde9116d4",
+      "base_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "state": "open",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "updated_at": "2026-12-29T21:33:47Z",
+      "discussion_version": {
+        "head_sha": "599c3d84f176a198f9c0653c4babb6afde9116d4",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-29T21:34:53.970Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "88585af8-03cf-11f2-9bc0-853afc1c1043"
+      ],
+      "own_publication": true,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+        "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
+        "glp_papers": "72d4302a4c0eeaa48e8614e3bab5ca0b7cd3f834",
+        "papers_catalogue": "3391d5ab89a56143c5c504799fa7567eba5b3843",
+        "Calculus_pdf": "b5a6ba233b32f4a150ae9bb41598fb0f23850809",
+        "vGLP_pdf": "072625c8ce8f583e183c5585ebaaaf488057282f",
+        "compiler_text": "3df23aec76b24f30882a344a6de3ed61778cfb82",
+        "compiler_voters": "aebffb880de6f5235ce97a4c409cd4ac46023fcc",
+        "body_kernels": "03d49dad7b91cff5cbaaa04f574cd9566b1ddadb"
+      },
+      "notes": "Published the independent public CVA compiler comparison on a new branch off main. Await review. Coalesced own opening event.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json"
     }
   ],
   "source_observed_after_tests": {
@@ -34658,6 +34748,71 @@
       "own_merge": false,
       "outcome": "Skipped duplicate of the already-recorded auditor publication comment at the same head and discussion version. No reply posted.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/225-pr343-public-review-20261229.json"
+    },
+    {
+      "delivery_id": "997334c6-03ce-11f2-8525-f4f1d512189d",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 344,
+      "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+      "head_scope": "GitHub head and discussion read back",
+      "processed_at": "2026-12-29T21:34:53.970Z",
+      "stage": 226,
+      "discussion_version": {
+        "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8200536500
+        ],
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8200536500,
+            "updated_at": "2026-12-29T21:31:51Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-29T21:31:51Z",
+        "observed_at": "2026-12-29T21:34:53.970Z"
+      },
+      "own_publication": false,
+      "outcome": "Reviewed the dated IVMAT submission. All seven focused checks passed. Automatic approval review rejected the expected-head merge for lack of an independent eligible review. PR open. Preserve the five local identifiers.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json"
+    },
+    {
+      "delivery_id": "88585af8-03cf-11f2-9bc0-853afc1c1043",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 345,
+      "head_sha": "599c3d84f176a198f9c0653c4babb6afde9116d4",
+      "head_scope": "GitHub head and discussion read back",
+      "processed_at": "2026-12-29T21:34:53.970Z",
+      "stage": 226,
+      "discussion_version": {
+        "head_sha": "599c3d84f176a198f9c0653c4babb6afde9116d4",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-29T21:34:53.970Z"
+      },
+      "own_publication": true,
+      "outcome": "Published the independent public CVA compiler comparison on a new branch off main. Await review. Coalesced own opening event.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json"
     }
   ],
   "source_observed_after_event": {
@@ -34682,11 +34837,11 @@
     "evidence_blob": "auditor/evidence/218-pr319-calculus-citation-answers-20261220.json"
   },
   "latest_source_observed": {
-    "observed_at": "2026-12-29T20:57:42.887Z",
+    "observed_at": "2026-12-29T21:34:53.970Z",
     "audit_main": "83368880e588e294d7198409d2503f497dc91943",
-    "glp_main": "0719478e14beac284038e63ca14ef7aa416a7ea9",
+    "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
     "glp_spheres": "0903aec467ff1526a4c9ec5db8df326741aee341",
-    "glp_papers": "1e6b588900655bb40cf1a3546e0bcb381647c517"
+    "glp_papers": "72d4302a4c0eeaa48e8614e3bab5ca0b7cd3f834"
   },
   "discussion_versions": {
     "27": {
@@ -35933,7 +36088,44 @@
       "inline_versions": [],
       "latest_item_at": "2026-12-29T20:49:05Z",
       "observed_at": "2026-12-29T20:57:42.887Z"
+    },
+    "344": {
+      "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 1,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [
+        8200536500
+      ],
+      "review_ids": [],
+      "comment_versions": [
+        {
+          "id": 8200536500,
+          "updated_at": "2026-12-29T21:31:51Z"
+        }
+      ],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-29T21:31:51Z",
+      "observed_at": "2026-12-29T21:34:53.970Z"
+    },
+    "345": {
+      "head_sha": "599c3d84f176a198f9c0653c4babb6afde9116d4",
+      "state": "open",
+      "merge_commit_sha": null,
+      "comments": 0,
+      "reviews": 0,
+      "review_threads": 0,
+      "comment_ids": [],
+      "review_ids": [],
+      "comment_versions": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": null,
+      "observed_at": "2026-12-29T21:34:53.970Z"
     }
   },
-  "publication_head": "d3c0458d3db4815f2de12c8d48641662d92e27b1"
+  "publication_head": "599c3d84f176a198f9c0653c4babb6afde9116d4"
 }

@@ -1,0 +1,134 @@
+{
+  "stage": 226,
+  "date": "2026-12-29",
+  "title": "IVMAT manuscript review and public CVA compiler comparison",
+  "summary": "IVMAT is in preparation. Its seven manuscript models passed. The public vGLP compiler uses a shared known-or-sent check. A six-order model sent once per schedule, with three duplicates when approval bypassed the check.",
+  "prs": {
+    "344": {
+      "number": 344,
+      "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+      "base_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "state": "open",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "updated_at": "2026-12-29T21:31:51Z",
+      "discussion_version": {
+        "head_sha": "a7e4fe4b4a3f978f92c69f1fb6574d339ebb1149",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8200536500
+        ],
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8200536500,
+            "updated_at": "2026-12-29T21:31:51Z"
+          }
+        ],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-29T21:31:51Z",
+        "observed_at": "2026-12-29T21:34:53.970Z"
+      },
+      "comment_cursor": 8200536500,
+      "review_cursor": null,
+      "delivery_ids": [
+        "997334c6-03ce-11f2-8525-f4f1d512189d"
+      ],
+      "own_publication": false,
+      "own_comment_ids": [
+        8200536500
+      ],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+        "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
+        "glp_papers": "72d4302a4c0eeaa48e8614e3bab5ca0b7cd3f834",
+        "papers_catalogue": "3391d5ab89a56143c5c504799fa7567eba5b3843",
+        "Calculus_pdf": "b5a6ba233b32f4a150ae9bb41598fb0f23850809",
+        "vGLP_pdf": "072625c8ce8f583e183c5585ebaaaf488057282f",
+        "compiler_text": "3df23aec76b24f30882a344a6de3ed61778cfb82",
+        "compiler_voters": "aebffb880de6f5235ce97a4c409cd4ac46023fcc",
+        "body_kernels": "03d49dad7b91cff5cbaaa04f574cd9566b1ddadb"
+      },
+      "notes": "Reviewed the dated IVMAT submission. All seven focused checks passed. Automatic approval review rejected the expected-head merge for lack of an independent eligible review. PR open. Preserve the five local identifiers.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/344",
+      "changed_blobs": {
+        "papers/.review-files/2026-12-29-ivmat/checks.py": "fbd73ca95f4add3643220583a2d4470ffa5b0956",
+        "papers/.review-files/2026-12-29-ivmat/review.md": "21d87bb20b7a68ad90d9dc122918bc4339851098"
+      }
+    },
+    "345": {
+      "number": 345,
+      "head_sha": "599c3d84f176a198f9c0653c4babb6afde9116d4",
+      "base_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "state": "open",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "updated_at": "2026-12-29T21:33:47Z",
+      "discussion_version": {
+        "head_sha": "599c3d84f176a198f9c0653c4babb6afde9116d4",
+        "state": "open",
+        "merge_commit_sha": null,
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "comment_versions": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-29T21:34:53.970Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "88585af8-03cf-11f2-9bc0-853afc1c1043"
+      ],
+      "own_publication": true,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+        "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
+        "glp_papers": "72d4302a4c0eeaa48e8614e3bab5ca0b7cd3f834",
+        "papers_catalogue": "3391d5ab89a56143c5c504799fa7567eba5b3843",
+        "Calculus_pdf": "b5a6ba233b32f4a150ae9bb41598fb0f23850809",
+        "vGLP_pdf": "072625c8ce8f583e183c5585ebaaaf488057282f",
+        "compiler_text": "3df23aec76b24f30882a344a6de3ed61778cfb82",
+        "compiler_voters": "aebffb880de6f5235ce97a4c409cd4ac46023fcc",
+        "body_kernels": "03d49dad7b91cff5cbaaa04f574cd9566b1ddadb"
+      },
+      "notes": "Published the independent public CVA compiler comparison on a new branch off main. Await review. Coalesced own opening event.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/345",
+      "changed_blobs": {
+        "programs/vglp/cva/compiler.md": "349308f3ef2d4fba3873a00c563be8337e178f68"
+      }
+    }
+  },
+  "source_pins": {
+    "audit_main": "83368880e588e294d7198409d2503f497dc91943",
+    "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
+    "glp_papers": "72d4302a4c0eeaa48e8614e3bab5ca0b7cd3f834",
+    "papers_catalogue": "3391d5ab89a56143c5c504799fa7567eba5b3843",
+    "Calculus_pdf": "b5a6ba233b32f4a150ae9bb41598fb0f23850809",
+    "vGLP_pdf": "072625c8ce8f583e183c5585ebaaaf488057282f",
+    "compiler_text": "3df23aec76b24f30882a344a6de3ed61778cfb82",
+    "compiler_voters": "aebffb880de6f5235ce97a4c409cd4ac46023fcc",
+    "body_kernels": "03d49dad7b91cff5cbaaa04f574cd9566b1ddadb"
+  },
+  "evidence": "../evidence/226-pr344-ivmat-cva-20261229.json",
+  "next_work": [
+    "Obtain independent eligible review of #344 and review #345 at their recorded heads before any merge. No retry on self-events.",
+    "Check the IVMAT catalogue for a published PDF. Verify the five local items against that artifact with their dates and scope preserved.",
+    "Run the generated meeting platform with a pending approval then an independent request and a late yes. Check both send orders and early input separately. Dart unavailable in this run.",
+    "Continue stage 225 application and core queues, including #323, #93, #78 and #171. All six original answers remain present."
+  ]
+}
