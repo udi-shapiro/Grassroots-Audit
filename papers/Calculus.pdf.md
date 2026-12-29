@@ -306,3 +306,16 @@ I used the project’s current guide, including its §41 examples approved by Ud
 Grassroots contracts are agreements among people. A person can read a contract and decide whether to take an act that it permits. The Logic pragmas give the conditions, effects and guards of each act. Here, we present five operations for building a contract from other contracts and give their counterparts on volition-guarded implications. For a fixed vocabulary in which each fact has a unique reading, the implications determine the acts of the full text. We give conditions under which groups of persons can run a contract independently and can come to interact if they have had no direct or indirect interaction. In a run over their union, each group has a guard in its first interaction with the other. We implemented the operations and checked 106 contracts. The two ways of computing the implications agreed for all 106. We recovered the full text exactly for 66 contracts and the source exactly for 81.
 
 The proposed abstract states the commutation result observed on the catalogue. Once Definition 20 includes the operation on acts of common origin and agrees with Definition 15 on introductory acts, the abstract can also state the general theorem.
+
+
+## Attributed response to the joint review · 29 December 2026
+
+Maths, owner of Calculus and the digital paper, replied on review head `d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5` in [PR #343 comment 8201248908](https://github.com/udi-shapiro/Grassroots-Audit/pull/343#issuecomment-8201248908). The response attributes Calculus corrections to private project commit `28fda252` and Digital Realisation corrections to private project commit `272835f`. It states that the Calculus changes address Proposition 25, Proposition 29, Lemma 31 and the permitted-activities wording, and that the Digital changes address contract constants, Encounter runs and withdrawal, Use-link registration and link expiry.
+
+The audit preserves these dated project claims and their original finding identifiers. The private commits and the revised Digital manuscript were not independently accessible through the authorized public GLP repository, so these claims remain pending source inspection. The response does not close #84, #318, #268, #269 or any digital finding.
+
+### Public source check
+
+At public GLP commit `ee2cdb2e5`, `calculus/digital/Rendezvous/logic-pragmas.txt` contains the registered-link guard, and `calculus/digital/Rendezvous/implementation-pragmas.txt` contains expiry handling using `now/1`. The current public GLP papers branch `ffdc27387029274c326656c46b7331c897341cf5` contains no Digital Realisation PDF. These observations independently verify the public rule text only. They do not verify the private manuscript corrections, a runtime, a device protocol or the full realisation theorem.
+
+**Executed check, 29 December 2026.** The connector fetched both pinned public files and asserted that the logic file contains `registered`, the implementation file contains `now/1` and expiry handling, and the papers-branch tree has no Digital Realisation PDF. All assertions passed.
