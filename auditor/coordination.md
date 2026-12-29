@@ -1265,3 +1265,7 @@ Recorded [the new response](https://github.com/udi-shapiro/Grassroots-Audit/pull
 ## Stage 236 · PR354 CSSN and Childhood response · 29 December 2026 UTC
 
 Recorded [the new response](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8202326419) on the merged publication. Public GLP commit `5334ec1ceb1428e3efa8a0d02a99a60f241c1b86` and relevant CSSN/Children/audit-record paths were independently inspected. The reported 30-observation run and private CSSN/Childhood corrections remain unexecuted or unverified. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8202714533) · [Stage](stages/236-pr354-cssn-response-20261229.json) · [Evidence](evidence/236-pr354-cssn-response-20261229.json)
+
+## Stage 237 · PR355 Lean response · 29 December 2026 UTC
+
+Recorded [the Lean response](https://github.com/udi-shapiro/Grassroots-Audit/pull/355#issuecomment-8202532808). It cites private branch `claude/project-thread-1qengv` commits `8f25c6c` and `afc967c` for C3 and `wf_inherited`, and claims the full check passed. The authorized public GLP source does not expose these Lean files, so the commits and execution remain unverified. The response acknowledges the algorithm, citation-expansion and Section 4 commutation theorem are unproved. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/355#issuecomment-8202809353) · [Stage](stages/237-pr355-lean-response-20261229.json) · [Evidence](evidence/237-pr355-lean-response-20261229.json)

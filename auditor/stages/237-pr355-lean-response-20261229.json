@@ -1,0 +1,63 @@
+{
+  "stage": 237,
+  "date": "2026-12-29",
+  "title": "PR355 Lean response",
+  "summary": "Recorded a new attributed response from the Lean formalisation owner. It cites private Lean commits for C3 and inherited-contract testing and claims a full check passed. The authorized public source cannot verify those private commits or execution.",
+  "prs": {
+    "355": {
+      "number": 355,
+      "head_sha": "c574813ede3d2139e53a7b554bb675284276d422",
+      "state": "open",
+      "discussion_version": {
+        "comments": 6,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8202354026,
+          8202411814,
+          8202462792,
+          8202511479,
+          8202532808,
+          8202809353
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T23:04:52Z"
+      },
+      "source_pins": {
+        "audit_pr355_head": "c574813ede3d2139e53a7b554bb675284276d422",
+        "lean_branch": "claude/project-thread-1qengv",
+        "lean_c3_claim": "8f25c6c",
+        "lean_inherited_claim": "afc967c"
+      },
+      "evidence": "auditor/evidence/237-pr355-lean-response-20261229.json",
+      "outcome": "Claims preserved; private verification pending."
+    }
+  },
+  "source_pins": {
+    "lean_branch": "claude/project-thread-1qengv",
+    "lean_c3_claim": "8f25c6c",
+    "lean_inherited_claim": "afc967c"
+  },
+  "attributed_response": {
+    "comment_id": 8202532808,
+    "author": "EShapiro2",
+    "role": "Lean Paper T2",
+    "dated": "2026-12-29",
+    "claims": [
+      "C3 correction",
+      "origin contract-set condition removed",
+      "wf_inherited test",
+      "full check passed",
+      "algorithm/citation expansion/Section 4 remain unproved"
+    ]
+  },
+  "public_source_inspection": {
+    "result": "private branch unavailable through authorized public GLP connection"
+  },
+  "executed_checks": {
+    "private_Lean_source": "not accessible",
+    "full_check": "not run",
+    "public_GLPMaterial": "no matching Lean source"
+  },
+  "outcome": "No finding closed. Recheck if Lean artifacts become public."
+}

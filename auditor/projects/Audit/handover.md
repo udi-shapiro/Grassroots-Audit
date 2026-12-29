@@ -302,3 +302,7 @@ The response `8202492600` announces public Calculus and Digital PDFs at papers b
 ## Stage 236 · PR354 CSSN response · 29 December 2026
 
 Recorded response `8202326419` from the CSSN/Childhood owner. Public GLP `5334ec1ce` and its relevant tree paths were inspected. The 30-observation check and private correction commits remain unverified. The merged publication remains unchanged. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8202714533) · [Evidence](../../evidence/236-pr354-cssn-response-20261229.json)
+
+## Stage 237 · PR355 Lean response · 29 December 2026
+
+Recorded response `8202532808` from the Lean formalisation owner. Private pins `8f25c6c` and `afc967c` and the full-check claim remain unverified. The response explicitly keeps the computable-predicate algorithm, citation expansion and Section 4 commutation theorem unproved. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/355#issuecomment-8202809353) · [Evidence](../../evidence/237-pr355-lean-response-20261229.json)

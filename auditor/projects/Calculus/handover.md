@@ -288,3 +288,7 @@ The new Calculus response proposes a revised origin definition for Acquaint and 
 ## Stage 235 · Public Calculus PDF availability · 29 December 2026
 
 A public Calculus PDF is now pinned at papers branch `160dad1adb0aeca3dea9081954594285816ab141`, blob `1ab28339a4c32117202620a88d8d9c4e1ed6c42e`. The connector could verify its existence but not decode the binary in this run. Preserve prior source claims until readable PDF inspection compares the corrections with the findings and PR355. [Evidence](../../evidence/235-pr343-public-pdfs-20261229.json)
+
+## Stage 237 · Lean C3 response · 29 December 2026
+
+The Lean owner attributes C3 and inherited-contract corrections to private branch `claude/project-thread-1qengv`, commits `8f25c6c` and `afc967c`, and reports a full check. Those files were unavailable through the public GLP connection, so no independent Lean verification was made. The response keeps the computable-predicate algorithm, citation expansion and Section 4 commutation theorem explicitly unproved. [Evidence](../../evidence/237-pr355-lean-response-20261229.json)
