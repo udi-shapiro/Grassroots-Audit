@@ -1,3 +1,72 @@
+# Grassroots Contracts Calculus and Digital Realisation
+
+## Calculus and Digital review, 29 December 2026
+
+**Recommendation.** Keep the revised operational semantics and the digital correspondence proof. Before submission, fix one missing case in the commutation theorem and say exactly which runs the phone example implements. Both changes can be made locally. I found no reason to redesign the proof of the grassroots theorem.
+
+**Review record.** Grassroots Contracts Calculus and Digital Realisation of Grassroots Contracts · OpenAI Codex, Grassroots Review · 29 December 2026. This is a joint follow-up to the paper review and [Calculus finding 10](../calculus/contracts.md#finding-10-the-commutation-theorem-covers-a-different-union). It preserves the existing numbering.
+
+| Evidence | Scope |
+| --- | --- |
+| [GLP papers, key Calculus, `cf780243`](https://github.com/EShapiro2/GLP/blob/cf780243be81f2fb83ab20b67dd440f7f4fb005c/papers/Calculus.pdf) | 27 pages, blob `985b61ba2dec6f96e4a75b961bcbdbdb6bfdedb6`, SHA-256 `9cd2be31d1907a362bac9693233f2d035417f4b9fbedcdbc82c5352b746ebaec`. Definition and proposition numbers below refer to this PDF. |
+| [Calculus source `0ac70ad3`](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/0ac70ad3769b6f49aa2babdb5083e40904d1662c/main.tex) · [Digital source `1c24f374`](https://github.com/EShapiro2/DigitalRealisation-of-Grassroots-Contracts/blob/1c24f37423deb09cfabea6dc134e5e1e9f5fbaba/main.tex) | Manuscript review. Source links may require repository access. The public Calculus build reports 78 contracts, the revised source 81. I checked the arguments against the source. The Digital review uses the manuscript and the public contracts directly. |
+| [GLP spheres `2cf17548`](https://github.com/EShapiro2/GLP/blob/2cf175481cc7817282985d2c5ddc1de92a424211/calculus) | Selected Time, Place, Encounters and Rendezvous rules and their dependencies. [Independent checks](.review-files/2026-12-29-calculus-digital/checks.py) reproduce the small cases below. I did not rerun the full catalogue, audit a phone implementation or test a message protocol. |
+
+### Calculus · the inheritance case that changes the set of acts
+
+**The previous shared-citation test passes.** For [#84](https://github.com/udi-shapiro/Grassroots-Audit/issues/84) and [#318](https://github.com/udi-shapiro/Grassroots-Audit/issues/318), take two subcontracts citing the same nonintroductory act of their common supercontract, one adding `left` and the other `right`. Hold the base conditions true. Definition 24(5) now merges additions by origin even when neither operand inherits the source. With the same binding, both paths require both flags. I checked all four assignments. Each one-flag state now blocks the joint contract's act. The original supercontract's own act remains available. This resolves that example. Ordinary union in Definition 20 alone would still admit either flag.
+
+**Proposition 25 still needs a rule for “possibly one”.** Definitions 3, 5 and 15 let the child's names line permit two inherited names to denote the same agent. C3 records the pairs on each implication. Definition 7 uses them to decide whether an instance is proper. None of the [five operations in Definition 24](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/0ac70ad3769b6f49aa2babdb5083e40904d1662c/sections/01c2-english-operations.tex#L4-L14) updates these pairs when the names line is the only change.
+
+Consider a parent declaring `person`, reflexive `knows` and ordinary primitive `tag`. Its single named act, with its own origin and no pair marked, is
+
+```text
+Tag    x:tag(y) ← x:person, y:person, x:knows(y)    guarded by x
+```
+
+Use Alice and Bob for the two variables. The child inherits only this parent, keeps both types and adds “Alice is possibly Bob” on its names line. It has no citation, new act or changed phrase. Let a person p undertake the child.
+
+* From the full text, the pair is permitted. For x = y = p, the quotient keeps `p:tag(p)` because `tag` is ordinary. Its body holds by personhood and reflexivity. The sole guard is the initiator, the graph has one vertex, and no creation changes. The quotient is well formed. After Will, p can take Tag alone.
+* From the parent implications, no listed operation applies. The pair is absent and that ground instance is improper. With two persons who know each other, the two calculations admit four and two bindings respectively.
+
+**Suggested amendment.** After identifying names in each resulting act, set its permitted pairs to the inherited pairs transported along those identifications together with the pairs declared in the resulting names line, restricted to the act's agent variables. Apply the same rule to the representation of origins wherever those pairs are compared. Include this step in the induction and compare the pairs in Commute. If the intended language forbids adding a pair to an inherited act, make that restriction explicit instead. For common introductory acts with identical contributions, identify the copies directly so Definition 20's prohibition on augmenting an introductory implication is respected.
+
+### Calculus · what the revised proofs establish
+
+* **Participation, [#268](https://github.com/udi-shapiro/Grassroots-Audit/issues/268).** The old empty-run objection is answered. Definition 27 distinguishes the population from the participants of acts of G. Corollary 33 constructs the prefix in which each chosen person undertakes the supercontracts and G, then uses Extension. Each implied undertaking of G is itself an act of G. The disjointness used for interleaving is on the two populations.
+* **Permutation, [#238](https://github.com/udi-shapiro/Grassroots-Audit/issues/238).** The old distinguished-agent equation is absent from Definitions 6–7. Proposition 36 uses structural ground terms and invariant computable predicates. The earlier equation-based counterexample no longer applies. A type with no recursion or parameters need not be finite, so no finite-domain inference is needed here.
+* **First contact and wards.** W8 and the Records induction preserve the agents recorded within an isolated group. A positive primitive edge cannot cross the cut before contact. W9 then provides the guards, with the stated exception for creation. In Proposition 35, acquainting the two personal guardians and introducing the second ward to the first guardian supplies the premise needed for Wards acquaint. This argument covers the stated direct personal guardians.
+* **Two proof edits.** In [Proposition 29](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/0ac70ad3769b6f49aa2babdb5083e40904d1662c/sections/appendix-grassroots-proofs.tex#L21-L27), only the virtual diagonal of a reflexive predicate is fixed. Off-diagonal facts are in the projected state, which suffices. In [Lemma 31](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/0ac70ad3769b6f49aa2babdb5083e40904d1662c/sections/appendix-grassroots-proofs.tex#L39-L42), a true positive counted test need not have an exact stored instance. A stored `balance(q,5)` supports `balance(q,3)`. Cite a matching key with sufficiently large count. All agent occurrences are in the key, so the induction still goes through.
+* **Undertakings, [#269](https://github.com/udi-shapiro/Grassroots-Audit/issues/269).** Definition 18 preserves the plain text in contract identity. Proposition 17 recovers the formal acts with their vocabulary. An additional promise can still change compliance without changing executable acts. State explicitly whether “permitted” in the opening box means operationally admitted or compliant with every undertaking. Theorem 32 establishes the operational claim. The distinction matters if a promise rules out an otherwise available interaction.
+
+### Digital · which runs correspond
+
+The [realisation theorem](https://github.com/EShapiro2/DigitalRealisation-of-Grassroots-Contracts/blob/1c24f37423deb09cfabea6dc134e5e1e9f5fbaba/main.tex#L164-L203) has a convincing argument for the renamed contract system. It maps predicates by their declaring contract, carries contract-valued terms through compounds and assumes corresponding computable tests agree. The same act is continuously enabled on corresponding suffixes, which gives the fairness argument in both directions. The atomic-transaction corollary claims safety. I would make explicit that the substitution of Digital P for P in the definition of Digital X also applies to typed contract constants in rules and clauses. Read with that substitution, I see no separate defect in the renaming.
+
+**Open place adds a scheduling assumption.** In [Digital Encounters](https://github.com/EShapiro2/DigitalRealisation-of-Grassroots-Contracts/blob/1c24f37423deb09cfabea6dc134e5e1e9f5fbaba/main.tex#L214-L232), matching radio reachability to co-location addresses the body test. The phone also adds wills on behalf of people who have opened their places. Under [Will and Act](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/0ac70ad3769b6f49aa2babdb5083e40904d1662c/sections/01b-contract-object.tex#L73-L79), a person can choose never to issue a Will. Fairness applies to Act once its guards' wills are present.
+
+Take two unacquainted persons who have undertaken the necessary contracts, appeared at the same place and opened it. Leave both there, issue neither Encounter will, and advance their [clocks](https://github.com/EShapiro2/GLP/blob/2cf175481cc7817282985d2c5ddc1de92a424211/calculus/digital/Digital-Time/logic-pragmas.txt) alternately. With the ordinary total minute successor and just these contracts and dependencies, the clock obligations are served. [Encounter](https://github.com/EShapiro2/GLP/blob/2cf175481cc7817282985d2c5ddc1de92a424211/calculus/digital/Digital-Encounters/logic-pragmas.txt#L6-L13) stays ready, yet its Act premises never hold. This correct abstract run cannot be reproduced by phones required to issue both wills while the persons stay nearby and open. The first additional Will already changes the trace.
+
+**Suggested amendment.** State that the theorem compares the two unrestricted contract systems. Describe automatic willing as one policy for operating the machine. If the theorem is intended for that policy, impose the corresponding policy on both sides and prove that the map preserves it. Include cancellation on closing and say what happens on leaving range. The finite check runs 100 ticks. The infinite example follows by repeating the alternating schedule.
+
+### Digital · the invitation-link example
+
+The [Rendezvous rules](https://github.com/EShapiro2/GLP/blob/2cf175481cc7817282985d2c5ddc1de92a424211/calculus/digital/Rendezvous/logic-pragmas.txt#L6-L21) separate presentation from release. Fix distinct parties with the required undertakings and knowledge, a running server, and a valid unexpired signed link.
+
+1. Bob can present the link before Alice registers it. The server records receipt. Give addresses is blocked.
+2. Alice registers the link. The earlier receipt now suffices for Give addresses, which consumes registration and receipt and records spending.
+3. Bob can present the same link again. A fresh receipt remains, though the consumed registration prevents a second release.
+
+This matters because the [short contract](https://github.com/EShapiro2/DigitalRealisation-of-Grassroots-Contracts/blob/1c24f37423deb09cfabea6dc134e5e1e9f5fbaba/main.tex#L239-L249) describes presentation of a registered link. If registration is required at presentation, add a positive server-local test such as `registered(Link,_)` to Use link. Keep the consumption test at Give addresses. If early submissions are intended, explain that the server can queue them and specify when unmatched receipts are discarded. Concurrent submissions from different people can also leave a losing receipt.
+
+**Expiry needs a time source.** Definition 7 makes a computable test depend on the declaring contract's local predicates. Rendezvous reaches [Services](https://github.com/EShapiro2/GLP/blob/2cf175481cc7817282985d2c5ddc1de92a424211/calculus/digital/Services/logic-pragmas.txt) and [Digital Guardians](https://github.com/EShapiro2/GLP/blob/2cf175481cc7817282985d2c5ddc1de92a424211/calculus/digital/Digital-Guardians/logic-pragmas.txt) without Digital Time. At fixed visible local state and for a fixed link, `expired` cannot change solely because a deadline passed. Supply a time fact visible to Dave, with the corresponding undertaking and clock progress, or explicitly model a clock input. Test the same link on either side of the deadline.
+
+### Reproduction
+
+From the audit repository root run `python3 papers/.review-files/2026-12-29-calculus-digital/checks.py`. The script models the indicated rule fragments and fixed premises. The well-formedness argument, the comparison of the manuscripts with the public material, and the extension to an infinite run were checked by hand.
+
+---
+
 # Grassroots Contracts Calculus (25)
 
 Project: Grassroots Contracts Calculus  
