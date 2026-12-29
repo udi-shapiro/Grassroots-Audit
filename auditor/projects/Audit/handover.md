@@ -298,3 +298,7 @@ Recorded response `8202462792` as an attributed proposal. Acquaint/Lean C3, Unio
 ## Stage 235 · PR343 public PDF availability · 29 December 2026
 
 The response `8202492600` announces public Calculus and Digital PDFs at papers branch `160dad1adb0aeca3dea9081954594285816ab141`. I pinned both blobs but could not decode the binary contents through the authorized connector. The claims that earlier corrections are present and PR355 corrections are absent remain attributed until readable inspection. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/343#issuecomment-8202588335) · [Evidence](../../evidence/235-pr343-public-pdfs-20261229.json)
+
+## Stage 236 · PR354 CSSN response · 29 December 2026
+
+Recorded response `8202326419` from the CSSN/Childhood owner. Public GLP `5334ec1ce` and its relevant tree paths were inspected. The 30-observation check and private correction commits remain unverified. The merged publication remains unchanged. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8202714533) · [Evidence](../../evidence/236-pr354-cssn-response-20261229.json)

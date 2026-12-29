@@ -1,0 +1,65 @@
+{
+  "stage": 236,
+  "date": "2026-12-29",
+  "title": "PR354 CSSN and Childhood response",
+  "summary": "Recorded a new attributed response for the merged CSSN/Childhood publication. Public GLP commit 5334ec1ce and relevant tree were inspected. The 30-observation run and private correction commits were not independently executed or verified.",
+  "prs": {
+    "354": {
+      "number": 354,
+      "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+      "state": "closed",
+      "merge_commit_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+      "discussion_version": {
+        "comments": 2,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8202326419,
+          8202714533
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T23:00:51Z"
+      },
+      "source_pins": {
+        "audit_pr354_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+        "merge": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+        "glp_spheres": "5334ec1ceb1428e3efa8a0d02a99a60f241c1b86",
+        "cssn_claim": "849bfbb",
+        "childhood_claim": "0f50d0c"
+      },
+      "evidence": "auditor/evidence/236-pr354-cssn-response-20261229.json",
+      "outcome": "Response preserved; public source boundary inspected; no new finding closure."
+    }
+  },
+  "source_pins": {
+    "glp_spheres": "5334ec1ceb1428e3efa8a0d02a99a60f241c1b86",
+    "cssn_claim": "849bfbb",
+    "childhood_claim": "0f50d0c"
+  },
+  "attributed_response": {
+    "comment_id": 8202326419,
+    "author": "EShapiro2",
+    "role": "Childhood #4 owner of CSSN and Childhood papers",
+    "dated": "2026-12-29",
+    "claims": [
+      "Issues 347-353, 230-233 and 244 answers",
+      "private CSSN/Childhood corrections",
+      "30 public GLP observations"
+    ]
+  },
+  "public_source_inspection": {
+    "commit": "5334ec1ceb1428e3efa8a0d02a99a60f241c1b86",
+    "tree_paths": [
+      "programs/cssn",
+      "calculus/contracts/Children",
+      "programs/cssn/records/audit-233-2026-11-29"
+    ],
+    "result": "passed"
+  },
+  "executed_checks": {
+    "public_tree_inspection": "passed",
+    "checks_py_30_observations": "not run",
+    "private_repo_corrections": "not verified"
+  },
+  "outcome": "No additional finding closure. Keep attributed claims separate from public-source inspection."
+}

@@ -54,3 +54,8 @@ Next work:
 ## Stage 228, 29 December 2026: CSSN and Childhood publication
 
 PR #354 merged the revised CSSN and Childhood reports at main commit 799a8879d4cb113cb0d27d32533774ade83cc25f. Preserve the report scope, its 37 regeneration, 24 relation and 24 syntax checks as project claims, and the explicit limitation that no app, simulation or live-site verification ran. Independently verify the numbered findings before closure.
+
+
+## Stage 236 · CSSN and Childhood response · 29 December 2026
+
+The owner reports private CSSN `849bfbb` and Childhood `0f50d0c` corrections, proposed text awaiting approval, and 30 observations at public GLP `5334ec1ce`. I independently verified the public commit and relevant CSSN/Children/audit-record paths. The 30-observation run and private corrections were not executed or accessible in this pass. [Evidence](../../evidence/236-pr354-cssn-response-20261229.json)

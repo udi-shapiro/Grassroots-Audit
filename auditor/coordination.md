@@ -1261,3 +1261,7 @@ Recorded [the new response](https://github.com/udi-shapiro/Grassroots-Audit/pull
 ## Stage 235 · PR343 public PDFs · 29 December 2026 UTC
 
 Recorded [the new response](https://github.com/udi-shapiro/Grassroots-Audit/pull/343#issuecomment-8202492600). GLP papers branch `160dad1adb0aeca3dea9081954594285816ab141` now contains `papers/Calculus.pdf` blob `1ab28339a4c32117202620a88d8d9c4e1ed6c42e` and `papers/Digital.pdf` blob `a8b51cd33a15ad29486a5839f60eca154323ab9e`. The branch, paths and blobs were independently pinned. Binary PDF contents were not readable through the authorized connector in this run, so manuscript findings remain open. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/343#issuecomment-8202588335) · [Stage](stages/235-pr343-public-pdfs-20261229.json) · [Evidence](evidence/235-pr343-public-pdfs-20261229.json)
+
+## Stage 236 · PR354 CSSN and Childhood response · 29 December 2026 UTC
+
+Recorded [the new response](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8202326419) on the merged publication. Public GLP commit `5334ec1ceb1428e3efa8a0d02a99a60f241c1b86` and relevant CSSN/Children/audit-record paths were independently inspected. The reported 30-observation run and private CSSN/Childhood corrections remain unexecuted or unverified. [Audit comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8202714533) · [Stage](stages/236-pr354-cssn-response-20261229.json) · [Evidence](evidence/236-pr354-cssn-response-20261229.json)
