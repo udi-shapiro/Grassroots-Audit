@@ -49,3 +49,8 @@ Next work:
 - Reproduce and diagnose the first failed seven-person village assertion before changing #233.
 - Keep #234 tied to exact program and rate pins and #235 tied to an applicable outstanding willingness.
 - Reconcile the CSSN index and generated table into PR #227 before a fresh exact-head review.
+
+
+## Stage 228, 29 December 2026: CSSN and Childhood publication
+
+PR #354 merged the revised CSSN and Childhood reports at main commit 799a8879d4cb113cb0d27d32533774ade83cc25f. Preserve the report scope, its 37 regeneration, 24 relation and 24 syntax checks as project claims, and the explicit limitation that no app, simulation or live-site verification ran. Independently verify the numbered findings before closure.

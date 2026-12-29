@@ -1,0 +1,63 @@
+{
+  "stage": 228,
+  "date": "2026-12-29",
+  "title": "PR343 public Digital correction and PR354 CSSN/Childhood merge",
+  "summary": "Independently checked the new public Rendezvous correction, preserved it as a third attributed response, and recorded merged PR354 after inspecting its exact diff and resulting main totals.",
+  "prs": {
+    "343": {
+      "number": 343,
+      "head_sha": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+      "state": "closed",
+      "discussion_version": {
+        "comments": 3,
+        "reviews": 0,
+        "comment_ids": [
+          8199432061,
+          8201248908,
+          8201496620
+        ],
+        "review_ids": [],
+        "latest_item_at": "2026-12-29T22:09:54Z"
+      },
+      "source_pins": {
+        "pr343_head": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+        "glp_spheres_previous": "ee2cdb2e5",
+        "glp_spheres_current": "cd20b0ee1b",
+        "glp_papers": "ffdc27387029274c326656c46b7331c897341cf5",
+        "pr354_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+        "pr354_merge": "799a8879d4cb113cb0d27d32533774ade83cc25f"
+      },
+      "evidence": "auditor/evidence/228-pr343-public-correction-and-pr354-merge-20261229.json",
+      "outcome": "Public correction confirmed; private manuscript claims remain pending."
+    },
+    "354": {
+      "number": 354,
+      "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+      "state": "closed",
+      "merged_at": "2026-12-29T22:11:11Z",
+      "merge_commit_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+      "own_publication": true,
+      "evidence": "auditor/evidence/228-pr343-public-correction-and-pr354-merge-20261229.json",
+      "outcome": "Merged auditor publication reconciled; checks in PR body not rerun here."
+    }
+  },
+  "source_pins": {
+    "pr343_head": "d78a1dd98fe871b3159f2cc94698a7b1e0e6bbe5",
+    "glp_spheres_previous": "ee2cdb2e5",
+    "glp_spheres_current": "cd20b0ee1b",
+    "glp_papers": "ffdc27387029274c326656c46b7331c897341cf5",
+    "pr354_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+    "pr354_merge": "799a8879d4cb113cb0d27d32533774ade83cc25f"
+  },
+  "executed_checks": {
+    "pr343_public_rules": "passed",
+    "pr354_diff_inspection": "passed",
+    "pr354_claimed_checks": "not rerun in this run",
+    "status_totals": "main reports 43/116/18"
+  },
+  "next_work": [
+    "Review PR #346 against the new main head 799a8879d4cb113cb0d27d32533774ade83cc25f before merge.",
+    "Keep Digital manuscript claims pending until public artifacts are available.",
+    "Independently verify CSSN and Childhood findings before treating them as corrected."
+  ]
+}
