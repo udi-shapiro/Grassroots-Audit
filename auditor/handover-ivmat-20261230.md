@@ -16,3 +16,12 @@ PR365 comment 8231302340 replaces the earlier IVMAT response at live PR365 head 
 Publication PR390 is open from a main-based branch at head `219937d65be192284dc67c915a93a690eabeb617`; its diff contains only the report update and review note. [Evidence](evidence/286-ivmat-365-followup-20261230.json) · [Stage](stages/286-ivmat-365-followup-20261230.json) · [PR390](https://github.com/udi-shapiro/Grassroots-Audit/pull/390)
 
 Next action is execution on a Dart-capable host and review of public manuscript/formal correspondence and compiler correspondence.
+
+
+## Stage 287 · 30 December 2026
+
+PR365 comment 8231681558 reports a correspondence re-review at live head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. Private-repository inspection and local executions remain attributed because this audit uses the public GLP source boundary. Public GLP source at `94c8fa299` was inspected at the compiler, goal, merge, agent, network-test and step-checker blobs. The source leaves open correspondence concerns around Propose binding equivalence, fair merge service, finite-state bridging and sender/receiver conventions. No command ran in this audit run. The implementation-correspondence scope is reopened without rewriting earlier finding history.
+
+Publication PR391 is open from a main-based branch at head `05d14557f61beb5897d7ad6daa9481557f6c478e`; its diff contains only the VMAT report update and review note. [Evidence](evidence/287-ivmat-365-rereview-20261230.json) · [Stage](stages/287-ivmat-365-rereview-20261230.json) · [PR391](https://github.com/udi-shapiro/Grassroots-Audit/pull/391)
+
+Next action is a public-source-compatible answer or reproduction for the four correspondence concerns, followed by execution of the pinned GLP checks on a Dart-capable host.
