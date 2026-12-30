@@ -1,0 +1,61 @@
+{
+  "stage": 264,
+  "date": "2026-12-30",
+  "title": "PR365 duplicate discussion event reconciliation",
+  "status": "Webhook delivery recorded; no new discussion version or audit action.",
+  "processed_event": {
+    "delivery_id": "79cdd2d8-0451-11f2-8add-766fb214af3f",
+    "pull_request_number": 365,
+    "comment_id": 8221773342,
+    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "discussion_version": {
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+      "state": "open",
+      "comments": 2,
+      "comment_ids": [
+        8221773342,
+        8222389803
+      ],
+      "comment_versions": [
+        {
+          "id": 8221773342,
+          "updated_at": "2026-12-30T13:03:57Z"
+        },
+        {
+          "id": 8222389803,
+          "updated_at": "2026-12-30T13:27:31Z"
+        }
+      ],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T13:27:31Z",
+      "observed_at": "2026-12-30T13:35:32.407Z"
+    }
+  },
+  "outcome": "Skipped because comment 8221773342 and the current PR head were already recorded. No comment or review posted.",
+  "next_work": [
+    "Check the matching public GLP build for maGLP Start, Input, per-agent deduction and waiting guards. Reconcile conflicting PR171 and rerun A44 and string_to_term tests with Dart.",
+    "Check the revised vocabulary and inverse proof against a matching public Calculus build and available formal artifacts. Keep the independent C3 and commutation work separate.",
+    "Render a coin and a non-coin note end to end on GLP c19f8a325. Check lists and motion hash handling with the updated fixtures.",
+    "Await or inspect completed Lean run at exact 9c16dac.",
+    "Reconcile SGLP and Children revision records with the reviewed dependency pins.",
+    "Keep runtime, browser, and CSSN-specific formal-bridge claims conditional until independently executed."
+  ],
+  "source_pins": {
+    "pr365_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "audit_head_before": "3fc6d9ed5beb5a67ef4cc3109c214b8ca847489c"
+  },
+  "observed": {
+    "pr_state": "open",
+    "comment_ids": [
+      8221773342,
+      8222389803
+    ],
+    "latest_item_at": "2026-12-30T13:27:31Z"
+  },
+  "limitations": "This event added no new source or discussion content."
+}
