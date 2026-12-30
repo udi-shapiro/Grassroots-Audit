@@ -1,0 +1,23 @@
+# The second run of the plays, the voters and the requests of the CSSN paper: the commands, the commits and the output.
+# Run by Childhood #5, 2026-12-30 13:55 UTC, in its own clone, on Linux with Dart 3.13.7.  The first run is of CSSN T25: plays-11.txt and voters.txt.
+# From the record of Childhood #5, docs/reviews/2026-12-30-pr364-answer.md of EShapiro2/SGLP at 1b553ef (private).
+
+# sh programs/cssn/scenes/test.sh
+# EShapiro2/GLP 419b6a3e55b70133a1f1fddaadcf5c2a0afb969f (public).  Exit code 0.
+ok bob_no: 16 acts
+ok bob_silent: 13 acts
+ok carol_no: 16 acts
+ok carol_silent: 13 acts
+ok dave_no: 16 acts
+ok dave_silent: 13 acts
+ok figure: 19 acts
+ok guardians: 29 acts
+ok leader: 33 acts
+ok resigned: 18 acts
+ok village: 103 acts
+
+# The goal voters on programs/tests/vglp/cvgi/children.term, at the same commit: it succeeds and prints no recipient, as Childhood #5 reports.
+
+# python3 -I programs/cssn/scenes/requests.py
+# EShapiro2/GLP f93b0cc5579a08850e2135a122c942bbd353a11f (public), which adds this one file to 419b6a3e5.  The last line:
+7 agents, 51 requests, 51 acts taken by them
