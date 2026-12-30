@@ -1,0 +1,40 @@
+{
+  "stage": 272,
+  "title": "PR363 Calculus C1 update and PR373 publication review",
+  "date": "2026-12-30",
+  "trigger_deliveries": [
+    "13922012-0458-11f2-89fc-97ce28780615",
+    "f67c9dac-0459-11f2-9af4-58276b6b7710"
+  ],
+  "pr363": {
+    "head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "comment": 8223005589,
+    "auditor_comment": 8223421343,
+    "outcome": "Public source inspection corroborates the Stays correction and reported checker/functional-position concerns. Tests not run. Overall C1 and Calculus verdict remains partial/open."
+  },
+  "pr373": {
+    "head": "a2dc40e7b683af27ea56716ee411738c3ce8c847",
+    "base": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+    "author": "udi-shapiro",
+    "files": [
+      "papers/.review-files/2026-12-30-calculus-363/replay.py",
+      "papers/.review-files/2026-12-30-calculus-363/review.md",
+      "papers/Calculus.pdf.md"
+    ],
+    "auditor_comment": 8223427322,
+    "outcome": "Reviewed as a main-based publication. It remains open pending independent review. Self-review/approval is unavailable to the connected author account."
+  },
+  "source_pins": {
+    "glp_calculus": "949a02b3315b801f169c3926fb7eb69830ebe184",
+    "glp_digital": "48c510d17d626aa632e238fde4c28f6acb907566",
+    "glp_rendezvous": "970a9d7599cad5c9804a5ed4df27c2a38496219c",
+    "calculus_claim": "c7c4ab4661f1f55ec4ea948a17fe76295f313453",
+    "lean_claim": "974b69f4912df64187102d8fd619f4c68e21c7bf"
+  },
+  "evidence": "auditor/evidence/272-pr363-calculus-c1-pr373-20261230.json",
+  "next_work": [
+    "Independent review of PR373 before merge.",
+    "Run replay.py and matching GLP/Dart tests when the required environment is available.",
+    "Verify Calculus and Lean pins independently when accessible."
+  ]
+}
