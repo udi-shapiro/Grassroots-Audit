@@ -1528,3 +1528,14 @@ Finding #232 remains open for compiler correspondence and independent execution.
 Published [PR392](https://github.com/udi-shapiro/Grassroots-Audit/pull/392) from a main-based branch. [Evidence](evidence/288-cssn-375-response-20261230.json) · [Stage](stages/288-cssn-375-response-20261230.json) · [Auditor verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8232057335)
 
 Next action is to execute the exact public GLP checks on a Dart-capable host, then reconcile compiler correspondence for #232 and trace/runtime coverage for #233.
+
+
+## Stage 289 · GLP PR368 replacement response · 30 December 2026 UTC
+
+Processed PR368 comment [8232375980](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8232375980) at live head `a5a4757feb2e1870caf1b394fa4d447e7a711efe`. The response replaces the paper pin with `9b2cef0daeeea40783b2bd2299d5772dc5a69bfd`, the Lean pin with `e9917695fa2f6cbc705b8cbb8264d8f7c9592277`, and the public GLP code pin with `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa`.
+
+The cited paper and Lean sources were not read under this run's public GLP-and-papers source boundary. Public GLP code was read. `body_kernels.dart` registers `_string_to_term/2` and uses `termOfText`; `programs/self.glp` declares `term_text(String?)`. The current public papers branch `05ee948922907de456ac7c4114ebfc4967a97f16` and GLP-Spec blob `ed1ece74bbf5810bd9dd0c2efd7e67a650ca92ac` were recorded, but no binary PDF, Dart or Lean command was read or run in this event.
+
+GLP-Spec Finding 1 and its IGLP/TGLP correspondence remain open. The project test totals and Lean build remain attributed claims. Published [PR393](https://github.com/udi-shapiro/Grassroots-Audit/pull/393) from main `b95494a4019c5eec46fe4c59ec5714b9e49769e1`; its diff contains only the GLP report disposition and the Stage 289 review note. [Evidence](evidence/289-glp-368-response-20261230.json) · [Stage](stages/289-glp-368-response-20261230.json).
+
+Next action is to obtain a readable public paper revision and matching public build, then run A44 and guard checks on a Dart-capable host.
