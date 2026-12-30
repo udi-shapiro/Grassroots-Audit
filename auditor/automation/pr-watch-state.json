@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T05:52:00Z",
-  "active_run": {
-    "delivery_id": "fe1c7e1e-0414-11f2-8685-9e27c40df527",
-    "started_at": "2026-12-30T05:52:00Z",
-    "owner": "Grassroots GPT auditor",
-    "event_type": "issue_comment",
-    "pr_number": 356
-  },
+  "updated_at": "2026-12-30T05:52:41Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8172,13 +8166,13 @@
       "state": "open",
       "merged_at": null,
       "merge_commit_sha": null,
-      "updated_at": "2026-12-30T05:47:36Z",
-      "comment_cursor": 8211475949,
+      "updated_at": "2026-12-30T05:52:41Z",
+      "comment_cursor": 8211575458,
       "review_cursor": null,
       "discussion_version": {
         "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
         "state": "open",
-        "comments": 10,
+        "comments": 14,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -8191,14 +8185,18 @@
           8211363259,
           8211407002,
           8211452346,
-          8211475949
+          8211475949,
+          8211542295,
+          8211543500,
+          8211544468,
+          8211575458
         ],
         "review_ids": [],
         "comment_versions": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T05:47:36Z",
-        "observed_at": "2026-12-30T05:47:36Z"
+        "latest_item_at": "2026-12-30T05:52:41Z",
+        "observed_at": "2026-12-30T05:52:41Z"
       },
       "delivery_ids": [
         "ed40fb0c-03dc-11f2-8e40-834245cf8a07",
@@ -8206,7 +8204,8 @@
         "1ddd9352-03e6-11f2-91a7-77c7e33b2d25",
         "f2f15fb0-03e6-11f2-81a8-d7fe401501b6",
         "bd0b310a-0413-11f2-96ba-5db4d411266e",
-        "5a6f24c4-0414-11f2-8941-37501fe19bfc"
+        "5a6f24c4-0414-11f2-8941-37501fe19bfc",
+        "fe1c7e1e-0414-11f2-8685-9e27c40df527"
       ],
       "own_publication": true,
       "own_merge": false,
@@ -8240,16 +8239,21 @@
         "public_lean_path_attempt": "404: no commit found in EShapiro2/GLP",
         "project_run_report": "8211452346",
         "project_run_public_correction": "3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd",
-        "project_run_pre_correction": "239d97e0c"
+        "project_run_pre_correction": "239d97e0c",
+        "project_finding1_status": "8211542295",
+        "project_finding2_status": "8211543500",
+        "project_finding3_status": "8211544468",
+        "lean_actions_claim": "52644743429/162915064931"
       },
-      "notes": "Recorded attributed regression-run report 8211452346 and auditor response 8211475949. Project reports platform/test.sh exit 0 at public GLP correction 3a7eea5ff and failing Derived/Ward controls at pre-correction 239d97e0c. This is project-reported execution, separate from audit execution. The command and controls were not independently run or observed as machine-verifiable artifacts in this environment. Findings 1 and 2 remain open with independent verification pending. Finding 3 remains not checked because private Lean-Grassroots 1f77ccb is unavailable in public GLP. No finding closed.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/246-pr356-attributed-regression-run-20261230.json",
+      "notes": "Recorded project status comments 8211542295, 8211543500 and 8211544468 and auditor response 8211575458. Findings 1 and 2 have attributed local-run reports at public GLP 3a7eea5ff with pre-correction controls, but the audit did not execute or observe machine-verifiable artifacts. They remain open pending independent verification. Finding 3 remains not checked because cited Lean-Grassroots source and Actions log are outside the authorized public GLP source boundary. No finding closed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/247-pr356-status-update-20261230.json",
       "own_comment_ids": [
         8204314377,
         8204480997,
         8204641002,
         8211407002,
-        8211475949
+        8211475949,
+        8211575458
       ]
     }
   ],
@@ -36420,6 +36424,7 @@
     "Rerun the claimed 123-test/26-observation check when the public source and required tools are available.",
     "Keep PR354 findings 232–233, Table 1, C1–C3, C4/R1–R3/P1 and G2/consent/citation open pending evidence.",
     "Keep PR356 Finding 3 open pending a public Lean artifact or reproducible source for 1f77ccb, then inspect/run the Protocol proof and the voter-selector, emitted-table, dispatcher and Compilation obligations.",
-    "Independently reproduce PR356 Findings 1 and 2 at GLP 3a7eea5ff before closing them; retain the attributed regression output as project evidence, not audit execution."
+    "Independently reproduce PR356 Findings 1 and 2 at GLP 3a7eea5ff before closing them; retain the attributed regression output as project evidence, not audit execution.",
+    "Independently reproduce the public GLP Derived and Ward runs before closing Findings 1 and 2. Treat the private Lean source and Actions log as project evidence only until a public or authorized accessible artifact exists."
   ]
 }

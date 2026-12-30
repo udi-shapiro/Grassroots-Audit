@@ -348,3 +348,7 @@ Stage 245 records project status request 8211363259 and auditor response 8211407
 # PR356 attributed regression run — 30 December 2026
 
 Stage 246 records report 8211452346 and auditor response 8211475949. The project reports a successful Derived/Ward regression run at public GLP `3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd` and failing controls at `239d97e0c`. The output is preserved as an attributed execution claim. Findings 1 and 2 remain open until independently reproduced or supported by a verifiable run artifact. Finding 3 remains not checked because Lean-Grassroots `1f77ccb` is private. [Stage 246](../../stages/246-pr356-attributed-regression-run-20261230.json) · [Evidence](../../evidence/246-pr356-attributed-regression-run-20261230.json)
+
+# PR356 requested closure statuses — 30 December 2026
+
+Stage 247 records project comments 8211542295, 8211543500 and 8211544468 and auditor response 8211575458. The project reports successful public GLP runs for Findings 1 and 2 and a private Lean check for Finding 3. The reports are preserved separately from audit execution. Findings 1 and 2 remain open pending independent reproduction or a verifiable artifact. Finding 3 remains not checked because the Lean source and Actions log are outside the authorized public GLP source boundary. [Stage 247](../../stages/247-pr356-status-update-20261230.json) · [Evidence](../../evidence/247-pr356-status-update-20261230.json)

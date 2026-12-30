@@ -1,0 +1,82 @@
+{
+  "stage": 247,
+  "created_at": "2026-12-30T05:52:41Z",
+  "event": {
+    "delivery_id": "fe1c7e1e-0414-11f2-8685-9e27c40df527",
+    "action": "created",
+    "event_type": "issue_comment",
+    "pr_number": 356,
+    "comment_ids": [
+      8211542295,
+      8211543500,
+      8211544468
+    ],
+    "actor_login": "EShapiro2",
+    "author_login": "udi-shapiro"
+  },
+  "auditor_comment_id": 8211575458,
+  "pr": {
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/356",
+    "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+    "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "state": "open"
+  },
+  "source_pins": {
+    "glp_public_correction": "3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd",
+    "glp_pre_correction_claim": "239d97e0c",
+    "lean_private_claim": "1f77ccb",
+    "lean_actions_claim": "https://github.com/EShapiro2/Lean-Grassroots/actions/runs/52644743429/job/162915064931"
+  },
+  "project_claims": {
+    "finding_1": {
+      "comment_id": 8211542295,
+      "reported_status": "closed",
+      "reported_execution": "local sh programs/vglp/cva/platform/test.sh at 3a7eea5ff passed; Derived trace ended ended(19, []); pre-correction control ended ended(18, [])"
+    },
+    "finding_2": {
+      "comment_id": 8211543500,
+      "reported_status": "closed",
+      "reported_execution": "local Ward run matched ward.lines and ended ended(5, []); no-fresh-request control ended ended(4, []); pre-correction control ended ended(6, [])"
+    },
+    "finding_3": {
+      "comment_id": 8211544468,
+      "reported_status": "closed",
+      "reported_execution": "private Lean source checked and Actions job reported OK: 115 statements checked"
+    }
+  },
+  "audit_status": {
+    "finding_1": {
+      "status": "open",
+      "reason": "The public source and attributed local-run report are preserved, but audit did not execute or observe a machine-verifiable run artifact.",
+      "missing": "Independent reproduction or verifiable run artifact at 3a7eea5ff."
+    },
+    "finding_2": {
+      "status": "open",
+      "reason": "The public source and attributed local-run report are preserved, but audit did not execute or observe a machine-verifiable run artifact.",
+      "missing": "Independent reproduction or verifiable run artifact at 3a7eea5ff."
+    },
+    "finding_3": {
+      "status": "not checked",
+      "reason": "The cited Lean source and Actions log are outside the authorized public GLP source boundary.",
+      "missing": "Public/versioned Lean artifact or authorized accessible source and proof output."
+    }
+  },
+  "execution_record": {
+    "project_reported": [
+      "F1 local GLP test.sh pass and pre-correction failure",
+      "F2 local Ward test pass and pre-correction failure",
+      "F3 private Lean Actions job reports 115 statements checked"
+    ],
+    "audit_executed": [],
+    "audit_not_executed": [
+      "GLP/Dart regression commands",
+      "Private Lean source/build/Actions log"
+    ]
+  },
+  "disposition": [
+    "Preserved all three attributed comments and original finding identifiers.",
+    "No finding closed.",
+    "Private project evidence was not treated as independently verified."
+  ],
+  "next_action": "Run the public GLP regression script in an available execution environment and record stdout, exit status and exact checkout before closing Findings 1 or 2. Obtain public or authorized Lean evidence before reassessing Finding 3."
+}

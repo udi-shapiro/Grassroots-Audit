@@ -43,3 +43,7 @@ Public GLP source inspection at `3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd` confi
 ## Stage 246 · Regression-run claim · 30 December 2026
 
 The project reports `platform/test.sh` passing Derived and Ward at GLP `3a7eea5ff` and failing both pre-correction controls. Audit execution was unavailable, so Findings 1 and 2 remain open pending independent reproduction. Finding 3 is not checked because Lean-Grassroots `1f77ccb` is private. [Evidence](../../evidence/246-pr356-attributed-regression-run-20261230.json)
+
+## Stage 247 · Requested closure statuses · 30 December 2026
+
+The project reports public GLP Derived/Ward runs passing and a private Lean Actions check reporting 115 statements. Audit execution was unavailable and the Lean materials are outside the public GLP boundary. Findings 1 and 2 remain open pending independent reproduction. Finding 3 remains not checked. [Evidence](../../evidence/247-pr356-status-update-20261230.json)
