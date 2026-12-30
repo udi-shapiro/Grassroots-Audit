@@ -373,3 +373,11 @@ PR #363 at `37afa041f22582bfa0164517d8635155d6164f3c` received project answers 8
 [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/275-pr363-public-pins-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/275-pr363-public-pins-20261230.json)
 
 Next action is to run the public Calculus tools and Rendezvous scene when available, while preserving the remaining Directory/Auction points and private/formal claims as open or attributed.
+
+## Stage 276 · 30 December 2026 UTC
+
+Processed the updated PR363 verdict 8224450107 and recorded the auditor boundary response 8224541726. PR374 is a main-based follow-up at head fd15b41a9949b07f56c2a60a20100e2b85c21259, with review.md, cases.py, link.py and papers/Calculus.pdf.md. Source inspection confirms the report and public GLP pins are present. The project disposition remains partial: 1–3 and 5 closed in the submitted scope, 4, 7, 11 and 14 partial, 6, 8, 9 and 12 closed within stated scope, 10 pending the approved PDF, 13 closed for W7 but partial for the proof change, and 15–16 open. The 64-case, seven-fixture, 89-regression, 48-syntax, contract/act counts, selected CI and Dart results remain attributed submitted evidence.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/276-pr363-pr374-followup-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/276-pr363-pr374-followup-20261230.json) · [PR 374](https://github.com/udi-shapiro/Grassroots-Audit/pull/374)
+
+No local cases.py, link.py, gcsas.py, tests.py, syntax.py --test, Dart or Lean execution ran. Private Calculus, IVMAT and Lean repositories were not read. PR374 remains open pending independent review. Next action is to run the public checks when available and preserve the unresolved Directory/Auction points and approved-PDF dependency.
