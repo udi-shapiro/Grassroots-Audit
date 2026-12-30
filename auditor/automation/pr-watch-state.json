@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T17:25:00Z",
-  "active_run": {
-    "run_id": "cssn-381-reconcile-1d17e688-046e-11f2-85a2-5f2caf673d48",
-    "delivery_ids": [
-      "1d17e688-046e-11f2-85a2-5f2caf673d48"
-    ],
-    "started_at": "2026-12-30T17:25:00Z",
-    "expires_at": "2026-12-30T17:45:00Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "075190129320644895ce2e4301ea6dd31e3b12c6"
-  },
+  "updated_at": "2026-12-30T17:28:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9913,7 +9904,8 @@
         "observed_at": "2026-12-30T16:35:00Z"
       },
       "delivery_ids": [
-        "6f7b83fe-046d-11f2-9c9d-aa3a4d3b20f3"
+        "6f7b83fe-046d-11f2-9c9d-aa3a4d3b20f3",
+        "1d17e688-046e-11f2-85a2-5f2caf673d48"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -9921,7 +9913,7 @@
         8227386744
       ],
       "own_review_ids": [],
-      "notes": "Inspected overlapping CSSN follow-up, recorded pin/count discrepancy, left branch intact because non-mergeable after #382.",
+      "notes": "Inspected overlapping CSSN follow-up, recorded pin/count discrepancy, left branch intact because non-mergeable after #382. Duplicate comment event reconciled.",
       "evidence": "auditor/evidence/279-cssn-375-followup-20261230.json",
       "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/381"
     },
@@ -41378,6 +41370,45 @@
       "own_merge": false,
       "outcome": "Already recorded auditor verdict; duplicate event reconciled without reply.",
       "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json"
+    },
+    {
+      "event_id": "1d17e688-046e-11f2-85a2-5f2caf673d48",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 381,
+      "comment_id": 8227386744,
+      "head_sha": "8d94ad99fb5da34afc29bc31a2076a684cd3837e",
+      "processed_at": "2026-12-30T17:28:00Z",
+      "stage": 279,
+      "discussion_version": {
+        "head_sha": "8d94ad99fb5da34afc29bc31a2076a684cd3837e",
+        "base_sha": "e2ea5caefa8b0a670a7ba578f8d761bc2718fe13",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8227386744
+        ],
+        "comment_versions": [
+          {
+            "id": 8227386744,
+            "updated_at": "2026-12-30T16:33:00Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T16:33:00Z",
+        "latest_item_at": "2026-12-30T16:33:00Z",
+        "observed_at": "2026-12-30T16:35:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Already recorded PR381 auditor comment at the same head and discussion version; reconciled without reply.",
+      "evidence": "auditor/evidence/279-cssn-375-followup-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -43458,14 +43489,13 @@
     "All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171."
   ],
   "last_run_release": {
-    "delivery_id": "5fb7b922-046f-11f2-8d97-9da8a882da02",
+    "delivery_id": "1d17e688-046e-11f2-85a2-5f2caf673d48",
     "delivery_ids": [
-      "5fb7b922-046f-11f2-8d97-9da8a882da02",
-      "69b6d89a-046d-11f2-8a89-80eb47559955"
+      "1d17e688-046e-11f2-85a2-5f2caf673d48"
     ],
-    "released_at": "2026-12-30T17:20:00Z",
-    "stage": 280,
-    "outcome": "Reconciled own PR383 merge and recorded PR363 verdict event. No additional source-app reply or publication."
+    "released_at": "2026-12-30T17:28:00Z",
+    "stage": 279,
+    "outcome": "Reconciled already-recorded PR381 comment 8227386744 at the same head and discussion version. No additional reply or publication."
   },
   "latest_stage": 280
 }
