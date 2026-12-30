@@ -1,0 +1,52 @@
+{
+  "stage": 290,
+  "project": "CSSN",
+  "processed_pr": 375,
+  "processed_comment_id": 8232621017,
+  "processed_at": "2026-12-30T19:45:37Z",
+  "source_pins": {
+    "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "report_blob": "e638bcd9a0f191908996897e6cdb89279493845a",
+    "glp_app": "fd0f2aa12027c6734e62598d1777944272bb18da",
+    "glp_contracts": "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+    "children": "2c5ef424ae6cb1907b217cd202c0718e4d8d59ab",
+    "sglp": "0aea50c4a271d81b22dd645a9d7b47f269309553",
+    "lean_claim": "8ab0bd2bb0af0b3241dd26387890d024542ae1ac",
+    "audit_records": "55f7348efa207016d42d9758b807e45c05013c84",
+    "audit_record_paths": [
+      "papers/.requests/2026-12-30-CSSN-runs/at-fd0f2aa12/plays.txt",
+      "papers/.requests/2026-12-30-CSSN-runs/at-fd0f2aa12/steps.txt",
+      "papers/.requests/2026-12-30-CSSN-runs/at-fd0f2aa12/voters.txt"
+    ]
+  },
+  "project_claims": {
+    "plays": "19 ok scenes, exit 0",
+    "steps": "19 runs, 12461 steps, 763 of 6179 implications taken, 0 faults",
+    "voters": "compiler loaded and goal succeeds, with certificate refusal recorded"
+  },
+  "independent_checks": {
+    "source_inspection": true,
+    "log_headers_and_arithmetic": true,
+    "auditor_execution": false,
+    "commands_executed": [],
+    "limitations": [
+      "Dart/scene/voter/term/step/numbered-test/Lean commands unavailable or not executed in this run",
+      "SGLP, Children and Lean repositories not used as independently readable source beyond the cited provenance"
+    ]
+  },
+  "findings": {
+    "232": {
+      "status": "open",
+      "reason": "compiler correspondence and auditor-executed term/app check missing"
+    },
+    "233": {
+      "status": "partial/open",
+      "reason": "current-pin traces improve evidence but remain attributed and do not establish full correspondence or runtime coverage"
+    },
+    "234": {
+      "status": "open_or_partial",
+      "reason": "browser and adversarial runtime checks remain absent"
+    }
+  },
+  "outcome": "Published separate main-based audit PR394 and posted verdict comment 8232791280 on PR375."
+}
