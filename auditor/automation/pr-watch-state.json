@@ -1,18 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T18:21:30Z",
-  "active_run": {
-    "run_id": "reconcile-own-comment-8230306333-3587a0f0-047d-11f2-8eae-6a3b7596482c",
-    "delivery_id": "3587a0f0-047d-11f2-8eae-6a3b7596482c",
-    "delivery_ids": [
-      "3587a0f0-047d-11f2-8eae-6a3b7596482c"
-    ],
-    "started_at": "2026-12-30T18:21:30Z",
-    "branch": "GPT-Auditor",
-    "expected_head_sha": "4d6c8c83a3e4b1cea448e30a8541f1b8a1c67152",
-    "purpose": "Reconcile self-generated PR365 comment event"
-  },
+  "updated_at": "2026-12-30T18:22:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8755,7 +8745,8 @@
         "e978b376-0458-11f2-9256-728c0d62867c",
         "5e0da996-045c-11f2-8106-0698ecb385c3",
         "e1c753c2-045c-11f2-8139-d7fc53637465",
-        "6b93f744-047c-11f2-8b57-b53aa96a3537"
+        "6b93f744-047c-11f2-8b57-b53aa96a3537",
+        "3587a0f0-047d-11f2-8eae-6a3b7596482c"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -42326,6 +42317,91 @@
       "outcome": "Skipped self-generated publication opening event. No additional comment or reply.",
       "evidence": "auditor/evidence/284-ivmat-365-followup-20261230.json",
       "delivery_id": "27d6eaba-047d-11f2-926c-91895f7a5578"
+    },
+    {
+      "event_id": "3587a0f0-047d-11f2-8eae-6a3b7596482c",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 365,
+      "comment_id": 8230306333,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "processed_at": "2026-12-30T18:22:00Z",
+      "stage": 284,
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 10,
+        "comment_ids": [
+          8221773342,
+          8222389803,
+          8223005968,
+          8223164021,
+          8223838859,
+          8223944374,
+          8225298690,
+          8225701960,
+          8230155689,
+          8230306333
+        ],
+        "comment_versions": [
+          {
+            "id": 8221773342,
+            "updated_at": "2026-12-30T13:03:57Z"
+          },
+          {
+            "id": 8222389803,
+            "updated_at": "2026-12-30T13:27:31Z"
+          },
+          {
+            "id": 8223005968,
+            "updated_at": "2026-12-30T13:51:13Z"
+          },
+          {
+            "id": 8223164021,
+            "updated_at": "2026-12-30T13:57:11Z"
+          },
+          {
+            "id": 8223838859,
+            "updated_at": "2026-12-30T14:21:55Z"
+          },
+          {
+            "id": 8223944374,
+            "updated_at": "2026-12-30T14:25:36Z"
+          },
+          {
+            "id": 8225298690,
+            "updated_at": "2026-12-30T15:13:30Z"
+          },
+          {
+            "id": 8225701960,
+            "updated_at": "2026-12-30T15:27:56Z"
+          },
+          {
+            "id": 8230155689,
+            "updated_at": "2026-12-30T18:11:21Z"
+          },
+          {
+            "id": 8230306333,
+            "updated_at": "2026-12-30T18:18:00Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T18:18:00Z",
+        "latest_item_at": "2026-12-30T18:18:00Z",
+        "observed_at": "2026-12-30T18:18:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Skipped already-recorded auditor verdict comment. No additional reply or publication action.",
+      "evidence": "auditor/evidence/284-ivmat-365-followup-20261230.json",
+      "delivery_id": "3587a0f0-047d-11f2-8eae-6a3b7596482c"
     }
   ],
   "source_observed_after_event": {
@@ -44451,13 +44527,13 @@
     "All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171."
   ],
   "last_run_release": {
-    "delivery_id": "27d6eaba-047d-11f2-926c-91895f7a5578",
+    "delivery_id": "3587a0f0-047d-11f2-8eae-6a3b7596482c",
     "delivery_ids": [
-      "27d6eaba-047d-11f2-926c-91895f7a5578"
+      "3587a0f0-047d-11f2-8eae-6a3b7596482c"
     ],
-    "released_at": "2026-12-30T18:20:00Z",
+    "released_at": "2026-12-30T18:22:00Z",
     "stage": 284,
-    "outcome": "Recorded the self-generated PR387 opening event without additional action and released the lease."
+    "outcome": "Reconciled the already-recorded auditor comment event 8230306333 without additional action and released the lease."
   },
   "latest_stage": 284,
   "pending_publication_pr": 387,
