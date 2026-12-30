@@ -364,3 +364,12 @@ PR #363 at head `37afa041f22582bfa0164517d8635155d6164f3c` received review/comme
 [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/273-pr363-review-8223381715-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/273-pr363-review-8223381715-20261230.json)
 
 Next action is to obtain a resolvable public GLP source pin or artifact and rerun the dependency check independently. No replay.py, Dart, or Lean test ran in this run.
+
+
+## Stage 275 · 30 December 2026 UTC
+
+PR #363 at `37afa041f22582bfa0164517d8635155d6164f3c` received project answers 8223954909 and 8224004817. Public GLP commits `c0240647f6ec2643aa1920794ae591f69332df85`, `07d6ae4c30e5a1078df1e83a21c7d646f6e98e4a`, `662eef0ee4b6139161f45cc2280339a5e4bda7af`, and `cc69a3427ebd55954d5b8d67436b378d55515073` are resolvable and source-inspected. The checker commit includes the cited Calculus probe fixtures and tool changes. The Rendezvous commit includes the `uses_a_link` scene, output, and app-test fixture. No tools or Dart scene ran in this audit run, and private Calculus, IVMAT, and Lean repositories were not read. Auditor response 8224050052 keeps execution counts and formal claims attributed and the C1/Calculus verdict open.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/275-pr363-public-pins-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/275-pr363-public-pins-20261230.json)
+
+Next action is to run the public Calculus tools and Rendezvous scene when available, while preserving the remaining Directory/Auction points and private/formal claims as open or attributed.
