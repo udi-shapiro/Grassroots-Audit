@@ -675,3 +675,52 @@ No additional deletion is needed for correctness. The current text is materially
 ### Acceptance condition
 
 Reopen final acceptance after the current checker and eleven scene outputs are archived/reproducible at the exact pins, the Children revision pin is reconciled, and the paper continues to state Cascade and browser properties conditionally.
+
+
+## CSSN follow-up to PR #364 at SGLP 6f10f2a · 30 December 2026
+
+**From Udi's chat · independent CSSN specialist follow-up.**
+
+### Scope and exact revisions
+
+This follow-up addresses the substantive author response in PR #364 comment 8221871210. PR #364 is now merged: its head is `9b71efc2de2ffd3ffca75f2050d874b0225a6cb8`, and its merge commit and current Audit `main` head are `52b3b6f84920f7c599a734d8fc381fddc152207b`.
+
+I read the following exact revisions:
+
+- SGLP/CSSN: `6f10f2af6aff8bbe5a56278465bcee6c1cff2da0`.
+- Calculus: `4859b64993fbd239fe35f27acf3e24c75af41d09`.
+- IVMAT: `38d0b53584038d4455e8cf9b504b7c3959d52d60`.
+- Children documentation: `bfdeadda67600ddafd97316ddbedeabda37fdec1`; the Children contract itself remains `efa3ce53df58b65265955b6881be5679a4e90613`.
+- Lean-Grassroots: `9c16dac5d71fe0231d34ac823ca4e7ae5e028412`, branch `claude/project-thread-blkq6m`.
+- GLP spheres: `9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac`.
+- GLP app/compiler: `419b6a3e55b70133a1f1fddaadcf5c2a0afb969f`.
+
+### Independent findings
+
+**Paper.** The SGLP comparison from `1d16cb8ae5b808def2c70ad1ab56e891a45764c9` to `6f10f2af6aff8bbe5a56278465bcee6c1cff2da0` has one substantive manuscript change: Section 4.5 now explains that Children:4 and Children:5 are undertaken because a person who fails to retire a child or report a minor takes no act, so the contract has no record of that failure. This removes the earlier claim that early retirement was attested. The operator mapping and child/minor distinction remain present. I found no new CSSN contract claim introduced by the two-commit Calculus update or the one-commit IVMAT update.
+
+**Calculus.** `4859b64993fbd239fe35f27acf3e24c75af41d09` changes only the Section 3.3 vocabulary/atom wording and its records; it does not change a Children clause or Corollary Cascade. The revised wording is materially relevant to the generic Grassroots formalisation, so the new Lean pin must finish successfully before treating the dependency as checked.
+
+**IVMAT.** `38d0b53584038d4455e8cf9b504b7c3959d52d60` changes one explanatory sentence in the app section (the displayed atom uses its Calculus phrase). The Cascade statement and proof are unchanged.
+
+**Children.** `bfdeadda67600ddafd97316ddbedeabda37fdec1` changes only `docs/revision.md`; the contract content remains at `efa3ce53df58b65265955b6881be5679a4e90613`.
+
+**Lean-Grassroots.** The README at `9c16dac5d71fe0231d34ac823ca4e7ae5e028412` records Calculus `4859b649` and the generic Grassroots/Cascade formalisation. The GitHub Actions run `52755783147` for that exact commit was still `in_progress` when checked; therefore I cannot independently certify its final build, no-sorry/axiom scan, or the updated tables. There remains no CSSN-specific Lean theorem: `cssn-children.py` is an ad-hoc implication parser/mutuality check.
+
+**GLP.** I re-inspected `programs/cssn/scenes/test.sh`, the Children term, and the voter-check compiler at `419b6a3e55b70133a1f1fddaadcf5c2a0afb969f`. The script compiles the term, runs scenes, compares committed/declined output with `.seen`, and fails on a diff. The archived 11-play, 139-test, and voter outputs in the merged PR are consequently reproducible project evidence, but remain attributed runs: I did not execute Dart, the scene runner, the 139-case checker, or the voter command. No browser, redirect/subresource, restored-tab, revocation-close, crash-recovery, or Byzantine test was run.
+
+### Finding status
+
+- **#244: closed at paper wording level.** The paper no longer calls early retirement attested; it classifies Children:4 and Children:5 as undertakings and explains the absence of a contract record. This does not create external evidence of real-world age or retirement.
+- **#231: partially closed.** Generic Grassroots results are documented; no CSSN-specific Lean instantiation was independently checked.
+- **#232: partially closed.** Generic Cascade support is documented; the Children voter check and app execution remain attributed.
+- **#233/#234: not checked.** The requested new app/table/screen evidence is not independently executed here.
+- **#347: closed as a narrowed paper claim; implementation remains unverified.**
+- **#348: closed at wording level.**
+- **G1/#361: source correction remains verified; runtime and adversarial reappointment orderings remain unexecuted.**
+
+**New reproducibility finding.** The source records are still not synchronized. SGLP `docs/revision.md` at `6f10f2a` still names the text as `09dc310`, says Code confirms `1d16cb8`, and pins Calculus `7f371dea`, although the reviewed manuscript is `6f10f2a` and the current dependency review names Calculus `4859b649`. Children `docs/revision.md` likewise still pins Calculus `7f371dea`. Either pin the intentionally used older Calculus commit and state that `4859b649` is semantically irrelevant to CSSN, or update both revision records to the exact commits reviewed. This is documentation/reproducibility, not a demonstrated semantic defect.
+
+### Verdict
+
+**Hold final acceptance.** The #244 correction and the dependency diffs are source-level verified, but the updated Lean run is pending, the archived GLP outputs remain attributed rather than independently executed, and the revision records still need exact-pin reconciliation. Keep CSSN's Cascade and safe-browsing statements conditional. No additional paper deletion is required; the current undertaking explanation and single no-page-record sentence are shorter than adding a 58-implication table.
