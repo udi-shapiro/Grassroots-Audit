@@ -1,18 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T14:37:00Z",
-  "active_run": {
-    "run_id": "github-multi-event-reconcile-363-364-merge",
-    "delivery_ids": [
-      "fed6ab76-0451-11f2-982f-c24b030b00be",
-      "fec14efc-0451-11f2-9686-9dcd22d6cdf5",
-      "177f1744-0452-11f2-87af-ba01764da269"
-    ],
-    "started_at": "2026-12-30T14:37:00Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "4f88046a1e2e4566ec8b4895c45315e55ab2ba14"
-  },
+  "updated_at": "2026-12-30T14:39:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8841,7 +8831,8 @@
         "0e378a60-045a-11f2-9596-2c3c264399c1",
         "54026dda-0450-11f2-9449-3fd72d7e7d4a",
         "236d6c32-045b-11f2-8f64-b934ecd833c3",
-        "420e5832-045a-11f2-8a16-d4d4f0ff05de"
+        "420e5832-045a-11f2-8a16-d4d4f0ff05de",
+        "fed6ab76-0451-11f2-982f-c24b030b00be"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -8996,7 +8987,9 @@
         "fd1a43dc-0452-11f2-9f44-ef99994be76e",
         "3f530942-0457-11f2-91bd-3aae96ffb665",
         "52db2248-0456-11f2-9e3f-2b2abd0f72e5",
-        "52cb3b5e-0450-11f2-99d5-a59a51f440ed"
+        "52cb3b5e-0450-11f2-99d5-a59a51f440ed",
+        "fec14efc-0451-11f2-9686-9dcd22d6cdf5",
+        "177f1744-0452-11f2-87af-ba01764da269"
       ],
       "own_publication": false,
       "own_merge": true,
@@ -38810,6 +38803,235 @@
       "own_merge": false,
       "outcome": "Skipped event for the auditor's already-recorded response 8223421343 at the same head and discussion version; no duplicate reply.",
       "evidence": null
+    },
+    {
+      "delivery_id": "fed6ab76-0451-11f2-982f-c24b030b00be",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 363,
+      "comment_id": 8221871557,
+      "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "processed_at": "2026-12-30T14:39:00Z",
+      "stage": null,
+      "discussion_version": {
+        "comments": 7,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8221518244,
+          8221555094,
+          8221871557,
+          8223005589,
+          8223381715,
+          8223421343,
+          8223592131
+        ],
+        "latest_comment_updated_at": "2026-12-30T14:19:00Z",
+        "latest_item_at": "2026-12-30T14:19:00Z",
+        "review_ids": [],
+        "comment_versions": [
+          {
+            "id": 8221518244,
+            "updated_at": "2026-12-30T12:54:25Z"
+          },
+          {
+            "id": 8221555094,
+            "updated_at": "2026-12-30T12:55:44Z"
+          },
+          {
+            "id": 8221871557,
+            "updated_at": "2026-12-30T13:07:40Z"
+          },
+          {
+            "id": 8223005589,
+            "updated_at": "2026-12-30T14:00:17Z"
+          },
+          {
+            "id": 8223381715,
+            "updated_at": "2026-12-30T14:05:22Z"
+          },
+          {
+            "id": 8223421343,
+            "updated_at": "2026-12-30T14:10:54Z"
+          },
+          {
+            "id": 8223592131,
+            "updated_at": "2026-12-30T14:19:00Z"
+          }
+        ]
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Skipped event because the comment was already recorded at the same head and discussion version; no duplicate reply.",
+      "evidence": null
+    },
+    {
+      "delivery_id": "fec14efc-0451-11f2-9686-9dcd22d6cdf5",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 364,
+      "comment_id": 8221871210,
+      "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
+      "processed_at": "2026-12-30T14:39:00Z",
+      "stage": null,
+      "discussion_version": {
+        "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "closed",
+        "comments": 10,
+        "comment_ids": [
+          8221000916,
+          8221166215,
+          8221360954,
+          8221405667,
+          8221554189,
+          8221871210,
+          8221911605,
+          8222057090,
+          8222678955,
+          8222851417
+        ],
+        "comment_versions": [
+          {
+            "id": 8221000916,
+            "updated_at": "2026-12-30T12:34:10Z"
+          },
+          {
+            "id": 8221166215,
+            "updated_at": "2026-12-30T12:40:48Z"
+          },
+          {
+            "id": 8221360954,
+            "updated_at": "2026-12-30T12:48:21Z"
+          },
+          {
+            "id": 8221405667,
+            "updated_at": "2026-12-30T12:50:09Z"
+          },
+          {
+            "id": 8221554189,
+            "updated_at": "2026-12-30T12:55:42Z"
+          },
+          {
+            "id": 8221871210,
+            "updated_at": "2026-12-30T13:07:40Z"
+          },
+          {
+            "id": 8221911605,
+            "updated_at": "2026-12-30T13:09:14Z"
+          },
+          {
+            "id": 8222057090,
+            "updated_at": "2026-12-30T13:14:47Z"
+          },
+          {
+            "id": 8222678955,
+            "updated_at": "2026-12-30T13:39:29Z"
+          },
+          {
+            "id": 8222851417,
+            "updated_at": "2026-12-30T13:45:16Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T13:45:16Z",
+        "observed_at": "2026-12-30T13:52:46.236Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Skipped event because the comment was already recorded at the same head and discussion version; no duplicate reply.",
+      "evidence": null
+    },
+    {
+      "delivery_id": "177f1744-0452-11f2-87af-ba01764da269",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 364,
+      "comment_id": null,
+      "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
+      "processed_at": "2026-12-30T14:39:00Z",
+      "stage": null,
+      "discussion_version": {
+        "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "closed",
+        "comments": 10,
+        "comment_ids": [
+          8221000916,
+          8221166215,
+          8221360954,
+          8221405667,
+          8221554189,
+          8221871210,
+          8221911605,
+          8222057090,
+          8222678955,
+          8222851417
+        ],
+        "comment_versions": [
+          {
+            "id": 8221000916,
+            "updated_at": "2026-12-30T12:34:10Z"
+          },
+          {
+            "id": 8221166215,
+            "updated_at": "2026-12-30T12:40:48Z"
+          },
+          {
+            "id": 8221360954,
+            "updated_at": "2026-12-30T12:48:21Z"
+          },
+          {
+            "id": 8221405667,
+            "updated_at": "2026-12-30T12:50:09Z"
+          },
+          {
+            "id": 8221554189,
+            "updated_at": "2026-12-30T12:55:42Z"
+          },
+          {
+            "id": 8221871210,
+            "updated_at": "2026-12-30T13:07:40Z"
+          },
+          {
+            "id": 8221911605,
+            "updated_at": "2026-12-30T13:09:14Z"
+          },
+          {
+            "id": 8222057090,
+            "updated_at": "2026-12-30T13:14:47Z"
+          },
+          {
+            "id": 8222678955,
+            "updated_at": "2026-12-30T13:39:29Z"
+          },
+          {
+            "id": 8222851417,
+            "updated_at": "2026-12-30T13:45:16Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T13:45:16Z",
+        "observed_at": "2026-12-30T13:52:46.236Z"
+      },
+      "own_publication": false,
+      "own_merge": true,
+      "outcome": "Skipped event for the already-recorded merged PR364 at the same head; no merge or reply action.",
+      "evidence": null
     }
   ],
   "source_observed_after_event": {
@@ -40598,10 +40820,10 @@
     "Run replay.py and matching GLP/Dart tests when the required environment is available."
   ],
   "last_run_release": {
-    "delivery_id": "420e5832-045a-11f2-8a16-d4d4f0ff05de",
-    "released_at": "2026-12-30T14:34:00Z",
-    "head_before_release": "51b5ff66a209e96be84754fda55c03bff63a03db",
+    "delivery_id": "177f1744-0452-11f2-87af-ba01764da269",
+    "released_at": "2026-12-30T14:39:00Z",
+    "head_before_release": "94f0903050deb96377600102ff3e2b878cbd66c7",
     "stage": 273,
-    "outcome": "Reconciled duplicate event for the already-recorded auditor response 8223421343; no new work."
+    "outcome": "Reconciled duplicate PR363/PR364 comments and the already-recorded PR364 merge; no new work."
   }
 }
