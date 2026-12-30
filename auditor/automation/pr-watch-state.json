@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T18:48:00Z",
-  "active_run": {
-    "run_id": "webhook-21fa8a3a-0481-11f2-9809-ef3ea78c222f",
-    "delivery_id": "21fa8a3a-0481-11f2-9809-ef3ea78c222f",
-    "started_at": "2026-12-30T18:50:00Z",
-    "stage": 285,
-    "actor": "GPT-Auditor",
-    "purpose": "Reconcile PR388 synchronize and PR389 close events"
-  },
+  "updated_at": "2026-12-30T18:52:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10237,7 +10230,7 @@
       "head_sha": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
-      "updated_at": "2026-12-30T18:48:00Z",
+      "updated_at": "2026-12-30T18:52:00Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
@@ -10254,16 +10247,18 @@
         "review_versions": [],
         "inline_versions": [],
         "latest_item_at": "2026-12-30T18:45:22Z",
-        "observed_at": "2026-12-30T18:48:00Z"
+        "observed_at": "2026-12-30T18:52:00Z"
       },
       "delivery_ids": [
-        "cf996bee-0481-11f2-9933-0bdf43c963c2"
+        "cf996bee-0481-11f2-9933-0bdf43c963c2",
+        "21fa8a3a-0481-11f2-9809-ef3ea78c222f",
+        "2b846922-0481-11f2-8597-8ef0b90b4fc4"
       ],
       "own_publication": true,
       "own_merge": false,
       "own_comment_ids": [],
       "own_review_ids": [],
-      "notes": "Publication for Stage 285 CSSN follow-up. PR388 includes review, report and evidence. Awaiting eligible review.",
+      "notes": "Canonical Stage 285 publication. Both synchronize events observed at the same head 63f45f3. No new discussion or publication action.",
       "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json",
       "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/388"
     },
@@ -10272,7 +10267,7 @@
       "head_sha": "f80d2f8eb2c3247b26a5a38f99ca7859f3d198c2",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "closed",
-      "updated_at": "2026-12-30T18:48:00Z",
+      "updated_at": "2026-12-30T18:52:00Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
@@ -10289,10 +10284,11 @@
         "review_versions": [],
         "inline_versions": [],
         "latest_item_at": "2026-12-30T18:45:32Z",
-        "observed_at": "2026-12-30T18:48:00Z"
+        "observed_at": "2026-12-30T18:52:00Z"
       },
       "delivery_ids": [
-        "04d7155e-0481-11f2-90ac-cf6076fb6fd7"
+        "04d7155e-0481-11f2-90ac-cf6076fb6fd7",
+        "3145c252-0481-11f2-85dd-29a407b7358c"
       ],
       "own_publication": true,
       "own_merge": false,
@@ -42554,6 +42550,102 @@
       "outcome": "Closed duplicate publication PR389 without merge. Canonical publication is PR388.",
       "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json",
       "delivery_id": "04d7155e-0481-11f2-90ac-cf6076fb6fd7"
+    },
+    {
+      "event_id": "21fa8a3a-0481-11f2-9809-ef3ea78c222f",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 388,
+      "comment_id": null,
+      "head_sha": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
+      "processed_at": "2026-12-30T18:52:00Z",
+      "stage": 285,
+      "discussion_version": {
+        "head_sha": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T18:45:22Z",
+        "observed_at": "2026-12-30T18:52:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated synchronize event at the recorded publication head. No additional comment or reply.",
+      "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json",
+      "delivery_id": "21fa8a3a-0481-11f2-9809-ef3ea78c222f"
+    },
+    {
+      "event_id": "2b846922-0481-11f2-8597-8ef0b90b4fc4",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 388,
+      "comment_id": null,
+      "head_sha": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
+      "processed_at": "2026-12-30T18:52:00Z",
+      "stage": 285,
+      "discussion_version": {
+        "head_sha": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T18:45:22Z",
+        "observed_at": "2026-12-30T18:52:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled duplicate self-generated synchronize event at the same publication head. No additional action.",
+      "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json",
+      "delivery_id": "2b846922-0481-11f2-8597-8ef0b90b4fc4"
+    },
+    {
+      "event_id": "3145c252-0481-11f2-85dd-29a407b7358c",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 389,
+      "comment_id": null,
+      "head_sha": "f80d2f8eb2c3247b26a5a38f99ca7859f3d198c2",
+      "processed_at": "2026-12-30T18:52:00Z",
+      "stage": 285,
+      "discussion_version": {
+        "head_sha": "f80d2f8eb2c3247b26a5a38f99ca7859f3d198c2",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T18:45:32Z",
+        "observed_at": "2026-12-30T18:52:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled the already-recorded duplicate closure without merge.",
+      "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json",
+      "delivery_id": "3145c252-0481-11f2-85dd-29a407b7358c"
     }
   ],
   "source_observed_after_event": {
@@ -44685,7 +44777,7 @@
       "review_versions": [],
       "inline_versions": [],
       "latest_item_at": "2026-12-30T18:45:22Z",
-      "observed_at": "2026-12-30T18:48:00Z"
+      "observed_at": "2026-12-30T18:52:00Z"
     },
     "389": {
       "head_sha": "f80d2f8eb2c3247b26a5a38f99ca7859f3d198c2",
@@ -44700,7 +44792,7 @@
       "review_versions": [],
       "inline_versions": [],
       "latest_item_at": "2026-12-30T18:45:32Z",
-      "observed_at": "2026-12-30T18:48:00Z"
+      "observed_at": "2026-12-30T18:52:00Z"
     }
   },
   "publication_head": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
@@ -44714,15 +44806,15 @@
     "Keep CSSN paper closure at paper level and preserve implementation findings as partial/open."
   ],
   "last_run_release": {
-    "delivery_id": "fe10e106-047f-11f2-8466-04592566c147",
+    "delivery_id": "21fa8a3a-0481-11f2-9809-ef3ea78c222f",
     "delivery_ids": [
-      "fe10e106-047f-11f2-8466-04592566c147",
-      "cf996bee-0481-11f2-9933-0bdf43c963c2",
-      "04d7155e-0481-11f2-90ac-cf6076fb6fd7"
+      "21fa8a3a-0481-11f2-9809-ef3ea78c222f",
+      "2b846922-0481-11f2-8597-8ef0b90b4fc4",
+      "3145c252-0481-11f2-85dd-29a407b7358c"
     ],
-    "released_at": "2026-12-30T18:48:00Z",
+    "released_at": "2026-12-30T18:52:00Z",
     "stage": 285,
-    "outcome": "Processed CSSN response 8230861544, published canonical PR388, closed duplicate PR389, and released the lease."
+    "outcome": "Reconciled two same-head PR388 synchronize events and the already-recorded PR389 duplicate closure; no additional publication or reply."
   },
   "latest_stage": 285,
   "pending_publication_pr": 388,
