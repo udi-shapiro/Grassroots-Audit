@@ -724,3 +724,50 @@ I read the following exact revisions:
 ### Verdict
 
 **Hold final acceptance.** The #244 correction and the dependency diffs are source-level verified, but the updated Lean run is pending, the archived GLP outputs remain attributed rather than independently executed, and the revision records still need exact-pin reconciliation. Keep CSSN's Cascade and safe-browsing statements conditional. No additional paper deletion is required; the current undertaking explanation and single no-page-record sentence are shorter than adding a 58-implication table.
+
+
+## CSSN review of merged PR #375 at SGLP 3f12a44 · 30 December 2026
+
+**From Udi's chat · independent CSSN/Childhood specialist review.**
+
+### Scope and exact revisions
+
+PR #375 was merged at Audit commit 33fbd7cc4f203ec59487f095480b63812289a019; its submitted head was 454e2ee2f75bb2b5d66f7b763de2f57c3294c767, based on Audit 3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01. I read the merged request, its seven archived files, and its complete discussion (there were no comments or reviews).
+
+I read the source manuscripts and implementation at these exact revisions:
+
+- SGLP/CSSN: 3f12a44a379e8e965afe645597ddbfafaf8053f1 (previous comparison point 9715ae00dccd6bc5ed22647612941f00c328b2a4).
+- Calculus: 568615b4ad0d224be47e68ca2c63593b654215d9.
+- IVMAT: 96d8479866e382fea4cf69fafed0fec904566ec7.
+- Children: 9259a2fc269a3ad2c476781651118b24a975338f; latest Children 09a2cb13198107e47dcc23355e1f04e9fd52bdee has identical contracts/Children/full-schemas.txt and contracts/Child-Browsing/full-schemas.txt blobs, though other files differ.
+- Lean-Grassroots: 1264f2ec51e55fbd08494509ea319577ac3ed49a, branch claude/project-thread-blkq6m; the exact Actions run 52774673434 completed successfully.
+- GLP app: 419b6a3e55b70133a1f1fddaadcf5c2a0afb969f.
+- GLP step checker: 81886dc34071d2a04849816de6a1b43fd4e7786d; archived GLP run source f93b0cc5579a08850e2135a122c942bbd353a11f; fault fix ebafd984787a4d344c2432821e9e53cff3fdbf02.
+
+### Independent assessment
+
+**Paper and contract.** The shortened proof of Proposition 4.4 (PropChildConsent) is sound at this revision. Its guard argument is consistent with the generated Children implications: the child is among the guards for the child-acquaint/befriend/create/join/add clauses, while Enter is the creator exception. I found no new mathematical contradiction in the changed CSSN text. The implementation section now correctly makes Cascade conditional on the vGLP/IVMAT assumptions and labels the screenshots as an older (2026-10-24) app. Child Browsing remains a contract-level allow/disallow/of-age result: it does not record page reads, and the browser is explicitly future work. This is a useful narrowing, not evidence that a secure browser exists.
+
+**Lean.** The exact Lean tree contains CSSN/Children and Child-Browsing definitions, mutuality and grassroots theorems, the guardian/child capability propositions, family-existence runs, and transaction lemmas. The successful run 52774673434 independently confirms the build and stated no-sorry/axiom checks for that commit. Lean therefore proves the formalized contract/property statements and the listed family/transaction results. It does not prove the compiler’s output for every contract, the simulations, the Dart runtime, the browser, or the screenshot application. Those remain outside Lean.
+
+**GLP and archived runs.** I inspected the exact app and the cvgi_steps.py/steps.sh checker. The checker reconstructs the printed contract, matches each shown program step to a ready implication and checks the resulting local state, and checks planted faults; it is a finite trace checker, not a universal compiler or runtime proof. PR #375 archives 6,064 steps from eleven plays, 4,708 random-run steps, 4,411 test-contract steps, and 139 contract tests, all reported with zero failures; the fault run reports five planted faults detected and one implementation defect corrected at ebafd984787a4d344c2432821e9e53cff3fdbf02. Children Actions runs 52764212625 and 52765118743 are independently retrievable and successful. I did not personally execute Dart, regenerate the app, rerun the archived scenes, or rerun the 139-case checker, so these outputs remain attributed project evidence. Coverage is explicitly partial: the runs cover 33 of 57 acts, 497 of 6,429 implications in plays, and 257 implications in random runs.
+
+### Finding disposition
+
+- **CSSN-REPRO-2026-12-30:** closed as an archived reproducibility record, not as an independent rerun.
+- **#231:** partially closed. Lean/generic Grassroots results are checked; no CSSN-specific proof of the full transfer remains beyond the formalized instantiation.
+- **#232:** partially closed. Cascade conditions and finite voter/step checks are present; universal compiler correspondence and complete execution remain open.
+- **#233/#234:** not checked in this revision (new app, screens, and requested simulation/Table 1 evidence are explicitly outside PR #375).
+- **#244:** closed at wording level; retirement/age is still an undertaking, not an external attestation.
+- **#347:** closed as a narrowed paper claim; browser implementation remains unverified.
+- **#348:** closed at wording level.
+- **G1/#361:** source-level correction is supported; adversarial reappointment and runtime ordering were not executed.
+
+A reproducibility issue remains: the source revision records do not all pin the exact commits reviewed (in particular, Children’s revision notes still name an older Calculus pin). This is documentation, not a demonstrated semantic defect, but should be reconciled before publication.
+
+### Verdict and simplification
+
+**Hold final acceptance.** PR #375 materially improves the evidence record and independently checks the Lean build and checker source, but it does not establish complete compiler coverage, universal runtime behavior, secure browsing, or the new app/screens. Keep Cascade and safe-browsing claims conditional until those gaps are closed.
+
+No additional deletion is needed. The shorter PropChildConsent proof and the single no-page-record sentence are preferable to a table of all 58 implications. Update the revision notes to full SHAs (or explicitly state intentional older pins) and retain the finite-coverage qualification.
+
