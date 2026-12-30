@@ -738,3 +738,66 @@ I read the following exact revisions:
 ### Verdict
 
 **Hold final acceptance.** The #244 correction and the dependency diffs are source-level verified, but the updated Lean run is pending, the archived GLP outputs remain attributed rather than independently executed, and the revision records still need exact-pin reconciliation. Keep CSSN's Cascade and safe-browsing statements conditional. No additional paper deletion is required; the current undertaking explanation and single no-page-record sentence are shorter than adding a 58-implication table.
+
+
+## CSSN follow-up to merged PR #375, comment 8227002596
+
+**From Udi's chat · independent CSSN specialist follow-up (30 December 2026).**
+
+### Verdict
+
+The reported CSSN correction is substantively sound at the paper and contract-source level, but it does not justify final acceptance. The corrected Children clauses close the previously exposed guardian-unfriend hole; the exact Lean source contains the corresponding prohibition and generic Cascade/grassroots theorems. The exact corrected Lean commit has not itself passed a recorded build, and the archived GLP outputs are inspectable project evidence rather than a rerun here. There is also a source-pin mismatch in the cited GLP sphere revision and a numerical inconsistency in the archived old-play count.
+
+### Exact revisions checked
+
+- Audit main at review time: `e2ea5caefa8b0a670a7ba578f8d761bc2718fe13`.
+- PR #375: submitted head `454e2ee2f75bb2b5d66f7b763de2f57c3294c767`, merge commit `33fbd7cc4f203ec59487f095480b63812289a019`.
+- SGLP: `e3a27c355a73a137d44b0ccd003b2562b8b98245`; Calculus `568615b4ad0d224be47e68ca2c63593b654215d9`; IVMAT `96d8479866e382fea4cf69fafed0fec904566ec7`.
+- Children manuscript revision: `5de7cd691a1db97fdce331798db7561c5fc867f0`; contract files reported from Children main `56451b58b290d00adda2255af03f9b0ddfd51f09).
+- Lean-Grassroots: `8ebfb62ddfb9bdd890e2abf80d0e0e95511cc27b).
+- GLP spheres: `e3b7282394bfbfb97811742ae74a516e23dda1ae); app/scenes `ba8fb90fa7006de65de741043c57436fb105d1a2); step checker `068d9d23331b71b1bd9b715f48a5217037f93f5b).
+- The last recorded Lean Actions success supplied in the response is run [52782549390](https://github.com/EShapiro2/Lean-Grassroots/actions/runs/52782549390), at head `5dfdcfe4712b8248fdee5af6746fd3f5dfe45114), not at `8ebfb62`.
+
+### Paper and contract correction
+
+I read all three changed SGLP files. The Child-unfriend transaction now includes the missing non-guardianship condition (the child may not be a guardian of the friend), and the Proposition 4.3 proof's fourth case records that restriction. This is the right repair for the discovered counterexample; it does not change the intended conclusion.
+
+The Children contract diff is also real and targeted. Relative to `9259a2f`, the current `56451b5` text adds `person(Bob)` to Guardians:3 Unfriend and adds `~guardian(Wendy,Bob)` to both Judged end and Child unfriend. Those conditions prevent a ward from supplying the person/guardian role that previously allowed the prohibited friendship termination. The Lean source at `8ebfb62` contains `ends_guardian_friendship` in `Grassroots/CSSN/Prohibitions.lean`, plus `children_safe`, `children_bound`, and `children_grassroots` in `Contracts.lean`. `Cascade.lean` contains `children_cascade` and `children_voters`, but these are generic theorem instantiations; they are not a proof that the GLP compiler or Dart runtime implements every CSSN implication.
+
+The SGLP simulation edits only revise the documented simulation description/date. I found no new CSSN mathematical defect in those three manuscript files. Calculus and IVMAT pins are dependencies, not a new CSSN blocker in this response.
+
+### Lean
+
+The exact source is readable and its statements are coherent: the prohibition theorem derives that a guardian friendship can end only by a permitted guardian path, and the generic Children safety/grassroots/Cascade results are stated with their hypotheses. However, the response explicitly says that `sh scripts/check.sh` was checked at `b0f4a57`, while `8ebfb62` has not had a recorded GitHub build. The prior successful run at `5dfdcfe` predates the corrected contract. Therefore the exact corrected commit's kernel/build/no-sorry status remains unverified here; #231 is closed only at the generic-theorem/source level, and #232 remains partial for the concrete implementation.
+
+### GLP source and archived runs
+
+The scene script at `ba8fb90` compiles the Children term, runs each selected scene, compares committed/declined output with the `.seen` file, and fails on differences. The new `guardian_stays.scene` has no child Unfriend button and exercises the prohibited path. The step checker at `068d9d233` checks each shown input/act against a ready implication of the printed contract and reports faults; it is a finite checker, not a universal compiler proof.
+
+I inspected the four archived files on the author's Audit branch commit `0e7ce350ac80e842372fdbaf44aa04c344cf4287`. Their tails report:
+
+- corrected 18-play run: `ok children: 18 runs, 12137 steps, 754 of 6432 implications taken, 0 faults`;
+- prior 17-play run: `ok children: 17 runs, 11564 steps, 743 of 6429 implications taken, 0 faults`;
+- eight random runs: `8 runs, 24017 steps, 734 of 6429 implications taken, 0 faults`;
+- five scripted runs: `5 runs, 10664 steps, 606 of 6429 implications taken, 0 faults`.
+
+These are useful, internally readable project records, but I did not execute Dart, regenerate the term, or rerun the checker. Also, the PR comment says the prior 17 plays took 1,241 implications, whereas the archived file says 743; that count must be reconciled before treating the coverage statement as reliable.
+
+### Pin/reproducibility discrepancy
+
+The cited GLP sphere commit `e3b7282394bfbfb97811742ae74a516e23dda1ae` contains the older Parent-form Children sphere files and no `programs/tests/vglp/cvgi/children.term` at that ref. The app commit `ba8fb90` contains the Guardian-form `children.term` used by the scenes. The response says that Children main `56451b5` was printed over GLP spheres `e3b728239`, but the repository contents do not provide a single self-contained, reproducible source pin for that claim. This is a documentation/fixture alignment finding, not a proof that the repaired clause is false; pin the exact GLP commit that actually contains the Guardian-form printed term (or add the generated term and its source hash) and rerun the checker.
+
+### Finding disposition
+
+- **Guardian-unfriend fault:** corrected and independently verified at SGLP/Children source level; exact corrected Lean build and runtime remain unverified.
+- **#231 (grassroots transfer):** closed for the generic theorem/source statement; partial for CSSN-specific instantiation and implementation.
+- **#232 (Cascade/compilation):** partial/open for exact Children compiler/runtime correspondence; finite checker evidence does not establish universal compilation.
+- **#233/#234:** unchanged and not independently checked here (new screens and the new Section 6 simulation claim).
+- **#244:** unchanged; paper wording correction remains accepted, external early-retirement evidence is not supplied.
+- **#347/#348:** unchanged from the prior report (narrowed safe-browsing claim and guardian-knowledge wording, implementation still unverified).
+- **G1/#361:** source-level correction remains verified; runtime/adversarial reappointment execution remains unverified.
+- **New reproducibility/count finding:** reconcile the GLP sphere/app pins and the 1,241-versus-743 old-play coverage count.
+
+### Acceptance
+
+**Hold final acceptance.** Merge/review status does not alter this verdict. To close the remaining gaps, rerun/archive the exact corrected Lean build, pin one coherent GLP/Children contract source (including the generated term), reconcile the old-play count, and keep Cascade/compiler, app/browser, and safe-browsing claims conditional.
