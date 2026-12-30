@@ -1,0 +1,34 @@
+{
+  "stage": 283,
+  "date": "2026-12-30",
+  "title": "CSSN paper-verdict correction and PR386",
+  "events": [
+    "Processed own verdict 8229446451 as a recorded publication with no reply loop.",
+    "Processed PR386 opened at 8c68b43946f85d0c6e9ccc1ca893db02836eed21.",
+    "Processed correction 8229470062 on PR375 at head 454e2ee2f75bb2b5d66f7b763de2f57c3294c767.",
+    "Processed PR386 synchronize at 416676f3e84f1c432d5671fa3b1ddaca3dc773b3."
+  ],
+  "verification": {
+    "paper": "Closed at paper level after exact SGLP revision 38b9b086 was read through the authorized EShapiro2 connection. The inspected CSSN pragmas and cascade proof contain the claimed Child add conditions and no unresolved CSSN paper statement was found.",
+    "children": "Children logic-pragmas and Child-Browsing blobs at e0af735 and f1aac96 match. app_term.py source linkage was inspected.",
+    "code_runs": "Partial. GLP source-level checks remain verified. Runtime, Lean build, app_term execution, Dart, 146-test suite and submitted 32-run reproduction were not executed."
+  },
+  "publication": {
+    "pr": 386,
+    "head": "416676f3e84f1c432d5671fa3b1ddaca3dc773b3",
+    "merge": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "base": "ac7454461ffa94cba25492dba9c6cf8c06f2a85a"
+  },
+  "pins": {
+    "sglp": "38b9b086fcf026ce4d84c0637294e2ab84e0a9a5",
+    "children": "e0af735c5749a3d42ac709a835dd64d47274a431",
+    "lean": "a148faadb3e6cb58909a3cfdf19593640076047b",
+    "glp": "6aa56024131526f9bbbc0e36a35f2ebc144af85d",
+    "step_test": "8955592371da88d0eaa6e7d50a55e314c0622c01",
+    "tools": "380b931c4a95e585f248d8bd2375f2878524a365"
+  },
+  "report": "papers/CSSN.pdf.md",
+  "review": "papers/.review-files/2026-12-30-cssn-375-correction/review.md",
+  "evidence": "auditor/evidence/283-cssn-375-correction-20261230.json",
+  "next_action": "Rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish resulting logs before closing implementation findings."
+}
