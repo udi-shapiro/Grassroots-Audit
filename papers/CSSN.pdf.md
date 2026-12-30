@@ -635,3 +635,43 @@ I did not execute the scene runner, regenerate the term, run the Dart runtime, o
 | G1 / #361 | Source correction verified; runtime and all reappointment orderings were not executed. |
 
 Required before final acceptance: reconcile ward/operator semantics with Calculus; repair the stale pins and resolve the Lean commit; run/archive current app and contract tests at exact pins; keep Cascade claims conditional; and add browser adversarial tests or narrow the implementation claim.
+
+
+## CSSN re-review of PR #364 at SGLP 1d16cb8 · 30 December 2026
+
+### Verdict
+
+The new paper revision fixes the previously identified ward/operator wording gap, and the exact Lean dependency is now reachable and builds. I still recommend **holding final acceptance**: the contract/app checker and eleven scene runs are reported by the project but were not independently executed here, and one dependency record remains stale.
+
+### Exact revisions checked
+
+Audit main at publication: `2435526aecf489a1cd34d4de5af80ca41ae761f0`; PR #364 head: `1995bf4e981dc128823594594b7f5ca2fa3ed1ca`. SGLP: `1d16cb8ae5b808def2c70ad1ab56e891a45764c9`. Calculus: `0c32d2cb4b85329203bf08ff6e6fc7f1876fca9c`. IVMAT: `4b854c84db641d593124f01d8f249331dbf846ef`. Children: `efa3ce53df58b65265955b6881be5679a4e90613`. Lean-Grassroots: `dbbb384e884c0b2dfa1facf4d597c4585493f007`, branch `claude/project-thread-blkq6m`. GLP spheres: `9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac`; GLP app/compiler: `419b6a3e55b70133a1f1fddaadcf5c2a0afb969f`.
+
+### Independent verification
+
+**Paper and contracts.** I reread the changed SGLP files at `1d16cb8), the Calculus agent/ward rules, and Children `contracts/Children/full-schemas.txt`. The new CSSN text says that a child is a ward operated by a minor and explicitly derives the ward's will from that operator. Calculus defines an operated ward as acting by its operator; Children contains the same child/minor rule. This closes the earlier semantic gap at the text level without changing a contract clause. The new CSSN wording also distinguishes the child ward from the minor in the implementation and browsing sections, and narrows browsing to a future browser that opens only locally allowed sites; it does not claim that such a browser has been built.
+
+**Lean.** The exact `dbbb384e` commit is valid. Its README identifies IVMAT `4b854c8`, `cascade_correct`, and the generic Calculus results; `scripts/compare/cssn-children.py` remains an ad-hoc parser/count/mutuality check, not a CSSN theorem or a proof of the app correspondence. GitHub Actions run [52750766482](https://github.com/EShapiro2/Lean-Grassroots/actions/runs/52750766482) completed successfully: `lake build Grassroots`, the no-sorry/extra-axiom scan, and the axiom audit all passed (154 statements checked). Thus the generic dependency build is independently verified; a CSSN-specific formalisation is still absent by design.
+
+**GLP.** I inspected the exact Children term, voter-check compiler, and `programs/cssn/scenes/test.sh`. The script does compile `children.term`, run each selected scene, compare committed/declined/arrow output with `.seen`, and fail on a difference. I did not execute Dart, the scene runner, regenerate the term, or run the 139-case checker. The supplied 11-play output and 139/139 result therefore remain attributed project evidence, not independent test results. The source still provides no browser, redirect/subresource, restored-tab, revocation-close, crash-recovery, or Byzantine test.
+
+### Finding disposition
+
+- Ward/operator semantics: **closed at paper/source level** by the new explicit mapping.
+- #231 (grassroots transfer): **closed at generic-theorem level, partial at application level**. Calculus/Lean prove the generic theorem; no CSSN-specific Lean instantiation was supplied.
+- #232 (Cascade/compilation): **closed for the cited generic theorem and build; partial for Children execution**. The theorem and conditions are stated, but the Children voter check and app run remain project reports.
+- #233/#234 (new app/table/screens): **not checked**, explicitly outside this revision.
+- #244 (early retirement): **wording corrected; open** for the required external witness.
+- #347 (safe browsing): **closed as a narrowed paper claim** (no page-read record; browser future work); **implementation unverified**.
+- #348 (guardian knowledge): **closed at wording level**, limited to machine-enabled introductions.
+- G1/#361: **source-level correction verified; runtime and adversarial reappointment orderings unexecuted**.
+
+**New reproducibility finding.** SGLP `docs/revision.md` now names the current Calculus/IVMAT/Children/app pins, but Children `docs/revision.md` at `efa3ce5` still names Calculus `465894fd`. This is documentation-only, not a demonstrated semantic defect, but the two revision records should agree before publication.
+
+### Simplification
+
+No additional deletion is needed for correctness. The current text is materially shorter and now states the operator mapping once. Keep the future-browser qualification and the single no-page-record sentence; do not add a table of all 58 implications. A small editorial improvement is to replace the remaining short-form dependency references in the revision notes with the full pinned SHAs (or an explicit “content unchanged since …” note).
+
+### Acceptance condition
+
+Reopen final acceptance after the current checker and eleven scene outputs are archived/reproducible at the exact pins, the Children revision pin is reconciled, and the paper continues to state Cascade and browser properties conditionally.
