@@ -1,0 +1,13 @@
+# The check of the voters of Children: the command, the commit and the whole output after the banner of the REPL.
+# Run by CSSN T25, 2026-12-30, on Linux with Dart 3.13.7, from the root of a clone, in sh.
+# { echo "load ../programs/vglp/cva/compiler/cvgi.glp"; echo ":limit 2000000000"; printf 'voters(%s).\n' "$(sed -n 1p programs/tests/vglp/cvgi/children.term)"; echo ":quit"; } | (cd glp_runtime && bin/glpc)
+# EShapiro2/GLP 419b6a3e55b70133a1f1fddaadcf5c2a0afb969f (public)
+# The goal prints a line recipient(Implication, Agent) for each agent that does not vote.  It prints none here, so in Children each participant of each act votes.
+# On programs/tests/vglp/cvgi/message.term it prints "recipient(p_2, Bob)" and succeeds.
+# The line "CERTIFICATE REFUSED" says that cvgi.glp calls send_to_user, by which it prints.  The file is loaded, and the goal runs.
+Loaded root self.glp
+GLP> [CERTIFICATE REFUSED] cvgi.glp reaches the network or the person: cvgi/2 calls send_to_user/1; voters/1 calls send_to_user/1; cvgi/1 calls send_to_user/1
+✓ Loaded: ../programs/vglp/cva/compiler/cvgi.glp
+GLP> Goal reduction limit set to 2000000000
+GLP> → succeeds
+GLP> Goodbye!
