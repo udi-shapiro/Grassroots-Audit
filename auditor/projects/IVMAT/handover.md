@@ -79,3 +79,8 @@ PR #365 at head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c` received the IVMAT up
 [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/274-pr365-ivmat-reply-8223838859-20261230.json)
 
 Next action is to obtain a separate public test pin if needed and run the public GLP tests when the required environment is available.
+
+
+## Stage 275 · 30 December 2026 UTC
+
+PR #363 supplied additional IVMAT evidence in comments 8223954909 and 8224004817. Public GLP commits `662eef0ee4b6139161f45cc2280339a5e4bda7af` and `cc69a3427ebd55954d5b8d67436b378d55515073` were source-inspected. The former contains the cited Calculus probe fixtures and checker changes. The latter contains the Rendezvous `uses_a_link` scene and output. No public tests or Dart scene ran, and private IVMAT, Calculus, and Lean repositories were not read. The run counts and formal claims remain attributed. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/275-pr363-public-pins-20261230.json)
