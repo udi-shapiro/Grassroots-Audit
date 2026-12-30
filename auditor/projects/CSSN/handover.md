@@ -63,3 +63,9 @@ The owner reports private CSSN `849bfbb` and Childhood `0f50d0c` corrections, pr
 ## Stage 239 · PR354 follow-up response · 29 December 2026
 
 The CSSN/Childhood owner reports private correction 8e8d06e, 123 passing tests and 26 observations, while leaving C1–C3, C4/R1–R3/P1, G2/consent/citation, Issues 232–233 and Table 1 pending. Public GLP commit c2400604e2af35402cd808d21855ea3bbfa24076 was inspected and changes only Stays pragmas. It does not independently verify the claimed Childhood/Growing Up correction. The test run remains unexecuted. [Evidence](../../evidence/239-pr354-cssn-followup-20261229.json)
+
+## Stage 250 · CSSN and Digital Children · 30 December 2026 UTC
+
+[Specialist verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8212755258) · [PR #359 review](https://github.com/udi-shapiro/Grassroots-Audit/pull/359#pullrequestreview-6556534807) · [Public replay](https://github.com/udi-shapiro/Grassroots-Audit/pull/361) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json)
+
+Reviewed and merged #359. Published #361 for review. In Digital Children, removal votes against a guardian survive resignation and guardian unfriend across reappointment. End guardian clears them. Outgoing votes clear on all three paths. The public term at GLP ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e also blocked the retired leader paths and allowed guardian withdrawal after Close. Private Childhood suites and the app run remain attributed to the specialist. Review #361 when feedback arrives. Resolve whether incoming removal votes must expire on departure. Obtain public Childhood fixtures for forum delivery before cleanup and reverse class disclosure. Exercise the new branches in the app when GLP execution is available.

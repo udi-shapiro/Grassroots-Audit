@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T06:51:18Z",
-  "active_run": {
-    "started_at": "2026-12-30T06:51:18Z",
-    "delivery_id": "06cf3cb0-041d-11f2-8cb4-2880669e7a37",
-    "owner": "Grassroots GPT auditor",
-    "pr_number": 359,
-    "event_type": "pull_request"
-  },
+  "updated_at": "2026-12-30T06:57:43Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -43,8 +37,8 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 354,
-  "publication_merge_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+  "publication_pr": 359,
+  "publication_merge_sha": "be08120fe201bf15f02c21756c4f864aae64c467",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
     {
@@ -8061,25 +8055,54 @@
       "number": 354,
       "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
       "state": "closed",
-      "updated_at": "2026-12-29T23:25:00Z",
+      "updated_at": "2026-12-30T06:49:02Z",
       "merged_at": "2026-12-29T22:11:11Z",
       "merge_commit_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
-      "comment_cursor": 8203307618,
+      "comment_cursor": 8212755258,
       "review_cursor": null,
-      "notes": "Recorded attributed response 8203261185 and auditor boundary comment 8203307618. Public GLP c2400604 exists but changes only Stays pragmas, not the claimed Childhood/Growing Up correction. The 123-observation run and private correction remain unverified. Publication remains merged; no finding closed.",
+      "notes": "Recorded attributed response 8203261185 and auditor boundary comment 8203307618. Public GLP c2400604 exists but changes only Stays pragmas, not the claimed Childhood/Growing Up correction. The 123-observation run and private correction remain unverified. Publication remains merged; no finding closed. Specialist verdict 8212755258 incorporated through #359. See the public Digital Children checks in #361. Childhood retirement, disclosure and vote lifetime remain open.",
       "own_publication": true,
       "own_merge": true,
       "discussion_version": {
-        "comments": 3,
-        "reviews": 0,
-        "review_threads": 0,
+        "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+        "state": "closed",
+        "comments": 5,
         "comment_ids": [
           8202326419,
           8202714533,
-          8203261185
+          8203261185,
+          8203307618,
+          8212755258
         ],
+        "comment_versions": [
+          {
+            "id": 8202326419,
+            "updated_at": "2026-12-29T22:44:14Z"
+          },
+          {
+            "id": 8202714533,
+            "updated_at": "2026-12-29T23:00:51Z"
+          },
+          {
+            "id": 8203261185,
+            "updated_at": "2026-12-29T23:29:51Z"
+          },
+          {
+            "id": 8203307618,
+            "updated_at": "2026-12-29T23:26:08Z"
+          },
+          {
+            "id": 8212755258,
+            "updated_at": "2026-12-30T06:49:02Z"
+          }
+        ],
+        "reviews": 0,
         "review_ids": [],
-        "latest_item_at": "2026-12-29T23:25:00Z"
+        "review_threads": 0,
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T06:49:02Z",
+        "observed_at": "2026-12-30T06:57:43Z"
       },
       "delivery_ids": [
         "b38a5992-03d4-11f2-911a-de137c3bd043",
@@ -8097,13 +8120,24 @@
         "childhood_claim": "8e8d06e",
         "glp_sphere_claim": "c2400604e2af35402cd808d21855ea3bbfa24076",
         "glp_main_current": "993b77fd988a32d7aa0b8b88f6b44947a2b391ca",
-        "glp_papers_current": "6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff"
+        "glp_papers_current": "6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff",
+        "stage250": {
+          "group": "2880c9d72f1ab551e0efe069b01618ff907e1e26",
+          "scene": "ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e",
+          "sphere": "0ed5d5e20d8770e5549c62e84bceb65b334d7ccd",
+          "glp_main": "1697746c76dd160394a323360686a19f247e4ec0",
+          "glp_papers": "b02660f0aaa161be8dc5e0fee79f3ddb199a4e03",
+          "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+          "audit_main": "be08120fe201bf15f02c21756c4f864aae64c467"
+        }
       },
       "own_comment_ids": [
         8202714533,
         8203307618
       ],
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/239-pr354-cssn-followup-20261229.json"
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json",
+      "base_sha": "83368880e588e294d7198409d2503f497dc91943",
+      "own_review_ids": []
     },
     {
       "number": 355,
@@ -8374,6 +8408,106 @@
       },
       "notes": "Own verification publication, reviewed diff against main, awaiting review. Opening event coalesced.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/249-calculus-acquaint-357-358-20261230.json"
+    },
+    {
+      "number": 359,
+      "head_sha": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
+      "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+      "state": "closed",
+      "updated_at": "2026-12-30T06:54:19Z",
+      "merged_at": "2026-12-30T06:54:19Z",
+      "merge_commit_sha": "be08120fe201bf15f02c21756c4f864aae64c467",
+      "discussion_version": {
+        "head_sha": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 1,
+        "review_ids": [
+          6556534807
+        ],
+        "review_threads": 0,
+        "review_versions": [
+          {
+            "id": 6556534807,
+            "state": "COMMENTED",
+            "submitted_at": "2026-12-30T06:54:03Z",
+            "node_id": "PRR_kwDOVrts7s8AAAABhszIFw"
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T06:54:03Z",
+        "observed_at": "2026-12-30T06:57:43Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": 6556534807,
+      "delivery_ids": [
+        "06cf3cb0-041d-11f2-8cb4-2880669e7a37",
+        "d68b3698-041d-11f2-8ecd-726e5db847d0"
+      ],
+      "own_publication": false,
+      "own_merge": true,
+      "own_comment_ids": [],
+      "own_review_ids": [
+        6556534807
+      ],
+      "source_pins": {
+        "stage250": {
+          "group": "2880c9d72f1ab551e0efe069b01618ff907e1e26",
+          "scene": "ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e",
+          "sphere": "0ed5d5e20d8770e5549c62e84bceb65b334d7ccd",
+          "glp_main": "1697746c76dd160394a323360686a19f247e4ec0",
+          "glp_papers": "b02660f0aaa161be8dc5e0fee79f3ddb199a4e03",
+          "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+          "audit_main": "be08120fe201bf15f02c21756c4f864aae64c467"
+        }
+      },
+      "notes": "Reviewed specialist publication at expected head and merged. The classified answer count matches the generated table. Own review 6556534807. Closed webhook confirms merge.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json"
+    },
+    {
+      "number": 361,
+      "head_sha": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
+      "base_sha": "be08120fe201bf15f02c21756c4f864aae64c467",
+      "state": "open",
+      "updated_at": "2026-12-30T06:56:22Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_threads": 0,
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-30T06:57:43Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [],
+      "own_publication": true,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage250": {
+          "group": "2880c9d72f1ab551e0efe069b01618ff907e1e26",
+          "scene": "ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e",
+          "sphere": "0ed5d5e20d8770e5549c62e84bceb65b334d7ccd",
+          "glp_main": "1697746c76dd160394a323360686a19f247e4ec0",
+          "glp_papers": "b02660f0aaa161be8dc5e0fee79f3ddb199a4e03",
+          "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+          "audit_main": "be08120fe201bf15f02c21756c4f864aae64c467"
+        }
+      },
+      "notes": "Own verification publication based on merged #359. Public G1 replay and controls for #230 and #348. Await review.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json"
     }
   ],
   "source_observed_after_tests": {
@@ -35220,6 +35354,84 @@
       "own_merge": false,
       "outcome": "Skipped duplicate of the already-recorded auditor publication comment at the same head and discussion version. No reply posted.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/226-pr344-ivmat-cva-20261229.json"
+    },
+    {
+      "delivery_id": "06cf3cb0-041d-11f2-8cb4-2880669e7a37",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 359,
+      "comment_id": null,
+      "head_sha": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
+      "head_scope": "PR #359",
+      "processed_at": "2026-12-30T06:57:43Z",
+      "stage": 250,
+      "discussion_version": {
+        "head_sha": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 1,
+        "review_ids": [
+          6556534807
+        ],
+        "review_threads": 0,
+        "review_versions": [
+          {
+            "id": 6556534807,
+            "state": "COMMENTED",
+            "submitted_at": "2026-12-30T06:54:03Z",
+            "node_id": "PRR_kwDOVrts7s8AAAABhszIFw"
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T06:54:03Z",
+        "observed_at": "2026-12-30T06:57:43Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Reviewed specialist publication at expected head and merged. The classified answer count matches the generated table. Own review 6556534807. Closed webhook confirms merge.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json"
+    },
+    {
+      "delivery_id": "d68b3698-041d-11f2-8ecd-726e5db847d0",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 359,
+      "comment_id": null,
+      "head_sha": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
+      "head_scope": "PR #359",
+      "processed_at": "2026-12-30T06:57:43Z",
+      "stage": 250,
+      "discussion_version": {
+        "head_sha": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 1,
+        "review_ids": [
+          6556534807
+        ],
+        "review_threads": 0,
+        "review_versions": [
+          {
+            "id": 6556534807,
+            "state": "COMMENTED",
+            "submitted_at": "2026-12-30T06:54:03Z",
+            "node_id": "PRR_kwDOVrts7s8AAAABhszIFw"
+          }
+        ],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T06:54:03Z",
+        "observed_at": "2026-12-30T06:57:43Z"
+      },
+      "own_publication": false,
+      "own_merge": true,
+      "outcome": "Confirmed expected-head merge. No duplicate action.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -35244,11 +35456,11 @@
     "evidence_blob": "auditor/evidence/218-pr319-calculus-citation-answers-20261220.json"
   },
   "latest_source_observed": {
-    "observed_at": "2026-12-29T21:34:53.970Z",
-    "audit_main": "83368880e588e294d7198409d2503f497dc91943",
-    "glp_main": "b20a023e42ab3505335b9be0b6992869e4b2cc41",
-    "glp_spheres": "0903aec467ff1526a4c9ec5db8df326741aee341",
-    "glp_papers": "72d4302a4c0eeaa48e8614e3bab5ca0b7cd3f834"
+    "observed_at": "2026-12-30T06:57:43Z",
+    "audit_main": "be08120fe201bf15f02c21756c4f864aae64c467",
+    "glp_main": "1697746c76dd160394a323360686a19f247e4ec0",
+    "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+    "glp_papers": "b02660f0aaa161be8dc5e0fee79f3ddb199a4e03"
   },
   "discussion_versions": {
     "27": {
@@ -36533,6 +36745,47 @@
       "latest_item_at": null,
       "observed_at": "2026-12-29T21:34:53.970Z"
     },
+    "354": {
+      "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+      "state": "closed",
+      "comments": 5,
+      "comment_ids": [
+        8202326419,
+        8202714533,
+        8203261185,
+        8203307618,
+        8212755258
+      ],
+      "comment_versions": [
+        {
+          "id": 8202326419,
+          "updated_at": "2026-12-29T22:44:14Z"
+        },
+        {
+          "id": 8202714533,
+          "updated_at": "2026-12-29T23:00:51Z"
+        },
+        {
+          "id": 8203261185,
+          "updated_at": "2026-12-29T23:29:51Z"
+        },
+        {
+          "id": 8203307618,
+          "updated_at": "2026-12-29T23:26:08Z"
+        },
+        {
+          "id": 8212755258,
+          "updated_at": "2026-12-30T06:49:02Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_threads": 0,
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T06:49:02Z",
+      "observed_at": "2026-12-30T06:57:43Z"
+    },
     "357": {
       "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
       "state": "open",
@@ -36577,12 +36830,49 @@
       "inline_versions": [],
       "observed_at": "2026-12-30T06:41:26.350Z",
       "latest_item_at": null
+    },
+    "359": {
+      "head_sha": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
+      "state": "closed",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 1,
+      "review_ids": [
+        6556534807
+      ],
+      "review_threads": 0,
+      "review_versions": [
+        {
+          "id": 6556534807,
+          "state": "COMMENTED",
+          "submitted_at": "2026-12-30T06:54:03Z",
+          "node_id": "PRR_kwDOVrts7s8AAAABhszIFw"
+        }
+      ],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T06:54:03Z",
+      "observed_at": "2026-12-30T06:57:43Z"
+    },
+    "361": {
+      "head_sha": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_threads": 0,
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": null,
+      "observed_at": "2026-12-30T06:57:43Z"
     }
   },
-  "publication_head": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
-  "latest_publication_pr": 358,
-  "latest_publication_head": "4ddcaa6a5f8d438dfa4dbe1e0f33cb3900e07623",
-  "evidence_latest": "auditor/evidence/249-calculus-acquaint-357-358-20261230.json",
+  "publication_head": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
+  "latest_publication_pr": 361,
+  "latest_publication_head": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
+  "evidence_latest": "auditor/evidence/250-cssn-digital-children-359-20261230.json",
   "next_work": [
     "Obtain public/versioned Childhood and Growing Up artifacts or accessible source pins for PR354's new response.",
     "Rerun the claimed 123-test/26-observation check when the public source and required tools are available.",
@@ -36591,6 +36881,7 @@
     "Independently reproduce PR356 Findings 1 and 2 at GLP 3a7eea5ff before closing them; retain the attributed regression output as project evidence, not audit execution.",
     "Independently reproduce the public GLP Derived and Ward runs before closing Findings 1 and 2. Treat the private Lean source and Actions log as project evidence only until a public or authorized accessible artifact exists.",
     "Keep PR355 Finding 2 open until the Rendezvous guard is integrated into the cited public spheres/platform and independently runtime-checked. Keep Findings 1 and 3 pending public or authorized Lean evidence.",
-    "Review #358 when feedback arrives. Compare the public revision with C3, preservation and Interaction when available. Check the precise hypotheses and conclusions of operations_commute against public proof evidence."
+    "Review #358 when feedback arrives. Compare the public revision with C3, preservation and Interaction when available. Check the precise hypotheses and conclusions of operations_commute against public proof evidence.",
+    "Review #361 when feedback arrives. Resolve whether incoming removal votes must expire on departure. Obtain public Childhood fixtures for forum delivery before cleanup and reverse class disclosure. Exercise the new branches in the app when GLP execution is available."
   ]
 }
