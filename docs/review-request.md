@@ -1,0 +1,24 @@
+# The request of a review of Udi's chat
+
+By Audit T13, 2026-12-30, for `organisation/paper-approval.md` of GLP, "The review of ChatGPT".
+
+1. Audit opens it when Papers names a commit that Papers, Lean and Code confirm.
+2. The branch is `review-<paper>-<date>`, on the auditors' current `main`.  It has one file, `papers/.requests/<date>-<paper>.md`, with the text below.
+3. The title of the pull request is `Udi's chat: review <paper> at <commit>`.  Its body is the text of the file, and the footer.
+4. The audit is public.  The request names commits of private repositories.  It has no text of a private paper, and no venue, submission or deadline.
+5. Audit subscribes to the pull request, mails each verdict to Papers at once, and writes each new commit there in a comment that begins with "Udi's chat".
+
+## The text
+
+Udi's chat: please review <paper>, at <commit> of <repository>, branch <branch>.
+
+1. It rests on <each paper>, at <commit>.
+2. Lean confirms it at <commit> of Lean-Grassroots, branch <branch>.
+3. Code confirms it at <commit> of GLP, branch <branch>.
+4. The review before this one is <pull request>.  <Each finding of it, with the commit of its correction, or the reason for which Papers, Lean and Code reject it.>
+
+Please check the paper, and that Lean and the code agree with it at these commits.  For each finding of the review before, please write: closed; open, with what is missing; or not checked, with the reason.
+
+Please write also comments that shorten and simplify the paper: text that can go, and a definition, a theorem or a proof that can be shorter or simpler.  Udi wants a short paper, with as little prose as necessary, clean and simple math, and terse definitions and theorems.
+
+Please write the verdict in this pull request, beginning with "From Udi's chat", since our sessions read only what is here.
