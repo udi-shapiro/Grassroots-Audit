@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T19:20:00Z",
-  "active_run": {
-    "run_id": "pr365-8231302340-20261230",
-    "event_id": "5b806846-0482-11f2-83d5-1cbeb06cbf7a",
-    "started_at": "2026-12-30T19:20:00Z",
-    "lease_until": "2026-12-30T19:40:00Z",
-    "actor": "ChatGPT/Codex"
-  },
+  "updated_at": "2026-12-30T19:03:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -43,7 +37,7 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 388,
+  "publication_pr": 390,
   "publication_merge_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
@@ -8670,14 +8664,14 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T18:18:00Z",
+      "updated_at": "2026-12-30T19:01:30Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 10,
+        "comments": 12,
         "comment_ids": [
           8221773342,
           8222389803,
@@ -8688,7 +8682,9 @@
           8225298690,
           8225701960,
           8230155689,
-          8230306333
+          8230306333,
+          8231302340,
+          8231501231
         ],
         "comment_versions": [
           {
@@ -8730,6 +8726,14 @@
           {
             "id": 8230306333,
             "updated_at": "2026-12-30T18:18:00Z"
+          },
+          {
+            "id": 8231302340,
+            "updated_at": "2026-12-30T18:53:51Z"
+          },
+          {
+            "id": 8231501231,
+            "updated_at": "2026-12-30T19:01:30Z"
           }
         ],
         "review_threads": 0,
@@ -8737,11 +8741,11 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T18:18:00Z",
-        "latest_item_at": "2026-12-30T18:18:00Z",
-        "observed_at": "2026-12-30T18:18:00Z"
+        "latest_comment_updated_at": "2026-12-30T19:01:30Z",
+        "latest_item_at": "2026-12-30T19:01:30Z",
+        "observed_at": "2026-12-30T19:03:00Z"
       },
-      "comment_cursor": 8230306333,
+      "comment_cursor": 8231501231,
       "review_cursor": null,
       "delivery_ids": [
         "8f6652ea-044d-11f2-9d76-142b09db7ea5",
@@ -8752,13 +8756,15 @@
         "5e0da996-045c-11f2-8106-0698ecb385c3",
         "e1c753c2-045c-11f2-8139-d7fc53637465",
         "6b93f744-047c-11f2-8b57-b53aa96a3537",
-        "3587a0f0-047d-11f2-8eae-6a3b7596482c"
+        "3587a0f0-047d-11f2-8eae-6a3b7596482c",
+        "5b806846-0482-11f2-83d5-1cbeb06cbf7a"
       ],
-      "own_publication": false,
+      "own_publication": true,
       "own_merge": false,
       "own_comment_ids": [
         8225701960,
-        8230306333
+        8230306333,
+        8231501231
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -8803,7 +8809,7 @@
         "glp_public_code": "7e3139642c445bcf2bd27fdc5b28887342da6ac7",
         "publication_status": "open_pending_review"
       },
-      "notes": "Processed IVMAT response 8230155689. Inspected public GLP procedure scripts at 7e3139642. Paper remains open at project-claim scope and code/runs remain partial because required execution tools were unavailable. Replied in 8230306333. Published PR387, pending review.",
+      "notes": "Processed replacement IVMAT response 8231302340, published Stage 286 in PR390, and posted auditor verdict 8231501231.",
       "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
     },
     {
@@ -10325,6 +10331,41 @@
       "notes": "Duplicate publication branch was closed without merge after PR388 was recognized as the canonical Stage 285 publication.",
       "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json",
       "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/389"
+    },
+    {
+      "number": 390,
+      "head_sha": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "updated_at": "2026-12-30T19:01:17Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:01:17Z",
+        "observed_at": "2026-12-30T19:03:00Z"
+      },
+      "delivery_ids": [
+        "64958276-0483-11f2-984b-f22b421e7046"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "notes": "Canonical Stage 286 publication opened from main-based branch; pending review.",
+      "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/390"
     }
   ],
   "source_observed_after_tests": {
@@ -42922,6 +42963,133 @@
       "outcome": "Skipped self-generated auditor verdict already recorded at the same comment version. No reply or publication action.",
       "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json",
       "delivery_id": "a4e5574a-0481-11f2-8b07-13e34cf90988"
+    },
+    {
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 365,
+      "comment_id": 8231501231,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "processed_at": "2026-12-30T19:03:00Z",
+      "stage": 286,
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 12,
+        "comment_ids": [
+          8221773342,
+          8222389803,
+          8223005968,
+          8223164021,
+          8223838859,
+          8223944374,
+          8225298690,
+          8225701960,
+          8230155689,
+          8230306333,
+          8231302340,
+          8231501231
+        ],
+        "comment_versions": [
+          {
+            "id": 8221773342,
+            "updated_at": "2026-12-30T13:03:57Z"
+          },
+          {
+            "id": 8222389803,
+            "updated_at": "2026-12-30T13:27:31Z"
+          },
+          {
+            "id": 8223005968,
+            "updated_at": "2026-12-30T13:51:13Z"
+          },
+          {
+            "id": 8223164021,
+            "updated_at": "2026-12-30T13:57:11Z"
+          },
+          {
+            "id": 8223838859,
+            "updated_at": "2026-12-30T14:21:55Z"
+          },
+          {
+            "id": 8223944374,
+            "updated_at": "2026-12-30T14:25:36Z"
+          },
+          {
+            "id": 8225298690,
+            "updated_at": "2026-12-30T15:13:30Z"
+          },
+          {
+            "id": 8225701960,
+            "updated_at": "2026-12-30T15:27:56Z"
+          },
+          {
+            "id": 8230155689,
+            "updated_at": "2026-12-30T18:11:21Z"
+          },
+          {
+            "id": 8230306333,
+            "updated_at": "2026-12-30T18:18:00Z"
+          },
+          {
+            "id": 8231302340,
+            "updated_at": "2026-12-30T18:53:51Z"
+          },
+          {
+            "id": 8231501231,
+            "updated_at": "2026-12-30T19:01:30Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T19:01:30Z",
+        "latest_item_at": "2026-12-30T19:01:30Z",
+        "observed_at": "2026-12-30T19:03:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Posted Stage 286 auditor verdict. Future webhook should be reconciled without reply loop.",
+      "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
+      "delivery_id": "5b806846-0482-11f2-83d5-1cbeb06cbf7a",
+      "event_id": "local-8231501231"
+    },
+    {
+      "event_id": "64958276-0483-11f2-984b-f22b421e7046",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 390,
+      "comment_id": null,
+      "head_sha": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+      "processed_at": "2026-12-30T19:03:00Z",
+      "stage": 286,
+      "discussion_version": {
+        "head_sha": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:01:17Z",
+        "observed_at": "2026-12-30T19:03:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated PR390 opening event at recorded publication head. No additional action.",
+      "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
+      "delivery_id": "64958276-0483-11f2-984b-f22b421e7046"
     }
   ],
   "source_observed_after_event": {
@@ -44644,7 +44812,7 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 10,
+      "comments": 12,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -44655,7 +44823,9 @@
         8225298690,
         8225701960,
         8230155689,
-        8230306333
+        8230306333,
+        8231302340,
+        8231501231
       ],
       "comment_versions": [
         {
@@ -44697,6 +44867,14 @@
         {
           "id": 8230306333,
           "updated_at": "2026-12-30T18:18:00Z"
+        },
+        {
+          "id": 8231302340,
+          "updated_at": "2026-12-30T18:53:51Z"
+        },
+        {
+          "id": 8231501231,
+          "updated_at": "2026-12-30T19:01:30Z"
         }
       ],
       "review_threads": 0,
@@ -44704,9 +44882,9 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T18:18:00Z",
-      "latest_item_at": "2026-12-30T18:18:00Z",
-      "observed_at": "2026-12-30T18:18:00Z"
+      "latest_comment_updated_at": "2026-12-30T19:01:30Z",
+      "latest_item_at": "2026-12-30T19:01:30Z",
+      "observed_at": "2026-12-30T19:03:00Z"
     },
     "366": {
       "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
@@ -45094,29 +45272,45 @@
       "inline_versions": [],
       "latest_item_at": "2026-12-30T18:45:32Z",
       "observed_at": "2026-12-30T18:52:00Z"
+    },
+    "390": {
+      "head_sha": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "review_threads": 0,
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T19:01:17Z",
+      "observed_at": "2026-12-30T19:03:00Z"
     }
   },
-  "publication_head": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
-  "latest_publication_pr": 388,
-  "latest_publication_head": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
-  "evidence_latest": "auditor/evidence/285-cssn-375-followup-20261230.json",
+  "publication_head": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+  "latest_publication_pr": 390,
+  "latest_publication_head": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+  "evidence_latest": "auditor/evidence/286-ivmat-365-followup-20261230.json",
   "next_work": [
-    "Execute current public GLP term, scene, voter and step checks on a Dart-capable host.",
-    "Reconcile compiler correspondence for #232 and current trace/runtime coverage for #233.",
-    "Review and merge PR388 only after an eligible review. PR387 remains open pending review.",
-    "Keep CSSN paper closure at paper level and preserve implementation findings as partial/open."
+    "Review PR390 before merge.",
+    "Run pinned IVMAT public checks on a Dart-capable host.",
+    "Inspect public manuscript/formal correspondence and compiler correspondence.",
+    "Keep existing findings open until independently verified."
   ],
   "last_run_release": {
-    "delivery_id": "a4e5574a-0481-11f2-8b07-13e34cf90988",
+    "delivery_id": "64958276-0483-11f2-984b-f22b421e7046",
     "delivery_ids": [
-      "a4e5574a-0481-11f2-8b07-13e34cf90988"
+      "5b806846-0482-11f2-83d5-1cbeb06cbf7a",
+      "64958276-0483-11f2-984b-f22b421e7046"
     ],
-    "released_at": "2026-12-30T19:10:00Z",
-    "stage": 285,
-    "outcome": "Reconciled self-generated PR375 comment 8231170482 without additional action; lease released."
+    "released_at": "2026-12-30T19:03:00Z",
+    "stage": 286,
+    "outcome": "Processed IVMAT replacement response, published PR390 and verdict 8231501231, reconciled PR390 opening event, and released lease."
   },
-  "latest_stage": 285,
-  "pending_publication_pr": 388,
-  "pending_publication_head": "63f45f303e113fe46dc2fa97e0e7431042eb05b7",
+  "latest_stage": 286,
+  "pending_publication_pr": 390,
+  "pending_publication_head": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
   "pending_publication_status": "open pending review"
 }
