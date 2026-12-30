@@ -1,0 +1,61 @@
+{
+  "stage": 279,
+  "event": "github/pull_request",
+  "delivery_ids": [
+    "2f6b76f8-046c-11f2-9103-b0cc028a3a91",
+    "9240d0ec-046d-11f2-9241-735359450b2e",
+    "6f7b83fe-046d-11f2-9c9d-aa3a4d3b20f3"
+  ],
+  "pr375": {
+    "head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "comment": 8227002596
+  },
+  "pr381": {
+    "head": "8d94ad99fb5da34afc29bc31a2076a684cd3837e",
+    "comment": 8227386744
+  },
+  "pr382": {
+    "head": "5a34cabe2c47def0e04023b21b2551b79f4d4a24",
+    "merge": "dbae6ad4d6037b2b031275c707c0cd40cbb4336f"
+  },
+  "sources": {
+    "guardians": "12e96e094974946af785a9ca2b66862a42f85974",
+    "spheres": "e3b7282394bfbfb97811742ae74a516e23dda1ae",
+    "app": "ba8fb90fa7006de65de741043c57436fb105d1a2",
+    "steps": "068d9d23331b71b1bd9b715f48a5217037f93f5b",
+    "logs": [
+      "30a58f4761a2e8685e639a85d5c787ae0dad1d3c",
+      "b304f0b06cbc14ad4960928cf1055917ea613e6d",
+      "c4b558ec76311657f6ac8cc7f88a2e368b3917b1",
+      "3ba08bd76db3962205a21f2df7daf624366d9fe7"
+    ]
+  },
+  "executed_checks": [
+    "read public GLP correction diffs",
+    "read guardian_stays.scene and guardian_stays.seen",
+    "read programs/cssn/scenes/test.sh",
+    "reconciled log arithmetic: 9945+2192=12137, 9485+2079=11564, 16507+7510=24017, 8951+1713=10664"
+  ],
+  "project_claims": [
+    "18 plays, 12137 steps, 754/6432 implications, zero faults",
+    "17 plays, 11564 steps, 743/6429 implications, zero faults",
+    "8 random runs, 24017 steps, 734/6429 implications, zero faults",
+    "5 scripted runs, 10664 steps, 606/6429 implications, zero faults",
+    "Lean and private Children/SGLP corrections/builds"
+  ],
+  "not_executed": [
+    "Dart",
+    "scene runner",
+    "step checker",
+    "146 tests",
+    "Lean",
+    "private repositories"
+  ],
+  "findings": {
+    "G1/#361": "source-level correction supported",
+    "#232": "open/partial for compiler/runtime correspondence",
+    "#233/#234": "open or partial for app/table/screen/browser evidence",
+    "new-reproducibility": "PR381 identifies sphere/app pin mismatch and 1241-versus-743 old-play count discrepancy"
+  },
+  "outcome": "No finding independently closed. PR382 publication merged. PR381 left intact for reconciliation because it overlaps the merged report edit and GitHub reports it non-mergeable."
+}
