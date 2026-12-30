@@ -401,3 +401,8 @@ Recorded the two supplied CSSN/Childhood comments and the existing auditor verdi
 ## Stage 257 · CSSN independent review publication · 30 December 2026 UTC
 
 PR366 was reviewed and merged at expected head `7247fa74`, preserving the specialist review and its explicit execution limits. CSSN and joint findings remain open or partial where formal bridges, app/browser tests, or exact public pins are missing. [Evidence](../../evidence/257-cssn-review-publication-20261230.json)
+
+
+## Stage 258 · CSSN PR364 follow-up · 30 December 2026 UTC
+
+Recorded the new CSSN response and auditor reply. Public GLP test-script structure is inspected, while reported runs and cross-paper semantics remain attributed. Findings #231/#232 remain open or partial, #233/#234 unchecked, and the joint claim remains open. [Evidence](../../evidence/258-cssn-364-followup-20261230.json)

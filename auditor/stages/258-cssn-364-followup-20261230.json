@@ -1,0 +1,33 @@
+{
+  "stage": 258,
+  "date": "2026-12-30",
+  "title": "CSSN PR364 follow-up response",
+  "status": "PR364 open; public GLP test procedure inspected; reported executions attributed; findings remain open or partial",
+  "evidence": "auditor/evidence/258-cssn-364-followup-20261230.json",
+  "summary": "Processed 8221360954 and posted 8221405667. Public GLP test-script structure and generated Children source are present at pinned head 419b6a3e, but no local execution occurred. The operator mapping and 139/11 test results remain attributed, and the prior finding dispositions remain open or partial.",
+  "source_pins": {
+    "pr364_head": "1995bf4e981dc128823594594b7f5ca2fa3ed1ca",
+    "audit_base": "161cbf399f8322df626cb669503b769739f9ab47",
+    "glp_head": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+    "glp_scene_test_script": "0f0be6eb3e9437837489aa504368f9f9a131e4254",
+    "glp_children_term": "ff496e3c1584aaa646b6eca0b74c285d962fa52e",
+    "glp_cvgi_source": "06b433d9696c7f2142456792176c94f474ce81d3"
+  },
+  "findings": {
+    "operator_mapping": "The response supplies a project explanation that a minor operates the child ward. It remains a project claim here because the cited paper sources were not independently inspected.",
+    "finding_230": "Contract-source correction remains supported. Full route and implementation execution remain unverified.",
+    "g1": "Contract-source correction remains supported. Runtime and all reappointment orderings remain unexecuted.",
+    "finding_231_232": "Open or partial. No CSSN-specific formal instantiation or independent run was checked.",
+    "finding_233_234": "Not independently checked.",
+    "finding_244": "Wording-corrected. External evidence remains required.",
+    "finding_347": "Partially corrected at policy scope. Browser enforcement remains unverified.",
+    "finding_348": "Narrowed to machine-enabled introductions. An unconditional progress guarantee is not established.",
+    "joint_claim": "Open until exact public artifacts and reproducible runs are independently available."
+  },
+  "next_work": [
+    "Keep CSSN #230 and G1 at contract-source verification only until full app SHA and independent replay are available. Keep C1-C4 and the joint CSSN/Childhood claim open.",
+    "Keep PR364 findings #231/#232 open or partial, #233/#234 unchecked, #244 pending external evidence, #347 policy-level only, and #348 narrowed.",
+    "Do not infer paper, Lean, or full app closure from the CSSN response. Public GLP scene-test procedure was inspected, but no local Dart or checker run was available.",
+    "Review PR365's public GLP source at ade590179 where accessible and continue the pending Calculus #10 verification queue."
+  ]
+}

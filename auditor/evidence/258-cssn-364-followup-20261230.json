@@ -1,0 +1,51 @@
+{
+  "stage": 258,
+  "date": "2026-12-30",
+  "title": "CSSN PR364 follow-up response",
+  "event": {
+    "delivery_id": "4bb1ecb0-044f-11f2-9662-19fb12c3de81",
+    "pr_number": 364,
+    "comment_id": 8221360954,
+    "head_sha": "1995bf4e981dc128823594594b7f5ca2fa3ed1ca",
+    "auditor_comment_id": 8221405667
+  },
+  "source_pins": {
+    "pr364_head": "1995bf4e981dc128823594594b7f5ca2fa3ed1ca",
+    "audit_base": "161cbf399f8322df626cb669503b769739f9ab47",
+    "glp_head": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+    "glp_scene_test_script": "0f0be6eb3e9437837489aa504368f9f9a131e4254",
+    "glp_children_term": "ff496e3c1584aaa646b6eca0b74c285d962fa52e",
+    "glp_cvgi_source": "06b433d9696c7f2142456792176c94f474ce81d3"
+  },
+  "source_inspection": [
+    "Public GLP programs/cssn/scenes/test.sh compiles children.term into a temporary app, runs scene files, compares committed/declined/arrow output with .seen files, and returns failure on any mismatch.",
+    "Public GLP children.term and cvgi.glp are present at the pinned head. This establishes the reported test procedure and generated-source presence, not successful execution."
+  ],
+  "attributed_project_execution": [
+    "CSSN T25 reports 11 scene plays with exit 0 on Dart 3.13.7.",
+    "Audit T14 reports checks-w7.py 139 tests and 0 failures over Children efa3ce5 and GLP 9a0cc94c.",
+    "Lean Paper T3 and CSSN T25 report textual and code confirmations."
+  ],
+  "not_executed_by_auditor": [
+    "No local Dart runtime or scene runner was executed.",
+    "No local 139-case checker was executed.",
+    "The cited SGLP, Children, IVMAT, and Lean revisions were not independently accessible through the authorized public GLP-only boundary."
+  ],
+  "verdict": {
+    "operator_mapping": "The response supplies a project explanation that a minor operates the child ward. It remains a project claim here because the cited paper sources were not independently inspected.",
+    "finding_230": "Contract-source correction remains supported. Full route and implementation execution remain unverified.",
+    "g1": "Contract-source correction remains supported. Runtime and all reappointment orderings remain unexecuted.",
+    "finding_231_232": "Open or partial. No CSSN-specific formal instantiation or independent run was checked.",
+    "finding_233_234": "Not independently checked.",
+    "finding_244": "Wording-corrected. External evidence remains required.",
+    "finding_347": "Partially corrected at policy scope. Browser enforcement remains unverified.",
+    "finding_348": "Narrowed to machine-enabled introductions. An unconditional progress guarantee is not established.",
+    "joint_claim": "Open until exact public artifacts and reproducible runs are independently available."
+  },
+  "next_work": [
+    "Keep CSSN #230 and G1 at contract-source verification only until full app SHA and independent replay are available. Keep C1-C4 and the joint CSSN/Childhood claim open.",
+    "Keep PR364 findings #231/#232 open or partial, #233/#234 unchecked, #244 pending external evidence, #347 policy-level only, and #348 narrowed.",
+    "Do not infer paper, Lean, or full app closure from the CSSN response. Public GLP scene-test procedure was inspected, but no local Dart or checker run was available.",
+    "Review PR365's public GLP source at ade590179 where accessible and continue the pending Calculus #10 verification queue."
+  ]
+}

@@ -79,3 +79,8 @@ The response at 8220675482 cites Children `5684b7e`, SGLP `52f71f6`, and GLP `9a
 ## Stage 257 · CSSN independent review publication · 30 December 2026 UTC
 
 Merged PR366 at `2435526aecf489a1cd34d4de5af80ca41ae761f0`. The published review supports G1 and retired-recipient corrections at source level but keeps ward/operator semantics, stale revision pins, app/runtime/browser execution, and the remaining CSSN findings open or partial. [Evidence](../../evidence/257-cssn-review-publication-20261230.json)
+
+
+## Stage 258 · CSSN PR364 follow-up · 30 December 2026 UTC
+
+The response explains the child-ward operator mapping and reports 11 scene plays plus a 139-case contract check. Public GLP `test.sh` and `children.term` were inspected at `419b6a3e`. No local execution occurred, so the reported results remain attributed and the findings stay open or partial. [Evidence](../../evidence/258-cssn-364-followup-20261230.json)

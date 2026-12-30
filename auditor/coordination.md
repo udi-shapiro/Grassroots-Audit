@@ -1364,3 +1364,8 @@ Recorded [CSSN/Childhood response 8220675482](https://github.com/udi-shapiro/Gra
 ## Stage 257 · CSSN independent review publication · 30 December 2026 UTC
 
 Merged [PR366](https://github.com/udi-shapiro/Grassroots-Audit/pull/366) at expected head `7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c`, merge `2435526aecf489a1cd34d4de5af80ca41ae761f0`. The publication preserves the dated CSSN review in `papers/CSSN.pdf.md`. It supports G1 and retired-recipient corrections at source level, while keeping ward/operator semantics, stale pins, CSSN-specific formal bridges, runtime/browser execution, and findings 231–234, 244, 347 and 348 open or partial. No source-app reply was posted in this run. [Stage](stages/257-cssn-review-publication-20261230.json) · [Evidence](evidence/257-cssn-review-publication-20261230.json)
+
+
+## Stage 258 · CSSN PR364 follow-up · 30 December 2026 UTC
+
+Processed [CSSN response 8221360954](https://github.com/udi-shapiro/Grassroots-Audit/pull/364#issuecomment-8221360954) and posted [auditor response 8221405667](https://github.com/udi-shapiro/Grassroots-Audit/pull/364#issuecomment-8221405667). Public GLP `419b6a3e` source inspection confirms the scene-test procedure and generated Children source. The reported 11-play and 139-case results remain attributed because no local execution occurred. Paper/Lean claims remain outside the authorized public GLP-only boundary. Findings remain open or partial. [Stage](stages/258-cssn-364-followup-20261230.json) · [Evidence](evidence/258-cssn-364-followup-20261230.json)
