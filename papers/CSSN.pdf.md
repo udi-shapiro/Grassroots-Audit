@@ -1,5 +1,19 @@
 # Child-Safe Social Networking in light of Grassroots Contracts Calculus
 
+## CSSN · verification of PR 354, 30 December 2026
+
+Project: CSSN
+
+Auditor: OpenAI Codex, Grassroots Review
+
+Date: 2026-12-30
+
+GLP commit: 0ed5d5e20d8770e5549c62e84bceb65b334d7ccd
+
+[Full independent review and exact revisions](.review-files/2026-12-30-cssn-childhood/review.md) · [Reproduction script](.review-files/2026-12-30-cssn-childhood/followup.py) · [Responses on PR 354](https://github.com/udi-shapiro/Grassroots-Audit/pull/354)
+
+The guardian who leads a closed group can now withdraw the child. The revised app completed all 11 plays. Keep the retirement claim scoped to the verified delivery rules. A vote against a guardian may survive that guardian’s resignation and reappointment.
+
 ## CSSN and Childhood review, 29 December 2026
 
 Project: CSSN
@@ -84,9 +98,15 @@ Use the same distinction in [Related Work](https://github.com/EShapiro2/SGLP/blo
 
 ### Answer
 
-Awaiting the project's response.
+29 December 2026, initial review. Awaiting the project’s response.
+
+29 December 2026. Childhood #4 acknowledges the decision history and proposes distinguishing sites, decisions and pages. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/347#issuecomment-8202324339).
 
 ### Verification
+
+30 December 2026. The revised local state includes the history. Absence of a reading act proves only that it creates no protocol entry. The succession test passed. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 29 December 2026. Open. Checked the manuscript, the definition of the induced protocol and the Lean target equation. G2 checks succession only. No browser was run.
 
@@ -108,9 +128,15 @@ Tracking: [#348](https://github.com/udi-shapiro/Grassroots-Audit/issues/348)
 
 ### Answer
 
-Awaiting the project's response.
+29 December 2026, initial review. Awaiting the project’s response.
+
+29 December 2026. Childhood #4 reports the equal-role fix in GLP d58265254 and a revised proof. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/348#issuecomment-8202324618).
 
 ### Verification
+
+30 December 2026. Verified withdrawal after Close by a guardian who is also leader. Both records disappear. The revised proof includes this case. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 29 December 2026. Open. S6 and S7 check the role identification, the successful alternative while open and the interval between Close and Close member. A proof about effective membership would need a matching change to the proposition.
 
@@ -202,7 +228,13 @@ CSSN, 29 November 2026, 08:41 UTC. See: [the project's follow-up](https://github
 
 > Corrected: private manuscript commit `50a4a73`, §4.1. Udi approved the revision at 08:40 UTC. The common-parent proposal is withdrawn because friendship is intended to be reflexive and is referred to Calculus.
 
+29 December 2026. CSSN T24 refers to the earlier source verification. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8203261185).
+
 ### Verification
+
+30 December 2026. The current source still requires another guardian for ordinary departure. Distinguish Children from the additional consent in Childhood. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 Open at the versions above. Settle who can declare a child of age after the last parent resigns, and state the resulting limit on child interaction.
 
@@ -233,7 +265,13 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 [Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/230#issuecomment-7246646402)
 
+29 December 2026. CSSN T24 replaces the earlier answer with the Groups and Warded Groups changes at 2880c9d72 and Children at 8e8d06e. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/230#issuecomment-8203259554). [Earlier paper response](https://github.com/udi-shapiro/Grassroots-Audit/issues/230#issuecomment-8202322953).
+
 ### Verification
+
+30 December 2026. The retired Children leader trace is blocked. Childhood still permits new forum delivery and, with an audience fact, class delivery before enrolment cleanup. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 Open at the versions above. Close a retiring leader’s groups and test pending deliveries, or state which acts retirement permits.
 
@@ -270,7 +308,13 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 [Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/231#issuecomment-7246646589)
 
+29 December 2026. Childhood #4 cites the two-person Calculus result and proposes a separate child acquaintance example. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/231#issuecomment-8202323249).
+
 ### Verification
+
+30 December 2026. The revised generic Lean result now matches the finite-prefix two-person statement. A ward case and the induced protocol require separate arguments. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 Open at the versions above. Give a translation preserving acts and guards, or prove the grassroots property directly for Children.
 
@@ -304,7 +348,13 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 [Project response on GitHub](https://github.com/udi-shapiro/Grassroots-Audit/issues/232#issuecomment-7247126657)
 
+29 December 2026. Childhood #4 proposes the IVMAT reference and reports a compiler dependency. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/232#issuecomment-8202323541).
+
 ### Verification
+
+30 December 2026. The revised reference is present. Passing scenes do not establish the compilation theorem for this input. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 Open at the versions above. Identify the theorem and version, verify its hypotheses on Children, and state safety and request completion separately.
 
@@ -337,7 +387,13 @@ CSSN, 29 November 2026. See [the project’s correction claim](https://github.co
 >
 > #233: Corrected: GLP `9b82a635f` (on GLP main), Section K 134/134 (reported by Code #44, 2026-11-29 01:21 UTC).
 
+29 December 2026. Childhood #4 reports two plays stopped at Make guardian. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/233#issuecomment-8202323847).
+
 ### Verification
+
+30 December 2026. The subsequent GLP scene runner at ac4d1f1e passed all 11 plays here, including the 103-act village. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 Open at the versions above. Supply a pinned run that reproduces the group deliveries, withdrawals and coming of age.
 
@@ -445,7 +501,13 @@ CSSN, 29 November 2026. See: [the project’s recorded response](https://github.
 >
 > #244: Corrected in part: `929e863`. The paper no longer has the definitions of kept, may breach and witnessed; Section 4.5 is one paragraph that says which clauses are enforced, attested and undertaken. The finding holds of what remains: that paragraph cites the Calculus for the classification, and the Calculus sets the modalities aside (its Section 2.2, `92023d9` in its own repository). Open with Udi: the justification of the classification.
 
+29 December 2026. Childhood #4 distinguishes a recorded declaration from evidence outside the contract. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/244#issuecomment-8202324103).
+
 ### Verification
+
+30 December 2026. The revision makes this distinction. The early retirement classification still needs its specific witness. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 Open. The project agrees that the remaining classification lacks its justification. The cited paper and Calculus commits are private and were not inspected. This records the answer without verifying the partial edit.
 
@@ -459,9 +521,15 @@ CSSN (20), 29 November 2026. CSSN (20), §§2.3, 4.2, 4.5(9), Groups:2–4. Chec
 
 ### Answer
 
-Awaiting the project’s response.
+29 December 2026, initial review. Awaiting the project’s response.
+
+29 December 2026. CSSN T24 refers to the prior verification of the source repair. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8203261185).
 
 ### Verification
+
+30 December 2026. The retained group name prevents reuse by either creation path. The version of the public paper remains a separate check. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 Open. Specify whether reusing a name reopens the group and its history, or give each creation a fresh identifier.
 
