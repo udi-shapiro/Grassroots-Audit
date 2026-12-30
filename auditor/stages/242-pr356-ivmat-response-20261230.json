@@ -1,0 +1,53 @@
+{
+  "stage": 242,
+  "title": "PR356 IVMAT response",
+  "date": "2026-12-30",
+  "event": {
+    "delivery_id": "fc6b177c-03e4-11f2-9005-bd002f5fb76c",
+    "action": "created",
+    "event_type": "issue_comment",
+    "actor_login": "EShapiro2",
+    "comment_id": 8204252304,
+    "pr_number": 356
+  },
+  "pr": {
+    "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+    "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "state": "open"
+  },
+  "response": {
+    "comment_id": 8204252304,
+    "attribution": "EShapiro2",
+    "claims": [
+      "Ground-state and stream correction remains required and awaits approval.",
+      "PDF destination correction at private 57cd9a1; 43-page PDF reportedly unchanged.",
+      "Abstract wording and Lemma Rests correction at private 70d17c5; further sections remain pending.",
+      "The next review should wait for the pending paper commit."
+    ],
+    "auditor_comment_id": 8204314377
+  },
+  "source_pins": {
+    "public_glp_cva": "c1de40c8b0fffc4a468cfdf2a7b94f1004de6c12",
+    "platform_agent_blob": "d46b35f9a05b22574220d246beadf23f78101150",
+    "platform_test_blob": "03e74e8fe186b1ab8930993ad579845852e4829e",
+    "ivmat_claim": "1b3d7198e4d68e3f34e68dc9557e4d73671740f1",
+    "pr356_head": "3abff72f77973cf2366043cc6eebf3702706f0ea"
+  },
+  "checks_executed": [
+    "Fetched PR356 metadata, its current three-file patch and all discussion comments.",
+    "Inspected public GLP CVA directory and platform agent/test inputs at c1de40c."
+  ],
+  "claims_not_executed": [
+    "No IVMAT manuscript or PDF was available in the authorized public GLP source.",
+    "No GLP compiler or PR356 probe suite was run.",
+    "No Lean checkout or kernel build was available.",
+    "The private paper commits 57cd9a1 and 70d17c5 were not independently accessible."
+  ],
+  "disposition": [
+    "Preserve the attributed response and original IVMAT finding identifiers.",
+    "Public source inspection confirms the exposed request/approval/network input model only.",
+    "All paper corrections and execution results remain attributed pending public artifacts and reproducible checks.",
+    "No finding closed."
+  ],
+  "next_action": "Wait for the promised public IVMAT paper revision or another public artifact, then rerun the narrowly scoped GLP probes and inspect the affected proof/build outputs."
+}

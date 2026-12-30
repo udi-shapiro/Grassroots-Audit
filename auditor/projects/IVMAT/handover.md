@@ -20,3 +20,8 @@ The IVMAT owner accepted all five findings and attributed eight corrections, inc
 ## Stage 238 · PR356 IVMAT review publication · 29 December 2026
 
 Own [PR #356](https://github.com/udi-shapiro/Grassroots-Audit/pull/356) adds the dated review, `IVMATReview.lean`, and `probes.py` at head `3abff72f77973cf2366043cc6eebf3702706f0ea`, based on audit main `799a8879d4cb113cb0d27d32533774ade83cc25f`. Its claimed 30 CVGI checks, 12 sample runs, two safety reproductions and Lean checks were not executed in this run. Public GLP main `15ea2486be9e44089c3476fa29db45e679f7149a` and papers `c5fff169d620a4ac9c029751c6d38b246efe0241` were observed. The papers branch has no `papers/IVMAT.pdf`. Private IVMAT/Lean pins remain project claims. PR #356 is open pending eligible review and versioned public evidence. [Evidence](../../evidence/238-pr356-opening-20261229.json)
+
+
+## Stage 242 · IVMAT response · 30 December 2026
+
+Recorded response 8204252304 and auditor response 8204314377 on PR #356. The response accepts the cited findings, attributes paper corrections to private commits `57cd9a1` and `70d17c5`, and asks that review wait for pending Sections 2, 3, 4, 8, 9 and Appendix B edits. Public GLP CVA platform inputs at `c1de40c8` were inspected, but the paper, compiler, probe and Lean claims remain unverified. No finding closed. [Evidence](../../evidence/242-pr356-ivmat-response-20261230.json)

@@ -325,3 +325,8 @@ Stage 240 records the new EShapiro2 response 8203392853 and auditor response 820
 # PR343 follow-up against PR355 — 30 December 2026
 
 Stage 241 records the new response 8204184396 and auditor response 8204231173. The current PR355 report records withdrawal of the Tag objection and a phone-policy-limited Digital implication. Public GLP text supports the narrow wording and model changes. The full commutation theorem, Lean proof and policy-preserving Digital correspondence remain unverified. No finding closed. [Stage 241](../../stages/241-pr343-pr355-followup-20261230.json) · [Evidence](../../evidence/241-pr343-pr355-followup-20261230.json)
+
+
+# PR356 IVMAT response — 30 December 2026
+
+Stage 242 records EShapiro2 response 8204252304 and auditor response 8204314377. The public GLP CVA platform inputs were inspected at `c1de40c8`, but no compiler, probe suite or Lean build was run. Private IVMAT paper corrections and execution claims remain unverified. Original finding identifiers are preserved and no finding closed. [Stage 242](../../stages/242-pr356-ivmat-response-20261230.json) · [Evidence](../../evidence/242-pr356-ivmat-response-20261230.json)

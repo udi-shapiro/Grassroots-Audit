@@ -1288,3 +1288,8 @@ Recorded EShapiro2 comment 8203392853 and auditor response 8203489888. Public `C
 ## Stage 241 · PR343 follow-up against PR355 · 30 December 2026
 
 Recorded EShapiro2 comment 8204184396 and auditor response 8204231173. PR #355 at `c574813ede3d2139e53a7b554bb675284276d422` records withdrawal of the earlier Tag objection and limits the Digital Encounters implication to runs following the phone policy. Public Calculus.txt and Digital.txt at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff` support the narrow wording and model changes. They do not independently establish the full commutation theorem or policy-preserving correspondence. Original finding identifiers remain open. [Evidence](../../evidence/241-pr343-pr355-followup-20261230.json)
+
+
+## Stage 242 · PR356 IVMAT response · 30 December 2026
+
+Recorded IVMAT owner response 8204252304 and auditor response 8204314377. The response attributes paper corrections at private commits `57cd9a1` and `70d17c5`, reports an unchanged 43-page PDF and asks that review wait for further edits. Public GLP CVA sources at `c1de40c8b0fffc4a468cfdf2a7b94f1004de6c12` were inspected for the platform input model. The paper commits and compiler/probe/Lean claims remain unverified. No finding closed. [Evidence](../../evidence/242-pr356-ivmat-response-20261230.json)
