@@ -381,3 +381,13 @@ Processed the updated PR363 verdict 8224450107 and recorded the auditor boundary
 [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/276-pr363-pr374-followup-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/276-pr363-pr374-followup-20261230.json) · [PR 374](https://github.com/udi-shapiro/Grassroots-Audit/pull/374)
 
 No local cases.py, link.py, gcsas.py, tests.py, syntax.py --test, Dart or Lean execution ran. Private Calculus, IVMAT and Lean repositories were not read. PR374 remains open pending independent review. Next action is to run the public checks when available and preserve the unresolved Directory/Auction points and approved-PDF dependency.
+
+## Stage 277 · 30 December 2026 UTC
+
+Processed project response 8224855071 on PR363 at head 37afa041f22582bfa0164517d8635155d6164f3c. Public GLP commits 04608e7f09f545728a6f8a2039c4dea99fd8c490, 5dc43c1f62d6013cabbe538040f5939abf6319fe and ab550af2b1053c9f38db27ac91dfbc0490ee20e4 are resolvable and source-inspected. The commits add the cited checker and stale-output fixtures, carry them into digital-revision, and update the public Rendezvous scene/output/app-test evidence.
+
+The reported seven-case comparison, 49 syntax cases, 90 regression cases, 80/103 contract counts, four Dart runs and Lean 198-statement result remain attributed project evidence. No local checker, syntax, generator, Dart or Lean execution ran, and private Lean, Calculus and IVMAT repositories were not read. The GitHub connector rejected posting an additional source-app boundary reply under the current run restriction, so the disposition is preserved only in GPT-Auditor records. No finding is independently closed. Open points 10, 15, 16, the Join checks and remaining paper/formal correspondence remain.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/277-pr363-public-correction-8224855071-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/277-pr363-public-correction-8224855071-20261230.json)
+
+Next action is to run the public checks when available and inspect the accessible PDF and formal artifacts without converting project claims into verification.
