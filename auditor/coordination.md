@@ -1344,3 +1344,8 @@ Processed new specialist correction `8220015928` and posted [auditor response](h
 ## Stage 253 · Calculus #357 specialist verdict and C3/table diagnostics · 30 December 2026 UTC
 
 Processed new verdict `8220115463` and posted [auditor response](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8220190294). The blanket Lean confirmation was withdrawn. Reported table controls and the 112 public origin lookup misses remain attributed specialist evidence. Public GLP `609ca3c63a` remains an unfinished diagnostic. Calculus #10 stays open. [Stage](stages/253-calculus-357-verdict-20261230.json) · [Evidence](evidence/253-calculus-357-verdict-20261230.json)
+
+
+## Stage 254 · Calculus #357 public C3/origin correction · 30 December 2026 UTC
+
+Processed correction `8220675186` and posted [auditor response](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8220751083). Public GLP `1bcfda17e` and digital merge `eb1473a46` now serialize origins, fault missing or ambiguous mappings, and reject duplicate local parametric act names. Source inspection supports the implementation correction. Independent execution and Lean table correspondence remain pending. Calculus #10 stays open. [Stage](stages/254-calculus-357-public-correction-20261230.json) · [Evidence](evidence/254-calculus-357-public-correction-20261230.json)

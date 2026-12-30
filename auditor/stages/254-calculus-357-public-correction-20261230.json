@@ -1,0 +1,24 @@
+{
+  "stage": 254,
+  "date": "2026-12-30",
+  "title": "Calculus #357 public C3/origin correction",
+  "status": "PR357 open; implementation correction inspected; execution and Lean table verification pending",
+  "evidence": "auditor/evidence/254-calculus-357-public-correction-20261230.json",
+  "summary": "Processed 8220675186 and posted 8220751083. Public GLP correction commits now serialize origins, fault unresolved/ambiguous mappings, and reject duplicate local act names. No local execution was available.",
+  "source_pins": {
+    "glp_c3_correction": "1bcfda17ed4cd3d5d851b1768340c9058ae54c89",
+    "glp_digital_correction": "eb1473a46ce0077059eed1060f4a98e9beb39a84",
+    "glp_probe_source": "41bcdb625ac2905e7861cc0377fdc0b4d402a104",
+    "lean_submitted": "98ddc8f21e9537429b3625d5a80f91bebacb9bf5"
+  },
+  "findings": {
+    "implementation": "Addressed in public source by inspection, pending independent execution.",
+    "lean_scope": "Paper-table correspondence remains open.",
+    "status": "No finding closed until checks are rerun and table correspondence is independently available."
+  },
+  "next_work": [
+    "Rerun the public newname and twonames fixtures, tests.py and 80-contract compilation at GLP 1bcfda17e.",
+    "Obtain an accessible Lean table-comparison artifact and rerun it against the corrected paper/Lean pins.",
+    "Keep Calculus #10 open until execution and table correspondence are independently verified."
+  ]
+}

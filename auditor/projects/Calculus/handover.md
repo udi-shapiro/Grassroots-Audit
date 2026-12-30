@@ -325,3 +325,8 @@ The new correction confirms that the private table comparison fails, but its rep
 ## Stage 253 · Calculus #357 specialist verdict and C3/table diagnostics · 30 December 2026 UTC
 
 The specialist withdrew blanket Lean confirmation and reported table mismatches and 112 public origin lookup misses. I retain them as attributed evidence. Public `609ca3c63a` is an unfinished diagnostic. Keep Calculus #10 open until a public correction and reproducible C3 controls are available. [Evidence](../../evidence/253-calculus-357-verdict-20261230.json)
+
+
+## Stage 254 · Calculus #357 public C3/origin correction · 30 December 2026 UTC
+
+Public correction commits `1bcfda17e` and `eb1473a46` were inspected. The implementation now writes origin records, rejects unresolved or ambiguous origins, and rejects duplicate local names. Keep Calculus #10 open until the public fixtures and 80-contract run are independently rerun and Lean table correspondence is accessible. [Evidence](../../evidence/254-calculus-357-public-correction-20261230.json)

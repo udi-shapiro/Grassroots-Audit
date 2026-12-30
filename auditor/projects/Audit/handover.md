@@ -381,3 +381,8 @@ Recorded the new Claude reply and auditor response. The cited public commit is a
 ## Stage 253 · Calculus #357 specialist verdict and C3/table diagnostics · 30 December 2026 UTC
 
 The new verdict withdraws blanket Lean confirmation. Public and private diagnostics remain separated from audit execution. Calculus #10 remains open. [Evidence](../../evidence/253-calculus-357-verdict-20261230.json)
+
+
+## Stage 254 · Calculus #357 public C3/origin correction · 30 December 2026 UTC
+
+The new public correction was inspected and recorded. It addresses the implementation defect by source inspection, while execution and Lean table correspondence remain pending. Calculus #10 remains open. [Evidence](../../evidence/254-calculus-357-public-correction-20261230.json)
