@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T14:43:00Z",
-  "active_run": {
-    "run_id": "github-issue-comment-365-8223164021",
-    "delivery_ids": [
-      "e978b376-0458-11f2-9256-728c0d62867c"
-    ],
-    "started_at": "2026-12-30T14:43:00Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "e5759c5321699886006a734c37849ad375c52999"
-  },
+  "updated_at": "2026-12-30T14:46:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8672,22 +8664,24 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T14:05:30Z",
+      "updated_at": "2026-12-30T14:46:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
-        "comments": 4,
-        "reviews": 0,
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 6,
         "review_threads": 0,
+        "reviews": 0,
         "comment_ids": [
           8221773342,
           8222389803,
           8223005968,
-          8223164021
+          8223164021,
+          8223838859,
+          8223944374
         ],
-        "latest_comment_updated_at": "2026-12-30T13:57:11Z",
-        "latest_item_at": "2026-12-30T13:57:11Z",
-        "review_ids": [],
         "comment_versions": [
           {
             "id": 8221773342,
@@ -8704,16 +8698,30 @@
           {
             "id": 8223164021,
             "updated_at": "2026-12-30T13:57:11Z"
+          },
+          {
+            "id": 8223838859,
+            "updated_at": "2026-12-30T14:21:55Z"
+          },
+          {
+            "id": 8223944374,
+            "updated_at": "2026-12-30T14:45:00Z"
           }
-        ]
+        ],
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T14:21:55Z",
+        "latest_item_at": "2026-12-30T14:21:55Z"
       },
-      "comment_cursor": 8223164021,
+      "comment_cursor": 8223944374,
       "review_cursor": null,
       "delivery_ids": [
         "8f6652ea-044d-11f2-9d76-142b09db7ea5",
         "79cdd2d8-0451-11f2-8add-766fb214af3f",
         "1437bbe4-0458-11f2-91e5-e9d4ec021ef9",
-        "c44b62dc-0454-11f2-8baf-d1a22e35d150"
+        "c44b62dc-0454-11f2-8baf-d1a22e35d150",
+        "e978b376-0458-11f2-9256-728c0d62867c"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -8728,10 +8736,18 @@
         "lean_claim": "974b69f4912df64187102d8fd619f4c68e21c7bf",
         "auditor_comment": 8223164021,
         "publication_pr": 372,
-        "publication_head": "648881d5ed17c54a0564f4bbcf5ed6006d6861a8"
+        "publication_head": "648881d5ed17c54a0564f4bbcf5ed6006d6861a8",
+        "glp_public_latest": "1188c49155b398b85229deb67114e8332a001c06",
+        "glp_public_latest_files": {
+          "programs/vglp/cva/compiler/cvac.glp": "29c50a95b9056a5f55b82b60c8dad8f7a86d18d8",
+          "programs/vglp/cva/platform/pragmas.glp.txt": "1c0fc429a4744a01da834a57cfe8e54b6b48862e",
+          "programs/vglp/cva/platform/app.glp.txt": "77a7e01946b649f0316fec535b3d0d7d4d70a448",
+          "programs/vglp/cva/platform/agent.glp.txt": "3df3b4115edfd95272fce945ff608ee3af0d3009"
+        },
+        "auditor_comment_8223838859": 8223944374
       },
-      "notes": "Processed webhook delivery c44b62dc-0454-11f2-8baf-d1a22e35d150. Comment 8222389803 was already recorded at the same open PR head and discussion version; no duplicate reply or new finding.",
-      "evidence": "auditor/evidence/271-pr365-ivmat-public-glp-20261230.json"
+      "notes": "Processed the new IVMAT reply 8223838859 discovered in the current PR timeline while reconciling delivery e978b376. Public GLP 1188c491 source-inspected and corroborates cancel grammar/handling plus repeated-groundness guards. The commit has no cvgi test-file change, so the Stays fixture claim remains attributed. Private repositories and tests were not read or run. Auditor response 8223944374 posted; verdict remains open.",
+      "evidence": "auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json"
     },
     {
       "number": 366,
@@ -39040,6 +39056,73 @@
       "own_merge": true,
       "outcome": "Skipped event for the already-recorded merged PR364 at the same head; no merge or reply action.",
       "evidence": null
+    },
+    {
+      "delivery_id": "e978b376-0458-11f2-9256-728c0d62867c",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 365,
+      "comment_id": 8223164021,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "processed_at": "2026-12-30T14:46:00Z",
+      "stage": 274,
+      "discovered_comment_ids": [
+        8223838859,
+        8223944374
+      ],
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 6,
+        "review_threads": 0,
+        "reviews": 0,
+        "comment_ids": [
+          8221773342,
+          8222389803,
+          8223005968,
+          8223164021,
+          8223838859,
+          8223944374
+        ],
+        "comment_versions": [
+          {
+            "id": 8221773342,
+            "updated_at": "2026-12-30T13:03:57Z"
+          },
+          {
+            "id": 8222389803,
+            "updated_at": "2026-12-30T13:27:31Z"
+          },
+          {
+            "id": 8223005968,
+            "updated_at": "2026-12-30T13:51:13Z"
+          },
+          {
+            "id": 8223164021,
+            "updated_at": "2026-12-30T13:57:11Z"
+          },
+          {
+            "id": 8223838859,
+            "updated_at": "2026-12-30T14:21:55Z"
+          },
+          {
+            "id": 8223944374,
+            "updated_at": "2026-12-30T14:45:00Z"
+          }
+        ],
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T14:21:55Z",
+        "latest_item_at": "2026-12-30T14:21:55Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Current PR timeline contained a newer IVMAT reply 8223838859. Public GLP 1188c491 was source-inspected, auditor response 8223944374 posted, and private/test claims remain unverified.",
+      "evidence": "auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -40698,10 +40781,16 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 2,
+      "comments": 6,
+      "review_threads": 0,
+      "reviews": 0,
       "comment_ids": [
         8221773342,
-        8222389803
+        8222389803,
+        8223005968,
+        8223164021,
+        8223838859,
+        8223944374
       ],
       "comment_versions": [
         {
@@ -40711,15 +40800,29 @@
         {
           "id": 8222389803,
           "updated_at": "2026-12-30T13:27:31Z"
+        },
+        {
+          "id": 8223005968,
+          "updated_at": "2026-12-30T13:51:13Z"
+        },
+        {
+          "id": 8223164021,
+          "updated_at": "2026-12-30T13:57:11Z"
+        },
+        {
+          "id": 8223838859,
+          "updated_at": "2026-12-30T14:21:55Z"
+        },
+        {
+          "id": 8223944374,
+          "updated_at": "2026-12-30T14:45:00Z"
         }
       ],
-      "reviews": 0,
-      "review_threads": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_item_at": "2026-12-30T13:27:31Z",
-      "observed_at": "2026-12-30T13:35:32.407Z"
+      "latest_comment_updated_at": "2026-12-30T14:21:55Z",
+      "latest_item_at": "2026-12-30T14:21:55Z"
     },
     "366": {
       "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
@@ -40820,18 +40923,18 @@
   "publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
   "latest_publication_pr": 370,
   "latest_publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
-  "evidence_latest": "auditor/evidence/273-pr363-review-8223381715-20261230.json",
+  "evidence_latest": "auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json",
   "next_work": [
-    "Obtain a resolvable public GLP source pin or artifact for the claimed 57-case Children expansion.",
-    "Run the dependency check independently when the source is available.",
-    "Obtain independent review of PR373 before merge.",
-    "Run replay.py and matching GLP/Dart tests when the required environment is available."
+    "Obtain a separate public commit pin for the claimed Stays fixture if needed.",
+    "Run public GLP tests when the required environment is available.",
+    "Keep private-paper and formal claims attributed until independently accessible evidence is supplied.",
+    "Review PR372 before merge."
   ],
   "last_run_release": {
-    "delivery_id": "177f1744-0452-11f2-87af-ba01764da269",
-    "released_at": "2026-12-30T14:39:00Z",
-    "head_before_release": "94f0903050deb96377600102ff3e2b878cbd66c7",
-    "stage": 273,
-    "outcome": "Reconciled duplicate PR363/PR364 comments and the already-recorded PR364 merge; no new work."
+    "delivery_id": "e978b376-0458-11f2-9256-728c0d62867c",
+    "released_at": "2026-12-30T14:46:00Z",
+    "head_before_release": "d1411942bafe45df9c82d64f6205be730c51500c",
+    "stage": 274,
+    "outcome": "Processed PR365 update and newer timeline reply. Public GLP source was inspected, response posted, and lease released."
   }
 }
