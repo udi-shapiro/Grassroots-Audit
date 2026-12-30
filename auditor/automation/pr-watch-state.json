@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T19:03:00Z",
+  "updated_at": "2026-12-30T19:04:00Z",
   "active_run": null,
   "pending_events": [],
   "automation": {
@@ -10334,16 +10334,16 @@
     },
     {
       "number": 390,
-      "head_sha": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+      "head_sha": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
-      "updated_at": "2026-12-30T19:01:17Z",
+      "updated_at": "2026-12-30T19:03:31Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "comment_cursor": null,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+        "head_sha": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
         "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
         "state": "open",
         "comments": 0,
@@ -10354,8 +10354,8 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T19:01:17Z",
-        "observed_at": "2026-12-30T19:03:00Z"
+        "latest_item_at": "2026-12-30T19:03:31Z",
+        "observed_at": "2026-12-30T19:04:00Z"
       },
       "delivery_ids": [
         "64958276-0483-11f2-984b-f22b421e7046"
@@ -10363,9 +10363,13 @@
       "own_publication": true,
       "own_merge": false,
       "own_comment_ids": [],
-      "notes": "Canonical Stage 286 publication opened from main-based branch; pending review.",
+      "notes": "Canonical Stage 286 publication opened from main, then corrected Stage 286 head pin to live PR365 head 9a82f9a; remains open pending review.",
       "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
-      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/390"
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/390",
+      "source_pins": {
+        "previous_head": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+        "publication_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17"
+      }
     }
   ],
   "source_observed_after_tests": {
@@ -45274,7 +45278,7 @@
       "observed_at": "2026-12-30T18:52:00Z"
     },
     "390": {
-      "head_sha": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+      "head_sha": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
       "comments": 0,
@@ -45285,13 +45289,13 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_item_at": "2026-12-30T19:01:17Z",
-      "observed_at": "2026-12-30T19:03:00Z"
+      "latest_item_at": "2026-12-30T19:03:31Z",
+      "observed_at": "2026-12-30T19:04:00Z"
     }
   },
-  "publication_head": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+  "publication_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
   "latest_publication_pr": 390,
-  "latest_publication_head": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+  "latest_publication_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
   "evidence_latest": "auditor/evidence/286-ivmat-365-followup-20261230.json",
   "next_work": [
     "Review PR390 before merge.",
@@ -45305,12 +45309,12 @@
       "5b806846-0482-11f2-83d5-1cbeb06cbf7a",
       "64958276-0483-11f2-984b-f22b421e7046"
     ],
-    "released_at": "2026-12-30T19:03:00Z",
+    "released_at": "2026-12-30T19:04:00Z",
     "stage": 286,
-    "outcome": "Processed IVMAT replacement response, published PR390 and verdict 8231501231, reconciled PR390 opening event, and released lease."
+    "outcome": "Processed IVMAT replacement response, published PR390, corrected the inherited PR365 head pin to live head 9a82f9a, and kept the lease released."
   },
   "latest_stage": 286,
   "pending_publication_pr": 390,
-  "pending_publication_head": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
+  "pending_publication_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
   "pending_publication_status": "open pending review"
 }
