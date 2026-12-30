@@ -789,3 +789,34 @@ The authorized Children source at e0af735c5749a3d42ac709a835dd64d47274a431 was a
 This correction closes the paper-level verdict only. It does not close implementation acceptance or rewrite the earlier finding history. The next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs.
 
 [Correction review](.review-files/2026-12-30-cssn-375-correction/review.md) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [response 8229470062](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+
+## CSSN follow-up to PR #375 · response 8230861544 · 30 December 2026
+
+### Scope and exact revisions
+
+This follow-up processes the new dated response on merged PR #375. The exact SGLP CSSN artefact file was checked at `38b9b086fcf026ce4d84c0637294e2ab84e0a9a5` and `0aea50c4a271d81b22dd645a9d7b47f269309553`. Public GLP source was checked at `6aa56024131526f9bbbc0e36a35f2ebc144af85d` and `52e1b319446145e61bf2d0de4b9334698e9ae202`. The archived outputs cited in the response are at Audit commit `6608b6433dee593499566b141be56d4a57951de2`.
+
+### Independent verification
+
+The two SGLP artefact files have 60 lines each. Exactly line 2 differs, changing “Children: those Alice is a guardian of.” to “Children: Alice is a guardian of Wendy.” No other line in that file changed. The paper-level closure therefore stands.
+
+The public GLP scene runner at `52e1b319` compiles `children.term`, enumerates all scenes when no names are supplied, runs them, compares committed/declined/arrow output against the `.seen` files, and fails on a mismatch. The current `children.term` is not byte-identical to the earlier `6aa560241`: three line positions differ, including a changed digital-acquaintance interface phrase and an added texts block. The response’s comparison of only the first line does not establish semantic identity of the complete term.
+
+### Separate verdicts
+
+**Paper at SGLP `0aea50c4`: closed at paper level.** The exact file comparison verifies the stated one-line manuscript correction.
+
+**#232: open.** The compiler correspondence and current-term execution remain unverified here.
+
+**#233: partial.** The archived traces and reported counts remain project evidence. The changed term and changed act ordering require execution of the current pinned inputs before final acceptance.
+
+**Code and runs: partial, not final acceptance.** I found no source-level fault in the inspected scene procedure. I did not execute Dart, GLP, `app_term.py`, `checks-w7.py`, `steps.sh`, the Lean build, or the 32-run reproduction. The reported zero-fault results and hashes remain attributed. The retirement-mute correction remains a project claim at Children `2c5ef42` because that source was not needed for this public GLP source-bound run.
+
+This preserves the prior paper-level closure, leaves #232 and #233 at their existing states, and does not rewrite finding history. The published status table remains unchanged.
+
+[Follow-up review](.review-files/2026-12-30-cssn-375-followup/review.md) · [response 8230861544](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8230861544)
+
+### Next action
+
+Run the exact current public GLP term, scene, voter and step checks on a Dart-capable host. Reconcile compiler correspondence for #232 and trace/runtime coverage for #233 before final acceptance.
