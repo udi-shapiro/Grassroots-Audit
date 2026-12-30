@@ -1,0 +1,31 @@
+{
+  "stage": 261,
+  "date": "2026-12-30",
+  "title": "CSSN PR364 archived runs and updated answer",
+  "status": "PR364 merged; archived outputs preserved as attributed project evidence; independent execution remains pending",
+  "evidence": "auditor/evidence/261-cssn-364-archived-runs-20261230.json",
+  "summary": "Processed the synchronized PR364 head, read the new answer, merged it with expected head, and replied in the PR discussion. The answer archives 139 contract checks, eleven scene outputs, and a voter check. Public GLP test procedure was inspected, but no local execution or private-paper/Lean verification occurred.",
+  "source_pins": {
+    "pr364_head": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
+    "audit_base": "161cbf399f8322df626cb669503b769739f9ab47",
+    "merge": "52b3b6f84920f7c599a734d8fc381fddc152207b",
+    "glp_public": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+    "plays_archive": "09c35337f41d4206104fae87751e218d60a528e6",
+    "tests_archive": "f7aa9cf52fb327d0d03eeebf8d8ebed64876f7df",
+    "voters_archive": "ac22d6dbbdbd333da9240410865bc36f9cbea968"
+  },
+  "findings": {
+    "finding_231": "Partial at application scope; archived project output preserved.",
+    "finding_232": "Partial at application scope; voter/compiler output preserved.",
+    "finding_233_234": "Not checked.",
+    "finding_244": "Pending independent source verification.",
+    "finding_347": "Paper claim narrowed; browser execution unverified.",
+    "finding_348": "Wording-level disposition retained.",
+    "G1": "Source-level correction retained; runtime unexecuted."
+  },
+  "next_work": [
+    "Independently execute public GLP scene and contract checks when the required tools are available.",
+    "Keep private-paper and Lean claims separate from public GLP verification.",
+    "Re-review updated paper pins only if accessible source or execution evidence enters the authorized boundary."
+  ]
+}

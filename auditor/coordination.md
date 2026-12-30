@@ -1379,3 +1379,8 @@ Processed [specialist report 8221518244](https://github.com/udi-shapiro/Grassroo
 ## Stage 260 · CSSN PR367 re-review publication · 30 December 2026 UTC
 
 Merged [PR367](https://github.com/udi-shapiro/Grassroots-Audit/pull/367) at expected head `192c016e02961426d14b5c81281d35bb6c30bb1c`, merge `2ea73522f785d6773e84ce380aebfaa23aeaa83e`. The publication preserves the CSSN re-review and exact pins. It records the ward/operator correction and cited generic Lean build at source/report scope while keeping the 139-case checker, eleven scene outputs, browser/adversarial coverage, stale Children revision pin, and CSSN-specific formal bridge unverified or open. The subsequent merged/closed event was reconciled without a duplicate action. No source-app reply was posted. [Stage](stages/260-cssn-367-review-publication-20261230.json) · [Evidence](evidence/260-cssn-367-review-publication-20261230.json)
+
+
+## Stage 261 · CSSN PR364 archived runs and updated answer · 30 December 2026 UTC
+
+Processed synchronized PR364 at head `9b71efc2de2ffd3ffca75f2050d874b0225a6cb8`, read the archived 139-case, eleven-scene, and voter outputs, and merged the attributed answer at `52b3b6f84920f7c599a734d8fc381fddc152207b`. Public GLP procedure was inspected, while archived results and private-paper/Lean claims remain attributed. Auditor response 8221911605 records the boundary. Findings remain open or partial. [Stage](stages/261-cssn-364-archived-runs-20261230.json) · [Evidence](evidence/261-cssn-364-archived-runs-20261230.json)

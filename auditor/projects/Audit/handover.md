@@ -416,3 +416,8 @@ Recorded the new vocabulary-atom report and auditor reply. Public source support
 ## Stage 260 · CSSN PR367 re-review publication · 30 December 2026 UTC
 
 Merged PR367 at expected head `192c016e`, preserving the specialist CSSN re-review, exact source pins, and explicit separation between source inspection, cited project results, and executed checks. Outstanding CSSN runtime, browser, formal-bridge, stale-pin, and reproducibility conditions remain open or partial. The later merged/closed event was reconciled without a duplicate action. [Evidence](../../evidence/260-cssn-367-review-publication-20261230.json)
+
+
+## Stage 261 · CSSN PR364 archived runs and updated answer · 30 December 2026 UTC
+
+Merged the attributed PR364 answer at `52b3b6f8`, preserving the archived outputs and dated project contribution. Public GLP procedure was inspected, but no local execution or private-paper/Lean verification occurred. Findings remain open or partial. [Evidence](../../evidence/261-cssn-364-archived-runs-20261230.json)

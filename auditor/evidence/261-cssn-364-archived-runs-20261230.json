@@ -1,0 +1,32 @@
+{
+  "stage": 261,
+  "event": {
+    "delivery_id": "d2bc38d0-0451-11f2-8270-aa831b5473e1",
+    "action": "synchronize",
+    "pr": 364,
+    "head": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8"
+  },
+  "merge": {
+    "sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
+    "expected_head": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8"
+  },
+  "source_pins": {
+    "pr364_head": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
+    "audit_base": "161cbf399f8322df626cb669503b769739f9ab47",
+    "glp_public": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+    "plays_archive": "09c35337f41d4206104fae87751e218d60a528e6",
+    "tests_archive": "f7aa9cf52fb327d0d03eeebf8d8ebed64876f7df",
+    "voters_archive": "ac22d6dbbdbd333da9240410865bc36f9cbea968"
+  },
+  "independent_checks": [
+    "Inspected the current PR patch and preserved its three archived output files plus request metadata.",
+    "Inspected public GLP CSSN scene-test source at 419b6a3e. It compiles children.term, runs selected scenes, compares output with .seen, and fails on mismatch.",
+    "Posted auditor response 8221911605 after reading the new answer."
+  ],
+  "not_executed": [
+    "No local Dart, scene runner, 139-case checker, or voter command execution.",
+    "No independent verification of private paper or Lean revisions or their GitHub Actions build.",
+    "No browser, CSSN-specific formal bridge, or adversarial runtime tests."
+  ],
+  "verdict": "PR364 answer merged to preserve attributed evidence. Archived results remain project execution. Findings #231/#232 remain partial, #233/#234 unchecked, #244 pending independent source verification, and runtime/browser/formal-bridge claims open or conditional."
+}
