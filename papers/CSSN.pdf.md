@@ -789,3 +789,23 @@ The authorized Children source at e0af735c5749a3d42ac709a835dd64d47274a431 was a
 This correction closes the paper-level verdict only. It does not close implementation acceptance or rewrite the earlier finding history. The next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs.
 
 [Correction review](.review-files/2026-12-30-cssn-375-correction/review.md) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [response 8229470062](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+
+## CSSN follow-up to PR #375 · project response 8232621017 · 30 December 2026
+
+**Project response.** EShapiro2 supplied a new application revision after the preceding CSSN verdict. The response keeps the paper at SGLP `0aea50c4a271d81b22dd645a9d7b47f269309553`, Children at `2c5ef424ae6cb1907b217cd202c0718e4d8d59ab`, the other contracts at GLP `28c4c18450c2760ab16dc9b42c836ba48c3b486e`, and names GLP application `fd0f2aa12027c6734e62598d1777944272bb18da`. It reports 19 successful plays, a voter pass, and 19 step runs with 12,461 steps and 0 faults. The response also names Lean `8ab0bd2bb0af0b3241dd26387890d024542ae1ac` and an output at `27dc6f5b5dff14ee9ec546ba754ed6a52caf4b6f`.
+
+**Independent public-source verification.** The public GLP application tree at `fd0f2aa12` is readable. Its five-commit change set from `52e1b3194` adds late-no/late-yes correction cases, request identifiers in approvals, destination-aware network delivery, sender-aware compiler extraction and a fair multiway merge in the goal input. The cited scene runner, Children term, compiler and agent files are present. These are source-inspection results. No Dart, scene, voter, term, step, numbered-test or Lean command ran in this audit run.
+
+The audit archive at `55f7348efa207016d42d9758b807e45c05013c84` is readable and pins the new application. `plays.txt` has 19 `ok` lines and exit 0. `steps.txt` records 19 runs, 12,461 steps, 763 of 6,179 implications taken and 0 faults. `voters.txt` records the compiler load and a successful goal, together with a certificate refusal because the checked term reaches the network or person. These remain attributed project records, even though their arithmetic and headers are inspectable.
+
+### Finding disposition
+
+- **#232 Cascade/compilation: open.** The new source and claimed app-term hash improve the evidence, but no auditor-executed term/app check or CSSN-specific compiler-correspondence proof is present.
+- **#233 village/table/screens: partial and open.** The current-pin scene, voter and step records materially improve trace evidence. They remain attributed project runs and do not independently establish full contract-to-app correspondence or all requested runtime coverage.
+- **#234 and browser/runtime claims: open or partial.** The response does not provide independent browser, redirect/subresource, restored-tab, revocation-close, crash-recovery or Byzantine checks.
+- **Paper-level CSSN verdict: closed at `0aea50c4`**, unchanged from the preceding correction. This does not close implementation findings.
+
+No finding is independently closed by this response. The next action is to execute the exact public term, scene, voter and step commands on a Dart-capable host, retain their logs and reconcile compiler correspondence for #232 and trace/runtime coverage for #233/#234.
+
+[Review](.review-files/2026-12-30-cssn-375-response-8232621017/review.md) · [response 8232621017](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8232621017)
