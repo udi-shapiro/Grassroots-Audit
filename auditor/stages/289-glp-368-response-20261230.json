@@ -1,0 +1,41 @@
+{
+  "stage": 289,
+  "date": "2026-12-30",
+  "title": "GLP PR368 replacement response 8232375980",
+  "event": {
+    "delivery_id": "3ae5e268-0488-11f2-9a87-527bf2dec3c1",
+    "pr": 368,
+    "comment_id": 8232375980,
+    "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe"
+  },
+  "publication": {
+    "pr": 393,
+    "head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
+    "base": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "status": "open pending review"
+  },
+  "disposition": {
+    "paper": "not independently read at replacement commit; public papers branch metadata recorded",
+    "lean": "not read; project-attributed build and claims preserved",
+    "code": "public GLP source inspected at cited code pin",
+    "findings": "GLP-Spec Finding 1 and related IGLP/TGLP correspondence remain open"
+  },
+  "source_pins": {
+    "paper_claim": "9b2cef0daeeea40783b2bd2299d5772dc5a69bfd",
+    "lean_claim": "e9917695fa2f6cbc705b8cbb8264d8f7c9592277",
+    "glp_code": "2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa",
+    "glp_papers_branch": "05ee948922907de456ac7c4114ebfc4967a97f16",
+    "glp_spec_blob": "ed1ece74bbf5810bd9dd0c2efd7e67a650ca92ac"
+  },
+  "inspected_public_files": [
+    "glp_runtime/lib/runtime/body_kernels.dart",
+    "programs/self.glp"
+  ],
+  "executed_checks": [],
+  "project_claims": [
+    "paper sentence added and Lean T4 hand checked",
+    "Lean Guards.lean and GitHub build claimed",
+    "Dart glp_runtime tests claimed pass; whole suite not run"
+  ],
+  "next_action": "Obtain readable public paper revision and matching public Lean/code build, then run A44 and guard checks on a Dart-capable host."
+}
