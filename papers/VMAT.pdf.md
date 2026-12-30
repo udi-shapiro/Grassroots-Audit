@@ -160,3 +160,33 @@ No independent numbered fault is established in this pass. The current compilati
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+
+## Re-review of replacement pins · PR365 comment 8231681558 · 30 December 2026
+
+The project supplied a further review of the replacement pins. It reports private-repository inspection and local executions. This audit uses the public GLP source boundary, so those private-repository conclusions and local command results remain attributed project evidence until independently reproducible from the permitted sources.
+
+### Source-level correspondence concerns
+
+The public GLP implementation at `94c8fa299f5cc17d5c1d356fb84246320797aced` was inspected at these blobs:
+
+- `programs/vglp/cva/compiler/cvgi.glp`, blob `b3a5268cf3839647f2065fdd43538a99270d6639`
+- `programs/vglp/cva/platform/goal.glp.txt`, blob `03af3403331084c7eb536b17e62b430a284d9ddc`
+- `programs/self.glp`, blob `52817fe465578471ac2444ee7acb9bdeac8a0951`
+- `programs/vglp/cva/platform/agent.glp.txt`, blob `fde55b6f14c17838fc670c181c9a4320db8a9410`
+- `programs/vglp/cva/platform/network.test.txt`, blob `c7dba75fdeae625e1e5c1a2c4ff7131d40ed8ba6`
+- `programs/vglp/cva/compiler/cvgi_steps.py`, blob `1c1e3439afb4fe120b63884ea96008946956df04`
+
+The compiler source constructs Propose implications from the selected variable bindings and the generated context. The public source alone does not establish that Lean's stronger `condInit` predicate is equivalent to those selected bindings, so the claimed Lean correspondence issue remains open at source-bound scope.
+
+The agent goal calls `merge(A, In)` when asking a question and when processing a report. The public `merge` clauses alternate the two input streams while preferring the first available head. Static inspection therefore does not establish the global fair-service property used by the paper's correspondence argument. The claimed starvation trace remains a reproducible-looking source-level concern, but no execution ran in this audit.
+
+The public agent source removes request and approval state in `closes_abort`, while refusal records are consulted separately by `approved` and `was_refused`. This supports the need to test whether a refused request remains effective across a wounded retry. The project's local harness result remains attributed because it was not run here.
+
+The public network test explicitly labels each emitted message with its sender before delivering it to the named receiver. The asserted distinction from the maGLP paper cannot be resolved from the public GLP source alone, so it remains an unresolved cross-source claim.
+
+### Disposition
+
+The new response warrants reopening the implementation-correspondence scope without rewriting earlier finding history. The paper remains open. Code and runs remain partial. No existing finding is independently closed by this response or by the source inspection.
+
+The next action is to obtain a public-source-compatible demonstration or project answer for the Propose/Lean binding equivalence, fair merge service, finite-state bridge and message convention, then execute the pinned public checks on a Dart-capable host.
