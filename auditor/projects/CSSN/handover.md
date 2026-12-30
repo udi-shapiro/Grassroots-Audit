@@ -84,3 +84,8 @@ Merged PR366 at `2435526aecf489a1cd34d4de5af80ca41ae761f0`. The published review
 ## Stage 258 · CSSN PR364 follow-up · 30 December 2026 UTC
 
 The response explains the child-ward operator mapping and reports 11 scene plays plus a 139-case contract check. Public GLP `test.sh` and `children.term` were inspected at `419b6a3e`. No local execution occurred, so the reported results remain attributed and the findings stay open or partial. [Evidence](../../evidence/258-cssn-364-followup-20261230.json)
+
+
+## Stage 260 · CSSN PR367 re-review publication · 30 December 2026 UTC
+
+PR367 merged at `2ea73522`. The re-review closes the ward/operator wording issue at paper/source level and records the cited generic Lean build, while keeping the 139-case checker, eleven scene runs, browser/adversarial coverage, CSSN-specific formal bridge, and stale Children revision pin open or attributed. [Evidence](../../evidence/260-cssn-367-review-publication-20261230.json)

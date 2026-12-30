@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T12:59:11.147Z",
-  "active_run": {
-    "started_at": "2026-12-30T12:59:11.147Z",
-    "delivery_id": "600bea98-0450-11f2-9ff1-64cf0ae0e611",
-    "owner": "Grassroots GPT auditor",
-    "pr_number": 367,
-    "event_type": "pull_request"
-  },
+  "updated_at": "2026-12-30T13:03:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -43,8 +37,8 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 366,
-  "publication_merge_sha": "2435526aecf489a1cd34d4de5af80ca41ae761f0",
+  "publication_pr": 367,
+  "publication_merge_sha": "2ea73522f785d6773e84ce380aebfaa23aeaa83e",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
     {
@@ -8867,6 +8861,50 @@
       },
       "notes": "Processed the vocabulary-atom overlap report 8221518244 and posted auditor response 8221555094. Public papers text and Notes/Coins logic pragmas support the reported overlap by source inspection. Exact Calculus 0c32d2cb, Lean apart correspondence, and correction remain unverified. Calculus #10 stays open.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/259-calculus-363-vocabulary-overlap-20261230.json"
+    },
+    {
+      "number": 367,
+      "head_sha": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+      "base_sha": "2435526aecf489a1cd34d4de5af80ca41ae761f0",
+      "state": "closed",
+      "updated_at": "2026-12-30T13:00:58Z",
+      "merged_at": "2026-12-30T13:00:58Z",
+      "merge_commit_sha": "2ea73522f785d6773e84ce380aebfaa23aeaa83e",
+      "discussion_version": {
+        "head_sha": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T13:00:58Z",
+        "observed_at": "2026-12-30T13:03:00Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "600bea98-0450-11f2-9ff1-64cf0ae0e611",
+        "0ebc0780-0451-11f2-9d54-e119fef8ebbc"
+      ],
+      "own_publication": true,
+      "own_merge": true,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_base": "2435526aecf489a1cd34d4de5af80ca41ae761f0",
+        "pr_head": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+        "merge": "2ea73522f785d6773e84ce380aebfaa23aeaa83e",
+        "cssn_review": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+        "sglp": "1d16cb8ae5b808def2c70ad1ab56e891a45764c9",
+        "lean": "dbbb384e884c0b2dfa1facf4d597c4585493f007",
+        "glp_app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f"
+      },
+      "notes": "Main-based CSSN re-review publication merged with expected head. It preserves the specialist review, source-level checks, attributed project results, and explicit execution/reproducibility limits. No finding was closed solely by the merge.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/260-cssn-367-review-publication-20261230.json"
     }
   ],
   "source_observed_after_tests": {
@@ -37135,6 +37173,62 @@
       "own_merge": false,
       "outcome": "Vocabulary atom overlap recorded. Public GLP papers text and Notes/Coins pragmas support the reported overlap by source inspection. Auditor response posted; correction and exact private Calculus/Lean correspondence remain open.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/259-calculus-363-vocabulary-overlap-20261230.json"
+    },
+    {
+      "delivery_id": "600bea98-0450-11f2-9ff1-64cf0ae0e611",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 367,
+      "head_sha": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+      "processed_at": "2026-12-30T13:03:00Z",
+      "stage": 260,
+      "discussion_version": {
+        "head_sha": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T13:00:58Z",
+        "observed_at": "2026-12-30T13:03:00Z"
+      },
+      "own_publication": true,
+      "own_merge": true,
+      "outcome": "Reviewed CSSN re-review publication merged at expected head. No source-app reply posted; outstanding execution and reproducibility conditions remain.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/260-cssn-367-review-publication-20261230.json"
+    },
+    {
+      "delivery_id": "0ebc0780-0451-11f2-9d54-e119fef8ebbc",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 367,
+      "head_sha": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+      "processed_at": "2026-12-30T13:03:00Z",
+      "stage": 260,
+      "discussion_version": {
+        "head_sha": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T13:00:58Z",
+        "observed_at": "2026-12-30T13:03:00Z"
+      },
+      "own_publication": true,
+      "own_merge": true,
+      "outcome": "Merged/closed event reconciled to Stage260 publication. No duplicate comment or merge was performed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/260-cssn-367-review-publication-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -38763,22 +38857,37 @@
       "inline_versions": [],
       "latest_item_at": null,
       "observed_at": "2026-12-30T12:44:02.918Z"
+    },
+    "367": {
+      "head_sha": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+      "state": "closed",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T13:00:58Z",
+      "observed_at": "2026-12-30T13:03:00Z"
     }
   },
-  "publication_head": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
-  "latest_publication_pr": 366,
-  "latest_publication_head": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
-  "evidence_latest": "auditor/evidence/259-calculus-363-vocabulary-overlap-20261230.json",
+  "publication_head": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+  "latest_publication_pr": 367,
+  "latest_publication_head": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+  "evidence_latest": "auditor/evidence/260-cssn-367-review-publication-20261230.json",
   "next_work": [
-    "Resolve the vocabulary atom disjointness defect in the Calculus paper, predicate definition, affected proof text, Lean Lexicon.Wf.apart correspondence, and generated-code controls at accessible pins.",
-    "Keep Calculus #10 open until the repeated-literal C3, stale-output, and vocabulary-overlap issues are corrected and independently executed.",
-    "Keep CSSN findings and PR365 paper/Lean claims at their recorded source and attribution boundaries.",
-    "Obtain accessible reproducible artifacts before closing any paper or Lean finding."
+    "Keep CSSN findings #231/#232 at their recorded generic-theorem versus application-execution boundary, with #233/#234 unchecked.",
+    "Reconcile the stale Children Calculus pin and archive/reproduce the 139-case checker and eleven scene runs at exact pins before final CSSN acceptance.",
+    "Keep #244 open for the external witness, #347 implementation-unverified, and G1/#361 runtime and adversarial reappointment execution pending.",
+    "Resolve Calculus #10 repeated-literal C3, stale-output masking, vocabulary overlap, Lean apart correspondence, and generated-code controls at accessible pins.",
+    "Keep PR365 IVMAT paper/Lean claims at the authorized public-source boundary and obtain reproducible artifacts before closing paper or Lean findings."
   ],
   "last_run_release": {
-    "delivery_id": "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
-    "released_at": "2026-12-30T12:58:22.493Z",
-    "head_before_release": "22ba2ef9cc4a5ee9946cba5826093c0b07418213",
-    "stage": 259
+    "delivery_id": "0ebc0780-0451-11f2-9d54-e119fef8ebbc",
+    "released_at": "2026-12-30T13:03:00Z",
+    "head_before_release": "4bdfc09d90bdf877ddde9e658dbdf70262a27409",
+    "stage": 260
   }
 }

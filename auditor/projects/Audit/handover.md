@@ -411,3 +411,8 @@ Recorded the new CSSN response and auditor reply. Public GLP test-script structu
 ## Stage 259 · Calculus PR363 vocabulary atom overlap · 30 December 2026 UTC
 
 Recorded the new vocabulary-atom report and auditor reply. Public source supports the overlap mechanism. The exact paper and Lean correspondence remain unavailable, so Calculus #10 stays open. [Evidence](../../evidence/259-calculus-363-vocabulary-overlap-20261230.json)
+
+
+## Stage 260 · CSSN PR367 re-review publication · 30 December 2026 UTC
+
+Merged PR367 at expected head `192c016e`, preserving the specialist CSSN re-review, exact source pins, and explicit separation between source inspection, cited project results, and executed checks. Outstanding CSSN runtime, browser, formal-bridge, stale-pin, and reproducibility conditions remain open or partial. The later merged/closed event was reconciled without a duplicate action. [Evidence](../../evidence/260-cssn-367-review-publication-20261230.json)

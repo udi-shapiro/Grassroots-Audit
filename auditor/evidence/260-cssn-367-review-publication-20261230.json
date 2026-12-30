@@ -1,0 +1,55 @@
+{
+  "stage": 260,
+  "event": {
+    "delivery_id": "600bea98-0450-11f2-9ff1-64cf0ae0e611",
+    "event_type": "pull_request",
+    "action": "synchronize",
+    "pull_request_number": 367,
+    "head_sha": "192c016e02961426d14b5c81281d35bb6c30bb1c"
+  },
+  "followup_event": {
+    "delivery_id": "0ebc0780-0451-11f2-9d54-e119fef8ebbc",
+    "event_type": "pull_request",
+    "action": "closed",
+    "pull_request_number": 367,
+    "merged": true
+  },
+  "publication": {
+    "pr": 367,
+    "merge_sha": "2ea73522f785d6773e84ce380aebfaa23aeaa83e",
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/367"
+  },
+  "source_pins": {
+    "pr367_head": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+    "audit_base": "2435526aecf489a1cd34d4de5af80ca41ae761f0",
+    "merge": "2ea73522f785d6773e84ce380aebfaa23aeaa83e",
+    "sglp": "1d16cb8ae5b808def2c70ad1ab56e891a45764c9",
+    "calculus": "0c32d2cb4b85329203bf08ff6e6fc7f1876fca9c",
+    "ivmat": "4b854c84db641d593124f01d8f249331dbf846ef",
+    "children": "efa3ce53df58b65265955b6881be5679a4e90613",
+    "lean": "dbbb384e884c0b2dfa1facf4d597c4585493f007",
+    "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+    "glp_app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f"
+  },
+  "independent_checks": [
+    "Read the merged papers/CSSN.pdf.md addition and verified its exact revision pins and disposition text.",
+    "Confirmed PR367 merged with expected head 192c016e and main advanced to merge 2ea73522.",
+    "The publication records source-level text checks and the cited Lean Actions result, while explicitly stating that no local Dart, scene runner, term regeneration, or 139-case execution occurred."
+  ],
+  "attributed_claims": [
+    "The project reports the current 139-case checker and eleven scene outputs.",
+    "The publication reports successful Lean Actions run 52750766482 and a generic dependency build."
+  ],
+  "not_executed_by_auditor": [
+    "No local GLP/Dart or scene execution.",
+    "No independent 139-case checker or browser/adversarial test run.",
+    "No CSSN-specific Lean formalization execution.",
+    "No private project repository access was required or used."
+  ],
+  "verdict": "Publication merged as an audit record. It does not by itself verify the remaining application/runtime/reproducibility claims or close findings beyond the stated paper/source-level dispositions.",
+  "next_work": [
+    "Archive or reproduce the 139-case checker and eleven scene outputs at exact pins.",
+    "Reconcile Children docs/revision.md with current Calculus pin.",
+    "Keep browser, runtime, CSSN-specific formal bridge, and adversarial tests conditional or open until independently executed."
+  ]
+}

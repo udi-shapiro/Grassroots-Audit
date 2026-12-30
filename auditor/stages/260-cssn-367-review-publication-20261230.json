@@ -1,0 +1,36 @@
+{
+  "stage": 260,
+  "date": "2026-12-30",
+  "title": "CSSN PR367 re-review publication",
+  "status": "PR367 merged; specialist review preserved; execution and reproducibility limits remain explicit",
+  "evidence": "auditor/evidence/260-cssn-367-review-publication-20261230.json",
+  "summary": "Merged the main-based CSSN re-review at expected head. The paper-level ward/operator correction and exact Lean dependency/build claim are recorded with source pins, while the 139-case checker, eleven scene outputs, browser/adversarial coverage, stale Children revision pin, and CSSN-specific formal bridge remain unverified or open.",
+  "source_pins": {
+    "pr367_head": "192c016e02961426d14b5c81281d35bb6c30bb1c",
+    "audit_base": "2435526aecf489a1cd34d4de5af80ca41ae761f0",
+    "merge": "2ea73522f785d6773e84ce380aebfaa23aeaa83e",
+    "sglp": "1d16cb8ae5b808def2c70ad1ab56e891a45764c9",
+    "calculus": "0c32d2cb4b85329203bf08ff6e6fc7f1876fca9c",
+    "ivmat": "4b854c84db641d593124f01d8f249331dbf846ef",
+    "children": "efa3ce53df58b65265955b6881be5679a4e90613",
+    "lean": "dbbb384e884c0b2dfa1facf4d597c4585493f007",
+    "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+    "glp_app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f"
+  },
+  "findings": {
+    "ward_operator": "Closed at paper/source level by explicit operator mapping; no source clause changed.",
+    "finding_231": "Closed at generic-theorem level, partial at application level.",
+    "finding_232": "Closed for generic theorem/build, partial for Children execution.",
+    "finding_233_234": "Not checked in this revision.",
+    "finding_244": "Wording corrected; external witness remains open.",
+    "finding_347": "Narrowed paper claim; implementation remains unverified.",
+    "finding_348": "Wording-level correction recorded.",
+    "G1": "Source correction verified; runtime and adversarial reappointment orderings remain unexecuted.",
+    "reproducibility": "New documentation-only stale Children Calculus pin; reconcile before final acceptance."
+  },
+  "next_work": [
+    "Archive or reproduce the 139-case checker and eleven scene outputs at exact pins.",
+    "Reconcile Children docs/revision.md with current Calculus pin.",
+    "Keep browser, runtime, CSSN-specific formal bridge, and adversarial tests conditional or open until independently executed."
+  ]
+}

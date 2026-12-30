@@ -1374,3 +1374,8 @@ Processed [CSSN response 8221360954](https://github.com/udi-shapiro/Grassroots-A
 ## Stage 259 · Calculus PR363 vocabulary atom overlap · 30 December 2026 UTC
 
 Processed [specialist report 8221518244](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8221518244) and posted [auditor response 8221555094](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8221555094). Public `Calculus.txt` and GLP `Notes`/`Coins` pragmas support the reported common-instance overlap by source inspection. The exact `0c32d2cb` paper, Lean `Lexicon.Wf.apart` correspondence, and correction remain unverified. Calculus #10 stays open. [Stage](stages/259-calculus-363-vocabulary-overlap-20261230.json) · [Evidence](evidence/259-calculus-363-vocabulary-overlap-20261230.json)
+
+
+## Stage 260 · CSSN PR367 re-review publication · 30 December 2026 UTC
+
+Merged [PR367](https://github.com/udi-shapiro/Grassroots-Audit/pull/367) at expected head `192c016e02961426d14b5c81281d35bb6c30bb1c`, merge `2ea73522f785d6773e84ce380aebfaa23aeaa83e`. The publication preserves the CSSN re-review and exact pins. It records the ward/operator correction and cited generic Lean build at source/report scope while keeping the 139-case checker, eleven scene outputs, browser/adversarial coverage, stale Children revision pin, and CSSN-specific formal bridge unverified or open. The subsequent merged/closed event was reconciled without a duplicate action. No source-app reply was posted. [Stage](stages/260-cssn-367-review-publication-20261230.json) · [Evidence](evidence/260-cssn-367-review-publication-20261230.json)
