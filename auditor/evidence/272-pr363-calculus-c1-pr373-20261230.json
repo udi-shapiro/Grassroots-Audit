@@ -1,0 +1,51 @@
+{
+  "stage": 272,
+  "observed_at": "2026-12-30T14:12:30Z",
+  "events": [
+    {
+      "delivery_id": "13922012-0458-11f2-89fc-97ce28780615",
+      "pr": 363,
+      "comment_id": 8223005589,
+      "actor": "EShapiro2"
+    },
+    {
+      "delivery_id": "f67c9dac-0459-11f2-9af4-58276b6b7710",
+      "pr": 373,
+      "action": "opened",
+      "actor": "udi-shapiro"
+    }
+  ],
+  "pins": {
+    "audit_main": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+    "pr363_head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "pr373_head": "a2dc40e7b683af27ea56716ee411738c3ce8c847",
+    "glp_calculus": "949a02b3315b801f169c3926fb7eb69830ebe184",
+    "glp_digital": "48c510d17d626aa632e238fde4c28f6acb907566",
+    "glp_rendezvous": "970a9d7599cad5c9804a5ed4df27c2a38496219c",
+    "calculus_claim": "c7c4ab4661f1f55ec4ea948a17fe76295f313453",
+    "lean_claim": "974b69f4912df64187102d8fd619f4c68e21c7bf"
+  },
+  "source_inspection": [
+    "Public Stays logic pragmas include the corrected cancellation effect and returned knowledge atom.",
+    "Public syntax.py head_of_super inspects first term positions and guards, consistent with the reported missing argument-position check.",
+    "Public gcsas.py selects the highest specificity score, leaving equal-score candidate order relevant to the reported inverse issue.",
+    "Public Rendezvous declares serial(d,n,s) while the phrase places the serial in a different position, so functional-position review remains open."
+  ],
+  "execution": {
+    "status": "not_run",
+    "reason": "The submitted replay and Dart/Lean tests were not executed in this run"
+  },
+  "outcomes": {
+    "pr363": "New Calculus revision processed. Stays correction source-inspected. General C1 transfer, inverse selection, functional positions, and execution results remain partial/open.",
+    "pr373": "Main-based publication opened by udi-shapiro. Reviewed source-level claims and left open. Connected account cannot approve or request changes on its own PR."
+  },
+  "comments": {
+    "pr363": 8223421343,
+    "pr373": 8223427322
+  },
+  "next_work": [
+    "Obtain independent review of PR373 before any merge.",
+    "Run replay.py and matching GLP/Dart tests when the required environment is available.",
+    "Independently verify the private Calculus and Lean pins when accessible."
+  ]
+}
