@@ -70,3 +70,12 @@ Inspected the two Appendix B updates 8221773342 and 8222389803. Public IVMAT sou
 - **Publication:** audit PR [372](https://github.com/udi-shapiro/Grassroots-Audit/pull/372) records the source inspection on a main-based branch. Overall IVMAT verdict remains open.
 - **Next action:** review PR372, then execute the matching GLP platform tests at `019fddb534a94252d7f19a0f20c38a9752671fba` when the required environment is available and independently check the formal pins.
 
+
+
+## Stage 274 · 30 December 2026 UTC
+
+PR #365 at head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c` received the IVMAT update in comment 8223838859. Public GLP commit `1188c49155b398b85229deb67114e8332a001c06` is resolvable and was source-inspected. It includes `cancel(Vol)` in the Request grammar, cancellation handling in `app.glp.txt`, and repeated-groundness guards with `int_twice` plumbing in compiler/platform sources. Its 12-file diff does not include a `programs/tests/vglp/cvgi` test-file change, so the claimed Stays fixture remains attributed unless separately pinned. No public tests or Lean build ran. Private IVMAT, Calculus, and Lean repositories were not read. Auditor response 8223944374 records the public-code verification and keeps the overall verdict open.
+
+[Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/274-pr365-ivmat-reply-8223838859-20261230.json)
+
+Next action is to obtain a separate public test pin if needed and run the public GLP tests when the required environment is available.
