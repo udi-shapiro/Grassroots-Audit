@@ -34,3 +34,18 @@ Audit PR385 published the dated response and review evidence, then merged at `ac
 Next action is to obtain a readable exact paper revision and rerun the public Children term, scene, voter and step checks on a Dart-capable host.
 
 [Stage](stages/282-cssn-375-followup-20261230.json) · [Evidence](evidence/282-cssn-375-followup-20261230.json) · [PR385](https://github.com/udi-shapiro/Grassroots-Audit/pull/385) · [Report](../papers/CSSN.pdf.md) · [Review evidence](../papers/.review-files/2026-12-30-cssn-375-followup/review.md) · [Auditor verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229446451)
+
+
+## Stage 283 · CSSN paper-verdict correction and PR386 · 30 December 2026 UTC
+
+A new audit correction 8229470062 supersedes only the paper-verdict sentence in PR385. Through the authorized EShapiro2 connection, I read SGLP 38b9b086fcf026ce4d84c0637294e2ab84e0a9a5 and compared it with e3a27c3. The exact CSSN manuscript, logic-pragmas appendix and cascade proof write Child add with the guardian, friendship, child and consent conditions, give Person add the impossible child-and-person condition, and contain the corresponding cascade guard. Section 4.6 dates the stochastic simulation to the 2026-10-25 mini-app. No unresolved CSSN paper statement was found.
+
+Children logic-pragmas and Child-Browsing blobs at e0af735 and f1aac96 match. The inspected app_term.py reads contracts/Children, constructs Digital Children through the cited GLP clone and checks the generated term against children.term. These are source inspections. Lean, app_term.py, GLP/Dart, the 146-test suite, compiler correspondence and the submitted 32-run reproduction were not executed.
+
+The paper verdict is now **closed at paper level**. Code and runs remain **partial**, with implementation acceptance pending. G1/#361 retains source-level correction evidence. #232 remains open for independently executed compiler correspondence. #233 is partially closed for archived trace/count claims. #234 and browser/runtime claims remain open or partial.
+
+PR386 updated papers/CSSN.pdf.md and merged at b95494a4019c5eec46fe4c59ec5714b9e49769e1 with expected head 416676f3e84f1c432d5671fa3b1ddaca3dc773b3. The correction preserves the prior report entry and does not rewrite finding history.
+
+Next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs before closing implementation findings.
+
+[Stage](stages/283-cssn-375-correction-20261230.json) · [Evidence](evidence/283-cssn-375-correction-20261230.json) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [Report](../papers/CSSN.pdf.md) · [Review evidence](../papers/.review-files/2026-12-30-cssn-375-correction/review.md) · [Correction comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
