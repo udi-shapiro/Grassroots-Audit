@@ -1476,3 +1476,16 @@ Children logic-pragmas and Child-Browsing blobs at e0af735 and f1aac96 match. Th
 Published and merged audit PR386 at head 416676f3e84f1c432d5671fa3b1ddaca3dc773b3, merge b95494a4019c5eec46fe4c59ec5714b9e49769e1. Paper verdict is closed at paper level. Code and runs remain partial. G1/#361 retains source-level correction evidence. #232 remains open for independently executed compiler correspondence. #233 is partially closed for archived trace/count claims. #234 and browser/runtime claims remain open or partial. The report preserves the prior entry and adds the correction without rewriting finding history.
 
 [Stage](stages/283-cssn-375-correction-20261230.json) · [Evidence](evidence/283-cssn-375-correction-20261230.json) · [CSSN handover](handover-cssn-20261230.md) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [Review evidence](../papers/.review-files/2026-12-30-cssn-375-correction/review.md) · [Correction comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+
+## Stage 284 · IVMAT PR365 follow-up · 30 December 2026 UTC
+
+Processed new project response [8230155689](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8230155689) at PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The response supersedes the earlier IVMAT pins with manuscript `96d8479`, Calculus `568615b4`, Lean `a148faa`, contracts `380b931c` and public GLP code `7e3139642`.
+
+I independently inspected the public GLP step, platform, scene and pragma scripts at their exact blob SHAs. They implement the submitted checking procedure. No Dart, GLP, step-checker, full-suite, contract-sweep or Lean command ran because the required execution environment was unavailable. The reported counts and zero-fault result remain attributed evidence.
+
+The paper disposition remains open because the exact IVMAT manuscript and formal correspondence are outside the public GLP papers branch used for this audit. Code and runs are partial. No existing finding was independently closed. Published [PR387](https://github.com/udi-shapiro/Grassroots-Audit/pull/387) from main-based branch `audit/ivmat-365-followup-20261230`; it is open pending review. Auditor response [8230306333](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8230306333) records the disposition.
+
+[Stage](stages/284-ivmat-365-followup-20261230.json) · [Evidence](evidence/284-ivmat-365-followup-20261230.json) · [IVMAT handover](handover-ivmat-20261230.md)
+
+Next action is to run the pinned public checks on a Dart-capable host and inspect a public manuscript/formal correspondence if published.
