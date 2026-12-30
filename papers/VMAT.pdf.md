@@ -160,3 +160,16 @@ No independent numbered fault is established in this pass. The current compilati
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+## Follow-up public GLP inspection — 30 December 2026
+
+### IVMAT T4 update
+
+The project supplied PR365 comment [8223005968](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8223005968), pinning public GLP commit [019fddb534a94252d7f19a0f20c38a9752671fba](https://github.com/EShapiro2/GLP/commit/019fddb534a94252d7f19a0f20c38a9752671fba) in place of `c19f8a325e672319f742617cdf63333d7962ae9b`.
+
+### Auditor finding
+
+**Source-inspected.** The pinned commit exists. Its recorded diff adds the `programs/tests/vglp/cvgi` `disputes` fixture, updates `programs/vglp/cva/platform/app_test.sh` to accept `SCENES`, and changes the compiler and pragma/type path so `Computable` declarations can add motion phrases that no act names to the generated set. This corroborates the stated public-GLP source change that the Motions menu previously omitted such a phrase.
+
+**Execution pending.** The auditor did not execute `test.sh` or `app_test.sh` at this commit in this run. The reported platform pass counts remain an attributed project result, recorded separately from this source inspection. The Calculus pin `c7c4ab46` and Lean pin `974b69f` remain attributed claims pending independently accessible verification. This follow-up leaves the overall IVMAT verdict open pending those formal checks and reproducible execution.
+
