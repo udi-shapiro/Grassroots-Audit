@@ -1,0 +1,55 @@
+{
+  "stage": 277,
+  "date": "2026-12-30",
+  "title": "PR363 public correction response",
+  "branch": "GPT-Auditor",
+  "trigger": {
+    "delivery_id": "5b0a328c-0461-11f2-89c2-020ef19212a4",
+    "event_type": "issue_comment",
+    "action": "created",
+    "pull_request_number": 363,
+    "comment_id": 8224855071
+  },
+  "source_pins": {
+    "pr363_head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "pr374_head": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+    "glp_calculus": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+    "glp_digital": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+    "glp_rendezvous": "ab550af2b1053c9f38db27ac91dfbc0490ee20e4"
+  },
+  "source_inspection": [
+    "04608e7f adds the cited checker fixtures and changes gcsas.py, syntax.py and tests.py.",
+    "5dc43c1f carries the changes into digital-revision.",
+    "ab550af2 updates the public Rendezvous scene, output and app-test evidence."
+  ],
+  "attributed_claims": [
+    "cases.py and assumptions.py seven-case comparison",
+    "syntax.py --test 49 cases",
+    "tests.py 90 cases",
+    "gcsas.py over 80 abstract and 103 digital contracts",
+    "four Dart runs",
+    "Lean 198 statements"
+  ],
+  "execution": {
+    "ran_by_auditor": false,
+    "checks": [],
+    "private_sources_read": false
+  },
+  "source_app_response": {
+    "attempted": false,
+    "blocked": true,
+    "reason": "GitHub connector rejected an additional reply under the current run's source-app communication restriction."
+  },
+  "outcome": {
+    "verdict": "Partial remains. No finding independently closed.",
+    "open_points": [
+      "10 public PDF",
+      "15 Auction first line",
+      "16 Directory",
+      "Join wrong-target and replay checks",
+      "remaining paper/formal correspondence"
+    ],
+    "next_work": "Run public checks when available and inspect accessible paper/formal artifacts without treating project claims as verification."
+  },
+  "evidence": "auditor/evidence/277-pr363-public-correction-8224855071-20261230.json"
+}
