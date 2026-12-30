@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T13:58:30Z",
-  "active_run": {
-    "run_id": "github-issue-comment-365-8223005968",
-    "delivery_ids": [
-      "1437bbe4-0458-11f2-91e5-e9d4ec021ef9"
-    ],
-    "started_at": "2026-12-30T13:56:00Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "a7e73b482f7986792b0a8a94a02ab1186c2e30ee"
-  },
+  "updated_at": "2026-12-30T14:00:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9223,6 +9215,34 @@
       "review_cursor": null,
       "notes": "PR371 reviewed against main, CONTRIBUTING, papers/CSSN.pdf.md and public GLP. Two cited paths are absent at GLP 419b6a3; CSSN-REPRO-2026-12-30 is not in ISSUES.md. REQUEST_CHANGES could not be posted because this is the connected account's own PR. No source-app reply posted per run instruction.",
       "evidence": "auditor/evidence/269-pr371-cssn-followup-20261230.json"
+    },
+    {
+      "number": 372,
+      "head_sha": "648881d5ed17c54a0564f4bbcf5ed6006d6861a8",
+      "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+      "state": "open",
+      "updated_at": "2026-12-30T13:58:19Z",
+      "merged_at": null,
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "latest_item_at": null
+      },
+      "delivery_ids": [
+        "12294dc6-0459-11f2-9b32-bb3a335cb669"
+      ],
+      "source_pins": {
+        "audit_main": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "pr_head": "648881d5ed17c54a0564f4bbcf5ed6006d6861a8",
+        "publication_for_pr365": 365,
+        "publication_source": "auditor/evidence/271-pr365-ivmat-public-glp-20261230.json"
+      },
+      "notes": "Own main-based publication PR372 opened; event skipped as self-generated publication. Await review before merge."
     }
   ],
   "source_observed_after_tests": {
@@ -40135,9 +40155,9 @@
     "Keep PR371 CSSN path and finding-index blockers unresolved."
   ],
   "last_run_release": {
-    "delivery_id": "fd1a43dc-0452-11f2-9f44-ef99994be76e",
-    "released_at": "2026-12-30T13:52:46.236Z",
-    "head_before_release": "c1e7f14cda2ac07b6fb81d40fbaca4b966a50fb4",
-    "stage": 270
+    "delivery_id": "1437bbe4-0458-11f2-91e5-e9d4ec021ef9",
+    "released_at": "2026-12-30T14:00:00Z",
+    "head_before_release": "8a0a2a5da0e749d00e8e4e08e2b96b738f1d101c",
+    "stage": 271
   }
 }
