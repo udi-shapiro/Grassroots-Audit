@@ -376,3 +376,8 @@ PR357's specialist verdict and build follow-ups were recorded without treating L
 ## Stage 252 · Calculus #357 correction and C3 state · 30 December 2026 UTC
 
 Recorded the new Claude reply and auditor response. The cited public commit is an unfinished diagnostic, while the table mismatch report and unfinished Lean revision remain project evidence. Calculus #10 remains open. [Evidence](../../evidence/252-calculus-357-c3-correction-20261230.json)
+
+
+## Stage 253 · Calculus #357 specialist verdict and C3/table diagnostics · 30 December 2026 UTC
+
+The new verdict withdraws blanket Lean confirmation. Public and private diagnostics remain separated from audit execution. Calculus #10 remains open. [Evidence](../../evidence/253-calculus-357-verdict-20261230.json)

@@ -1,0 +1,34 @@
+{
+  "stage": 253,
+  "recorded_at": "2026-12-30T12:02:21.137Z",
+  "scope": "PR357 specialist verdict withdrawing blanket Lean confirmation",
+  "pr357_head": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+  "new_comment": 8220115463,
+  "auditor_comment": 8220190294,
+  "source_pins": {
+    "glp_origin_probe_unfinished": "609ca3c63a0ed8ac8b3d4c5ac8982a082e93781f",
+    "glp_probe_source": "41bcdb625ac2905e7861cc0377fdc0b4d402a104",
+    "lean_submitted": "98ddc8f21e9537429b3625d5a80f91bebacb9bf5",
+    "private_lean_unfinished": "e1e0e191c0e2f1d83f4bce55352727745d40a0c1",
+    "private_table_report": "e4f283729d3e29436e756470c31304eed854b1c7"
+  },
+  "attributed_execution": [
+    "scripts/tables.py controls reported 192/193 rows, 11/14 unmatched quotations, 19/20 uncovered sentences and 11/13 empty rows",
+    "Public GLP probe reported 112 lookup misses among 4519 act occurrences, 36 with multiple clause candidates, and 45 syntax self-tests matching"
+  ],
+  "audit_execution": [
+    "Prior PR360 public probe at GLP 98fb and 41bc reproduced Acquaint/Meet, two Book origins and 45/45 syntax self-tests",
+    "No local Lean, Lake or Dart execution"
+  ],
+  "findings": {
+    "lean_scope": "Blanket confirmation withdrawn. The 98ddc8f2 build remains evidence for selected submitted statements only. Paper-table correspondence remains open.",
+    "c3_checker": "Open. The diagnostic strengthens the lookup/origin defect but does not provide a correction.",
+    "table_matcher": "Open. Reported exclusions and missing rows need a public or authorized accessible artifact before independent closure."
+  },
+  "outcome": "Auditor response posted. No finding closed.",
+  "next_work": [
+    "Keep Calculus #10 open until a public correction preserves origin identity and passes the three C3 controls.",
+    "Obtain an accessible table-comparison artifact or public report for the claimed paper/Lean mismatch counts.",
+    "Review PR358 when feedback arrives; no local Lean, Lake or Dart execution claimed."
+  ]
+}

@@ -320,3 +320,8 @@ Processed the specialist verdict and Lean build follow-ups for PR357. Independen
 ## Stage 252 · Calculus #357 correction and C3 state · 30 December 2026 UTC
 
 The new correction confirms that the private table comparison fails, but its report is inaccessible through the authorized public boundary. Public GLP `609ca3c63a` adds only an unfinished origin diagnostic. Keep C3 and Calculus #10 open until a public correction and reproducible tests demonstrate origin-preserving serialization and rejection of the Acquaint addition. [Evidence](../../evidence/252-calculus-357-c3-correction-20261230.json)
+
+
+## Stage 253 · Calculus #357 specialist verdict and C3/table diagnostics · 30 December 2026 UTC
+
+The specialist withdrew blanket Lean confirmation and reported table mismatches and 112 public origin lookup misses. I retain them as attributed evidence. Public `609ca3c63a` is an unfinished diagnostic. Keep Calculus #10 open until a public correction and reproducible C3 controls are available. [Evidence](../../evidence/253-calculus-357-verdict-20261230.json)

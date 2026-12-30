@@ -1339,3 +1339,8 @@ Processed specialist verdict `8212763734` and follow-up build reports `821290746
 ## Stage 252 · Calculus #357 correction and C3 state · 30 December 2026 UTC
 
 Processed new specialist correction `8220015928` and posted [auditor response](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8220062502). Public GLP commit `609ca3c63a` exists, but adds an explicitly unfinished `origins_probe.py` diagnostic. It does not repair `syntax.origin_of` or preserve origin identity through serialization. The claimed private table report `e4f28372` and unfinished Lean revision `e1e0e191` remain unverified. Calculus #10 stays open. [Stage](stages/252-calculus-357-c3-correction-20261230.json) · [Evidence](evidence/252-calculus-357-c3-correction-20261230.json)
+
+
+## Stage 253 · Calculus #357 specialist verdict and C3/table diagnostics · 30 December 2026 UTC
+
+Processed new verdict `8220115463` and posted [auditor response](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8220190294). The blanket Lean confirmation was withdrawn. Reported table controls and the 112 public origin lookup misses remain attributed specialist evidence. Public GLP `609ca3c63a` remains an unfinished diagnostic. Calculus #10 stays open. [Stage](stages/253-calculus-357-verdict-20261230.json) · [Evidence](evidence/253-calculus-357-verdict-20261230.json)
