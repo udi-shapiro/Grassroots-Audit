@@ -1,0 +1,64 @@
+{
+  "stage": 246,
+  "created_at": "2026-12-30T05:47:36Z",
+  "event": {
+    "delivery_id": "5a6f24c4-0414-11f2-8941-37501fe19bfc",
+    "action": "created",
+    "event_type": "issue_comment",
+    "pr_number": 356,
+    "comment_id": 8211452346,
+    "actor_login": "EShapiro2",
+    "author_login": "udi-shapiro"
+  },
+  "pr": {
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/356",
+    "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+    "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "state": "open"
+  },
+  "source_pins": {
+    "glp_public_correction": "3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd",
+    "glp_pre_correction_claim": "239d97e0c",
+    "test_command": "sh programs/vglp/cva/platform/test.sh"
+  },
+  "project_execution_claim": {
+    "comment_id": 8211452346,
+    "reported_at": "2026-12-30T05:45:00Z",
+    "environment": "Linux x64; Dart 3.13.7; fresh EShapiro2/GLP checkout",
+    "command": "dart pub get in glp_runtime; sh programs/vglp/cva/platform/test.sh",
+    "exit_code": 0,
+    "reported_outputs": [
+      "derived: ended(19, [])",
+      "ward: ended(5, [])"
+    ],
+    "control_claim": "Same tests with pre-correction agent/tables at 239d97e0c exited 1 and both Derived and Ward controls failed.",
+    "verification_level": "attributed project report"
+  },
+  "independent_audit_execution": {
+    "status": "not run",
+    "reason": "The required GLP/Dart execution environment was not available through the authorized connector in this run."
+  },
+  "statuses": {
+    "finding_1": {
+      "status": "open",
+      "reason": "Project reports a successful pinned regression run, but audit did not execute or observe a machine-verifiable artifact.",
+      "missing": "Independent reproduction or verifiable run artifact at 3a7eea5ff."
+    },
+    "finding_2": {
+      "status": "open",
+      "reason": "Project reports a successful pinned regression run, but audit did not execute or observe a machine-verifiable artifact.",
+      "missing": "Independent reproduction or verifiable run artifact at 3a7eea5ff."
+    },
+    "finding_3": {
+      "status": "not checked",
+      "reason": "Private Lean-Grassroots 1f77ccb is unavailable through public GLP.",
+      "missing": "Public/versioned Lean artifact or authorized accessible source."
+    }
+  },
+  "disposition": [
+    "Preserved project execution claim separately from audit execution.",
+    "No finding closed.",
+    "Original finding identifiers and dated contributions retained."
+  ],
+  "next_action": "Run the pinned GLP regression script in an available execution environment and record stdout, exit status and source checkout, then reassess Findings 1 and 2. Obtain public or authorized Lean source before reassessing Finding 3."
+}
