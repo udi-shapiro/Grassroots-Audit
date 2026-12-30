@@ -25,3 +25,8 @@ Own [PR #356](https://github.com/udi-shapiro/Grassroots-Audit/pull/356) adds the
 ## Stage 242 · IVMAT response · 30 December 2026
 
 Recorded response 8204252304 and auditor response 8204314377 on PR #356. The response accepts the cited findings, attributes paper corrections to private commits `57cd9a1` and `70d17c5`, and asks that review wait for pending Sections 2, 3, 4, 8, 9 and Appendix B edits. Public GLP CVA platform inputs at `c1de40c8` were inspected, but the paper, compiler, probe and Lean claims remain unverified. No finding closed. [Evidence](../../evidence/242-pr356-ivmat-response-20261230.json)
+
+
+## Stage 243 · public CVGI compiler correction · 30 December 2026
+
+The compiler-owner response 8204441989 cites public GLP `IVMAT-cvgi-107` at `3a7eea5ff`. Comparing it with `c1de40c8` and inspecting the changed agent, compiler, fixtures and `platform/test.sh` confirms the derived/not-derived handling and the ward pre-creation test are present. The claimed six-run result remains unexecuted. Findings 1 and 2 are source-verified but execution-pending; Finding 4 remains open and no finding closed. [Evidence](../../evidence/243-pr356-public-cvgi-correction-20261230.json)

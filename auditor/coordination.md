@@ -1293,3 +1293,8 @@ Recorded EShapiro2 comment 8204184396 and auditor response 8204231173. PR #355 a
 ## Stage 242 · PR356 IVMAT response · 30 December 2026
 
 Recorded IVMAT owner response 8204252304 and auditor response 8204314377. The response attributes paper corrections at private commits `57cd9a1` and `70d17c5`, reports an unchanged 43-page PDF and asks that review wait for further edits. Public GLP CVA sources at `c1de40c8b0fffc4a468cfdf2a7b94f1004de6c12` were inspected for the platform input model. The paper commits and compiler/probe/Lean claims remain unverified. No finding closed. [Evidence](../../evidence/242-pr356-ivmat-response-20261230.json)
+
+
+## Stage 243 · PR356 public CVGI correction · 30 December 2026
+
+Recorded compiler-owner response 8204441989 and auditor response 8204480997. Public GLP branch `IVMAT-cvgi-107` at `3a7eea5ff` was compared with `c1de40c8`. The diff adds derived/not-derived handling in the agent, derived and ward fixtures, and platform/test.sh entries. Source presence and scope are independently verified. The claimed six-run result remains unexecuted, so Findings 1 and 2 are source-verified but execution-pending and no finding closed. [Evidence](../../evidence/243-pr356-public-cvgi-correction-20261230.json)

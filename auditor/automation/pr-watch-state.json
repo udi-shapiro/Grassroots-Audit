@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T00:16:00Z",
-  "active_run": {
-    "delivery_id": "1ddd9352-03e6-11f2-91a7-77c7e33b2d25",
-    "started_at": "2026-12-30T00:16:00Z",
-    "owner": "Grassroots GPT auditor",
-    "event_type": "issue_comment",
-    "pr_number": 356
-  },
+  "updated_at": "2026-12-30T00:20:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8172,29 +8166,32 @@
       "state": "open",
       "merged_at": null,
       "merge_commit_sha": null,
-      "updated_at": "2026-12-30T00:15:00Z",
-      "comment_cursor": 8204314377,
+      "updated_at": "2026-12-30T00:20:00Z",
+      "comment_cursor": 8204480997,
       "review_cursor": null,
       "discussion_version": {
         "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
         "state": "open",
-        "comments": 2,
+        "comments": 4,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
           8204252304,
-          8204314377
+          8204314377,
+          8204441989,
+          8204480997
         ],
         "review_ids": [],
         "comment_versions": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T00:15:00Z",
+        "latest_item_at": "2026-12-30T00:20:00Z",
         "observed_at": "2026-12-29T23:12:00Z"
       },
       "delivery_ids": [
         "ed40fb0c-03dc-11f2-8e40-834245cf8a07",
-        "fc6b177c-03e4-11f2-9005-bd002f5fb76c"
+        "fc6b177c-03e4-11f2-9005-bd002f5fb76c",
+        "1ddd9352-03e6-11f2-91a7-77c7e33b2d25"
       ],
       "own_publication": true,
       "own_merge": false,
@@ -8210,12 +8207,20 @@
         "public_glp_cva": "c1de40c8b0fffc4a468cfdf2a7b94f1004de6c12",
         "platform_agent_blob": "d46b35f9a05b22574220d246beadf23f78101150",
         "platform_test_blob": "03e74e8fe186b1ab8930993ad579845852e4829e",
-        "pr356_head": "3abff72f77973cf2366043cc6eebf3702706f0ea"
+        "pr356_head": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+        "ivmat_public_correction": "3a7eea5ff",
+        "ivmat_public_previous": "c1de40c8b0fffc4a468cfdf2a7b94f1004de6c12",
+        "compiler_agent_blob": "3bd0f1165d724657d4e8f393c8f4f13a2acb2da6",
+        "compiler_py_blob": "8e74c706a43e6930df0c24ad9f9ab7eb6c26452a",
+        "test_sh_blob": "618bbdcebdca018d5bfff32cccf5ca453f669667",
+        "derived_term_blob": "18e5a4ddcfce42c6d5b5d3c3864ad5a674eba3b9",
+        "ward_term_blob": "60b610f7c34d56c7af95524f7c8d01976db1e110"
       },
-      "notes": "Recorded IVMAT owner response 8204252304 and auditor response 8204314377. Public GLP CVA source at c1de40c8 was inspected for the platform input model. Private IVMAT paper/commit claims and 43-page, compiler, probe and Lean execution claims remain unverified. Pending paper sections are acknowledged. No finding closed.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/242-pr356-ivmat-response-20261230.json",
+      "notes": "Recorded compiler-owner response 8204441989 and auditor response 8204480997. Public GLP diff from c1de40c8 to 3a7eea5ff was independently inspected. Derived/not-derived handling and derived/ward fixtures plus platform/test.sh are present. Test execution remains unrun, so results are execution claims. Findings 1 and 2 are source-verified but execution-pending; no finding closed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/243-pr356-public-cvgi-correction-20261230.json",
       "own_comment_ids": [
-        8204314377
+        8204314377,
+        8204480997
       ]
     }
   ],

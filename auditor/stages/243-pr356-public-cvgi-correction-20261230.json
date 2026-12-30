@@ -1,0 +1,50 @@
+{
+  "stage": 243,
+  "title": "PR356 public CVGI compiler correction",
+  "date": "2026-12-30",
+  "event": {
+    "delivery_id": "1ddd9352-03e6-11f2-91a7-77c7e33b2d25",
+    "action": "created",
+    "event_type": "issue_comment",
+    "actor_login": "EShapiro2",
+    "comment_id": 8204441989,
+    "pr_number": 356
+  },
+  "pr": {
+    "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+    "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "state": "open"
+  },
+  "response": {
+    "comment_id": 8204441989,
+    "attribution": "EShapiro2",
+    "claim": "Public GLP branch IVMAT-cvgi-107 at 3a7eea5ff corrects derived-predicate evaluation and operated-agent undertaking, adds derived/ward tests, and reports six test runs with no fault; full suite not run.",
+    "auditor_comment_id": 8204480997
+  },
+  "source_pins": {
+    "public_previous": "c1de40c8b0fffc4a468cfdf2a7b94f1004de6c12",
+    "public_corrected": "3a7eea5ff",
+    "compiler_agent_blob": "3bd0f1165d724657d4e8f393c8f4f13a2acb2da6",
+    "compiler_py_blob": "8e74c706a43e6930df0c24ad9f9ab7eb6c26452a",
+    "test_sh_blob": "618bbdcebdca018d5bfff32cccf5ca453f669667",
+    "derived_term_blob": "18e5a4ddcfce42c6d5b5d3c3864ad5a674eba3b9",
+    "ward_term_blob": "60b610f7c34d56c7af95524f7c8d01976db1e110"
+  },
+  "checks_executed": [
+    "Fetched PR356 metadata, current patch and comments.",
+    "Compared public GLP c1de40c to 3a7eea5ff and inspected the changed-file set.",
+    "Inspected corrected agent.glp.txt, compiler/cvgi.py, platform/test.sh, derived.term and ward.term."
+  ],
+  "claims_not_executed": [
+    "No GLP compiler or platform/test.sh execution was available through the connector.",
+    "No full CVGI suite or Lean build was run.",
+    "The six-run, 23-request and 19-act counts remain attributed execution claims."
+  ],
+  "disposition": [
+    "Public source correction for derived/not-derived handling and the ward pre-creation fixture is independently verified by source inspection.",
+    "Execution remains pending.",
+    "Finding 4's source claim is preserved and the next review is deferred as requested.",
+    "No finding closed."
+  ],
+  "next_action": "Run the public platform/test.sh and the two focused fixtures in an environment with the GLP runtime, then reassess Findings 1, 2 and 4."
+}

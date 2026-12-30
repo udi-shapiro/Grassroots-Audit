@@ -330,3 +330,8 @@ Stage 241 records the new response 8204184396 and auditor response 8204231173. T
 # PR356 IVMAT response — 30 December 2026
 
 Stage 242 records EShapiro2 response 8204252304 and auditor response 8204314377. The public GLP CVA platform inputs were inspected at `c1de40c8`, but no compiler, probe suite or Lean build was run. Private IVMAT paper corrections and execution claims remain unverified. Original finding identifiers are preserved and no finding closed. [Stage 242](../../stages/242-pr356-ivmat-response-20261230.json) · [Evidence](../../evidence/242-pr356-ivmat-response-20261230.json)
+
+
+# PR356 public CVGI correction — 30 December 2026
+
+Stage 243 records response 8204441989 and auditor response 8204480997. Public GLP `c1de40c8..3a7eea5ff` adds derived/not-derived agent handling, derived/ward fixtures and a platform test script. These corrections are verified by source inspection. The six-run result and full suite remain unexecuted. Findings 1 and 2 stay execution-pending, Finding 4 is preserved, and no finding closed. [Stage 243](../../stages/243-pr356-public-cvgi-correction-20261230.json) · [Evidence](../../evidence/243-pr356-public-cvgi-correction-20261230.json)
