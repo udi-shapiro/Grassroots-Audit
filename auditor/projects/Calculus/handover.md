@@ -391,3 +391,9 @@ The reported seven-case comparison, 49 syntax cases, 90 regression cases, 80/103
 [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/277-pr363-public-correction-8224855071-20261230.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/277-pr363-public-correction-8224855071-20261230.json)
 
 Next action is to run the public checks when available and inspect the accessible PDF and formal artifacts without converting project claims into verification.
+
+## Stage 278 · 30 December 2026 UTC
+
+Read [the edited Join reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8224855071), #376 and [the new answer](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8225697882). Public GLP 04608e7f accepted distinct numbers in place of wards. At f4f60fc2a the 49 self-tests, both seven-case probe sets and Probe Bin controls matched. Matching focused blobs at 197209352. GO 1e661b137 patch and term hash checked. Calculus #363 point 4: public GLP probes verified. Independently check comparison and full catalogue when public inputs permit. Regenerate Organisation from prepared inputs and execute Join and Rendezvous. Reconcile #373/#374/#376 with #380. Keep points 10, 15 and 16 pending.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/278-cssn-calculus-20261230.json) · [Evidence and checks](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/278-cssn-calculus-20261230.json) · [PR #378](https://github.com/udi-shapiro/Grassroots-Audit/pull/378) · [PR #380](https://github.com/udi-shapiro/Grassroots-Audit/pull/380)

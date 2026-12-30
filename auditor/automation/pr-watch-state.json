@@ -1,23 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T15:14:55Z",
-  "active_run": {
-    "run_id": "cssn-375-64247100-0463-11f2-9470-957d31b4f3e6",
-    "delivery_ids": [
-      "64247100-0463-11f2-9470-957d31b4f3e6",
-      "6203abec-0464-11f2-9ec9-2b5caf40859c",
-      "0fa505c6-0464-11f2-86ad-34a442c05bea",
-      "2f389bd6-0465-11f2-84ee-d03192ccd59e",
-      "679ef650-0465-11f2-9901-45bb43cc5db8",
-      "752a029c-0465-11f2-88a2-0f9a866fc9a7"
-    ],
-    "started_at": "2026-12-30T15:14:55Z",
-    "expires_at": "2026-12-30T15:44:29.000Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "d8ee001b725d9b6ccc93693754acc2ffa11fe0ef",
-    "renewed_at": "2026-12-30T15:29:29Z"
-  },
+  "updated_at": "2026-12-30T15:33:42Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8679,23 +8664,23 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T14:46:00Z",
+      "updated_at": "2026-12-30T15:27:56Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 6,
-        "review_threads": 0,
-        "reviews": 0,
+        "comments": 8,
         "comment_ids": [
           8221773342,
           8222389803,
           8223005968,
           8223164021,
           8223838859,
-          8223944374
+          8223944374,
+          8225298690,
+          8225701960
         ],
         "comment_versions": [
           {
@@ -8720,16 +8705,27 @@
           },
           {
             "id": 8223944374,
-            "updated_at": "2026-12-30T14:45:00Z"
+            "updated_at": "2026-12-30T14:25:36Z"
+          },
+          {
+            "id": 8225298690,
+            "updated_at": "2026-12-30T15:13:30Z"
+          },
+          {
+            "id": 8225701960,
+            "updated_at": "2026-12-30T15:27:56Z"
           }
         ],
+        "review_threads": 0,
+        "reviews": 0,
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T14:21:55Z",
-        "latest_item_at": "2026-12-30T14:21:55Z"
+        "latest_comment_updated_at": "2026-12-30T15:27:56Z",
+        "latest_item_at": "2026-12-30T15:27:56Z",
+        "observed_at": "2026-12-30T15:33:42Z"
       },
-      "comment_cursor": 8223944374,
+      "comment_cursor": 8225701960,
       "review_cursor": null,
       "delivery_ids": [
         "8f6652ea-044d-11f2-9d76-142b09db7ea5",
@@ -8742,7 +8738,9 @@
       ],
       "own_publication": false,
       "own_merge": false,
-      "own_comment_ids": [],
+      "own_comment_ids": [
+        8225701960
+      ],
       "own_review_ids": [],
       "source_pins": {
         "audit_main": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
@@ -8761,10 +8759,28 @@
           "programs/vglp/cva/platform/app.glp.txt": "77a7e01946b649f0316fec535b3d0d7d4d70a448",
           "programs/vglp/cva/platform/agent.glp.txt": "3df3b4115edfd95272fce945ff608ee3af0d3009"
         },
-        "auditor_comment_8223838859": 8223944374
+        "auditor_comment_8223838859": 8223944374,
+        "stage_278": {
+          "app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+          "requests": "f93b0cc5579a08850e2135a122c942bbd353a11f",
+          "steps": "81886dc34071d2a04849816de6a1b43fd4e7786d",
+          "control": "ebafd984787a4d344c2432821e9e53cff3fdbf02",
+          "stays": "5edd7b9884fd2f2a8cd6e696b20ddc3e4fd34eba",
+          "platform_old": "1188c49155b398b85229deb67114e8332a001c06",
+          "papers": "4ca576d32872673287fde5b6c13b9e39b9ca2445",
+          "calculus_before": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+          "digital_before": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+          "calculus": "f4f60fc2a3879e73d67657775590e62a42642a97",
+          "digital": "19720935210ae10442dd4803af615ead7b90d783",
+          "organisation_before": "e81c52e046ba9fb261e5d7043ab5e73715d531cc",
+          "organisation": "1e661b1374662d37473150478120213c1e91340b",
+          "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+          "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+          "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        }
       },
-      "notes": "Processed the new IVMAT reply 8223838859 discovered in the current PR timeline while reconciling delivery e978b376. Public GLP 1188c491 source-inspected and corroborates cancel grammar/handling plus repeated-groundness guards. The commit has no cvgi test-file change, so the Stays fixture claim remains attributed. Private repositories and tests were not read or run. Auditor response 8223944374 posted; verdict remains open.",
-      "evidence": "auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json"
+      "notes": "Processed revised IVMAT pins 8225298690. Confirmed Stays provenance, first-tuple source change and step arithmetic. Replied in 8225701960. No Dart execution.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
     },
     {
       "number": 366,
@@ -8813,16 +8829,14 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T14:57:46Z",
+      "updated_at": "2026-12-30T15:31:27Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 13,
-        "reviews": 0,
-        "review_threads": 0,
+        "comments": 16,
         "comment_ids": [
           8221518244,
           8221555094,
@@ -8836,7 +8850,10 @@
           8224050052,
           8224450107,
           8224541726,
-          8224855071
+          8224855071,
+          8225421102,
+          8225697882,
+          8225797782
         ],
         "comment_versions": [
           {
@@ -8861,11 +8878,11 @@
           },
           {
             "id": 8223421343,
-            "updated_at": "2026-12-30T14:10:54Z"
+            "updated_at": "2026-12-30T14:06:49Z"
           },
           {
             "id": 8223592131,
-            "updated_at": "2026-12-30T14:19:00Z"
+            "updated_at": "2026-12-30T14:13:07Z"
           },
           {
             "id": 8223954909,
@@ -8877,7 +8894,7 @@
           },
           {
             "id": 8224050052,
-            "updated_at": "2026-12-30T14:54:00Z"
+            "updated_at": "2026-12-30T14:29:22Z"
           },
           {
             "id": 8224450107,
@@ -8889,17 +8906,31 @@
           },
           {
             "id": 8224855071,
-            "updated_at": "2026-12-30T14:57:37Z"
+            "updated_at": "2026-12-30T14:59:44Z"
+          },
+          {
+            "id": 8225421102,
+            "updated_at": "2026-12-30T15:17:52Z"
+          },
+          {
+            "id": 8225697882,
+            "updated_at": "2026-12-30T15:27:47Z"
+          },
+          {
+            "id": 8225797782,
+            "updated_at": "2026-12-30T15:31:27Z"
           }
         ],
+        "review_threads": 0,
+        "reviews": 0,
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T14:57:37Z",
-        "latest_item_at": "2026-12-30T14:57:37Z",
-        "observed_at": "2026-12-30T14:57:46Z"
+        "latest_comment_updated_at": "2026-12-30T15:31:27Z",
+        "latest_item_at": "2026-12-30T15:31:27Z",
+        "observed_at": "2026-12-30T15:33:42Z"
       },
-      "comment_cursor": 8224855071,
+      "comment_cursor": 8225797782,
       "review_cursor": null,
       "delivery_ids": [
         "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
@@ -8921,7 +8952,8 @@
       "own_merge": false,
       "own_comment_ids": [
         8221555094,
-        8224541726
+        8224541726,
+        8225797782
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -8946,10 +8978,28 @@
         "pr374_cases_blob": "3b2053f088eb93aa1d96a45b5426282b165244fe",
         "pr374_link_blob": "4d434e42761e09e2c771a1dac355be483bf16319",
         "pr374_pdf_blob": "5b843377f1edb06867c51007390c744f26de4b3c",
-        "project_comment_8224855071": 8224855071
+        "project_comment_8224855071": 8224855071,
+        "stage_278": {
+          "app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+          "requests": "f93b0cc5579a08850e2135a122c942bbd353a11f",
+          "steps": "81886dc34071d2a04849816de6a1b43fd4e7786d",
+          "control": "ebafd984787a4d344c2432821e9e53cff3fdbf02",
+          "stays": "5edd7b9884fd2f2a8cd6e696b20ddc3e4fd34eba",
+          "platform_old": "1188c49155b398b85229deb67114e8332a001c06",
+          "papers": "4ca576d32872673287fde5b6c13b9e39b9ca2445",
+          "calculus_before": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+          "digital_before": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+          "calculus": "f4f60fc2a3879e73d67657775590e62a42642a97",
+          "digital": "19720935210ae10442dd4803af615ead7b90d783",
+          "organisation_before": "e81c52e046ba9fb261e5d7043ab5e73715d531cc",
+          "organisation": "1e661b1374662d37473150478120213c1e91340b",
+          "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+          "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+          "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        }
       },
-      "notes": "Processed project correction 8224855071. Public GLP commits are source-inspected. No local execution occurred, private repositories were not read, and the attempted source-app boundary reply was blocked by connector policy.",
-      "evidence": "auditor/evidence/277-pr363-public-correction-8224855071-20261230.json"
+      "notes": "Read the Join edit of 8224855071, review 8225421102 and new answer 8225697882. Reproduced the GLP failure in #378, then verified the public correction in #380. Private comparison, Lean and catalogue remain unverified. Responded with 8225797782.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
     },
     {
       "number": 367,
@@ -9428,6 +9478,365 @@
       },
       "notes": "Own/main-based PR374 opening event recorded after source inspection; no duplicate source-app response. Publication remains open for independent review.",
       "evidence": "auditor/evidence/276-pr363-pr374-followup-20261230.json"
+    },
+    {
+      "number": 375,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+      "state": "closed",
+      "updated_at": "2026-12-30T15:27:33Z",
+      "merged_at": "2026-12-30T15:19:18Z",
+      "merge_commit_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "closed",
+        "comments": 2,
+        "comment_ids": [
+          8225631398,
+          8225691430
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T15:27:33Z",
+        "latest_item_at": "2026-12-30T15:27:33Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "comment_cursor": 8225691430,
+      "review_cursor": null,
+      "delivery_ids": [
+        "64247100-0463-11f2-9470-957d31b4f3e6",
+        "6203abec-0464-11f2-9ec9-2b5caf40859c"
+      ],
+      "own_publication": false,
+      "own_merge": true,
+      "own_comment_ids": [
+        8225691430
+      ],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage_278": {
+          "app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+          "requests": "f93b0cc5579a08850e2135a122c942bbd353a11f",
+          "steps": "81886dc34071d2a04849816de6a1b43fd4e7786d",
+          "control": "ebafd984787a4d344c2432821e9e53cff3fdbf02",
+          "stays": "5edd7b9884fd2f2a8cd6e696b20ddc3e4fd34eba",
+          "platform_old": "1188c49155b398b85229deb67114e8332a001c06",
+          "papers": "4ca576d32872673287fde5b6c13b9e39b9ca2445",
+          "calculus_before": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+          "digital_before": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+          "calculus": "f4f60fc2a3879e73d67657775590e62a42642a97",
+          "digital": "19720935210ae10442dd4803af615ead7b90d783",
+          "organisation_before": "e81c52e046ba9fb261e5d7043ab5e73715d531cc",
+          "organisation": "1e661b1374662d37473150478120213c1e91340b",
+          "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+          "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+          "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        }
+      },
+      "notes": "Merged the attributed request and six logs at the expected head. All seven blobs match. Read specialist review 8225631398. Published #378 and replied in 8225691430.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "number": 376,
+      "head_sha": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+      "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+      "state": "open",
+      "updated_at": "2026-12-30T15:17:00Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T15:17:00Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "0fa505c6-0464-11f2-86ad-34a442c05bea"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage_278": {
+          "app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+          "requests": "f93b0cc5579a08850e2135a122c942bbd353a11f",
+          "steps": "81886dc34071d2a04849816de6a1b43fd4e7786d",
+          "control": "ebafd984787a4d344c2432821e9e53cff3fdbf02",
+          "stays": "5edd7b9884fd2f2a8cd6e696b20ddc3e4fd34eba",
+          "platform_old": "1188c49155b398b85229deb67114e8332a001c06",
+          "papers": "4ca576d32872673287fde5b6c13b9e39b9ca2445",
+          "calculus_before": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+          "digital_before": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+          "calculus": "f4f60fc2a3879e73d67657775590e62a42642a97",
+          "digital": "19720935210ae10442dd4803af615ead7b90d783",
+          "organisation_before": "e81c52e046ba9fb261e5d7043ab5e73715d531cc",
+          "organisation": "1e661b1374662d37473150478120213c1e91340b",
+          "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+          "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+          "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        }
+      },
+      "notes": "Read the four-file submission and reproduced the public C1 discrepancy. Later correction in #380. Keep open for review of superseded status and separately reported private evidence.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "number": 377,
+      "head_sha": "42d00ebeccc0ae05aa5c4f7f9cbb46ac1aa74511",
+      "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+      "state": "open",
+      "updated_at": "2026-12-30T15:25:02Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "42d00ebeccc0ae05aa5c4f7f9cbb46ac1aa74511",
+        "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T15:25:02Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "2f389bd6-0465-11f2-84ee-d03192ccd59e"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage_278": {
+          "app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+          "requests": "f93b0cc5579a08850e2135a122c942bbd353a11f",
+          "steps": "81886dc34071d2a04849816de6a1b43fd4e7786d",
+          "control": "ebafd984787a4d344c2432821e9e53cff3fdbf02",
+          "stays": "5edd7b9884fd2f2a8cd6e696b20ddc3e4fd34eba",
+          "platform_old": "1188c49155b398b85229deb67114e8332a001c06",
+          "papers": "4ca576d32872673287fde5b6c13b9e39b9ca2445",
+          "calculus_before": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+          "digital_before": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+          "calculus": "f4f60fc2a3879e73d67657775590e62a42642a97",
+          "digital": "19720935210ae10442dd4803af615ead7b90d783",
+          "organisation_before": "e81c52e046ba9fb261e5d7043ab5e73715d531cc",
+          "organisation": "1e661b1374662d37473150478120213c1e91340b",
+          "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+          "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+          "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        }
+      },
+      "notes": "Read CSSN specialist review. Leave open for reconciliation with #379. The build verification is attributed to the specialist, not independently established by the archived #375 request.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "number": 378,
+      "head_sha": "db27aa71ad46a43bdb138d9b14f58dee84e4b443",
+      "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+      "state": "closed",
+      "updated_at": "2026-12-30T15:30:09Z",
+      "merged_at": "2026-12-30T15:27:00Z",
+      "merge_commit_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+      "discussion_version": {
+        "head_sha": "db27aa71ad46a43bdb138d9b14f58dee84e4b443",
+        "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+        "state": "closed",
+        "comments": 1,
+        "comment_ids": [
+          8225762110
+        ],
+        "comment_versions": [
+          {
+            "id": 8225762110,
+            "updated_at": "2026-12-30T15:30:09Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T15:30:09Z",
+        "latest_item_at": "2026-12-30T15:30:09Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "comment_cursor": 8225762110,
+      "review_cursor": null,
+      "delivery_ids": [
+        "679ef650-0465-11f2-9901-45bb43cc5db8",
+        "752a029c-0465-11f2-88a2-0f9a866fc9a7"
+      ],
+      "own_publication": true,
+      "own_merge": true,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage_278": {
+          "app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+          "requests": "f93b0cc5579a08850e2135a122c942bbd353a11f",
+          "steps": "81886dc34071d2a04849816de6a1b43fd4e7786d",
+          "control": "ebafd984787a4d344c2432821e9e53cff3fdbf02",
+          "stays": "5edd7b9884fd2f2a8cd6e696b20ddc3e4fd34eba",
+          "platform_old": "1188c49155b398b85229deb67114e8332a001c06",
+          "papers": "4ca576d32872673287fde5b6c13b9e39b9ca2445",
+          "calculus_before": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+          "digital_before": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+          "calculus": "f4f60fc2a3879e73d67657775590e62a42642a97",
+          "digital": "19720935210ae10442dd4803af615ead7b90d783",
+          "organisation_before": "e81c52e046ba9fb261e5d7043ab5e73715d531cc",
+          "organisation": "1e661b1374662d37473150478120213c1e91340b",
+          "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+          "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+          "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        }
+      },
+      "notes": "Main-based auditor publication. Reviewed actual patch and file hashes, merged with expected head. Reviewed CSSN follow-up 8225762110 and #379. Counts agree.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "number": 379,
+      "head_sha": "84e86462d33038c12c2fb450e2436665f41a40d3",
+      "base_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+      "state": "open",
+      "updated_at": "2026-12-30T15:29:51Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "84e86462d33038c12c2fb450e2436665f41a40d3",
+        "base_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T15:29:51Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "dbf1e6b6-0465-11f2-8841-bae1db383330"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage_278": {
+          "app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+          "requests": "f93b0cc5579a08850e2135a122c942bbd353a11f",
+          "steps": "81886dc34071d2a04849816de6a1b43fd4e7786d",
+          "control": "ebafd984787a4d344c2432821e9e53cff3fdbf02",
+          "stays": "5edd7b9884fd2f2a8cd6e696b20ddc3e4fd34eba",
+          "platform_old": "1188c49155b398b85229deb67114e8332a001c06",
+          "papers": "4ca576d32872673287fde5b6c13b9e39b9ca2445",
+          "calculus_before": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+          "digital_before": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+          "calculus": "f4f60fc2a3879e73d67657775590e62a42642a97",
+          "digital": "19720935210ae10442dd4803af615ead7b90d783",
+          "organisation_before": "e81c52e046ba9fb261e5d7043ab5e73715d531cc",
+          "organisation": "1e661b1374662d37473150478120213c1e91340b",
+          "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+          "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+          "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        }
+      },
+      "notes": "Subsequent CSSN review matches the public archive checks. Same report insertion point as #377. Preserve both for reconciliation before merging. No new runtime evidence.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "number": 380,
+      "head_sha": "08346d093d3f834b91cb9fc32b6ee675f4d6413e",
+      "base_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+      "state": "closed",
+      "updated_at": "2026-12-30T15:30:55Z",
+      "merged_at": "2026-12-30T15:30:55Z",
+      "merge_commit_sha": "e2ea5caefa8b0a670a7ba578f8d761bc2718fe13",
+      "discussion_version": {
+        "head_sha": "08346d093d3f834b91cb9fc32b6ee675f4d6413e",
+        "base_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T15:30:55Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "01999d46-0466-11f2-92d1-9e0af4207735"
+      ],
+      "own_publication": true,
+      "own_merge": true,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "stage_278": {
+          "app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+          "requests": "f93b0cc5579a08850e2135a122c942bbd353a11f",
+          "steps": "81886dc34071d2a04849816de6a1b43fd4e7786d",
+          "control": "ebafd984787a4d344c2432821e9e53cff3fdbf02",
+          "stays": "5edd7b9884fd2f2a8cd6e696b20ddc3e4fd34eba",
+          "platform_old": "1188c49155b398b85229deb67114e8332a001c06",
+          "papers": "4ca576d32872673287fde5b6c13b9e39b9ca2445",
+          "calculus_before": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+          "digital_before": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+          "calculus": "f4f60fc2a3879e73d67657775590e62a42642a97",
+          "digital": "19720935210ae10442dd4803af615ead7b90d783",
+          "organisation_before": "e81c52e046ba9fb261e5d7043ab5e73715d531cc",
+          "organisation": "1e661b1374662d37473150478120213c1e91340b",
+          "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+          "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+          "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        }
+      },
+      "notes": "Reviewed and merged separate C1 correction verification at expected head. Main readback matches. No global proof or runtime closure.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
     }
   ],
   "source_observed_after_tests": {
@@ -39926,6 +40335,300 @@
       "own_merge": false,
       "outcome": "Public GLP commits 04608e7f, 5dc43c1f and ab550af2 were source-inspected. Project runs and Lean claims remain attributed. Boundary reply was blocked by connector policy, so no source-app comment was posted.",
       "evidence": "auditor/evidence/277-pr363-public-correction-8224855071-20261230.json"
+    },
+    {
+      "delivery_id": "64247100-0463-11f2-9470-957d31b4f3e6",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 375,
+      "comment_id": null,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "processed_at": "2026-12-30T15:33:42Z",
+      "stage": 278,
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "closed",
+        "comments": 2,
+        "comment_ids": [
+          8225631398,
+          8225691430
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T15:27:33Z",
+        "latest_item_at": "2026-12-30T15:27:33Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Merged the attributed request and six logs at the expected head. All seven blobs match. Read specialist review 8225631398. Published #378 and replied in 8225691430.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "delivery_id": "6203abec-0464-11f2-9ec9-2b5caf40859c",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 375,
+      "comment_id": null,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "processed_at": "2026-12-30T15:33:42Z",
+      "stage": 278,
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "closed",
+        "comments": 2,
+        "comment_ids": [
+          8225631398,
+          8225691430
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T15:27:33Z",
+        "latest_item_at": "2026-12-30T15:27:33Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "own_publication": false,
+      "own_merge": true,
+      "outcome": "Merged the attributed request and six logs at the expected head. All seven blobs match. Read specialist review 8225631398. Published #378 and replied in 8225691430.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "delivery_id": "0fa505c6-0464-11f2-86ad-34a442c05bea",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 376,
+      "comment_id": null,
+      "head_sha": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+      "processed_at": "2026-12-30T15:33:42Z",
+      "stage": 278,
+      "discussion_version": {
+        "head_sha": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T15:17:00Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Read the four-file submission and reproduced the public C1 discrepancy. Later correction in #380. Keep open for review of superseded status and separately reported private evidence.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "delivery_id": "2f389bd6-0465-11f2-84ee-d03192ccd59e",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 377,
+      "comment_id": null,
+      "head_sha": "42d00ebeccc0ae05aa5c4f7f9cbb46ac1aa74511",
+      "processed_at": "2026-12-30T15:33:42Z",
+      "stage": 278,
+      "discussion_version": {
+        "head_sha": "42d00ebeccc0ae05aa5c4f7f9cbb46ac1aa74511",
+        "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T15:25:02Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Read CSSN specialist review. Leave open for reconciliation with #379. The build verification is attributed to the specialist, not independently established by the archived #375 request.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "delivery_id": "679ef650-0465-11f2-9901-45bb43cc5db8",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 378,
+      "comment_id": null,
+      "head_sha": "db27aa71ad46a43bdb138d9b14f58dee84e4b443",
+      "processed_at": "2026-12-30T15:33:42Z",
+      "stage": 278,
+      "discussion_version": {
+        "head_sha": "db27aa71ad46a43bdb138d9b14f58dee84e4b443",
+        "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+        "state": "closed",
+        "comments": 1,
+        "comment_ids": [
+          8225762110
+        ],
+        "comment_versions": [
+          {
+            "id": 8225762110,
+            "updated_at": "2026-12-30T15:30:09Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T15:30:09Z",
+        "latest_item_at": "2026-12-30T15:30:09Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Main-based auditor publication. Reviewed actual patch and file hashes, merged with expected head. Reviewed CSSN follow-up 8225762110 and #379. Counts agree.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "delivery_id": "752a029c-0465-11f2-88a2-0f9a866fc9a7",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 378,
+      "comment_id": null,
+      "head_sha": "db27aa71ad46a43bdb138d9b14f58dee84e4b443",
+      "processed_at": "2026-12-30T15:33:42Z",
+      "stage": 278,
+      "discussion_version": {
+        "head_sha": "db27aa71ad46a43bdb138d9b14f58dee84e4b443",
+        "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+        "state": "closed",
+        "comments": 1,
+        "comment_ids": [
+          8225762110
+        ],
+        "comment_versions": [
+          {
+            "id": 8225762110,
+            "updated_at": "2026-12-30T15:30:09Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T15:30:09Z",
+        "latest_item_at": "2026-12-30T15:30:09Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "own_publication": true,
+      "own_merge": true,
+      "outcome": "Main-based auditor publication. Reviewed actual patch and file hashes, merged with expected head. Reviewed CSSN follow-up 8225762110 and #379. Counts agree.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "delivery_id": "dbf1e6b6-0465-11f2-8841-bae1db383330",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 379,
+      "comment_id": null,
+      "head_sha": "84e86462d33038c12c2fb450e2436665f41a40d3",
+      "processed_at": "2026-12-30T15:33:42Z",
+      "stage": 278,
+      "discussion_version": {
+        "head_sha": "84e86462d33038c12c2fb450e2436665f41a40d3",
+        "base_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T15:29:51Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Subsequent CSSN review matches the public archive checks. Same report insertion point as #377. Preserve both for reconciliation before merging. No new runtime evidence.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+    },
+    {
+      "delivery_id": "01999d46-0466-11f2-92d1-9e0af4207735",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 380,
+      "comment_id": null,
+      "head_sha": "08346d093d3f834b91cb9fc32b6ee675f4d6413e",
+      "processed_at": "2026-12-30T15:33:42Z",
+      "stage": 278,
+      "discussion_version": {
+        "head_sha": "08346d093d3f834b91cb9fc32b6ee675f4d6413e",
+        "base_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T15:30:55Z",
+        "observed_at": "2026-12-30T15:33:42Z"
+      },
+      "own_publication": true,
+      "own_merge": true,
+      "outcome": "Reviewed and merged separate C1 correction verification at expected head. Main readback matches. No global proof or runtime closure.",
+      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -41470,9 +42173,7 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 13,
-      "reviews": 0,
-      "review_threads": 0,
+      "comments": 16,
       "comment_ids": [
         8221518244,
         8221555094,
@@ -41486,7 +42187,10 @@
         8224050052,
         8224450107,
         8224541726,
-        8224855071
+        8224855071,
+        8225421102,
+        8225697882,
+        8225797782
       ],
       "comment_versions": [
         {
@@ -41511,11 +42215,11 @@
         },
         {
           "id": 8223421343,
-          "updated_at": "2026-12-30T14:10:54Z"
+          "updated_at": "2026-12-30T14:06:49Z"
         },
         {
           "id": 8223592131,
-          "updated_at": "2026-12-30T14:19:00Z"
+          "updated_at": "2026-12-30T14:13:07Z"
         },
         {
           "id": 8223954909,
@@ -41527,7 +42231,7 @@
         },
         {
           "id": 8224050052,
-          "updated_at": "2026-12-30T14:54:00Z"
+          "updated_at": "2026-12-30T14:29:22Z"
         },
         {
           "id": 8224450107,
@@ -41539,15 +42243,29 @@
         },
         {
           "id": 8224855071,
-          "updated_at": "2026-12-30T14:57:37Z"
+          "updated_at": "2026-12-30T14:59:44Z"
+        },
+        {
+          "id": 8225421102,
+          "updated_at": "2026-12-30T15:17:52Z"
+        },
+        {
+          "id": 8225697882,
+          "updated_at": "2026-12-30T15:27:47Z"
+        },
+        {
+          "id": 8225797782,
+          "updated_at": "2026-12-30T15:31:27Z"
         }
       ],
+      "review_threads": 0,
+      "reviews": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T14:57:37Z",
-      "latest_item_at": "2026-12-30T14:57:37Z",
-      "observed_at": "2026-12-30T14:57:46Z"
+      "latest_comment_updated_at": "2026-12-30T15:31:27Z",
+      "latest_item_at": "2026-12-30T15:31:27Z",
+      "observed_at": "2026-12-30T15:33:42Z"
     },
     "364": {
       "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
@@ -41620,16 +42338,16 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 6,
-      "review_threads": 0,
-      "reviews": 0,
+      "comments": 8,
       "comment_ids": [
         8221773342,
         8222389803,
         8223005968,
         8223164021,
         8223838859,
-        8223944374
+        8223944374,
+        8225298690,
+        8225701960
       ],
       "comment_versions": [
         {
@@ -41654,14 +42372,25 @@
         },
         {
           "id": 8223944374,
-          "updated_at": "2026-12-30T14:45:00Z"
+          "updated_at": "2026-12-30T14:25:36Z"
+        },
+        {
+          "id": 8225298690,
+          "updated_at": "2026-12-30T15:13:30Z"
+        },
+        {
+          "id": 8225701960,
+          "updated_at": "2026-12-30T15:27:56Z"
         }
       ],
+      "review_threads": 0,
+      "reviews": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T14:21:55Z",
-      "latest_item_at": "2026-12-30T14:21:55Z"
+      "latest_comment_updated_at": "2026-12-30T15:27:56Z",
+      "latest_item_at": "2026-12-30T15:27:56Z",
+      "observed_at": "2026-12-30T15:33:42Z"
     },
     "366": {
       "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
@@ -41772,24 +42501,149 @@
       "inline_versions": [],
       "latest_item_at": null,
       "observed_at": "2026-12-30T14:47:14Z"
+    },
+    "375": {
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+      "state": "closed",
+      "comments": 2,
+      "comment_ids": [
+        8225631398,
+        8225691430
+      ],
+      "comment_versions": [
+        {
+          "id": 8225631398,
+          "updated_at": "2026-12-30T15:25:24Z"
+        },
+        {
+          "id": 8225691430,
+          "updated_at": "2026-12-30T15:27:33Z"
+        }
+      ],
+      "review_threads": 0,
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": "2026-12-30T15:27:33Z",
+      "latest_item_at": "2026-12-30T15:27:33Z",
+      "observed_at": "2026-12-30T15:33:42Z"
+    },
+    "376": {
+      "head_sha": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
+      "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "review_threads": 0,
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2026-12-30T15:17:00Z",
+      "observed_at": "2026-12-30T15:33:42Z"
+    },
+    "377": {
+      "head_sha": "42d00ebeccc0ae05aa5c4f7f9cbb46ac1aa74511",
+      "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "review_threads": 0,
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2026-12-30T15:25:02Z",
+      "observed_at": "2026-12-30T15:33:42Z"
+    },
+    "378": {
+      "head_sha": "db27aa71ad46a43bdb138d9b14f58dee84e4b443",
+      "base_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
+      "state": "closed",
+      "comments": 1,
+      "comment_ids": [
+        8225762110
+      ],
+      "comment_versions": [
+        {
+          "id": 8225762110,
+          "updated_at": "2026-12-30T15:30:09Z"
+        }
+      ],
+      "review_threads": 0,
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": "2026-12-30T15:30:09Z",
+      "latest_item_at": "2026-12-30T15:30:09Z",
+      "observed_at": "2026-12-30T15:33:42Z"
+    },
+    "379": {
+      "head_sha": "84e86462d33038c12c2fb450e2436665f41a40d3",
+      "base_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "review_threads": 0,
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2026-12-30T15:29:51Z",
+      "observed_at": "2026-12-30T15:33:42Z"
+    },
+    "380": {
+      "head_sha": "08346d093d3f834b91cb9fc32b6ee675f4d6413e",
+      "base_sha": "ebb96c2adf25e99c16e985d73c6fcd9bd815aff4",
+      "state": "closed",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "review_threads": 0,
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2026-12-30T15:30:55Z",
+      "observed_at": "2026-12-30T15:33:42Z"
     }
   },
   "publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
-  "latest_publication_pr": 370,
-  "latest_publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
-  "evidence_latest": "auditor/evidence/277-pr363-public-correction-8224855071-20261230.json",
+  "latest_publication_pr": 380,
+  "latest_publication_head": "08346d093d3f834b91cb9fc32b6ee675f4d6413e",
+  "evidence_latest": "auditor/evidence/278-cssn-calculus-20261230.json",
   "next_work": [
-    "Run public cases.py, assumptions.py, syntax.py --test, tests.py, gcsas.py and the Rendezvous scene when the required environment is available.",
-    "Keep Lean, Dart and project-count claims attributed until independently reproduced.",
-    "Inspect the accessible public PDF and formal artifacts, preserving open points 10, 15, 16 and Join checks.",
-    "Review PR372 before merge."
+    "CSSN #232 and #233: regenerate Children inputs and run the pinned Dart scene, voters and steps with retained traces. Match ordered roles for the two Introduce requests. Keep #234 and browser work separate. Reconcile #371/#377/#379 before merging overlapping report additions.",
+    "Calculus #363 point 4: public GLP probes verified. Independently check comparison and full catalogue when public inputs permit. Regenerate Organisation from prepared inputs and execute Join and Rendezvous. Reconcile #373/#374/#376 with #380. Keep points 10, 15 and 16 pending.",
+    "IVMAT #365: review #372 and rerun the ten tests, planted controls and guardless proposer fixture on a Dart-capable host. Check the paper and formal correspondence only from available sources.",
+    "All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171."
   ],
   "last_run_release": {
-    "delivery_id": "5b0a328c-0461-11f2-89c2-020ef19212a4",
-    "released_at": "2026-12-30T14:57:46Z",
-    "head_before_release": "6f37aa610a6d90a111c03fcf2e00c357a80dc569",
-    "stage": 277,
-    "outcome": "Recorded new public GLP correction pins and preserved the execution/formal boundary. Connector policy blocked the intended auditor reply; no source-app message was posted."
+    "delivery_id": "01999d46-0466-11f2-92d1-9e0af4207735",
+    "delivery_ids": [
+      "64247100-0463-11f2-9470-957d31b4f3e6",
+      "6203abec-0464-11f2-9ec9-2b5caf40859c",
+      "0fa505c6-0464-11f2-86ad-34a442c05bea",
+      "2f389bd6-0465-11f2-84ee-d03192ccd59e",
+      "679ef650-0465-11f2-9901-45bb43cc5db8",
+      "752a029c-0465-11f2-88a2-0f9a866fc9a7",
+      "dbf1e6b6-0465-11f2-8841-bae1db383330",
+      "01999d46-0466-11f2-92d1-9e0af4207735"
+    ],
+    "released_at": "2026-12-30T15:33:42Z",
+    "head_before_release": "06ab7cb0e2eea4b19661964358f4cdcb4e89ac93",
+    "stage": 278,
+    "outcome": "Merged #375 at 33fbd7cc and verified the archived counts in #378 at ebb96c2a. Reproduced the C1 discrepancy and verified its public correction in #380 at e2ea5cae. Status regenerated at 43 reports, 116 findings and 10 unanswered."
   },
-  "latest_stage": 277
+  "latest_stage": 278
 }

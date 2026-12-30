@@ -1413,3 +1413,15 @@ The reported seven-case comparison, 49 syntax cases, 90 regression cases, 80/103
 [Stage](stages/277-pr363-public-correction-8224855071-20261230.json) · [Evidence](evidence/277-pr363-public-correction-8224855071-20261230.json)
 
 Next action is to run the public checks when available and inspect accessible paper/formal artifacts without converting project claims into verification.
+
+## Stage 278 · 30 December 2026 UTC
+
+Merged #375 at 33fbd7cc and verified the archived counts in #378 at ebb96c2a. Reproduced the C1 discrepancy and verified its public correction in #380 at e2ea5cae. Status regenerated at 43 reports, 116 findings and 10 unanswered. All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171.
+
+CSSN T25’s request and six logs in [#375](https://github.com/udi-shapiro/Grassroots-Audit/pull/375) were preserved. GLP f93b0cc5 gave 51 of 51 matching titles and unordered value sets across 103 commits. A changed recipient passed the title counter and failed the value check. Keep #233 partial and #232 open. The 139-row archive pin is resolved. CSSN #232 and #233: regenerate Children inputs and run the pinned Dart scene, voters and steps with retained traces. Match ordered roles for the two Introduce requests. Keep #234 and browser work separate. Reconcile #371/#377/#379 before merging overlapping report additions.
+
+Read [the edited Join reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8224855071), #376 and [the new answer](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8225697882). Public GLP 04608e7f accepted distinct numbers in place of wards. At f4f60fc2a the 49 self-tests, both seven-case probe sets and Probe Bin controls matched. Matching focused blobs at 197209352. GO 1e661b137 patch and term hash checked. Calculus #363 point 4: public GLP probes verified. Independently check comparison and full catalogue when public inputs permit. Regenerate Organisation from prepared inputs and execute Join and Rendezvous. Reconcile #373/#374/#376 with #380. Keep points 10, 15 and 16 pending.
+
+Read [the revised pins](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8225298690). Stays Cancel confirmed at 5edd7b988 and later pins. Guardless first-tuple selection from ebafd9847 retained at 81886dc34. Recomputed 4,411, 6,064 and 4,708 steps. The Children lists share 124 identifiers, giving 630 of 6,429 distinct. IVMAT #365: review #372 and rerun the ten tests, planted controls and guardless proposer fixture on a Dart-capable host. Check the paper and formal correspondence only from available sources.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/278-cssn-calculus-20261230.json) · [Evidence and checks](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/278-cssn-calculus-20261230.json) · [PR #378](https://github.com/udi-shapiro/Grassroots-Audit/pull/378) · [PR #380](https://github.com/udi-shapiro/Grassroots-Audit/pull/380)

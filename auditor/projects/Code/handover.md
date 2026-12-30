@@ -397,3 +397,12 @@ Review [#5939623857](https://github.com/udi-shapiro/Grassroots-Audit/pull/29#pul
 ## 21 December 2026: public paper announcement
 
 Code T48, submitted by Audit T11, announced the first public Digital Sphere PDF in PR #319 comment `7907355773`. The auditor verified the 16-page file and its hashes from public GLP `spheres` `394c3712a50b4280641d7cec2a8e446019137863`. This was a paper/source check. No production source, runtime, device or message-passing implementation was changed or executed. See Stage 223.
+
+
+## Stage 278 · 30 December 2026 UTC
+
+Read [the edited Join reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8224855071), #376 and [the new answer](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8225697882). Public GLP 04608e7f accepted distinct numbers in place of wards. At f4f60fc2a the 49 self-tests, both seven-case probe sets and Probe Bin controls matched. Matching focused blobs at 197209352. GO 1e661b137 patch and term hash checked. Calculus #363 point 4: public GLP probes verified. Independently check comparison and full catalogue when public inputs permit. Regenerate Organisation from prepared inputs and execute Join and Rendezvous. Reconcile #373/#374/#376 with #380. Keep points 10, 15 and 16 pending.
+
+Read [the revised pins](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8225298690). Stays Cancel confirmed at 5edd7b988 and later pins. Guardless first-tuple selection from ebafd9847 retained at 81886dc34. Recomputed 4,411, 6,064 and 4,708 steps. The Children lists share 124 identifiers, giving 630 of 6,429 distinct. IVMAT #365: review #372 and rerun the ten tests, planted controls and guardless proposer fixture on a Dart-capable host. Check the paper and formal correspondence only from available sources.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/278-cssn-calculus-20261230.json) · [Evidence and checks](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/278-cssn-calculus-20261230.json) · [PR #378](https://github.com/udi-shapiro/Grassroots-Audit/pull/378) · [PR #380](https://github.com/udi-shapiro/Grassroots-Audit/pull/380)

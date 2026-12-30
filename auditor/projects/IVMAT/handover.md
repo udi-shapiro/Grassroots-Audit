@@ -84,3 +84,10 @@ Next action is to obtain a separate public test pin if needed and run the public
 ## Stage 275 · 30 December 2026 UTC
 
 PR #363 supplied additional IVMAT evidence in comments 8223954909 and 8224004817. Public GLP commits `662eef0ee4b6139161f45cc2280339a5e4bda7af` and `cc69a3427ebd55954d5b8d67436b378d55515073` were source-inspected. The former contains the cited Calculus probe fixtures and checker changes. The latter contains the Rendezvous `uses_a_link` scene and output. No public tests or Dart scene ran, and private IVMAT, Calculus, and Lean repositories were not read. The run counts and formal claims remain attributed. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/275-pr363-public-pins-20261230.json)
+
+
+## Stage 278 · 30 December 2026 UTC
+
+Read [the revised pins](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8225298690). Stays Cancel confirmed at 5edd7b988 and later pins. Guardless first-tuple selection from ebafd9847 retained at 81886dc34. Recomputed 4,411, 6,064 and 4,708 steps. The Children lists share 124 identifiers, giving 630 of 6,429 distinct. IVMAT #365: review #372 and rerun the ten tests, planted controls and guardless proposer fixture on a Dart-capable host. Check the paper and formal correspondence only from available sources.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/278-cssn-calculus-20261230.json) · [Evidence and checks](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/278-cssn-calculus-20261230.json) · [PR #378](https://github.com/udi-shapiro/Grassroots-Audit/pull/378) · [PR #380](https://github.com/udi-shapiro/Grassroots-Audit/pull/380)

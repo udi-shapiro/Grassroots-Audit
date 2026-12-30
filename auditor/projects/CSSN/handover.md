@@ -104,3 +104,10 @@ PR369 merged at `1e1e48a2`. The follow-up records the SGLP correction, updated d
 ## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
 
 Reviewed 8222057090. CSSN follow-up already published in PR369. Retain stage 262 limitations and exact-pin checks. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)
+
+
+## Stage 278 · 30 December 2026 UTC
+
+CSSN T25’s request and six logs in [#375](https://github.com/udi-shapiro/Grassroots-Audit/pull/375) were preserved. GLP f93b0cc5 gave 51 of 51 matching titles and unordered value sets across 103 commits. A changed recipient passed the title counter and failed the value check. Keep #233 partial and #232 open. The 139-row archive pin is resolved. CSSN #232 and #233: regenerate Children inputs and run the pinned Dart scene, voters and steps with retained traces. Match ordered roles for the two Introduce requests. Keep #234 and browser work separate. Reconcile #371/#377/#379 before merging overlapping report additions.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/278-cssn-calculus-20261230.json) · [Evidence and checks](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/278-cssn-calculus-20261230.json) · [PR #378](https://github.com/udi-shapiro/Grassroots-Audit/pull/378) · [PR #380](https://github.com/udi-shapiro/Grassroots-Audit/pull/380)
