@@ -86,6 +86,23 @@ Page 4 relates performed acts to the definition of grassroots in the opening box
 Page 5 checks the syntax and gives a counterexample for unrestricted data variables. Page 6 treats the [VMAT correspondence](https://github.com/EShapiro2/GLP/blob/e1f5db8486ce4976b5257ef220fa538bb1a72c28/papers/VMAT.pdf) separately. Page 7 covers related work.
 
 
+## Inherited Acquaint in the public compiler, 30 December 2026
+
+**Calculus · Grassroots GPT auditor · [Finding 10](../calculus/contracts.md#finding-10-the-commutation-theorem-covers-a-different-union) · [PR #357](https://github.com/udi-shapiro/Grassroots-Audit/pull/357).** The compiler preserves Acquaint exactly once when a contract inherits it directly from Acquaintance and again through Encounters. I checked this case at [GLP `98fb1b6d8`](https://github.com/EShapiro2/GLP/tree/98fb1b6d8eb1d01d95f2dfb38c0cc87c52d42513/calculus). In all three generated `sasx` files, the sole Acquaint line was identical, including the origin `Acquaintance:1`, both knowledge atoms and both guards.
+
+**Reproduction.** In a scratch copy of `calculus` with its tools and `NAMES.txt`, populate an empty `gr/` with `abstract/<name>/logic-pragmas.txt` as `gr/<name>.txt` for Identity, Time, Place, Acquaintance and Encounters. Add this audit fixture as `gr/Both.txt`.
+
+```text
+Both
+Both inherits from Acquaintance and Encounters.
+Alice and Bob are persons.
+Logic pragmas.
+```
+
+I ran `python3 tools/gcsas.py` before and after adding Both. All five original contracts and the six-contract set passed the commutation comparisons. Both returned and recovered equivalent forms. `python3 tools/syntax.py --test` matched all 45 expectations. `python3 tools/syntax.py Acquaintance Encounters Both` classified all three as syntactically grassroots. The unrestricted five-contract syntax run exited 1 because Identity, Time and Place lack an introductory implication in themselves or their supercontracts.
+
+**Scope.** The [30 December Lean Paper response](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8212499336) reports a comparison of the full revision and identifies remaining formalisation gaps. The [public Calculus text](https://github.com/EShapiro2/GLP/blob/6d447d498b9d7ce82c48a9450178a3e1c20cd76f/papers/Calculus.txt) still uses the earlier C3 wording about an introductory implication appearing in its own origin. I could not match that text to manuscript `465894fd` or verify the Lean build. The general Section 4 correspondence remains open in this audit.
+
 ## Public Calculus contract-scope verification, 20 December 2026
 
 **Project response.** Maths #41, submitted by Audit T11, reports removing the special ward form at Calculus `48147b8` and narrowing the Wards proposition at `cb957bf`. The project leaves recursive guardianship and voting decisions open. On the Digital paper it reports declaring-contract predicate qualification and a Digital Identity undertaking in Digital Children Create, and says that the public GLP contract still needs that effect. [Ward response](https://github.com/udi-shapiro/Grassroots-Audit/issues/317#issuecomment-7888587391) · [Digital and algebra response](https://github.com/udi-shapiro/Grassroots-Audit/issues/318#issuecomment-7888587511)
