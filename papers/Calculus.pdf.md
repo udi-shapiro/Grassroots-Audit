@@ -422,3 +422,11 @@ The proposed abstract states the commutation result observed on the catalogue. O
 I did not execute gcsas.py, syntax.py, the assumptions checker, the 21 plays or any Lean build. The digital-paper repository, Lean branch and private project sources were not used as independent sources. The claims about 183 contracts, 21 plays and word-for-word paper comparison therefore remain attributed.
 
 **Disposition.** Keep the new correction open for independent execution and exact paper correspondence. The public Signing source correction is verified at source scope. Directory, Organisation and Auction items named by the project remain pending. No Calculus finding is independently closed by this response. The next check is to run the public GLP generator/checkers at e1da192cf and reconcile their generated output with the authorized papers branch before changing finding status.
+
+## Calculus and Digital specialist verification · 30 December 2026 · PR #363
+
+[Full verification and reproducible controls](.review-files/2026-12-30-calculus-363-persons/review.md) for [8227503750](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8227503750) and its retained [8225697882](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8225697882), extending the source inspection in #383.
+
+**Verified within scope.** The five corresponding Digital appendix blocks at `3974f163c8e8dd55a207cdb84aed6a9cdaf2a099` match GLP `e1da192cf0abb01c1f8ecdfc26bc71796c33ac97`. Close the 14 printed person-role corrections and Join fixture provenance. I reproduced 80 + 103 expansions, 21 passing plays and 22 refused substitutions. Deleting the Sign link person condition fails a play but leaves the comparison's two Auction failures unchanged. The current 230 Lean checks remain unverified.
+
+**Still open.** Finding 4 has a plural kind counterexample. For 14 the fresh term refuses a ward where checked-in Rendezvous fixtures allow address exchange. Organisation is corrected separately in GO. Service eligibility, 10, 15 and 16 remain outstanding. Earlier attributed replies and narrower closures stand.
