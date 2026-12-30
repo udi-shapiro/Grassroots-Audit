@@ -1,0 +1,49 @@
+{
+  "stage": 288,
+  "date": "2026-12-30",
+  "title": "CSSN PR375 output response 8231561291",
+  "event": {
+    "delivery_id": "c070b41c-0483-11f2-954b-2db19c482c44",
+    "pr": 375,
+    "comment_id": 8231561291,
+    "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+  },
+  "publication": {
+    "pr": 392,
+    "head": "22a4dcb40381ad2c2d541e688e617253fe661d4d",
+    "base": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "status": "open pending review"
+  },
+  "disposition": {
+    "paper": "closed at exact SGLP revision recorded in prior correction",
+    "code_runs": "partial, submitted records and public GLP source inspected, project executions attributed",
+    "findings": "#232 remains open for compiler correspondence and independent execution; #233 remains partial and open for independent execution and trace/runtime coverage"
+  },
+  "source_pins": {
+    "audit_artifacts": "af7d13fd3714c1bad9d72474a92f0ad786c23ac6",
+    "plays_blob": "e50b2a5b574d34f930c135fb0b1b18101d3ffcc4",
+    "voters_blob": "bcd2e1296a59e5ae5f44d9b5542e3c5c024f310c",
+    "steps_blob": "cc6cf3cea43a593446e085b3a268f4bebb9ce054",
+    "term_blob": "3d2ff3a478cefc2662cc1cd6c8961ddebdd4d8e4",
+    "tests_blob": "fd5755ea1d11f51219155007aa2debc45aabd1c0",
+    "glp_app": "52e1b319446145e61bf2d0de4b9334698e9ae202",
+    "glp_scene_script": "0f0be6eb3e9437837489aa504368f9f9a131e425",
+    "glp_children_term": "cef644c6ececa42c8c5d5b251c17d9df690279ed"
+  },
+  "inspected_public_files": {
+    "plays": "19 ok lines and exit 0 in submitted record",
+    "voters": "submitted voter output inspected",
+    "steps": "rule counts 10206 plus no-change counts 2254 reconcile to 12460",
+    "term": "submitted 24-contract and term-hash record inspected",
+    "tests": "153 tests, 0 fail line inspected",
+    "scene_runner": "compiles children.term, enumerates scenes by default, compares .seen and fails on mismatch",
+    "children_term": "current public term readable at cited blob"
+  },
+  "executed_checks": [],
+  "project_claims": {
+    "runtime": "CSSN reports Dart 3.13.7 scene, voter, step and numbered-test executions",
+    "formal": "Lean output at 27dc6f5b5dff14ee9ec546ba754ed6a52caf4b6f is project evidence",
+    "limits": "No Dart, scene, voter, term, step, numbered-test or Lean command ran in this audit"
+  },
+  "next_action": "Execute the exact current public GLP term, scene, voter and step checks on a Dart-capable host, then reconcile compiler correspondence for #232 and trace/runtime coverage for #233."
+}
