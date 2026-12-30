@@ -2,13 +2,7 @@
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
   "updated_at": "2026-12-30T19:26:00Z",
-  "active_run": {
-    "run_id": "reconcile-pr392-open-20261230",
-    "event_id": "6e594498-0486-11f2-856d-564ea1f34c7e",
-    "started_at": "2026-12-30T19:26:00Z",
-    "lease_until": "2026-12-30T19:36:00Z",
-    "actor": "ChatGPT/Codex"
-  },
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10470,7 +10464,9 @@
         "latest_item_at": "2026-12-30T19:23:01Z",
         "observed_at": "2026-12-30T19:24:00Z"
       },
-      "delivery_ids": [],
+      "delivery_ids": [
+        "6e594498-0486-11f2-856d-564ea1f34c7e"
+      ],
       "own_publication": true,
       "own_merge": false,
       "notes": "Stage 288 publication opened from a main-based branch; pending review.",
@@ -44001,6 +43997,38 @@
       "outcome": "Reconciled self-generated PR390 synchronize event at the recorded publication head and discussion version. No additional action.",
       "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
       "delivery_id": "b41d7fb0-0483-11f2-9b51-6507ac29aae3"
+    },
+    {
+      "event_id": "6e594498-0486-11f2-856d-564ea1f34c7e",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 392,
+      "comment_id": null,
+      "head_sha": "22a4dcb40381ad2c2d541e688e617253fe661d4d",
+      "processed_at": "2026-12-30T19:26:00Z",
+      "stage": 288,
+      "discussion_version": {
+        "head_sha": "22a4dcb40381ad2c2d541e688e617253fe661d4d",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:23:01Z",
+        "observed_at": "2026-12-30T19:24:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated PR392 opening event at the recorded publication head. No additional action.",
+      "evidence": "auditor/evidence/288-cssn-375-response-20261230.json",
+      "delivery_id": "6e594498-0486-11f2-856d-564ea1f34c7e"
     }
   ],
   "source_observed_after_event": {
@@ -46262,10 +46290,10 @@
     "Keep prior findings open or partial until independently verified."
   ],
   "last_run_release": {
-    "event_id": "c070b41c-0483-11f2-954b-2db19c482c44",
-    "released_at": "2026-12-30T19:25:00Z",
+    "event_id": "6e594498-0486-11f2-856d-564ea1f34c7e",
+    "released_at": "2026-12-30T19:26:00Z",
     "stage": 288,
-    "outcome": "Aligned PR375 top-level discussion fields with its recorded 13-comment version and released the lease."
+    "outcome": "Reconciled the self-generated PR392 opening event at the recorded publication head and released the lease."
   },
   "latest_stage": 288,
   "pending_publication_pr": 392,
