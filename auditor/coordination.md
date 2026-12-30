@@ -1403,3 +1403,13 @@ Processed PR363 verdict `8224450107` and recorded the auditor boundary response 
 The public GLP pins and PR374 artifacts were source-inspected. The 64-case, seven-fixture, 89-regression, 48-syntax, contract/act counts, selected CI and Dart results remain attributed submitted evidence. No local `cases.py`, `link.py`, `gcsas.py`, `tests.py`, `syntax.py --test`, Dart or Lean execution ran, and private Calculus, IVMAT and Lean repositories were not read. PR374's opening was recorded as own publication activity without a duplicate source-app response. [Stage](stages/276-pr363-pr374-followup-20261230.json) · [Evidence](evidence/276-pr363-pr374-followup-20261230.json)
 
 Next action is independent review and execution of the public checks when the required environment is available, while preserving the unresolved Directory/Auction points and approved-PDF dependency.
+
+## Stage 277 · PR363 public correction · 30 December 2026
+
+Processed project response `8224855071` at PR363 head `37afa041f22582bfa0164517d8635155d6164f3c`. Public GLP commits `04608e7f09f545728a6f8a2039c4dea99fd8c490`, `5dc43c1f62d6013cabbe538040f5939abf6319fe` and `ab550af2b1053c9f38db27ac91dfbc0490ee20e4` are resolvable and source-inspected. They add the cited checker and stale-output fixtures, carry them into digital-revision, and update the public Rendezvous scene, output and app-test evidence.
+
+The reported seven-case comparison, 49 syntax cases, 90 regression cases, 80/103 contract counts, four Dart runs and Lean 198-statement result remain attributed project evidence. No local checker, syntax, generator, Dart or Lean execution ran, and private Lean, Calculus and IVMAT repositories were not read. The connector rejected posting an additional source-app boundary reply under the current run restriction, so no GitHub reply was added. No finding is independently closed. Open points 10, 15, 16, the Join checks and remaining paper/formal correspondence remain.
+
+[Stage](stages/277-pr363-public-correction-8224855071-20261230.json) · [Evidence](evidence/277-pr363-public-correction-8224855071-20261230.json)
+
+Next action is to run the public checks when available and inspect accessible paper/formal artifacts without converting project claims into verification.
