@@ -296,3 +296,8 @@ The Lean owner attributes C3 and inherited-contract corrections to private branc
 ## Stage 240 · public text artifact verification · 29 December 2026
 
 The new PR343 response placed `Calculus.txt` and `Digital.txt` beside the public PDFs at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff`. I inspected both texts directly. The revised Calculus wording for Definition 24 inheritance/additions, possibly-one/origin and permitted activities is present. Digital contains the person-plus-personal-machine single-agent model, no machine will, Close-place removal of unfulfilled wills and the invitation-link sequence. This supports those narrow text claims. It does not verify PDF/text equality, PR355 corrections or the remaining commutation and exact-run issues. No finding closed. [Evidence](../../evidence/240-pr343-public-text-20261229.json)
+
+
+## Stage 241 · PR343 follow-up against PR355 · 30 December 2026
+
+PR343 comment 8204184396 points to the current PR355 review at `c574813ede3d2139e53a7b554bb675284276d422`, which records withdrawal of the earlier Tag objection and restricts the Digital Encounters claim to runs following the phone policy. I inspected the public Calculus and Digital text artifacts at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff`. The wording and model details are present. The full commutation theorem, Lean proof and policy-preserving correspondence remain unverified. [Evidence](../../evidence/241-pr343-pr355-followup-20261230.json)

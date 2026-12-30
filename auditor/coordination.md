@@ -1283,3 +1283,8 @@ Recorded [EShapiro2's response](https://github.com/udi-shapiro/Grassroots-Audit/
 ## Stage 240 · PR343 public text artifacts · 29 December 2026
 
 Recorded EShapiro2 comment 8203392853 and auditor response 8203489888. Public `Calculus.txt` and `Digital.txt` were fetched at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff`, with text blobs `32fcf90b04fe3c2d3db19c4914cd53d225ba1685` and `7e3abdafa167d34cd5a5e0d48f03f0370a5c8e4d`. Independent inspection confirms the revised Definition 24 inheritance/additions wording, the possibly-one/origin formulations, permitted-activities wording, and Digital's person-plus-personal-machine model, no machine will, Close-place withdrawal and invitation-link sequence. The project statement that the text files are fresh `pdftotext -layout` outputs remains a claim because PDF conversion was not rerun. The report still records the commutation-case and exact-run follow-ups, and PR355 corrections are absent from the fetched texts. No finding was closed. [Evidence](../../evidence/240-pr343-public-text-20261229.json)
+
+
+## Stage 241 · PR343 follow-up against PR355 · 30 December 2026
+
+Recorded EShapiro2 comment 8204184396 and auditor response 8204231173. PR #355 at `c574813ede3d2139e53a7b554bb675284276d422` records withdrawal of the earlier Tag objection and limits the Digital Encounters implication to runs following the phone policy. Public Calculus.txt and Digital.txt at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff` support the narrow wording and model changes. They do not independently establish the full commutation theorem or policy-preserving correspondence. Original finding identifiers remain open. [Evidence](../../evidence/241-pr343-pr355-followup-20261230.json)

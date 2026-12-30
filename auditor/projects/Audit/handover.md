@@ -320,3 +320,8 @@ Recorded response 8203261185 as a new attributed CSSN/Childhood contribution. I 
 # PR343 public text artifacts verified — 29 December 2026
 
 Stage 240 records the new EShapiro2 response 8203392853 and auditor response 8203489888. The public text files at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff` were independently fetched and inspected. They support the cited Calculus wording and Digital model details. PDF/text equivalence, PR355 corrections and the report's remaining commutation and phone-run issues remain unverified. Original finding identifiers and both dated contributions are preserved. [Stage 240](../../stages/240-pr343-public-text-20261229.json) · [Evidence](../../evidence/240-pr343-public-text-20261229.json)
+
+
+# PR343 follow-up against PR355 — 30 December 2026
+
+Stage 241 records the new response 8204184396 and auditor response 8204231173. The current PR355 report records withdrawal of the Tag objection and a phone-policy-limited Digital implication. Public GLP text supports the narrow wording and model changes. The full commutation theorem, Lean proof and policy-preserving Digital correspondence remain unverified. No finding closed. [Stage 241](../../stages/241-pr343-pr355-followup-20261230.json) · [Evidence](../../evidence/241-pr343-pr355-followup-20261230.json)
