@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T16:51:27Z",
-  "active_run": {
-    "run_id": "review-384-b32a717a-0470-11f2-9344-0ac1bedd0e04",
-    "delivery_ids": [
-      "b32a717a-0470-11f2-9344-0ac1bedd0e04"
-    ],
-    "started_at": "2026-12-30T16:51:27Z",
-    "expires_at": "2026-12-30T17:11:27.000Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "28c0d55e32f38f9f728a6d17a7fb96d7cce2835c"
-  },
+  "updated_at": "2026-12-30T16:53:37Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -46,8 +37,8 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 383,
-  "publication_merge_sha": "d2660f94b50c7b49958ff64f26bafc95e67c515f",
+  "publication_pr": 384,
+  "publication_merge_sha": "2ff8e858a748e5185e71e1d69620cf58f9029a5c",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
     {
@@ -8838,14 +8829,14 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T16:38:05Z",
+      "updated_at": "2026-12-30T16:48:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 18,
+        "comments": 19,
         "comment_ids": [
           8221518244,
           8221555094,
@@ -8864,7 +8855,8 @@
           8225697882,
           8225797782,
           8227503750,
-          8227642964
+          8227642964,
+          8227911815
         ],
         "comment_versions": [
           {
@@ -8937,19 +8929,23 @@
           },
           {
             "id": 8227642964,
-            "updated_at": "2026-12-30T16:38:05Z"
+            "updated_at": "2026-12-30T16:38:15Z"
+          },
+          {
+            "id": 8227911815,
+            "updated_at": "2026-12-30T16:48:00Z"
           }
         ],
-        "review_threads": 0,
         "reviews": 0,
+        "review_threads": 0,
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T16:38:05Z",
-        "latest_item_at": "2026-12-30T16:38:05Z",
-        "observed_at": "2026-12-30T17:10:00Z"
+        "latest_comment_updated_at": "2026-12-30T16:48:00Z",
+        "latest_item_at": "2026-12-30T16:48:00Z",
+        "observed_at": "2026-12-30T16:52:55Z"
       },
-      "comment_cursor": 8227642964,
+      "comment_cursor": 8227911815,
       "review_cursor": null,
       "delivery_ids": [
         "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
@@ -9020,8 +9016,12 @@
           "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
         }
       },
-      "notes": "auditor verdict recorded; duplicate webhook event reconciled without reply",
-      "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json"
+      "notes": "auditor verdict recorded; duplicate webhook event reconciled without reply Specialist review 8227911815 published in #384.",
+      "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json",
+      "specialist_comment_ids": [
+        8227911815
+      ],
+      "latest_evidence": "auditor/evidence/281-calculus-384-20261230.json"
     },
     {
       "number": 367,
@@ -10000,6 +10000,42 @@
       "notes": "auditor publication merged; own merge event reconciled at same head",
       "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json",
       "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/383"
+    },
+    {
+      "number": 384,
+      "head_sha": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+      "base_sha": "d2660f94b50c7b49958ff64f26bafc95e67c515f",
+      "state": "closed",
+      "updated_at": "2026-12-30T16:51:49Z",
+      "merged_at": "2026-12-30T16:51:49Z",
+      "merge_commit_sha": "2ff8e858a748e5185e71e1d69620cf58f9029a5c",
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+        "base_sha": "d2660f94b50c7b49958ff64f26bafc95e67c515f",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T16:51:49Z",
+        "observed_at": "2026-12-30T16:52:55Z"
+      },
+      "delivery_ids": [
+        "b32a717a-0470-11f2-9344-0ac1bedd0e04",
+        "4e8aee06-0471-11f2-94cb-ea0a39c63b3a"
+      ],
+      "own_publication": false,
+      "own_merge": true,
+      "notes": "Merged the specialist review at the expected head. Confirmed 15 person tests on 14 acts. Reproduced Finding 4 plural typing discrepancy, Finding 14 fixture drift and Finding 16 stale delivery. Earlier scoped results stand.",
+      "evidence": "auditor/evidence/281-calculus-384-20261230.json",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/384"
     }
   ],
   "source_observed_after_tests": {
@@ -41418,6 +41454,70 @@
       "own_merge": false,
       "outcome": "Already recorded PR381 auditor comment at the same head and discussion version; reconciled without reply.",
       "evidence": "auditor/evidence/279-cssn-375-followup-20261230.json"
+    },
+    {
+      "delivery_id": "b32a717a-0470-11f2-9344-0ac1bedd0e04",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 384,
+      "comment_id": null,
+      "head_sha": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+      "processed_at": "2026-12-30T16:53:37Z",
+      "stage": 281,
+      "discussion_version": {
+        "head_sha": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+        "base_sha": "d2660f94b50c7b49958ff64f26bafc95e67c515f",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T16:51:49Z",
+        "observed_at": "2026-12-30T16:52:55Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Merged the specialist review at the expected head. Confirmed 15 person tests on 14 acts. Reproduced Finding 4 plural typing discrepancy, Finding 14 fixture drift and Finding 16 stale delivery. Earlier scoped results stand.",
+      "evidence": "auditor/evidence/281-calculus-384-20261230.json"
+    },
+    {
+      "delivery_id": "4e8aee06-0471-11f2-94cb-ea0a39c63b3a",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 384,
+      "comment_id": null,
+      "head_sha": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+      "processed_at": "2026-12-30T16:53:37Z",
+      "stage": 281,
+      "discussion_version": {
+        "head_sha": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+        "base_sha": "d2660f94b50c7b49958ff64f26bafc95e67c515f",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T16:51:49Z",
+        "observed_at": "2026-12-30T16:52:55Z"
+      },
+      "own_publication": false,
+      "own_merge": true,
+      "outcome": "Confirmed expected-head merge. No duplicate discussion.",
+      "evidence": "auditor/evidence/281-calculus-384-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -42962,7 +43062,7 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 18,
+      "comments": 19,
       "comment_ids": [
         8221518244,
         8221555094,
@@ -42981,7 +43081,8 @@
         8225697882,
         8225797782,
         8227503750,
-        8227642964
+        8227642964,
+        8227911815
       ],
       "comment_versions": [
         {
@@ -43054,17 +43155,21 @@
         },
         {
           "id": 8227642964,
-          "updated_at": "2026-12-30T16:38:05Z"
+          "updated_at": "2026-12-30T16:38:15Z"
+        },
+        {
+          "id": 8227911815,
+          "updated_at": "2026-12-30T16:48:00Z"
         }
       ],
-      "review_threads": 0,
       "reviews": 0,
+      "review_threads": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T16:38:05Z",
-      "latest_item_at": "2026-12-30T16:38:05Z",
-      "observed_at": "2026-12-30T17:10:00Z"
+      "latest_comment_updated_at": "2026-12-30T16:48:00Z",
+      "latest_item_at": "2026-12-30T16:48:00Z",
+      "observed_at": "2026-12-30T16:52:55Z"
     },
     "364": {
       "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
@@ -43485,26 +43590,42 @@
       "latest_comment_updated_at": null,
       "latest_item_at": "2026-12-30T16:37:46Z",
       "observed_at": "2026-12-30T17:10:00Z"
+    },
+    "384": {
+      "head_sha": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+      "base_sha": "d2660f94b50c7b49958ff64f26bafc95e67c515f",
+      "state": "closed",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2026-12-30T16:51:49Z",
+      "observed_at": "2026-12-30T16:52:55Z"
     }
   },
-  "publication_head": "79429d7bf2a59652e6a88059edd87c4065a42e8c",
-  "latest_publication_pr": 383,
-  "latest_publication_head": "79429d7bf2a59652e6a88059edd87c4065a42e8c",
-  "evidence_latest": "auditor/evidence/280-calculus-363-followup-20261230.json",
+  "publication_head": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+  "latest_publication_pr": 384,
+  "latest_publication_head": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
+  "evidence_latest": "auditor/evidence/281-calculus-384-20261230.json",
   "next_work": [
-    "Calculus PR363: run public gcsas.py, syntax.py, assumptions.py and 21 plays at e1da192cf when the required environment is available, then reconcile output with the authorized papers branch.",
-    "Recheck Directory, Organisation and Auction pending items and exact paper correspondence. Keep the known Auction C3 separate.",
+    "Check corrected plural handling and regenerated Rendezvous fixtures when available. Repeat both Directory modes after freshness and reservation changes. Keep service eligibility, Organisation propagation, 10, 15, 16, Lean and live execution pending.",
     "CSSN #232 and #233: regenerate Children inputs and run the pinned Dart scene, voters and steps with retained traces. Keep #234 and browser work separate.",
     "All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171."
   ],
   "last_run_release": {
-    "delivery_id": "1d17e688-046e-11f2-85a2-5f2caf673d48",
+    "delivery_id": "4e8aee06-0471-11f2-94cb-ea0a39c63b3a",
     "delivery_ids": [
-      "1d17e688-046e-11f2-85a2-5f2caf673d48"
+      "b32a717a-0470-11f2-9344-0ac1bedd0e04",
+      "4e8aee06-0471-11f2-94cb-ea0a39c63b3a"
     ],
-    "released_at": "2026-12-30T17:28:00Z",
-    "stage": 279,
-    "outcome": "Reconciled already-recorded PR381 comment 8227386744 at the same head and discussion version. No additional reply or publication."
+    "released_at": "2026-12-30T16:53:37Z",
+    "stage": 281,
+    "outcome": "Merged the specialist review at the expected head. Confirmed 15 person tests on 14 acts. Reproduced Finding 4 plural typing discrepancy, Finding 14 fixture drift and Finding 16 stale delivery. Earlier scoped results stand."
   },
-  "latest_stage": 280
+  "latest_stage": 281
 }
