@@ -1494,3 +1494,14 @@ Next action is to run the pinned public checks on a Dart-capable host and inspec
 ## Stage 285 · CSSN PR375 follow-up · 30 December 2026
 
 Processed PR375 comment 8230861544 at merged head `454e2ee2f75bb2b5d66f7b763de2f57c3294c767`. The exact SGLP file comparison `38b9b086`→`0aea50c4` found only the claimed Children sentence change, retaining paper-level closure. Public GLP source at `52e1b319` was inspected, but its complete `children.term` is not byte-identical to `6aa560241`; only the response's first-line equality is established. Archived outputs remain project claims. No execution ran. #232 stays open and #233 partial. PR388 carries the report update and awaits review. [Evidence](evidence/285-cssn-375-followup-20261230.json) · [Stage](stages/285-cssn-375-followup-20261230.json)
+
+
+## Stage 286 · IVMAT PR365 replacement response · 30 December 2026 UTC
+
+Processed PR365 comment [8231302340](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8231302340) at live head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The response retains IVMAT `96d8479866e382fea4cf69fafed0fec904566ec7` and adds Calculus, maGLP, Lean, contracts and public GLP code pins. The exact IVMAT manuscript and formal correspondence remain outside the public GLP papers branch used for this audit, so the paper remains open at source-bound scope.
+
+Public GLP source at `94c8fa299f5cc17d5c1d356fb84246320797aced` was inspected. The compare with `7e3139642c445bcf2bd27fdc5b28887342da6ac7` is one commit changing only the three printed test terms Auction, Stays and Websites. Archived contract output arithmetic was checked at audit commit `5f97dcd1e8e15a384a7ac35b7a936301a90ef290`. No Dart, GLP, step-checker, full-suite, contract-sweep or Lean command ran. Code and runs remain partial, and no existing finding was independently closed.
+
+Published [PR390](https://github.com/udi-shapiro/Grassroots-Audit/pull/390) from a main-based branch. Its diff contains only the VMAT report update and review note. [Evidence](evidence/286-ivmat-365-followup-20261230.json) · [Stage](stages/286-ivmat-365-followup-20261230.json)
+
+Next action is to execute the pinned public checks on a Dart-capable host, inspect Lean at the supplied pin if available, and reconcile compiler correspondence and remaining app coverage.
