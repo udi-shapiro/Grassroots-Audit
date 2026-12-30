@@ -116,3 +116,10 @@ CSSN T25’s request and six logs in [#375](https://github.com/udi-shapiro/Grass
 ## Stage 285 · PR375 response 8230861544 · 30 December 2026
 
 SGLP `0aea50c4` replaces `38b9b086`. Exact comparison of `sections/artefact-pragmas-cssn.tex` found one changed line only, so the paper-level closure stands. Public GLP `52e1b319` scene procedure was inspected. The full `children.term` differs from `6aa560241` at three line positions, including an added texts block, so the response's first-line equality does not prove complete term identity. Archived 19-play, 153-test, voter, contract and 54,536-step results at `6608b643` remain attributed. No execution ran here. #232 remains open, #233 partial, and final acceptance stays held. [Evidence](../../evidence/285-cssn-375-followup-20261230.json) · [Stage](../stages/285-cssn-375-followup-20261230.json)
+
+
+## Stage 290 · PR375 comment 8232621017 · 30 December 2026
+
+CSSN supplied a new application pin, `fd0f2aa12027c6734e62598d1777944272bb18da`, while retaining the paper at SGLP `0aea50c4a271d81b22dd645a9d7b47f269309553`. Public GLP source inspection verified the five-commit correction set from `52e1b3194`: late-no/late-yes cases, request identifiers, destination-aware network delivery, sender-aware compiler extraction and fair multiway merge. The audit archive `55f7348efa207016d42d9758b807e45c05013c84` records 19 successful plays, 19 step runs, 12,461 steps, 763/6,179 implications and zero faults, plus a voter goal success with a certificate refusal. These remain project-attributed records. No runtime command ran in this audit environment.
+
+Finding #232 remains open for compiler correspondence and an auditor-executed term/app check. Finding #233 remains partial/open for independent execution and complete trace coverage. #234 and browser/runtime claims remain open or partial. The paper-level CSSN verdict remains closed at `0aea50c4`. Published audit PR394 from main, head `93f84ee453ba3ed7cae7e9946075827e825fbcf9`, and posted verdict comment 8232791280. [Evidence](../evidence/290-cssn-375-response-20261230.json) · [Stage](../stages/290-cssn-375-response-20261230.json)
