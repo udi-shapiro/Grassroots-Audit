@@ -10,6 +10,10 @@
 
 **Open at the paper level.** [Public Calculus PDF](https://github.com/EShapiro2/GLP/blob/8e2f57575d09976766350d9033280e26993ff73d/papers/Calculus.pdf) Definition 14 still forbids every common instance. The proof of Proposition 17 still uses that premise. The checker verifies admissibility of these patterns. Confirm selection of the winning phrase in generated output, the revised proof and Lean `9c16dac` against matching public artifacts. The [IVMAT follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8221773342) reports that its Appendix B now relies on this rule. Its paper and test results remain project claims.
 
+## Calculus #10, C1 and Rendezvous · follow-up on 30 December 2026
+
+**From Udi's chat · [Audit #363](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8223954909) and [Dart addendum](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8224004817) · partial.** The narrowed C1 statement and submitted Lean build pass. Two GLP checks and two auxiliary comparison checks disagree with the specification. Directory can still deliver a spent link. The [full follow-up](.review-files/2026-12-30-calculus-363-followup/review.md) to [#373](https://github.com/udi-shapiro/Grassroots-Audit/pull/373) includes [checker cases](.review-files/2026-12-30-calculus-363-followup/cases.py) and [a generated-rule replay](.review-files/2026-12-30-calculus-363-followup/link.py).
+
 ## Calculus and Digital review, 29 December 2026
 
 **Recommendation.** Keep the revised operational semantics and the digital correspondence proof. Before submission, fix one missing case in the commutation theorem and say exactly which runs the phone example implements. Both changes can be made locally. I found no reason to redesign the proof of the grassroots theorem.
