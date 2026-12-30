@@ -1,0 +1,43 @@
+GLP ebafd9847, programs/vglp/cva/platform: sh steps.sh
+steps by rule: Attempt 103, Close 6, Communicate 15, Decide 103, Drop 3, Meet 6, Propose 103, Undertake 50, Vote 3, Willing 42, Withdraw 2, Wound 3
+with no change of an atom: a person's answer that is not ready 184, greets 6, hello 6, read 127
+ok bonds: 3 runs, 762 steps, 38 of 2917 implications taken, 0 faults
+steps by rule: Attempt 66, Close 43, Communicate 117, Decide 68, Drop 15, Meet 6, Propose 69, Undertake 23, Vote 30, Willing 69, Withdraw 4, Wound 14
+with no change of an atom: a person's answer that is not ready 183, greets 6, hello 6, read 176
+ok coins: 3 runs, 895 steps, 56 of 384 implications taken, 0 faults
+steps by rule: Attempt 19, Decide 19, Drop 17, Propose 36, Retract 5, Undertake 1, Willing 23
+with no change of an atom: read 63
+ok derived: 1 runs, 183 steps, 72 of 235 implications taken, 0 faults
+steps by rule: Attempt 38, Close 8, Communicate 21, Decide 38, Drop 6, Meet 18, Propose 41, Undertake 88, Vote 5, Willing 52, Withdraw 1, Wound 3
+with no change of an atom: a person's answer that is not ready 275, greets 18, hello 18, read 152
+ok faults: 3 runs, 782 steps, 34 of 325 implications taken, 0 faults
+ok fault act: alice commits(e(alice, 4, 1), digital_acquaintance_1(bob, alice)): no ready implication of Decide gives the state: only by the contract: busy(r(alice,4,1)); only in the program: friend(bob); only by t
+ok fault condition: carol drops_refused(4, 0, digital_acquaintance_1(carol, bob)): no ready implication of Drop gives the state: only by the contract: prop(4,0,digital_acquaintance_1,t(bob,carol)); only in the program: r
+ok fault older: bob votes_yes(e(carol, 4, 1), digital_acquaintance_1(carol, bob)): no ready implication of Vote gives the state: only in the program: busy(r(carol,4,1)); only in the program: rec(yes(r(carol,4,1),digi
+ok fault vote: alice net(msg(bob, protocol(no(e(alice, 4, 1), digital_acquaintance_1(bob, alice), bob)))): the message was not sent, or the other person was not willing; 19 steps of the agent are left
+ok fault silent: at the end the implication Vote, 207 is ready: Alice of alice, An of 1, Bob of bob, Kn of 4
+steps by rule: Attempt 38, Close 8, Communicate 21, Decide 38, Drop 6, Meet 18, Propose 41, Undertake 88, Vote 5, Willing 52, Withdraw 1, Wound 3
+with no change of an atom: a person's answer that is not ready 275, greets 18, hello 18, read 152
+ok friendship: 3 runs, 782 steps, 34 of 325 implications taken, 0 faults
+steps by rule: Attempt 30, Close 17, Communicate 48, Decide 34, Drop 10, Meet 18, Propose 35, Undertake 40, Vote 12, Willing 102, Withdraw 3, Wound 7
+with no change of an atom: a person's answer that is not ready 272, greets 18, hello 18, read 159
+ok hosts: 3 runs, 823 steps, 37 of 284 implications taken, 0 faults
+steps by rule: Attempt 29, Close 16, Communicate 42, Decide 30, Drop 5, Meet 6, Propose 28, Retract 3, Undertake 23, Vote 10, Willing 66, Withdraw 3, Wound 6
+with no change of an atom: a person's answer that is not ready 185, greets 6, hello 6, read 116
+ok no_guard: 3 runs, 580 steps, 52 of 159 implications taken, 0 faults
+steps by rule: Attempt 9, Close 7, Communicate 21, Decide 9, Drop 1, Meet 2, Propose 10, Retract 3, Undertake 2, Vote 7, Willing 6, Withdraw 1
+with no change of an atom: a person's answer that is not ready 1, greets 3, hello 2, read 14
+ok requests: 1 runs, 98 steps, 34 of 287 implications taken, 0 faults
+steps by rule: Attempt 41, Close 5, Communicate 15, Decide 41, Drop 1, Meet 2, Propose 42, Undertake 2, Vote 5, Willing 18
+with no change of an atom: greets 2, hello 2, read 33
+ok stays: 1 runs, 209 steps, 68 of 2650 implications taken, 0 faults
+steps by rule: Attempt 5, Close 1, Communicate 3, Decide 5, Drop 1, Propose 6, Retract 1, Undertake 1, Vote 1, Willing 5
+with no change of an atom: a person's answer that is not ready 1, read 12, started 1
+ok ward: 1 runs, 43 steps, 26 of 99 implications taken, 0 faults
+steps by rule: Attempt 4, Decide 4, Drop 1, Propose 5, Undertake 1, Willing 5, Withdraw 2
+with no change of an atom: a person's answer that is not ready 2, read 12
+ok withdrawn: 1 runs, 36 steps, 9 of 325 implications taken, 0 faults
+
+real	2m16.637s
+user	5m9.688s
+sys	0m7.297s

@@ -1,0 +1,175 @@
+# The 139 tests of the contracts of Childhood: the command, the commits and the whole output.
+# Run by Audit T14, 2026-12-30 13:37 UTC, on Linux with Python 3.
+# python3 -I <Children>/docs/w7-2026-12-28/checks-w7.py <SGLP>/docs/reviews/childhood-review-checks-2026-12-27-pm.py <Children> <GLP>
+# EShapiro2/Children 9259a2fc269a3ad2c476781651118b24a975338f (private)
+# EShapiro2/SGLP 9715ae00dccd6bc5ed22647612941f00c328b2a4 (private; the checker is blob f0602ffd6f062295307926eac83e98d59f8f2049)
+# EShapiro2/GLP 9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac (public)
+# Exit code 0.
+gcsas ['37 contracts, 0 with a fault']
+relations ['24 relations, 24 hold, 0 fail']
+relations ['30 relations, 30 hold, 0 fail']
+syntax ['37 contracts, 3 not syntactically grassroots']
+Identity   not syntactically grassroots
+    not syntactically grassroots: no introductory implication in it or in a supercontract
+Place      not syntactically grassroots
+    not syntactically grassroots: no introductory implication in it or in a supercontract
+Time       not syntactically grassroots
+    not syntactically grassroots: no introductory implication in it or in a supercontract
+37 contracts, 3 not syntactically grassroots
+toglp ['Childhood  translated: 198 schemas']
+Children   translated: 58 schemas
+Childhood  translated: 198 schemas
+Different expanded schemas []
+1. Free join
+01 ok   Two free children who are friends: the one who leads adds the other, by the two alone
+02 ok   not if the child who joins has no freedom of groups
+03 ok   not after the freedom of the child who leads is withdrawn
+04 ok   Free join is of a person who leads: a child cannot take it
+05 ok   no form of Free join is taken for a ward by its guardians
+06 ok   the join with the consent of the guardian stays
+07 ok   a person who leads adds a free child, a friend, by the two alone
+08 ok   not if the child has no freedom of groups
+09 ok   not into a class
+2. A retired child
+10 ok   a child who is not retired starts a work, asks to be named, shelves and lends
+11 ok   a retired child starts no work, asks for no naming and shelves nothing
+12 ok   a retired child lends nothing
+13 ok   a retired child borrows nothing
+14 ok   a retired child returns what they borrowed
+15 ok   a retired child leaves a work
+16 ok   a post to the forum shows a child who consents
+17 ok   no new post shows a retired child
+18 ok   a retired child withdraws a consent they gave
+19 ok   a moderator removes no post before it is delivered to them
+20 ok   a child appeals a removal, and a retired child does not
+21 ok   a retired child closes a report and sends no new one
+3. A class
+22 ok   an admitted child is a pupil, posts to the class by Class post and hands in
+23 ok   no work is handed in for an assignment that the teacher took back
+24 ok   the assignment then ends, and the teacher may post it again
+25 ok   a post is delivered to a pupil whom the author was shown
+26 ok   a pupil is not dropped
+27 ok   a withdrawn child is a pupil no more, and still a member
+28 ok   a withdrawn child posts nothing to the class and hands in nothing, before Drop
+29 ok   a withdrawn child posts nothing that shows a person to the class
+30 ok   no post is delivered to a withdrawn child
+31 ok   Drop is enabled for the withdrawn child
+32 ok   enrolled again before Drop: still no pupil, Drop still enabled, and no admission before it
+33 ok   after Drop and a new admission the child is a pupil again
+34 ok   a child who leaves the school by their own act is a pupil no more
+35 ok   nor a child whom the school expels
+36 ok   a child whom a guardian withdraws from the class takes no act of it, and ceases to be a pupil by Lapse
+37 ok   and the teacher may then admit the child again
+38 ok   a person admitted to a class is a pupil and posts to it, a friend of the teacher or not
+39 ok   a person who leaves the school is a pupil no more
+40 ok   the teacher posts to the class
+41 ok   a child posts to a group that is no class, as before
+42 ok   after the teacher loses the role: no class post, no hand in, no delivery, and Disband is enabled
+43 ok   a pupil posts to the class a post that shows a pupil who consents
+44 ok   a post that shows a person goes to a group that is no class, as before
+45 ok   a retired child takes no act of a class
+4. Refer
+46 ok   Meet makes the safeguarder the child's safeguarder in the school
+47 ok   the child's safeguarder forwards the report to another safeguarder of the school, and the child has the attestation
+48 ok   not through another school, in which the child never met her
+49 ok   a closed report is neither replied to nor forwarded
+50 ok   a report that the child sends after the guardian withdrew her from the school is forwarded there
+51 ok   a child who knows the safeguarder already meets her as a safeguarder (Calculus, Section 6.3)
+52 ok   after Take back the post is cleared from each member who has it, and not before
+5. A removed post
+53 ok   the one shown withdraws their consent while the post is removed
+54 ok   the post is then not restored
+55 ok   a removed post whose consent stands is restored on appeal, by a motion that the officers took
+56 ok   a motion restores a post once: a second removal needs a second motion
+57 ok   a post that is not removed is withdrawn as before
+58 ok   after Take back and the acts Clear nobody has the forum post, and nobody is shown in it
+59 ok   a post in the forum is not cleared
+60 ok   a removed post is cleared from each participant, and its showing stays for the appeal
+61 ok   a post that shows nobody is taken back too
+6. The new W7
+62 ok   a further guardian who knows neither the friend nor the leader ends neither the friendship nor the membership
+63 ok   Introduce leader has no guard
+64 ok   after Introduce leader that guardian ends either
+65 ok   and after Introduce friend
+66 ok   Introduce friend, Introduce organisation and Tell have no guard
+67 ok   a guardian resigns with the consent of another guardian whom they know, and the child makes each guardian known to the others
+68 ok   the other guardian withdraws the child from the school once the child made the school known to them
+69 ok   a child meets a person in a safe place once the guardian showed them the person
+70 ok   a guardian shows nobody to a child whose place is not declared safe
+71 ok   two children meet in safe places, and each guardian then knows the other child
+72 ok   two children do not meet when the guardian of one has gone to another place
+73 ok   a child whose place was declared safe in the park meets nobody at another place, until a guardian declares that place safe
+74 ok   nor in the park, after the child closed that place
+75 ok   the place of a child is kept as that of a person
+76 ok   the place of a retired child is kept no more
+77 ok   the leader of a group acquaints two members who have the freedom of acquaintances
+78 ok   a child mutes a member whose message they received, whom they need not know
+79 ok   a child whose only guardian leads a group joins the group
+80 ok   the guardian and the child guard it
+81 ok   a guardian who teaches a class adds a child to it only by Admit child
+7. An act changes the state of its participants only
+82 ok   Of age changes the state of the child and of the guardian who takes it
+83 ok   and the retired child takes no act of a member before the membership ends
+84 ok   every guardianship, friendship, membership, group and participation of the retired child then ends, by acts with no guard
+85 ok   and not of a child who is not retired
+86 ok   a guardian closes the group of a child, and each membership in it then ends
+87 ok   a class is disbanded, and each membership in it then ends
+88 ok   no act of these contracts ends a fact of an agent that takes no part in it: none
+The consent of every guardian
+89 ok   one of two guardians makes no further guardian without the other, and nobody agrees to a person they do not know
+90 ok   when the other has agreed, the further guardian is made, and the agreement ends
+91 ok   and not when the other has withdrawn the agreement
+92 ok   one of three guardians does not end a guardianship without the third
+93 ok   when the third has agreed the guardianship ends, without the consent of the one whose guardianship ends
+94 ok   and not when the third has withdrawn the agreement
+95 ok   one of two guardians ends the guardianship of the other
+96 ok   one of two guardians grants no freedom without the other
+97 ok   when the other has agreed to that freedom it is granted, and no other, and the agreement ends
+98 ok   and not when the other has withdrawn the agreement
+An answer to a proposal of the council
+99 ok   the school answers what its officers decided, and nothing before
+8. The findings of the review of 2026-12-29 (issues 349 to 353 and 230 of Grassroots-Audit)
+100 ok   a removed post is posted again, with a new consent, while the removal stands
+101 ok   the one shown withdraws their consent to it, and the first removal restores nothing
+102 ok   and no withdrawal leaves the post in the forum
+103 ok   after two removals a withdrawal ends both, and neither restores the post
+104 ok   nor when the copies were cleared first: nothing is delivered
+105 ok   a removed post whose consent stands is restored on appeal
+106 ok   a person may consent again, and withdraw again
+107 ok   after Close, by a teacher who is still a teacher, no work is handed in and nothing is posted
+108 ok   nor by the acts of a group that is no class
+109 ok   work that was handed in is returned also after Close
+110 ok   an assignment that was taken back is not posted again as a post, before it ends
+111 ok   and after it ends a post of the same words is no assignment, until the teacher assigns it
+112 ok   when a guardian withdraws him his support ends before he can take part again, and he may then support the proposal anew
+113 ok   when he leaves his support ends before he can take part again, and he may then support the proposal anew
+114 ok   when the school expels him his support ends before he can take part again, and he may then support the proposal anew
+115 ok   a child closes no report that she did not send
+116 ok   a report is replied to until it is closed, and a child who closed a report may report the same again
+117 ok   Close closes a report for each person who has it
+118 ok   the agreements of a guardian end with their guardianship, by guardian_resign
+119 ok   the agreements of a guardian end with their guardianship, by end_guardian
+120 ok   the agreements of a guardian end with their guardianship, by guardian_unfriend
+121 ok   and a guardian who comes back agrees anew
+122 ok   no post goes to the group of a retired child, before the group closes
+123 ok   and an earlier post is not delivered after the child is retired
+124 ok   no member posts to a closed group
+125 ok   and nobody sends a message to a retired child
+126 ok   the forum delivers no post to a retired child, before their participation ends
+127 ok   nor does the teacher deliver a post of the class to a retired pupil
+128 ok   nor does the council deliver a proposal to a retired child
+129 ok   nor an answer
+130 ok   nor does the school name a safeguarder to a retired child
+131 ok   nor does a leader show a member to a retired child
+132 ok   and no playdate is offered to a retired child, or agreed with one
+133 ok   and nobody is shown to a retired child
+134 ok   the votes against a guardian end with the guardianship, by guardian_resign
+135 ok   the votes against a guardian end with the guardianship, by guardian_unfriend
+136 ok   and a guardian who comes back is ended only by new votes
+9. A motion that the officers take twice
+137 ok   a motion that was taken may be proposed again, and restores nothing before it is taken again
+138 ok   the officers take it again, and it restores the post that was removed again
+139 ok   and the act of an organ on a motion lets it restore again too
+139 tests, 0 fail
+A retired child can still guard: call_off, change, claim_draw, close_2, close_3, decline, draw, drawing_move, leader_unmute, leave_3, leave_4, move, resign, return_2, take_back, take_back_2, take_back_own, time, unmute, unname, win, withdraw, withdraw_3, withdraw_from_forum, withdraw_removed, withdraw_support
+Of them, neither an act that ends nor an act of an open game of chess: none
