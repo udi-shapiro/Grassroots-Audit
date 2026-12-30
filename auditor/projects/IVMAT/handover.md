@@ -51,3 +51,8 @@ The project reports public GLP Derived/Ward runs passing and a private Lean Acti
 ## Stage 256 · IVMAT review request intake · 30 December 2026 UTC
 
 PR365 opens an IVMAT review request at audit head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. Its diff only adds `papers/.requests/2026-12-30-IVMAT.md`. Public GLP head `ade590179a3993c2dd56cd8239841f20d277212f` and two vGLP runtime files were inspected. The IVMAT, Calculus and Lean repositories are outside the authorized public boundary and are not treated as verified. No IVMAT finding is closed. [Evidence](../../evidence/256-cssn-ivmat-intake-20261230.json)
+
+
+## Stage 257 · CSSN review cross-paper note · 30 December 2026 UTC
+
+The merged CSSN review records an unresolved ward/operator mapping between Calculus and Children. IVMAT remains a cited cross-paper dependency, with no IVMAT paper or Lean closure inferred from the CSSN publication. [Evidence](../../evidence/257-cssn-review-publication-20261230.json)

@@ -396,3 +396,8 @@ Recorded specialist comment 8220861424 and auditor response 8220932253. The orig
 ## Stage 256 · CSSN/Childhood corrections and IVMAT intake · 30 December 2026 UTC
 
 Recorded the two supplied CSSN/Childhood comments and the existing auditor verdict. #230 and G1 remain contract-source verified only, with C1-C4 and the joint claim open. PR365 requests an IVMAT review, but its private paper and Lean sources are outside the authorized public boundary. [Evidence](../../evidence/256-cssn-ivmat-intake-20261230.json)
+
+
+## Stage 257 · CSSN independent review publication · 30 December 2026 UTC
+
+PR366 was reviewed and merged at expected head `7247fa74`, preserving the specialist review and its explicit execution limits. CSSN and joint findings remain open or partial where formal bridges, app/browser tests, or exact public pins are missing. [Evidence](../../evidence/257-cssn-review-publication-20261230.json)

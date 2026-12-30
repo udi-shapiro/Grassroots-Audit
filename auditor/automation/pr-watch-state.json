@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T12:42:20.832Z",
-  "active_run": {
-    "started_at": "2026-12-30T12:42:20.832Z",
-    "delivery_id": "2bb036c0-044e-11f2-9e3f-72902ec16b75",
-    "owner": "Grassroots GPT auditor",
-    "pr_number": 366,
-    "event_type": "pull_request"
-  },
+  "updated_at": "2026-12-30T12:44:02.918Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -43,8 +37,8 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 359,
-  "publication_merge_sha": "be08120fe201bf15f02c21756c4f864aae64c467",
+  "publication_pr": 366,
+  "publication_merge_sha": "2435526aecf489a1cd34d4de5af80ca41ae761f0",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
     {
@@ -8703,6 +8697,48 @@
       },
       "notes": "Review request intake recorded. The audit diff is only papers/.requests/2026-12-30-IVMAT.md. Public GLP code at ade590179 is accessible for source inspection, while the cited IVMAT, Calculus, and Lean repositories are outside the authorized public boundary. The short GLP ref 2a42eb3 was not resolvable as a full commit SHA. No build or test was run.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/256-cssn-ivmat-intake-20261230.json"
+    },
+    {
+      "number": 366,
+      "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
+      "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+      "state": "closed",
+      "updated_at": "2026-12-30T12:42:50Z",
+      "merged_at": "2026-12-30T12:42:50Z",
+      "merge_commit_sha": "2435526aecf489a1cd34d4de5af80ca41ae761f0",
+      "discussion_version": {
+        "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-30T12:44:02.918Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "2bb036c0-044e-11f2-9e3f-72902ec16b75"
+      ],
+      "own_publication": false,
+      "own_merge": true,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_base": "161cbf399f8322df626cb669503b769739f9ab47",
+        "pr_head": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
+        "merge": "2435526aecf489a1cd34d4de5af80ca41ae761f0",
+        "cssn_manuscript": "52f71f64fb3c3cc8cc8eab3a02ebecfccee6af13",
+        "children": "efa3ce53df58b65265955b6881be5679a4e90613",
+        "ivmat_conversation": "4b854c84db641d593124f01d8f249331dbf846ef"
+      },
+      "notes": "Main-based independent CSSN review publication merged with expected head. It records source-level support for G1 and retired-recipient guards, unresolved ward/operator semantics, stale pins, no local Lean/app execution, and open findings 231-234, 244, 347, 348.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/257-cssn-review-publication-20261230.json"
     }
   ],
   "source_observed_after_tests": {
@@ -36851,6 +36887,34 @@
       "own_merge": false,
       "outcome": "IVMAT review request intake recorded. Public GLP source is partially accessible; private paper and Lean repositories are not required or treated as verified.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/256-cssn-ivmat-intake-20261230.json"
+    },
+    {
+      "delivery_id": "2bb036c0-044e-11f2-9e3f-72902ec16b75",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 366,
+      "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
+      "processed_at": "2026-12-30T12:44:02.918Z",
+      "stage": 257,
+      "discussion_version": {
+        "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-30T12:44:02.918Z"
+      },
+      "own_publication": false,
+      "own_merge": true,
+      "outcome": "Main-based CSSN independent review publication merged at expected head. No source-app reply posted in this run.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/257-cssn-review-publication-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -38403,12 +38467,26 @@
       "inline_versions": [],
       "latest_item_at": null,
       "observed_at": "2026-12-30T12:40:24.525Z"
+    },
+    "366": {
+      "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
+      "state": "closed",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": null,
+      "observed_at": "2026-12-30T12:44:02.918Z"
     }
   },
   "publication_head": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
-  "latest_publication_pr": 361,
-  "latest_publication_head": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
-  "evidence_latest": "auditor/evidence/256-cssn-ivmat-intake-20261230.json",
+  "latest_publication_pr": 366,
+  "latest_publication_head": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
+  "evidence_latest": "auditor/evidence/257-cssn-review-publication-20261230.json",
   "next_work": [
     "Keep CSSN #230 and G1 at contract-source verification only until full app SHA and independent replay are available. Keep C1-C4 and the joint CSSN/Childhood claim open.",
     "Review PR365's public GLP source at ade590179 where accessible, while treating the private IVMAT, Calculus, and Lean materials as unavailable through the authorized boundary.",
@@ -38416,9 +38494,9 @@
     "Continue the pending Calculus #10 clean-tree and paper-table verification queue."
   ],
   "last_run_release": {
-    "delivery_id": "8f6652ea-044d-11f2-9d76-142b09db7ea5",
-    "released_at": "2026-12-30T12:41:52.456Z",
-    "head_before_release": "1b7f2a6584e4de8da3d9bad161f91afd12f0e06c",
-    "stage": 256
+    "delivery_id": "2bb036c0-044e-11f2-9e3f-72902ec16b75",
+    "released_at": "2026-12-30T12:44:02.918Z",
+    "head_before_release": "f60116ac150165a6291e364689e0a99f5a20b712",
+    "stage": 257
   }
 }

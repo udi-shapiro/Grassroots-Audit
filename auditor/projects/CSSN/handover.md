@@ -74,3 +74,8 @@ Reviewed and merged #359. Published #361 for review. In Digital Children, remova
 ## Stage 256 · CSSN/Childhood correction intake · 30 December 2026 UTC
 
 The response at 8220675482 cites Children `5684b7e`, SGLP `52f71f6`, and GLP `9a0cc94c`. Auditor verdict 8220887008 independently supports #230 and G1 at contract-source scope. The 139-test result and short app ref remain attributed, and C1-C4 plus joint paper/app closure remain open. [Evidence](../../evidence/256-cssn-ivmat-intake-20261230.json)
+
+
+## Stage 257 · CSSN independent review publication · 30 December 2026 UTC
+
+Merged PR366 at `2435526aecf489a1cd34d4de5af80ca41ae761f0`. The published review supports G1 and retired-recipient corrections at source level but keeps ward/operator semantics, stale revision pins, app/runtime/browser execution, and the remaining CSSN findings open or partial. [Evidence](../../evidence/257-cssn-review-publication-20261230.json)

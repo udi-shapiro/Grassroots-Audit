@@ -1,0 +1,39 @@
+{
+  "stage": 257,
+  "date": "2026-12-30",
+  "title": "CSSN independent review publication",
+  "status": "PR366 merged; source-level CSSN findings recorded with execution and cross-paper limits",
+  "evidence": "auditor/evidence/257-cssn-review-publication-20261230.json",
+  "summary": "Merged the main-based CSSN review publication at expected head 7247fa74. It preserves the specialist review, confirms source-level G1 and retired-recipient corrections, and records unresolved ward/operator semantics, stale pins, and absent independent runs.",
+  "source_pins": {
+    "cssn_manuscript": "52f71f64fb3c3cc8cc8eab3a02ebecfccee6af13",
+    "calculus": "0c32d2cb4b85329203bf08ff6e6fc7f1876fca9c",
+    "ivmat_old": "259839e16d7656cca7e6ac12c2e6aac4bbbae993",
+    "ivmat_current": "4b854c84db641d593124f01d8f249331dbf846ef",
+    "children": "efa3ce53df58b65265955b6881be5679a4e90613",
+    "lean_old": "c600f3898a8efcab948ef0bf099cdf819f539f40",
+    "lean_current_claim": "dbbb384884c0b2dfa1facf4d597c4585493f007",
+    "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+    "glp_app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+    "audit_base": "161cbf399f8322df626cb669503b769739f9ab47",
+    "pr366_head": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
+    "merge": "2435526aecf489a1cd34d4de5af80ca41ae761f0"
+  },
+  "findings": {
+    "publication": "Merged into main at expected PR head.",
+    "cssn_230": "Contract-source correction supported; complete implementation and all route coverage remain unverified.",
+    "g1": "Contract-source correction supported; runtime and all reappointment orders remain unexecuted.",
+    "findings_231_232": "Open/partial because no CSSN-specific formal instantiation or independent run was checked.",
+    "findings_233_234": "Not independently checked.",
+    "finding_244": "Wording corrected; external evidence remains required.",
+    "finding_347": "Partially corrected at policy scope; browser enforcement unverified.",
+    "finding_348": "Corrected/narrowed; unconditional progress guarantee not established.",
+    "next": "Obtain full public pins and reproducible app/contract evidence, reconcile ward/operator semantics, and keep Cascade claims conditional."
+  },
+  "next_work": [
+    "Keep CSSN #230 and G1 at contract-source verification only until full app SHA and independent replay are available. Keep C1-C4 and the joint CSSN/Childhood claim open.",
+    "Review PR365's public GLP source at ade590179 where accessible, while treating the private IVMAT, Calculus, and Lean materials as unavailable through the authorized boundary.",
+    "Do not infer IVMAT paper, Lean, or code closure from the request text or attributed 154/432 test claims.",
+    "Continue the pending Calculus #10 clean-tree and paper-table verification queue."
+  ]
+}
