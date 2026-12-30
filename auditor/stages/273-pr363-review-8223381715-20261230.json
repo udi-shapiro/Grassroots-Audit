@@ -1,0 +1,28 @@
+{
+  "stage": 273,
+  "title": "PR363 review 8223381715 and unresolved CSSN dependency source pin",
+  "date": "2026-12-30",
+  "trigger_delivery": "0e378a60-045a-11f2-9596-2c3c264399c1",
+  "pr363": {
+    "head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "comment": 8223381715,
+    "auditor_comment": 8223592131,
+    "outcome": "Recorded the submitted Stays/C1 review. Stays correction is retained and C1 remains partial. The claimed 57-case CSSN dependency execution could not be independently reproduced because the cited public GLP SHA is unresolved."
+  },
+  "blocker": {
+    "repository": "EShapiro2/GLP",
+    "sha": "9259a2fc269a3ad2c476781651118b24a975338f",
+    "result": "GitHub API 422 No commit found for SHA"
+  },
+  "source_pins": {
+    "glp_calculus": "949a02b3315b801f169c3926fb7eb69830ebe184",
+    "glp_digital": "48c510d17d626aa632e238fde4c28f6acb907566",
+    "glp_rendezvous": "970a9d7599cad5c9804a5ed4df27c2a38496219c"
+  },
+  "evidence": "auditor/evidence/273-pr363-review-8223381715-20261230.json",
+  "next_work": [
+    "Obtain a resolvable public GLP source pin or artifact for the 57-case Children expansion.",
+    "Run the dependency check independently when the source is available.",
+    "Review PR373 independently before merge."
+  ]
+}
