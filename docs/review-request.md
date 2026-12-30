@@ -8,6 +8,7 @@ By Audit T13, 2026-12-30, for `organisation/paper-approval.md` of GLP, "The revi
 4. The audit is public.  The request names commits of private repositories.  It has no text of a private paper, and no venue, submission or deadline.
 5. Audit subscribes to the pull request, mails each verdict to Papers at once, and writes each new commit there in a comment that begins with "Udi's chat".
 6. Each request has the three commits, each with its branch and its paths.  If one does not apply, or is incomplete, its line says so, and what is missing (the coordinator of Papers Grassroots, passed on by the coordinator, 2026-12-30 06:23 UTC, who writes that Udi allowed the text).  Audit checks that each commit and path exists.
+7. When a verdict comes, Audit checks that the responsible session read each repository at its commit, by the files, lines and quotes that it names.  If it could not read one, Audit tells the coordinator at once which: the verdict does not cover it (the coordinator, 2026-12-30 06:44 UTC).
 
 ## The text
 
@@ -19,6 +20,8 @@ Udi's chat: please review <paper>, at the three commits below.  The responsible 
 4. The review before this one is <pull request>.  <Each finding of it, with the commit of its correction, or the reason for which Papers, Lean and Code reject it.>
 
 Please check the paper, and that Lean and the code agree with it at these commits.  Please give particular attention to Lean: definitions, assumptions, quantifiers and conclusions, in both directions, and anything assumed in Lean that the paper claims to establish.  For each finding of the review before, please write: closed; open, with what is missing; or not checked, with the reason.
+
+The repositories of the paper and of Lean are private.  Please write for each repository above: read at its commit; or not read, with the reason.  Please write also which programs you ran, as the build of Lean.
 
 Please write also comments that shorten and simplify the paper: text that can go, and a definition, a theorem or a proof that can be shorter or simpler.  Udi wants a short paper, with as little prose as necessary, clean and simple math, and terse definitions and theorems.
 
