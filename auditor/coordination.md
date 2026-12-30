@@ -1454,3 +1454,14 @@ Executed a 12-contract digital expansion at e1da192cf0abb01c1f8ecdfc26bc71796c33
 The five Appendix comparisons, full sweep, plays, comparison mutation and Join provenance are the specialist's work. The 230 Lean checks remain unverified. Check corrected plural handling and regenerated Rendezvous fixtures when available. Repeat both Directory modes after freshness and reservation changes. Keep service eligibility, Organisation propagation, 10, 15, 16, Lean and live execution pending. Retain the CSSN and core queues.
 
 [Stage](stages/281-calculus-384-20261230.json) · [Evidence](evidence/281-calculus-384-20261230.json) · [Published review](https://github.com/udi-shapiro/Grassroots-Audit/blob/ec966b2e816cce61a2c6642f4f2ab511da1399b0/papers/.review-files/2026-12-30-calculus-363-persons/review.md)
+
+
+## Stage 282 · CSSN PR375 follow-up response and PR385 · 30 December 2026 UTC
+
+Processed EShapiro2's new CSSN response 8229178391 on PR375 at head 454e2ee2f75bb2b5d66f7b763de2f57c3294c767. The response attributes SGLP 38b9b086, Children e0af735c5749a3d42ac709a835dd64d47274a431, GLP 6aa56024131526f9bbbc0e36a35f2ebc144af85d, step-test 8955592371da88d0eaa6e7d50a55e314c0622c01 and Lean a148faadb3e6cb58909a3cfdf19593640076047b. It reports no paper clause changes, a written-out Child add, 231 Lean statements and 32 runs with 1,267 implications.
+
+Public GLP source inspection verifies the no_adult scene, guardian_stays trace, Children term, corrected .seen identifiers and the cited plural/syntax tool changes. The public papers branch tip 45e21fe185fd2801b15f89135b76b5b91836cab5 and CSSN PDF blob 7d9c01fa065b7b21cb9ce0ea1567b91430fa6455 were pinned, but they do not prove exact SGLP 38b9b086 source. No Dart, scene runner, app_term.py, 146-test suite, Lean build or 32-run reproduction was executed.
+
+Published and merged audit PR385 at head ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1, merge ac7454461ffa94cba25492dba9c6cf8c06f2a85a. Paper verdict remains open at the exact SGLP pin. Code and runs verdict is partial. Auditor verdict 8229446451 was posted on PR375. G1/#361 retains source-level correction evidence. #232 remains partial, #233/#234 and browser work remain open or partial. No finding was independently closed.
+
+[Stage](stages/282-cssn-375-followup-20261230.json) · [Evidence](evidence/282-cssn-375-followup-20261230.json) · [CSSN handover](handover-cssn-20261230.md) · [PR385](https://github.com/udi-shapiro/Grassroots-Audit/pull/385) · [Review evidence](../papers/.review-files/2026-12-30-cssn-375-followup/review.md) · [Auditor verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229446451)
