@@ -76,3 +76,10 @@ The byte archive was not obtained; the versioned public HTML was read. No VMAT i
 ## Self-generated PR387 event · 30 December 2026
 
 The opening event for [PR387](https://github.com/udi-shapiro/Grassroots-Audit/pull/387) is recorded as self-generated publication activity. The PR remains open pending review. No additional source-app comment or audit action was taken.
+
+
+## Stage 291 · PR365 comment 8232574764 · 30 December 2026
+
+The project supplied IVMAT paper `b88a995`, Lean `70dd980`, public GLP application `e2b710fc5`, Calculus `568615b4), and archived outputs `d930ad5`. Public GLP source inspection verified the reported fair-merge test, request-numbered late-no/late-yes cases, sender-bearing wires, receiver-directed network delivery and the updated CVGI step checker. Archive inspection found 13 application checks, 21 test-contract runs totaling 4,614 steps, one Digital Children script totaling 2,175 steps and zero reported faults. No Dart, GLP, app, step, random, contract or Lean command ran.
+
+The paper remains open at authorized public-source scope because IVMAT, Calculus and Lean are outside the permitted readable source set. Code and runs remain partial, with correspondence and execution claims attributed. No finding is independently closed. Published [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396), head `b9d6d4417ba195fdc6105736dbf09176de23a3d2), and posted verdict comment 8233007347. [Evidence](../evidence/291-ivmat-365-response-20261230.json) · [Stage](../stages/291-ivmat-365-response-20261230.json)
