@@ -1,18 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T17:15:00Z",
-  "active_run": {
-    "run_id": "calculus-363-reconcile-5fb7b922-046f-11f2-8d97-9da8a882da02",
-    "delivery_ids": [
-      "5fb7b922-046f-11f2-8d97-9da8a882da02",
-      "69b6d89a-046f-11f2-8a89-80eb47559955"
-    ],
-    "started_at": "2026-12-30T17:15:00Z",
-    "expires_at": "2026-12-30T17:35:00Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "55a7065c336d70439c8d61fa602bacd6f3939a16"
-  },
+  "updated_at": "2026-12-30T17:20:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8967,7 +8957,8 @@
         "680f1242-045f-11f2-85c1-50371ab7929e",
         "d6861518-045f-11f2-9452-1063f53030fa",
         "5b0a328c-0461-11f2-89c2-020ef19212a4",
-        "b832c700-046e-11f2-8f94-c47a6cf8991d"
+        "b832c700-046e-11f2-8f94-c47a6cf8991d",
+        "69b6d89a-046d-11f2-8a89-80eb47559955"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -9020,7 +9011,7 @@
           "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
         }
       },
-      "notes": "Processed new T33 response 8227503750, verified public Signing person guards at source scope, published #383 and replied 8227642964. No Calculus finding independently closed.",
+      "notes": "auditor verdict recorded; duplicate webhook event reconciled without reply",
       "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json"
     },
     {
@@ -9989,13 +9980,14 @@
         "observed_at": "2026-12-30T17:10:00Z"
       },
       "delivery_ids": [
-        "5875c97e-046f-11f2-95e2-ff46dd085b8a"
+        "5875c97e-046f-11f2-95e2-ff46dd085b8a",
+        "5fb7b922-046f-11f2-8d97-9da8a882da02"
       ],
       "own_publication": true,
       "own_merge": true,
       "own_comment_ids": [],
       "own_review_ids": [],
-      "notes": "Own Calculus follow-up publication merged at expected head. Event reconciled without loop.",
+      "notes": "auditor publication merged; own merge event reconciled at same head",
       "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json",
       "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/383"
     }
@@ -41221,6 +41213,162 @@
       "own_merge": false,
       "outcome": "Own publication opening reconciled after expected-head merge.",
       "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json"
+    },
+    {
+      "event_id": "5fb7b922-046f-11f2-8d97-9da8a882da02",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 383,
+      "comment_id": null,
+      "head_sha": "79429d7bf2a59652e6a88059edd87c4065a42e8c",
+      "discussion_version": {
+        "head_sha": "79429d7bf2a59652e6a88059edd87c4065a42e8c",
+        "base_sha": "dbae6ad4d6037b2b031275c707c0cd40cbb4336f",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T16:37:46Z",
+        "observed_at": "2026-12-30T17:10:00Z"
+      },
+      "processed_at": "2026-12-30T17:20:00Z",
+      "stage": 280,
+      "own_publication": true,
+      "own_merge": true,
+      "outcome": "Own PR383 merge event reconciled. No additional action.",
+      "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json"
+    },
+    {
+      "event_id": "69b6d89a-046d-11f2-8a89-80eb47559955",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 363,
+      "comment_id": 8227642964,
+      "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "discussion_version": {
+        "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 18,
+        "comment_ids": [
+          8221518244,
+          8221555094,
+          8221871557,
+          8223005589,
+          8223381715,
+          8223421343,
+          8223592131,
+          8223954909,
+          8224004817,
+          8224050052,
+          8224450107,
+          8224541726,
+          8224855071,
+          8225421102,
+          8225697882,
+          8225797782,
+          8227503750,
+          8227642964
+        ],
+        "comment_versions": [
+          {
+            "id": 8221518244,
+            "updated_at": "2026-12-30T12:54:25Z"
+          },
+          {
+            "id": 8221555094,
+            "updated_at": "2026-12-30T12:55:44Z"
+          },
+          {
+            "id": 8221871557,
+            "updated_at": "2026-12-30T13:07:40Z"
+          },
+          {
+            "id": 8223005589,
+            "updated_at": "2026-12-30T14:00:17Z"
+          },
+          {
+            "id": 8223381715,
+            "updated_at": "2026-12-30T14:05:22Z"
+          },
+          {
+            "id": 8223421343,
+            "updated_at": "2026-12-30T14:06:49Z"
+          },
+          {
+            "id": 8223592131,
+            "updated_at": "2026-12-30T14:13:07Z"
+          },
+          {
+            "id": 8223954909,
+            "updated_at": "2026-12-30T14:25:58Z"
+          },
+          {
+            "id": 8224004817,
+            "updated_at": "2026-12-30T14:27:45Z"
+          },
+          {
+            "id": 8224050052,
+            "updated_at": "2026-12-30T14:29:22Z"
+          },
+          {
+            "id": 8224450107,
+            "updated_at": "2026-12-30T14:43:41Z"
+          },
+          {
+            "id": 8224541726,
+            "updated_at": "2026-12-30T14:46:46Z"
+          },
+          {
+            "id": 8224855071,
+            "updated_at": "2026-12-30T14:59:44Z"
+          },
+          {
+            "id": 8225421102,
+            "updated_at": "2026-12-30T15:17:52Z"
+          },
+          {
+            "id": 8225697882,
+            "updated_at": "2026-12-30T15:27:47Z"
+          },
+          {
+            "id": 8225797782,
+            "updated_at": "2026-12-30T15:31:27Z"
+          },
+          {
+            "id": 8227503750,
+            "updated_at": "2026-12-30T16:33:17Z"
+          },
+          {
+            "id": 8227642964,
+            "updated_at": "2026-12-30T16:38:05Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T16:38:05Z",
+        "latest_item_at": "2026-12-30T16:38:05Z",
+        "observed_at": "2026-12-30T17:10:00Z"
+      },
+      "processed_at": "2026-12-30T17:20:00Z",
+      "stage": 280,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Already recorded auditor verdict; duplicate event reconciled without reply.",
+      "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -43301,14 +43449,14 @@
     "All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171."
   ],
   "last_run_release": {
-    "delivery_id": "5875c97e-046f-11f2-95e2-ff46dd085b8a",
+    "delivery_id": "5fb7b922-046f-11f2-8d97-9da8a882da02",
     "delivery_ids": [
-      "b832c700-046e-11f2-8f94-c47a6cf8991d",
-      "5875c97e-046f-11f2-95e2-ff46dd085b8a"
+      "5fb7b922-046f-11f2-8d97-9da8a882da02",
+      "69b6d89a-046d-11f2-8a89-80eb47559955"
     ],
-    "released_at": "2026-12-30T17:10:00Z",
+    "released_at": "2026-12-30T17:20:00Z",
     "stage": 280,
-    "outcome": "Processed Calculus T33 response 8227503750, published and merged #383, posted verdict 8227642964. Public Signing source correction verified; universal checker and formal claims remain pending."
+    "outcome": "Reconciled own PR383 merge and recorded PR363 verdict event. No additional source-app reply or publication."
   },
   "latest_stage": 280
 }
