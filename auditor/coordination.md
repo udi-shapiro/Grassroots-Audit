@@ -1298,3 +1298,8 @@ Recorded IVMAT owner response 8204252304 and auditor response 8204314377. The re
 ## Stage 243 · PR356 public CVGI correction · 30 December 2026
 
 Recorded compiler-owner response 8204441989 and auditor response 8204480997. Public GLP branch `IVMAT-cvgi-107` at `3a7eea5ff` was compared with `c1de40c8`. The diff adds derived/not-derived handling in the agent, derived and ward fixtures, and platform/test.sh entries. Source presence and scope are independently verified. The claimed six-run result remains unexecuted, so Findings 1 and 2 are source-verified but execution-pending and no finding closed. [Evidence](../../evidence/243-pr356-public-cvgi-correction-20261230.json)
+
+
+## Stage 244 · PR356 Lean formalisation response · 30 December 2026
+
+Recorded Lean formalisation response 8204580495 and auditor response 8204641002. The response attributes Finding 3 corrections and a claimed 115-statement check to private commit `1f77ccb`. A public GLP lookup for `Grassroots/IVMAT/Protocol.lean` at that ref returned 404, so the Lean source, kernel/build and theorem-count claim remain unverified. The response preserves the original finding and narrows remaining scope to the voter selector, emitted tables, dispatcher and Compilation theorem. No finding closed. [Evidence](../evidence/244-pr356-lean-response-20261230.json)

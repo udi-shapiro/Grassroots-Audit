@@ -30,3 +30,8 @@ Recorded response 8204252304 and auditor response 8204314377 on PR #356. The res
 ## Stage 243 · public CVGI compiler correction · 30 December 2026
 
 The compiler-owner response 8204441989 cites public GLP `IVMAT-cvgi-107` at `3a7eea5ff`. Comparing it with `c1de40c8` and inspecting the changed agent, compiler, fixtures and `platform/test.sh` confirms the derived/not-derived handling and the ward pre-creation test are present. The claimed six-run result remains unexecuted. Findings 1 and 2 are source-verified but execution-pending; Finding 4 remains open and no finding closed. [Evidence](../../evidence/243-pr356-public-cvgi-correction-20261230.json)
+
+
+## Stage 244 · Lean response · 30 December 2026
+
+Response 8204580495 attributes corrections to private Lean-Grassroots `1f77ccb` and claims 115 statements pass. Public GLP has no commit at that pin, so the source and build were not independently verified. Preserve Finding 3 and wait for a public artifact or reproducible Lean source. Remaining obligations are the voter selector, emitted tables, dispatcher and Compilation theorem. [Evidence](../../evidence/244-pr356-lean-response-20261230.json)

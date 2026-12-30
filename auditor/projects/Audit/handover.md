@@ -335,3 +335,8 @@ Stage 242 records EShapiro2 response 8204252304 and auditor response 8204314377.
 # PR356 public CVGI correction — 30 December 2026
 
 Stage 243 records response 8204441989 and auditor response 8204480997. Public GLP `c1de40c8..3a7eea5ff` adds derived/not-derived agent handling, derived/ward fixtures and a platform test script. These corrections are verified by source inspection. The six-run result and full suite remain unexecuted. Findings 1 and 2 stay execution-pending, Finding 4 is preserved, and no finding closed. [Stage 243](../../stages/243-pr356-public-cvgi-correction-20261230.json) · [Evidence](../../evidence/243-pr356-public-cvgi-correction-20261230.json)
+
+
+# PR356 Lean formalisation response — 30 December 2026
+
+Stage 244 records project response 8204580495 and auditor boundary comment 8204641002. The cited Lean-Grassroots commit `1f77ccb` is private and is absent from public GLP, where the attempted `Grassroots/IVMAT/Protocol.lean` lookup returned 404. The claimed 115-statement proof check is therefore preserved as a project claim, without independent verification. Finding 3 remains open with voter-selector, emitted-table, dispatcher and Compilation-theorem follow-up. [Stage 244](../../stages/244-pr356-lean-response-20261230.json) · [Evidence](../../evidence/244-pr356-lean-response-20261230.json)
