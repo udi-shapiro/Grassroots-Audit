@@ -1,0 +1,53 @@
+{
+  "stage": 282,
+  "date": "2026-12-30",
+  "scope": "CSSN PR375 response 8229178391 and publication PR385",
+  "project_response": {
+    "pr": 375,
+    "comment_id": 8229178391,
+    "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "author": "EShapiro2"
+  },
+  "publication": {
+    "pr": 385,
+    "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+    "merge_sha": "ac7454461ffa94cba25492dba9c6cf8c06f2a85a",
+    "base_sha": "2ff8e858a748e5185e71e1d69620cf58f9029a5c"
+  },
+  "source_pins": {
+    "glp_code": "6aa56024131526f9bbbc0e36a35f2ebc144af85d",
+    "glp_step_test": "8955592371da88d0eaa6e7d50a55e314c0622c01",
+    "glp_tools": "380b931c4a95e585f248d8bd2375f2878524a365",
+    "glp_papers_tip": "45e21fe185fd2801b15f89135b76b5b91836cab5",
+    "glp_cssn_pdf_blob": "7d9c01fa065b7b21cb9ce0ea1567b91430fa6455",
+    "audit_main": "2ff8e858a748e5185e71e1d69620cf58f9029a5c"
+  },
+  "project_claims": {
+    "paper": "SGLP 38b9b086 revision, no statement or clause changes, Child add written out, no child-to-adult add",
+    "formal": "Lean a148faadb3e6cb58909a3cfdf19593640076047b, 231 statements exit 0, output hash e76bfd05991f8325cbbc19755c78981b7dab3a6f824b4d3e65177495fb6c692b",
+    "runs": "32 runs, 54,536 steps, 1,267 implications, 0 faults, app-term hash adc6237d854b0b72669eed9dccf7a0f7452d6d276faf5f273b23fd64145f2072"
+  },
+  "independent_checks": [
+    "Fetched public GLP commit 6aa56024131526f9bbbc0e36a35f2ebc144af85d and inspected no_adult, guardian_stays, Children term and scene/test source.",
+    "Fetched public GLP commit 8955592371da88d0eaa6e7d50a55e314c0622c01 and verified Children .seen identifier correction.",
+    "Fetched public GLP merge 380b931c4a95e585f248d8bd2375f2878524a365 and verified cited plural and syntax/tool changes are in its changed-file set.",
+    "Fetched public papers branch tip and CSSN PDF blob. The binary artifact does not prove exact SGLP 38b9b086 source.",
+    "Checked report scope and retained published status table at 43 reports, 116 findings, 10 unanswered."
+  ],
+  "execution_limits": [
+    "No Dart, scene runner, app_term.py, 146-test suite, Lean build, private repository build or 32-run reproduction executed."
+  ],
+  "verdict": {
+    "paper": "open",
+    "code_and_runs": "partial",
+    "closed_findings": [],
+    "notes": "G1/#361 retains source-level correction evidence. #232 remains partial. #233/#234 and browser work remain open or partial."
+  },
+  "links": {
+    "pr375": "https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229178391",
+    "pr385": "https://github.com/udi-shapiro/Grassroots-Audit/pull/385",
+    "report": "https://github.com/udi-shapiro/Grassroots-Audit/blob/main/papers/CSSN.pdf.md",
+    "review": "https://github.com/udi-shapiro/Grassroots-Audit/blob/main/papers/.review-files/2026-12-30-cssn-375-followup/review.md",
+    "verdict": "https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229446451"
+  }
+}
