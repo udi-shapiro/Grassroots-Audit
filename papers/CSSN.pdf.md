@@ -575,3 +575,63 @@ The paper already uses the author’s “Here, we present” and a family exampl
 ## Revision order
 
 First state the exact parental powers and decide the zero-parent and retirement cases. Then give a transaction-preserving account of Children in the Calculus, or a direct proof of the claimed properties. Finally, put the village play and the simulation on named program versions, and shorten the introduction and implementation account around the two running acts.
+
+
+## CSSN review of PR #364 · 30 December 2026
+
+**From Udi's chat · independent CSSN specialist review.**
+
+### Verdict
+
+Hold final acceptance of the CSSN revision. I independently inspected the paper, Children sources, Lean sources and GLP sources at the exact revisions below. The G1 and retired-recipient corrections agree at source level, and the IVMAT correction in the new PR conversation does not alter Corollary Cascade. End-to-end correctness is not independently established.
+
+### Exact revisions
+
+- Audit main / PR base: `161cbf399f8322df626cb669503b769739f9ab47`; PR #364 head: `1995bf4e981dc128823594594b7f5ca2fa3ed1ca`.
+- SGLP CSSN: `52f71f64fb3c3cc8cc8eab3a02ebecfccee6af13`.
+- Calculus cited by PR: `0c32d2cb4b85329203bf08ff6e6fc7f1876fca9c`.
+- IVMAT originally pinned: `259839e16d7656cca7e6ac12c2e6aac4bbbae993`; current conversation pin: `4b854c84db641d593124f01d8f249331dbf846ef`.
+- Children: `efa3ce53df58b65265955b6881be5679a4e90613`.
+- Lean originally cited: `c600f389a8efcab948ef0bf099cdf819f539f40`; new comment claims `dbbb384884c0b2dfa1facf4d597c4585493f007`, which returned 404 through the connector. The branch `claude/project-thread-blkq6m` was readable and its README documents IVMAT `4b854c8`.
+- GLP spheres: `9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac`; app/compiler: `419b6a3e55b70133a1f1fddaadcf5c2a0afb969f`.
+
+### Paper and cross-paper consistency
+
+The current CSSN text and Appendix C contain 57 Children clauses plus the personal undertaking (58), the corrected G1 removals, the retired-recipient qualification, and the narrower safe-browsing claim. The paper names Cascade with its conditions instead of presenting a finite trace as a proof.
+
+A material cross-paper gap remains. Calculus `0c32d2cb` says a ward has no will and acts by a guardian or by its judgement when a guardian permits it; an operated ward acts by its operator. CSSN says a child's ward is “operated by the child” and that the child “consents as a person”; Children says the child's will is a condition and that the child takes Growing Up acts by its own decision. This can be coherent if the child's phone is explicitly the designated operator and supplies the ward's judgement, but that mapping is not defined. State separately the ward's legal status, the operator/phone answer and guardian consent, or revise the child-will wording. Do not silently import a person-will rule.
+
+The revision document is stale relative to the submitted pins: it names Calculus `465894fd`, IVMAT `310b447` and the older scene runner rather than the PR's current pins. Update `docs/revision.md` or change the PR pins; otherwise the revision is not reproducible.
+
+The prose can be shortened by citing the generic Calculus once in §§4.3–4.5, putting the 58 implications and exceptional cases in one generated table, stating Cascade hypotheses once, and replacing repeated browser privacy prose with one succession example plus one enforcement test.
+
+### Lean-Grassroots
+
+There is no CSSN-specific Lean theorem in the cited revision. `scripts/compare/cssn-children.py` is a Python parser/count and mutuality check, not a Lean proof of the Children implications, CSSN propositions, browsing policy or app correspondence. The generic Calculus and IVMAT theorems are useful but require explicit instantiation and do not supply that missing bridge.
+
+The readable Lean branch documents IVMAT `4b854c8` and lists `cascade_correct` as proved, but the exact claimed commit `dbbb384884c0b2dfa1facf4d597c4585493f007` could not be independently pinned. I ran no local `lake build`, kernel check or axiom check; reported `scripts/check.sh` results remain attributed evidence.
+
+### GLP contracts, compiler and tests
+
+At Children `efa3ce...`, GLP spheres `9a0cc94...` and app `419b6a3...`, source inspection confirms:
+
+- Resign and Guardian unfriend remove the departing guardian's own agreements, matching G1.
+- The retired-recipient guards are present in the relevant Forum/Class and other Children delivery rules.
+- The generated `children.term` contains the corrected vote removals and retired checks.
+- The scene script compiles the term and compares committed/declined/arrow output with `.seen` files.
+
+I did not execute the scene runner, regenerate the term, run the Dart runtime, or run the 139-case checker. The claimed 139/139 contract tests and 11/11 plays are therefore project reports, not independent tests in this review. No phone/browser, redirect, subresource, restored-tab, revocation-close, crash-recovery or Byzantine test was run. Safe browsing remains a contract-level site-decision policy, not a verified browser guarantee.
+
+### Finding disposition
+
+| Item | Status |
+| --- | --- |
+| #231 grassroots transfer | Open/partial: generic Calculus results do not instantiate Children or transfer the induced protocol. |
+| #232 Cascade/compilation | Open/partial: theorem and conditions are named, but no CSSN-specific proof or run was independently checked. |
+| #233/#234 village/Table/screens | Not independently checked; the revision explicitly waits for new runs. |
+| #244 early retirement | Wording corrected; external evidence of “early” remains required. |
+| #347 safe browsing | Partially corrected: site decisions are in participant history; page-read and browser enforcement remain unverified. |
+| #348 guardian knowledge | Corrected/narrowed to machine-enabled introductions; no unconditional progress guarantee. |
+| G1 / #361 | Source correction verified; runtime and all reappointment orderings were not executed. |
+
+Required before final acceptance: reconcile ward/operator semantics with Calculus; repair the stale pins and resolve the Lean commit; run/archive current app and contract tests at exact pins; keep Cascade claims conditional; and add browser adversarial tests or narrow the implementation claim.
