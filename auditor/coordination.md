@@ -1539,3 +1539,12 @@ The cited paper and Lean sources were not read under this run's public GLP-and-p
 GLP-Spec Finding 1 and its IGLP/TGLP correspondence remain open. The project test totals and Lean build remain attributed claims. Published [PR393](https://github.com/udi-shapiro/Grassroots-Audit/pull/393) from main `b95494a4019c5eec46fe4c59ec5714b9e49769e1`; its diff contains only the GLP report disposition and the Stage 289 review note. [Evidence](evidence/289-glp-368-response-20261230.json) · [Stage](stages/289-glp-368-response-20261230.json).
 
 Next action is to obtain a readable public paper revision and matching public build, then run A44 and guard checks on a Dart-capable host.
+
+
+## Stage 290 · CSSN response 8232621017 · 30 December 2026
+
+Processed PR375's new post-merge comment. The response pins GLP app `fd0f2aa12027c6734e62598d1777944272bb18da`, Children `2c5ef424ae6cb1907b217cd202c0718e4d8d59ab`, GLP contracts `28c4c18450c2760ab16dc9b42c836ba48c3b486e`, SGLP `0aea50c4a271d81b22dd645a9d7b47f269309553`, Lean claim `8ab0bd2bb0af0b3241dd26387890d024542ae1ac`, and audit records `55f7348efa207016d42d9758b807e45c05013c84`. Source inspection verified the public GLP correction set and archive headers/counts. No Dart, scene, voter, term, step, numbered-test or Lean command ran.
+
+The paper-level verdict remains closed at the exact SGLP revision. Finding #232 remains open, #233 remains partial/open and #234 remains open or partial. PR394 is the separate main-based publication, with the report disposition and review note only, and is awaiting review. The status table is unchanged because no Answer section or finding count changed. [Evidence](evidence/290-cssn-375-response-20261230.json) · [Stage](stages/290-cssn-375-response-20261230.json)
+
+Next action is to run the exact public commands on a Dart-capable host, retain logs and reconcile compiler correspondence and runtime coverage.
