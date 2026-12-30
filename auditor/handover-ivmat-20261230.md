@@ -7,3 +7,12 @@ The response supersedes earlier IVMAT pins. The paper pin `96d8479`, Calculus `5
 Paper disposition remains open because the exact IVMAT manuscript and formal correspondence are outside the public GLP papers branch used for this audit. Code and runs remain partial. No finding was independently closed. Audit PR387 publishes the report update and is open pending review.
 
 Next action is to run the public checks on a Dart-capable host and inspect a public manuscript/formal correspondence if published.
+
+
+## Stage 286 · 30 December 2026
+
+PR365 comment 8231302340 replaces the earlier IVMAT response at live PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The paper remains open at public-source audit scope because the exact IVMAT manuscript and formal correspondence are outside the public GLP papers branch. Public GLP source at `94c8fa299` was inspected, including the step checker, platform tests and pragma test. The compare from `7e3139642` changes only Auction, Stays and Websites terms. Archived contract output at audit commit `5f97dcd1` has 104 rows, with 94 prefix-0 rows and 10 unavailable/non-compiling classifications. No command ran in this audit run. Code and runs remain partial, with project-reported Lean and test totals retained as attributed evidence. No finding was independently closed.
+
+Publication PR390 is open from a main-based branch at head `219937d65be192284dc67c915a93a690eabeb617`; its diff contains only the report update and review note. [Evidence](evidence/286-ivmat-365-followup-20261230.json) · [Stage](stages/286-ivmat-365-followup-20261230.json) · [PR390](https://github.com/udi-shapiro/Grassroots-Audit/pull/390)
+
+Next action is execution on a Dart-capable host and review of public manuscript/formal correspondence and compiler correspondence.
