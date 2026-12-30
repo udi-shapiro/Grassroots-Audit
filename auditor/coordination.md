@@ -1505,3 +1505,14 @@ Public GLP source at `94c8fa299f5cc17d5c1d356fb84246320797aced` was inspected. T
 Published [PR390](https://github.com/udi-shapiro/Grassroots-Audit/pull/390) from a main-based branch. Its diff contains only the VMAT report update and review note. [Evidence](evidence/286-ivmat-365-followup-20261230.json) · [Stage](stages/286-ivmat-365-followup-20261230.json)
 
 Next action is to execute the pinned public checks on a Dart-capable host, inspect Lean at the supplied pin if available, and reconcile compiler correspondence and remaining app coverage.
+
+
+## Stage 287 · IVMAT PR365 correspondence re-review · 30 December 2026 UTC
+
+Processed PR365 comment [8231681558](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8231681558) at live head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The response reports private-repository inspection and local executions. Those results remain attributed under the public GLP source boundary.
+
+Public GLP source at `94c8fa299f5cc17d5c1d356fb84246320797aced` was inspected. The compiler, agent goal, merge, refusal handling and network test leave correspondence concerns around Propose binding equivalence, fair merge service, finite-state bridging and sender/receiver conventions. No command ran. The implementation-correspondence scope is reopened without rewriting prior finding history, and no existing finding was independently closed.
+
+Published [PR391](https://github.com/udi-shapiro/Grassroots-Audit/pull/391) from a main-based branch. Its diff contains only the VMAT report update and review note. [Evidence](evidence/287-ivmat-365-rereview-20261230.json) · [Stage](stages/287-ivmat-365-rereview-20261230.json)
+
+Next action is to obtain public-source-compatible answers or reproductions for the four concerns and execute the pinned GLP checks on a Dart-capable host.
