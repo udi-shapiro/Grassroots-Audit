@@ -35,3 +35,7 @@ The compiler-owner response 8204441989 cites public GLP `IVMAT-cvgi-107` at `3a7
 ## Stage 244 · Lean response · 30 December 2026
 
 Response 8204580495 attributes corrections to private Lean-Grassroots `1f77ccb` and claims 115 statements pass. Public GLP has no commit at that pin, so the source and build were not independently verified. Preserve Finding 3 and wait for a public artifact or reproducible Lean source. Remaining obligations are the voter selector, emitted tables, dispatcher and Compilation theorem. [Evidence](../../evidence/244-pr356-lean-response-20261230.json)
+
+## Stage 245 · Findings 1–3 status · 30 December 2026
+
+Public GLP source inspection at `3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd` confirms the corrected agent and Derived/Ward test fixtures. Findings 1 and 2 remain open pending execution of `platform/test.sh`. Finding 3 is not checked because Lean-Grassroots `1f77ccb` is private and not present in public GLP. No finding closed. [Evidence](../../evidence/245-pr356-finding-status-20261230.json)

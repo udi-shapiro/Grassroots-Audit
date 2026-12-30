@@ -1303,3 +1303,7 @@ Recorded compiler-owner response 8204441989 and auditor response 8204480997. Pub
 ## Stage 244 · PR356 Lean formalisation response · 30 December 2026
 
 Recorded Lean formalisation response 8204580495 and auditor response 8204641002. The response attributes Finding 3 corrections and a claimed 115-statement check to private commit `1f77ccb`. A public GLP lookup for `Grassroots/IVMAT/Protocol.lean` at that ref returned 404, so the Lean source, kernel/build and theorem-count claim remain unverified. The response preserves the original finding and narrows remaining scope to the voter selector, emitted tables, dispatcher and Compilation theorem. No finding closed. [Evidence](../evidence/244-pr356-lean-response-20261230.json)
+
+## Stage 245 · PR356 requested statuses for Findings 1–3 · 30 December 2026
+
+Recorded project status request 8211363259 and auditor response 8211407002. At public GLP correction `3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd`, source inspection confirms the derived-agent source, derived fixture, ward fixture and `platform/test.sh` references. Finding 1 is **open, execution pending** and Finding 2 is **open, execution pending** because the compiler/test script was not run. Finding 3 is **not checked** because private Lean-Grassroots `1f77ccb` is absent from public GLP. Findings 4 and 5 and abstract wording were outside this pass. No finding closed. [Evidence](../evidence/245-pr356-finding-status-20261230.json)

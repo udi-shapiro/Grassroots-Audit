@@ -340,3 +340,7 @@ Stage 243 records response 8204441989 and auditor response 8204480997. Public GL
 # PR356 Lean formalisation response — 30 December 2026
 
 Stage 244 records project response 8204580495 and auditor boundary comment 8204641002. The cited Lean-Grassroots commit `1f77ccb` is private and is absent from public GLP, where the attempted `Grassroots/IVMAT/Protocol.lean` lookup returned 404. The claimed 115-statement proof check is therefore preserved as a project claim, without independent verification. Finding 3 remains open with voter-selector, emitted-table, dispatcher and Compilation-theorem follow-up. [Stage 244](../../stages/244-pr356-lean-response-20261230.json) · [Evidence](../../evidence/244-pr356-lean-response-20261230.json)
+
+# PR356 requested statuses for Findings 1–3 — 30 December 2026
+
+Stage 245 records project status request 8211363259 and auditor response 8211407002. Public GLP correction `3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd` exposes the corrected agent, Derived and Ward fixtures, and `platform/test.sh` invocations. Findings 1 and 2 are open with execution pending. Finding 3 is not checked because private Lean-Grassroots `1f77ccb` is unavailable at the public GLP boundary. [Stage 245](../../stages/245-pr356-finding-status-20261230.json) · [Evidence](../../evidence/245-pr356-finding-status-20261230.json)

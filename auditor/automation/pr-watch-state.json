@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T05:43:00Z",
-  "active_run": {
-    "delivery_id": "bd0b310a-0413-11f2-96ba-5db4d411266e",
-    "started_at": "2026-12-30T05:43:00Z",
-    "owner": "Grassroots GPT auditor",
-    "event_type": "issue_comment",
-    "pr_number": 356
-  },
+  "updated_at": "2026-12-30T05:44:09Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8172,13 +8166,13 @@
       "state": "open",
       "merged_at": null,
       "merge_commit_sha": null,
-      "updated_at": "2026-12-30T00:23:00Z",
-      "comment_cursor": 8204641002,
+      "updated_at": "2026-12-30T05:44:09Z",
+      "comment_cursor": 8211407002,
       "review_cursor": null,
       "discussion_version": {
         "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
         "state": "open",
-        "comments": 6,
+        "comments": 8,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -8187,20 +8181,23 @@
           8204441989,
           8204480997,
           8204580495,
-          8204641002
+          8204641002,
+          8211363259,
+          8211407002
         ],
         "review_ids": [],
         "comment_versions": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T00:23:00Z",
-        "observed_at": "2026-12-30T00:23:00Z"
+        "latest_item_at": "2026-12-30T05:44:09Z",
+        "observed_at": "2026-12-30T05:44:09Z"
       },
       "delivery_ids": [
         "ed40fb0c-03dc-11f2-8e40-834245cf8a07",
         "fc6b177c-03e4-11f2-9005-bd002f5fb76c",
         "1ddd9352-03e6-11f2-91a7-77c7e33b2d25",
-        "f2f15fb0-03e6-11f2-81a8-d7fe401501b6"
+        "f2f15fb0-03e6-11f2-81a8-d7fe401501b6",
+        "bd0b310a-0413-11f2-96ba-5db4d411266e"
       ],
       "own_publication": true,
       "own_merge": false,
@@ -8225,14 +8222,21 @@
         "derived_term_blob": "18e5a4ddcfce42c6d5b5d3c3864ad5a674eba3b9",
         "ward_term_blob": "60b610f7c34d56c7af95524f7c8d01976db1e110",
         "lean_project_claim": "1f77ccb",
-        "lean_public_path_attempt": "404: no commit found in EShapiro2/GLP"
+        "lean_public_path_attempt": "404: no commit found in EShapiro2/GLP",
+        "public_glp_correction_full": "3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd",
+        "public_agent_path": "programs/vglp/cva/platform/agent.glp.txt",
+        "public_test_path": "programs/vglp/cva/platform/test.sh",
+        "public_derived_fixture": "programs/tests/vglp/cvgi/derived.term",
+        "public_ward_fixture": "programs/tests/vglp/cvgi/ward.term",
+        "public_lean_path_attempt": "404: no commit found in EShapiro2/GLP"
       },
-      "notes": "Recorded Lean formalisation response 8204580495 and auditor response 8204641002. The response attributes Finding 3 corrections and a 115-statement check to private Lean-Grassroots commit 1f77ccb. Public GLP lookup for Grassroots/IVMAT/Protocol.lean at that ref returned 404, so the Lean source, kernel/build and theorem-count claim remain unverified. Finding 3 is preserved with remaining voter-selector, emitted-table, dispatcher and Compilation-theorem scope. No finding closed.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/244-pr356-lean-response-20261230.json",
+      "notes": "Recorded project status request 8211363259 and auditor status response 8211407002. At public GLP correction 3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd, source inspection confirms the derived-agent source, derived fixture, ward fixture and platform/test.sh references. Findings 1 and 2 remain open with execution pending because the compiler/test script was not run. Finding 3 is not checked because private Lean-Grassroots 1f77ccb is unavailable in public GLP. Findings 4 and 5 and abstract wording were outside this pass. No finding closed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/245-pr356-finding-status-20261230.json",
       "own_comment_ids": [
         8204314377,
         8204480997,
-        8204641002
+        8204641002,
+        8211407002
       ]
     }
   ],

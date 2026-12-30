@@ -1,0 +1,75 @@
+{
+  "stage": 245,
+  "created_at": "2026-12-30T05:44:09Z",
+  "event": {
+    "delivery_id": "bd0b310a-0413-11f2-96ba-5db4d411266e",
+    "action": "created",
+    "event_type": "issue_comment",
+    "pr_number": 356,
+    "comment_id": 8211363259,
+    "actor_login": "EShapiro2",
+    "author_login": "udi-shapiro"
+  },
+  "pr": {
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/356",
+    "head_sha": "3abff72f77973cf2366043cc6eebf3702706f0ea",
+    "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "state": "open"
+  },
+  "requested_scope": [
+    "Finding 1",
+    "Finding 2",
+    "Finding 3"
+  ],
+  "source_pins": {
+    "glp_public_correction": "3a7eea5ff0b2fa3ae6d0bf4ba837063dd96648bd",
+    "glp_agent": "programs/vglp/cva/platform/agent.glp.txt",
+    "glp_test": "programs/vglp/cva/platform/test.sh",
+    "glp_derived_fixture": "programs/tests/vglp/cvgi/derived.term",
+    "glp_ward_fixture": "programs/tests/vglp/cvgi/ward.term",
+    "lean_project_claim": "1f77ccb",
+    "lean_public_path_attempt": "404: No commit found in EShapiro2/GLP"
+  },
+  "inspection": [
+    "Fetched the current PR356 discussion and the status request 8211363259.",
+    "Inspected the public corrected agent source. It declares derived and not-derived literal forms.",
+    "Inspected derived.term and ward.term fixtures and platform/test.sh. The script invokes the Derived and Ward cases and checks expected output."
+  ],
+  "statuses": {
+    "finding_1": {
+      "status": "open",
+      "reason": "Public correction and fixture are source-inspectable, but the compiler/test script was not executed in the authorized environment.",
+      "missing": "Executed pinned test run with output."
+    },
+    "finding_2": {
+      "status": "open",
+      "reason": "Public Ward fixture and test invocation are source-inspectable, but the compiler/test script was not executed in the authorized environment.",
+      "missing": "Executed pinned test run with output."
+    },
+    "finding_3": {
+      "status": "not checked",
+      "reason": "The cited Lean-Grassroots commit is private and absent from public GLP.",
+      "missing": "Public/versioned Lean artifact or authorized accessible source."
+    }
+  },
+  "not_executed": [
+    "GLP compiler and platform/test.sh.",
+    "Private Lean source, kernel/build and 115-statement check."
+  ],
+  "disposition": [
+    "Preserved original finding identifiers and the dated project response.",
+    "No finding closed.",
+    "Findings 4 and 5 and abstract wording were outside this pass."
+  ],
+  "next_action": "If a public GLP correction checkout is available in an execution-capable environment, run the pinned platform/test.sh and record output. Obtain public or authorized Lean source before reassessing Finding 3.",
+  "evidence_type": "finding-status-and-source-inspection",
+  "independent_verification": {
+    "finding_1": false,
+    "finding_2": false,
+    "finding_3": false
+  },
+  "limitations": [
+    "Source inspection does not establish that the generated programs execute without faults.",
+    "The private Lean source is unavailable through the authorized public GLP connection."
+  ]
+}
