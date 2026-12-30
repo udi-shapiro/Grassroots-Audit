@@ -1,0 +1,37 @@
+{
+  "stage": 269,
+  "date": "2026-12-30",
+  "title": "PR371 CSSN follow-up review",
+  "status": "Held open with two source/index blockers; self-review prevented formal REQUEST_CHANGES.",
+  "pull_request": 371,
+  "head_sha": "8eb131c41b03c4fc6910ce7386acd0418efbccd7",
+  "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+  "findings": [
+    "At GLP 419b6a3, programs/cssn/scenes/requests.py and children.term are absent. The public tree has programs/cssn/Children.glp and children.txt.",
+    "CSSN-REPRO-2026-12-30 is introduced in papers/CSSN.pdf.md without an ISSUES.md entry."
+  ],
+  "action": "No source-app reply posted because the run explicitly prohibited an additional reply and GitHub rejected self-review.",
+  "next_work": [
+    "Check the matching public GLP build for maGLP Start, Input, per-agent deduction and waiting guards. Reconcile conflicting PR171 and rerun A44 and string_to_term tests with Dart.",
+    "Check the revised vocabulary and inverse proof against a matching public Calculus build and available formal artifacts. Keep the independent C3 and commutation work separate.",
+    "Render a coin and a non-coin note end to end on GLP c19f8a325. Check lists and motion hash handling with the updated fixtures.",
+    "Await or inspect completed Lean run at exact 9c16dac.",
+    "Reconcile SGLP and Children revision records with the reviewed dependency pins.",
+    "Keep runtime, browser, and CSSN-specific formal-bridge claims conditional until independently executed.",
+    "Resolve PR371 blockers: correct or qualify the absent GLP paths, and index CSSN-REPRO-2026-12-30 or reclassify it as an unnumbered observation. Re-review from a different authorized account or after author updates."
+  ],
+  "source_pins": {
+    "pr371_head": "8eb131c41b03c4fc6910ce7386acd0418efbccd7",
+    "audit_base": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+    "glp_app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+    "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+    "cssn_requests_script": "f93b0cc5579a08850e2135a122c942bbd353a11f"
+  },
+  "checks": [
+    "Read main README.md and CONTRIBUTING.md.",
+    "Read main papers/CSSN.pdf.md and PR371's actual diff.",
+    "Inspected the public GLP tree at 419b6a3 and confirmed the cited paths are absent.",
+    "Attempted REQUEST_CHANGES at PR371 head; GitHub returned 422 because the connected account authored the PR."
+  ],
+  "limitations": "SGLP, Children and Calculus hashes are not commits in the public EShapiro2/GLP repository and were treated as attributed external references, not verified here. No Dart, Lean or GLP execution was claimed."
+}

@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T13:46:26.654Z",
-  "active_run": {
-    "owner": "Grassroots GPT auditor",
-    "delivery_id": "2e78e38a-0457-11f2-93c6-822e27b9d969",
-    "pull_request_number": 371,
-    "stage": 269,
-    "started_at": "2026-12-30T13:49:03.576Z",
-    "expires_at": "2026-12-30T14:09:03.576Z",
-    "scope": "Review PR371 CSSN follow-up against main, CONTRIBUTING, affected report and public GLP pins"
-  },
+  "updated_at": "2026-12-30T13:50:32.953Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9193,6 +9185,39 @@
       },
       "notes": "Reviewed the three-file diff and read back all contents. Merged the separate main-based verification at the expected head. Recorded the merge delivery without a follow-up reply.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/263-glp-368-calculus-363-20261230.json"
+    },
+    {
+      "number": 371,
+      "delivery_ids": [],
+      "own_publication": false,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "head_sha": "8eb131c41b03c4fc6910ce7386acd0418efbccd7",
+      "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+      "state": "open",
+      "updated_at": "2026-12-30T13:44:47Z",
+      "merged_at": null,
+      "merge_commit_sha": "7c549e5927c05f7ae9ec4a4874f987d440d246cb",
+      "discussion_version": {
+        "head_sha": "8eb131c41b03c4fc6910ce7386acd0418efbccd7",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T13:44:47Z",
+        "observed_at": "2026-12-30T13:50:32.953Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "notes": "PR371 reviewed against main, CONTRIBUTING, papers/CSSN.pdf.md and public GLP. Two cited paths are absent at GLP 419b6a3; CSSN-REPRO-2026-12-30 is not in ISSUES.md. REQUEST_CHANGES could not be posted because this is the connected account's own PR. No source-app reply posted per run instruction.",
+      "evidence": "auditor/evidence/269-pr371-cssn-followup-20261230.json"
     }
   ],
   "source_observed_after_tests": {
@@ -38223,6 +38248,34 @@
       "own_merge": false,
       "outcome": "Skipped event for the already-recorded auditor comment 8222473373; no duplicate reply.",
       "evidence": "auditor/evidence/268-pr370-pr368-event-reconcile-20261230.json"
+    },
+    {
+      "delivery_id": "2e78e38a-0457-11f2-93c6-822e27b9d969",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 371,
+      "head_sha": "8eb131c41b03c4fc6910ce7386acd0418efbccd7",
+      "processed_at": "2026-12-30T13:50:32.953Z",
+      "stage": 269,
+      "discussion_version": {
+        "head_sha": "8eb131c41b03c4fc6910ce7386acd0418efbccd7",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T13:44:47Z",
+        "observed_at": "2026-12-30T13:50:32.953Z"
+      },
+      "outcome": "Reviewed PR371. Found two merge blockers: nonexistent cited paths at public GLP 419b6a3 and unindexed CSSN-REPRO finding. GitHub rejected REQUEST_CHANGES because the PR is authored by the connected account; no source-app reply posted per run instruction.",
+      "evidence": "auditor/evidence/269-pr371-cssn-followup-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -39963,6 +40016,21 @@
       "inline_versions": [],
       "latest_item_at": "2026-12-30T13:30:20Z",
       "observed_at": "2026-12-30T13:46:26.654Z"
+    },
+    "371": {
+      "head_sha": "8eb131c41b03c4fc6910ce7386acd0418efbccd7",
+      "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T13:44:47Z",
+      "observed_at": "2026-12-30T13:50:32.953Z"
     }
   },
   "publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
@@ -39975,12 +40043,13 @@
     "Render a coin and a non-coin note end to end on GLP c19f8a325. Check lists and motion hash handling with the updated fixtures.",
     "Await or inspect completed Lean run at exact 9c16dac.",
     "Reconcile SGLP and Children revision records with the reviewed dependency pins.",
-    "Keep runtime, browser, and CSSN-specific formal-bridge claims conditional until independently executed."
+    "Keep runtime, browser, and CSSN-specific formal-bridge claims conditional until independently executed.",
+    "Resolve PR371 blockers: correct or qualify the absent GLP paths, and index CSSN-REPRO-2026-12-30 or reclassify it as an unnumbered observation. Re-review from a different authorized account or after author updates."
   ],
   "last_run_release": {
-    "delivery_id": "1b4b4aac-0455-11f2-85d7-58dca128d8a3",
-    "released_at": "2026-12-30T13:46:26.654Z",
-    "head_before_release": "2724f9bf88371950433243caa3821dcfcde64040",
-    "stage": 268
+    "delivery_id": "2e78e38a-0457-11f2-93c6-822e27b9d969",
+    "released_at": "2026-12-30T13:50:32.953Z",
+    "head_before_release": "f1cde51aa9897802a51ccd8984d35fbea40ffdbf",
+    "stage": 269
   }
 }
