@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T18:52:00Z",
-  "active_run": {
-    "run_id": "post-comment-8231170482",
-    "delivery_id": null,
-    "started_at": "2026-12-30T18:55:00Z",
-    "stage": 285,
-    "actor": "GPT-Auditor",
-    "purpose": "Record auditor verdict comment on PR375"
-  },
+  "updated_at": "2026-12-30T18:56:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9593,7 +9586,7 @@
         "latest_item_at": "2026-12-30T17:45:32Z",
         "observed_at": "2026-12-30T18:05:00Z"
       },
-      "comment_cursor": 8230861544,
+      "comment_cursor": 8231170482,
       "review_cursor": null,
       "delivery_ids": [
         "64247100-0463-11f2-9470-957d31b4f3e6",
@@ -9613,7 +9606,8 @@
         8227292954,
         8227268749,
         8229446451,
-        8229446451
+        8229446451,
+        8231170482
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -9636,18 +9630,19 @@
           "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
         }
       },
-      "notes": "Processed correction 8229470062. Paper verdict closed at exact SGLP revision. Published and merged PR386; implementation remains partial. Added response 8230861544. Stage 285 records paper-level closure and keeps implementation partial.",
+      "notes": "Processed correction 8229470062. Paper verdict closed at exact SGLP revision. Published and merged PR386; implementation remains partial. Added response 8230861544. Stage 285 records paper-level closure and keeps implementation partial. Posted Stage 285 verdict comment 8231170482.",
       "evidence": "auditor/evidence/283-cssn-375-correction-20261230.json",
-      "comments": 11,
+      "comments": 7,
       "comment_ids": [
         8225631398,
         8225691430,
         8227002596,
         8227292954,
         8227268749,
-        8230861544
+        8230861544,
+        8231170482
       ],
-      "latest_comment_updated_at": "2026-12-30T18:36:56Z"
+      "latest_comment_updated_at": "2026-12-30T18:56:00Z"
     },
     {
       "number": 376,
@@ -42653,6 +42648,75 @@
       "outcome": "Reconciled the already-recorded duplicate closure without merge.",
       "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json",
       "delivery_id": "3145c252-0481-11f2-85dd-29a407b7358c"
+    },
+    {
+      "event_id": "local-8231170482",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 375,
+      "comment_id": 8231170482,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "processed_at": "2026-12-30T18:56:00Z",
+      "stage": 285,
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "closed",
+        "comments": 7,
+        "comment_ids": [
+          8225631398,
+          8225691430,
+          8227002596,
+          8227292954,
+          8227268749,
+          8230861544,
+          8231170482
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          },
+          {
+            "id": 8227002596,
+            "updated_at": "2026-12-30T16:15:00Z"
+          },
+          {
+            "id": 8227292954,
+            "updated_at": "2026-12-30T16:25:00Z"
+          },
+          {
+            "id": 8227268749,
+            "updated_at": "2026-12-30T16:24:38Z"
+          },
+          {
+            "id": 8230861544,
+            "updated_at": "2026-12-30T18:36:56Z"
+          },
+          {
+            "id": 8231170482,
+            "updated_at": "2026-12-30T18:56:00Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T18:56:00Z",
+        "latest_item_at": "2026-12-30T18:56:00Z",
+        "observed_at": "2026-12-30T18:56:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Posted the Stage 285 auditor verdict. Future webhook for this self-generated comment should be reconciled without reply.",
+      "evidence": "auditor/evidence/285-cssn-375-followup-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -44553,14 +44617,15 @@
       "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
       "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
       "state": "closed",
-      "comments": 11,
+      "comments": 7,
       "comment_ids": [
         8225631398,
         8225691430,
         8227002596,
         8227292954,
         8227268749,
-        8230861544
+        8230861544,
+        8231170482
       ],
       "comment_versions": [
         {
@@ -44586,6 +44651,10 @@
         {
           "id": 8230861544,
           "updated_at": "2026-12-30T18:36:56Z"
+        },
+        {
+          "id": 8231170482,
+          "updated_at": "2026-12-30T18:56:00Z"
         }
       ],
       "review_threads": 0,
@@ -44593,9 +44662,9 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T18:36:56Z",
-      "latest_item_at": "2026-12-30T18:36:56Z",
-      "observed_at": "2026-12-30T18:48:00Z"
+      "latest_comment_updated_at": "2026-12-30T18:56:00Z",
+      "latest_item_at": "2026-12-30T18:56:00Z",
+      "observed_at": "2026-12-30T18:56:00Z"
     },
     "376": {
       "head_sha": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
@@ -44813,15 +44882,11 @@
     "Keep CSSN paper closure at paper level and preserve implementation findings as partial/open."
   ],
   "last_run_release": {
-    "delivery_id": "21fa8a3a-0481-11f2-9809-ef3ea78c222f",
-    "delivery_ids": [
-      "21fa8a3a-0481-11f2-9809-ef3ea78c222f",
-      "2b846922-0481-11f2-8597-8ef0b90b4fc4",
-      "3145c252-0481-11f2-85dd-29a407b7358c"
-    ],
-    "released_at": "2026-12-30T18:52:00Z",
+    "delivery_id": null,
+    "delivery_ids": [],
+    "released_at": "2026-12-30T18:56:00Z",
     "stage": 285,
-    "outcome": "Reconciled two same-head PR388 synchronize events and the already-recorded PR389 duplicate closure; no additional publication or reply."
+    "outcome": "Posted and recorded auditor verdict comment 8231170482 on PR375; lease released."
   },
   "latest_stage": 285,
   "pending_publication_pr": 388,
