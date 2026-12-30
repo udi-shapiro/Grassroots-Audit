@@ -1,0 +1,23 @@
+{
+  "stage": 274,
+  "title": "PR365 IVMAT reply and public GLP 1188c491 source inspection",
+  "date": "2026-12-30",
+  "trigger_delivery": "e978b376-0458-11f2-9256-728c0d62867c",
+  "pr365": {
+    "head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "supplied_comment": 8223164021,
+    "new_reply": 8223838859,
+    "auditor_comment": 8223944374,
+    "outcome": "Public GLP commit 1188c491 source-inspected. It includes cancel grammar/handling and repeated-groundness guards. No tests or private repositories were accessed. Stays fixture and formal/pass-count claims remain attributed and unverified."
+  },
+  "source_pins": {
+    "glp_public": "1188c49155b398b85229deb67114e8332a001c06",
+    "prior_glp_public": "019fddb534a94252d7f19a0f20c38a9752671fba"
+  },
+  "evidence": "auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json",
+  "next_work": [
+    "Pin the public Stays test change separately if needed.",
+    "Run public GLP tests when the environment is available.",
+    "Preserve unverified status for private IVMAT/Calculus/Lean claims."
+  ]
+}
