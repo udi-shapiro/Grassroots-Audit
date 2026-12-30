@@ -1,0 +1,66 @@
+{
+  "stage": 276,
+  "date": "2026-12-30",
+  "title": "PR363 updated verdict and PR374 opening",
+  "branch": "GPT-Auditor",
+  "trigger": {
+    "delivery_id": "5efe297c-045f-11f2-81f9-bc01cedc10d1",
+    "event_type": "pull_request",
+    "action": "opened",
+    "pull_request_number": 374
+  },
+  "related_comment_event": {
+    "delivery_id": "680f1242-045f-11f2-85c1-50371ab7929e",
+    "pull_request_number": 363,
+    "comment_id": 8224450107
+  },
+  "source_pins": {
+    "pr363_head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "pr363_base": "161cbf399f8322df626cb669503b769739f9ab47",
+    "pr374_head": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+    "pr374_base": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+    "pr374_review_blob": "e14af03502da682c3066cdbb0a35a21c378a581f",
+    "pr374_cases_blob": "3b2053f088eb93aa1d96a45b5426282b165244fe",
+    "pr374_link_blob": "4d434e42761e09e2c771a1dac355be483bf16319",
+    "pr374_pdf_blob": "5b843377f1edb06867c51007390c744f26de4b3c",
+    "public_glp": [
+      "c0240647f6ec2643aa1920794ae591f69332df85",
+      "07d6ae4c30e5a1078df1e83a21c7d646f6e98e4a",
+      "662eef0ee4b6139161f45cc2280339a5e4bda7af",
+      "cc69a3427ebd55954d5b8d67436b378d55515073"
+    ]
+  },
+  "review_record": {
+    "auditor_comment_url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8224541726",
+    "pr374_url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/374",
+    "status": "partial",
+    "disposition": "1-3 and 5 closed in submitted scope; 4, 7, 11, 14 partial; 6, 8, 9 and 12 closed within stated scope; 10 pending approved PDF; 13 closed for W7 but partial for proof change; 15-16 open."
+  },
+  "execution": {
+    "ran_by_auditor": false,
+    "checks": [],
+    "claims_separate": true,
+    "limitation": "cases.py, link.py, gcsas.py, tests.py, syntax.py --test, Dart and Lean were not run in this environment."
+  },
+  "outcome": {
+    "processed_event": "PR374 opening treated as own/main-based publication event after source inspection.",
+    "duplicate_reply": "none",
+    "findings_closed": [],
+    "findings_reopened": [],
+    "unresolved": [
+      "4",
+      "7",
+      "10",
+      "11",
+      "14",
+      "15",
+      "16"
+    ],
+    "next_work": [
+      "Independently review PR374 and run public checks when available.",
+      "Keep private formal and CI claims attributed.",
+      "Retain the Directory and Auction decisions and approved-PDF dependency."
+    ]
+  },
+  "evidence": "auditor/evidence/276-pr363-pr374-followup-20261230.json"
+}
