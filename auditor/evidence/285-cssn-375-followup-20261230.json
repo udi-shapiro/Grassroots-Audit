@@ -1,0 +1,61 @@
+{
+  "stage": 285,
+  "date": "2026-12-30",
+  "title": "CSSN PR375 follow-up response 8230861544",
+  "event": {
+    "delivery_id": "fe10e106-047f-11f2-8466-04592566c147",
+    "pr": 375,
+    "comment_id": 8230861544,
+    "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "state": "merged"
+  },
+  "publication": {
+    "pr": null,
+    "head": null,
+    "base": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "status": "to be opened"
+  },
+  "disposition": {
+    "paper": "closed at paper level; exact SGLP file comparison shows only the claimed Children sentence changed",
+    "code_runs": "partial; public GLP source and archived outputs inspected, no runtime or Lean command executed by auditor",
+    "findings": "#232 remains open for independently executed compiler correspondence and runtime; #233 remains partial for archived traces and app evidence; no new finding independently closed"
+  },
+  "source_pins": {
+    "sglp_old": "38b9b086fcf026ce4d84c0637294e2ab84e0a9a5",
+    "sglp_new": "0aea50c4a271d81b22dd645a9d7b47f269309553",
+    "sglp_file_blob_old": "7be46a562c12713c857bbabbdc9ff716c3d8578d",
+    "sglp_file_blob_new": "12028c0e0fa5f24e187b77b0312af0ab5569aa6b",
+    "children": "2c5ef424ae6cb1907b217cd202c0718e4d8d59ab",
+    "glp_old": "6aa56024131526f9bbbc0e36a35f2ebc144af85d",
+    "glp_new": "52e1b319446145e61bf2d0de4b9334698e9ae202",
+    "glp_term_old_blob": "045f54bf57c7839bb2a406d93ac29e8d3ae2a66f",
+    "glp_term_new_blob": "cef644c6ececa42c8c5d5b251c17d9df690279ed",
+    "glp_scene_script_blob": "0f0be6eb3e9437837489aa504368f9f9a131e425",
+    "archived_outputs": "6608b6433dee593499566b141be56d4a57951de2"
+  },
+  "inspected_public_files": {
+    "SGLP/sections/artefact-pragmas-cssn.tex@38b9": "7be46a562c12713c857bbabbdc9ff716c3d8578d",
+    "SGLP/sections/artefact-pragmas-cssn.tex@0aea": "12028c0e0fa5f24e187b77b0312af0ab5569aa6b",
+    "GLP/programs/cssn/scenes/test.sh@52e1": "0f0be6eb3e9437837489aa504368f9f9a131e425",
+    "GLP/programs/tests/vglp/cvgi/children.term@6aa5": "045f54bf57c7839bb2a406d93ac29e8d3ae2a66f",
+    "GLP/programs/tests/vglp/cvgi/children.term@52e1": "cef644c6ececa42c8c5d5b251c17d9df690279ed"
+  },
+  "independent_checks": [
+    "Fetched SGLP exact file at both pins and compared all 60 lines. Exactly line 2 changed from 'Children: those Alice is a guardian of.' to 'Children: Alice is a guardian of Wendy.'. No other line in that file changed.",
+    "Fetched public GLP scene runner at 52e1 and confirmed it compiles children.term, enumerates scenes by default, compares committed/declined/arrow output against .seen and fails on a mismatch.",
+    "Compared public GLP children.term at 6aa5 and 52e1. The files are not byte-identical. Three line positions differ, including a changed digital-acquaintance interface phrase and an added texts block, so the response's claim that only the first line is the same does not establish semantic identity of the complete term."
+  ],
+  "executed_checks": [],
+  "project_claims": {
+    "lean": "sh scripts/check.sh exit 0, 231 statements, output 27dc6f5b5dff14ee9ec546ba754ed6a52caf4b6f, hash 594dd4...",
+    "app_term": "tools/app_term.py ... --check reports hash d6b2b07c864ca95cd816b5cc6bdaa5a5da75f077adeb1a884649e3183792f48a",
+    "runs": "19 plays, 153 tests, voters, 24 contracts, and 54,536 steps report zero faults; outputs at archived audit pin 6608b643...",
+    "childhood": "retired-child mute guard reportedly corrected at Children 2c5ef42"
+  },
+  "limits": [
+    "No Dart, GLP, app_term.py, checks-w7.py, steps.sh, Lean build or 32-run reproduction executed in this audit run.",
+    "The Children repository and Lean repository were not required for this source-bound audit and were not independently inspected here.",
+    "The archived output branch is project evidence. It does not become an auditor-executed run."
+  ],
+  "next_action": "Run the exact current public GLP term, scene, voter and step checks on a Dart-capable host, then reconcile compiler correspondence for #232 and trace/runtime coverage for #233."
+}
