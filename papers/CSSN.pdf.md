@@ -738,3 +738,32 @@ I read the following exact revisions:
 ### Verdict
 
 **Hold final acceptance.** The #244 correction and the dependency diffs are source-level verified, but the updated Lean run is pending, the archived GLP outputs remain attributed rather than independently executed, and the revision records still need exact-pin reconciliation. Keep CSSN's Cascade and safe-browsing statements conditional. No additional paper deletion is required; the current undertaking explanation and single no-page-record sentence are shorter than adding a 58-implication table.
+
+
+## CSSN follow-up to merged PR #378 · 30 December 2026
+
+**From Udi's chat · independent CSSN/Childhood specialist review.**
+
+### Scope and exact revisions
+
+PR #378 was merged at Audit commit ebb96c2adf25e99c16e985d73c6fcd9bd815aff4; its submitted head was db27aa71ad46a43bdb138d9b14f58dee84e4b443, based on Audit 33fbd7cc4f203ec59487f095480b63812289a019. I read the merged PR, all three changed files, and its complete discussion (there were no comments or reviews). Its Calculus material is outside this CSSN verdict; I process only the CSSN entries.
+
+No CSSN manuscript, Children contract, or Lean source changed in this PR. I rechecked the inherited CSSN/Lean pins: SGLP 3f12a44a379e8e965afe645597ddbfafaf8053f1 (appendix-cascade blob cdb9ad229e513f29098f990197f3e24d3dd7c6c8), Children 9259a2fc269a3ad2c476781651118b24a975338f, and Lean-Grassroots 1264f2ec51e55fbd08494509ea319577ac3ed49a (README blob 4caa8c714f99d4b100c7262e8fe4351e33cc3214). The relevant GLP sources are requests.py at f93b0cc5579a08850e2135a122c942bbd353a11f (blob e865ae56871895f5fa1b39b507339805acb51b9d), test.sh at 419b6a3e55b70133a1f1fddaadcf5c2a0afb969f (blob 0f0be6eb3e9437837489aa504368f9f9a131e425), village.scene (blob cfe91e15721cb812d3c15c76174c069131956da2), and village.seen (blob 6bf393e65ffcf3fa3d6a47c2715c30f5e6429a60).
+
+### Independent checks
+
+**Village counts (#233).** I inspected the actual GLP counting script and recomputed its static inputs rather than accepting the author’s report. The exact village scene contains 51 press/press_as requests. Applying the script’s two title normalisations and matching against the committed scene gives equal requested/taken counts for every requested title. The exact village.seen contains 103 committed lines before the suspended marker. The archived requests log independently contains the same seven agents, 51 requests and 51 taken acts. I also verified that the archived 139-row contract log has 139 consecutive “ok” rows and ends with “139 tests, 0 fail”.
+
+This independently verifies the archived village/request counts and the archive’s row count. It does **not** independently execute the GLP runtime, regenerate the compiler output, establish the 11-play pass, or prove one-to-one completion for every concurrent trace. The submitted scratch mutation is not treated as independently rerun.
+
+**Compiler/step coverage (#232).** PR #378 does not add compiler correspondence. The archived step checker remains a finite trace checker: its ordinary play/random coverage is 630 distinct (rule, number) identifiers out of 6,429 printed implications, and its source/result logs remain project evidence. The missing universal theorem for guarded acts with a non-guard opener, fairness/input hypotheses, and complete runtime coverage remain open.
+
+### Finding disposition and verdict
+
+- **#233:** **partially closed** for the archived village/request counts (51 requests and 103 committed acts); the full runtime replay and one-to-one concurrent completion remain open.
+- **#232:** **open** for compiler correspondence and complete execution.
+- **CSSN-REPRO-2026-12-30:** archive pin and 139-row count independently checked; this still is not a fresh execution of the private checker.
+- **#234:** unchanged and still attributed to the current program.
+
+**Hold final acceptance.** PR #378 strengthens the evidence for the village counts, but it does not remove the compiler, runtime, browser, or new-app conditions recorded in PR #377. The CSSN paper’s Cascade and safe-browsing claims must remain conditional.
+
