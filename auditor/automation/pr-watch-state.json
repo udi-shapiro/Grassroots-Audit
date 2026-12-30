@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T20:06:00Z",
-  "active_run": {
-    "delivery_id": "08f39d9e-0489-11f2-87ed-593a00284b04",
-    "event_type": "issue_comment",
-    "pull_request_number": 368,
-    "comment_id": 8232521614,
-    "stage": 290,
-    "started_at": "2026-12-30T20:06:00Z",
-    "lease_expires_at": "2026-12-30T20:36:00Z"
-  },
+  "updated_at": "2026-12-30T20:07:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9299,7 +9291,8 @@
       "delivery_ids": [
         "27250db6-0452-11f2-85b9-d55bee0cade8",
         "397907da-0455-11f2-9820-8a48091c6b95",
-        "3ae5e268-0488-11f2-9a87-527bf2dec3c1"
+        "3ae5e268-0488-11f2-9a87-527bf2dec3c1",
+        "08f39d9e-0489-11f2-87ed-593a00284b04"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -44837,6 +44830,55 @@
       "own_merge": false,
       "outcome": "Recorded auditor Stage 290 verdict. Future webhook is reconciled without a reply loop.",
       "evidence": "auditor/evidence/290-cssn-375-response-20261230.json"
+    },
+    {
+      "event_id": "08f39d9e-0489-11f2-87ed-593a00284b04",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 368,
+      "comment_id": 8232521614,
+      "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+      "processed_at": "2026-12-30T20:07:00Z",
+      "stage": 290,
+      "discussion_version": {
+        "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+        "base_sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
+        "state": "open",
+        "comments": 3,
+        "comment_ids": [
+          8222473373,
+          8232375980,
+          8232521614
+        ],
+        "comment_versions": [
+          {
+            "id": 8222473373,
+            "updated_at": "2026-12-30T13:30:47Z"
+          },
+          {
+            "id": 8232375980,
+            "updated_at": "2026-12-30T19:35:54Z"
+          },
+          {
+            "id": 8232521614,
+            "updated_at": "2026-12-30T19:52:11Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T19:52:11Z",
+        "latest_item_at": "2026-12-30T19:52:11Z",
+        "observed_at": "2026-12-30T19:54:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Skipped duplicate webhook for already-recorded auditor comment at the same head and discussion version. No reply or publication action.",
+      "delivery_id": "08f39d9e-0489-11f2-87ed-593a00284b04"
     }
   ],
   "source_observed_after_event": {
@@ -47138,10 +47180,10 @@
   "evidence_latest": "auditor/evidence/290-cssn-375-response-20261230.json",
   "next_work": "Review PR394. Then execute exact public term, scene, voter and step commands on a Dart-capable host, retain logs and reconcile compiler correspondence for CSSN #232 and trace/runtime coverage for #233/#234.",
   "last_run_release": {
-    "event_id": "local-8232791280",
-    "released_at": "2026-12-30T20:00:00Z",
+    "event_id": "08f39d9e-0489-11f2-87ed-593a00284b04",
+    "released_at": "2026-12-30T20:07:00Z",
     "stage": 290,
-    "outcome": "Recorded Stage 290 CSSN verdict and reconciled self-generated PR394 opening event. Lease released."
+    "outcome": "Reconciled duplicate PR368 comment webhook at recorded cursor 8232521614 and released the lease."
   },
   "latest_stage": 290,
   "pending_publication_pr": 394,
