@@ -1,1 +1,65 @@
-{}
+{
+  "stage": 279,
+  "date": "2026-12-30T16:30:00Z",
+  "main": "dbae6ad4d6037b2b031275c707c0cd40cbb4336f",
+  "lease": {
+    "run_id": "cssn-375-2f6b76f8-046c-11f2-9103-b0cc028a3a91",
+    "branch": "GPT-Auditor"
+  },
+  "events": [
+    {
+      "delivery_id": "2f6b76f8-046c-11f2-9103-b0cc028a3a91",
+      "pr": 375,
+      "comment_id": 8227002596,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "outcome": "new CSSN T25 response processed"
+    },
+    {
+      "delivery_id": "9240d0ec-046d-11f2-9241-735359450b2e",
+      "pr": 382,
+      "head_sha": "5a34cabe2c47def0e04023b21b2551b79f4d4a24",
+      "merge_sha": "dbae6ad4d6037b2b031275c707c0cd40cbb4336f",
+      "outcome": "own publication merged; event reconciled"
+    },
+    {
+      "delivery_id": "6f7b83fe-046d-11f2-9c9d-aa3a4d3b20f3",
+      "pr": 381,
+      "head_sha": "8d94ad99fb5da34afc29bc31a2076a684cd3837e",
+      "comment_id": 8227386744,
+      "outcome": "new overlapping publication inspected; left intact for reconciliation"
+    }
+  ],
+  "source_pins": {
+    "cssn_project_response": "8227002596",
+    "glp_guardians": "12e96e094974946af785a9ca2b66862a42f85974",
+    "glp_spheres": "e3b7282394bfbfb97811742ae74a516e23dda1ae",
+    "glp_app": "ba8fb90fa7006de65de741043c57436fb105d1a2",
+    "glp_step_checker": "068d9d23331b71b1bd9b715f48a5217037f93f5b",
+    "audit_main_before": "e2ea5caefa8b0a670a7ba578f8d761bc2718fe13",
+    "audit_pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "audit_pr381_head": "8d94ad99fb5da34afc29bc31a2076a684cd3837e",
+    "audit_pr382_merge": "dbae6ad4d6037b2b031275c707c0cd40cbb4336f"
+  },
+  "checks": {
+    "executed": [
+      "static inspection of public GLP correction diffs",
+      "static inspection of guardian_stays.scene and guardian_stays.seen",
+      "verified programs/cssn/scenes/test.sh default scene selection",
+      "independent arithmetic reconciliation of four submitted step-log totals"
+    ],
+    "not_executed": [
+      "Dart runtime",
+      "scene runner",
+      "step checker",
+      "146 tests",
+      "Lean build",
+      "private Children/SGLP/Lean builds"
+    ],
+    "project_claims": [
+      "18/17/8/5 archived runs with zero faults",
+      "Lean source/build and Childhood corrections"
+    ]
+  },
+  "disposition": "Public correction and log arithmetic verified at source/log scope. No finding independently closed. #232 remains open or partial for compiler/runtime correspondence; #233/#234 and browser/formal/private-paper claims remain pending or attributed. PR381 is non-mergeable after overlapping PR382 merge and remains intact.",
+  "next_action": "Reconcile PR381 against merged PR382, preserve its pin/count discrepancy if retained, then rerun public Children inputs, scene, voter and step checks on a Dart-capable host."
+}
