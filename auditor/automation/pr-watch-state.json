@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T20:24:00Z",
-  "active_run": {
-    "delivery_id": "bed38bcc-048b-11f2-86ad-a637951e8127",
-    "event_type": "issue_comment",
-    "pull_request_number": 365,
-    "comment_id": 8233007347,
-    "stage": 291,
-    "started_at": "2026-12-30T20:24:00Z",
-    "lease_expires_at": "2026-12-30T20:54:00Z"
-  },
+  "updated_at": "2026-12-30T20:25:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8788,7 +8780,8 @@
         "5b806846-0482-11f2-83d5-1cbeb06cbf7a",
         "67812552-0484-11f2-9111-c3e035fcaf36",
         "d33f396e-0484-11f2-868f-b3d1659ef420",
-        "5529a500-0489-11f2-88b9-4fdaa686cad2"
+        "5529a500-0489-11f2-88b9-4fdaa686cad2",
+        "bed38bcc-048b-11f2-86ad-a637951e8127"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -45223,6 +45216,120 @@
       "own_merge": false,
       "outcome": "Recorded auditor Stage 291 verdict. Future webhook is reconciled without a reply loop.",
       "evidence": "auditor/evidence/291-ivmat-365-response-20261230.json"
+    },
+    {
+      "event_id": "bed38bcc-048b-11f2-86ad-a637951e8127",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 365,
+      "comment_id": 8233007347,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "processed_at": "2026-12-30T20:25:00Z",
+      "stage": 291,
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 16,
+        "comment_ids": [
+          8221773342,
+          8222389803,
+          8223005968,
+          8223164021,
+          8223838859,
+          8223944374,
+          8225298690,
+          8225701960,
+          8230155689,
+          8230306333,
+          8231302340,
+          8231501231,
+          8231681558,
+          8231759143,
+          8232574764,
+          8233007347
+        ],
+        "comment_versions": [
+          {
+            "id": 8221773342,
+            "updated_at": "2026-12-30T13:03:57Z"
+          },
+          {
+            "id": 8222389803,
+            "updated_at": "2026-12-30T13:27:31Z"
+          },
+          {
+            "id": 8223005968,
+            "updated_at": "2026-12-30T13:51:13Z"
+          },
+          {
+            "id": 8223164021,
+            "updated_at": "2026-12-30T13:57:11Z"
+          },
+          {
+            "id": 8223838859,
+            "updated_at": "2026-12-30T14:21:55Z"
+          },
+          {
+            "id": 8223944374,
+            "updated_at": "2026-12-30T14:25:36Z"
+          },
+          {
+            "id": 8225298690,
+            "updated_at": "2026-12-30T15:13:30Z"
+          },
+          {
+            "id": 8225701960,
+            "updated_at": "2026-12-30T15:27:56Z"
+          },
+          {
+            "id": 8230155689,
+            "updated_at": "2026-12-30T18:11:21Z"
+          },
+          {
+            "id": 8230306333,
+            "updated_at": "2026-12-30T18:18:00Z"
+          },
+          {
+            "id": 8231302340,
+            "updated_at": "2026-12-30T18:53:51Z"
+          },
+          {
+            "id": 8231501231,
+            "updated_at": "2026-12-30T19:01:30Z"
+          },
+          {
+            "id": 8231681558,
+            "updated_at": "2026-12-30T19:08:30Z"
+          },
+          {
+            "id": 8231759143,
+            "updated_at": "2026-12-30T19:11:31Z"
+          },
+          {
+            "id": 8232574764,
+            "updated_at": "2026-12-30T19:43:47Z"
+          },
+          {
+            "id": 8233007347,
+            "updated_at": "2026-12-30T20:18:00Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T20:18:00Z",
+        "latest_item_at": "2026-12-30T20:18:00Z",
+        "observed_at": "2026-12-30T20:20:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Skipped duplicate webhook for already-recorded auditor verdict at same head and discussion version. No reply or publication action.",
+      "delivery_id": "bed38bcc-048b-11f2-86ad-a637951e8127"
     }
   ],
   "source_observed_after_event": {
@@ -47549,10 +47656,10 @@
   "evidence_latest": "auditor/evidence/291-ivmat-365-response-20261230.json",
   "next_work": "Review PR396. Then obtain permitted IVMAT paper/Lean correspondence evidence and execute pinned public GLP checks on a Dart-capable host.",
   "last_run_release": {
-    "event_id": "local-8233007347",
-    "released_at": "2026-12-30T20:20:00Z",
+    "event_id": "bed38bcc-048b-11f2-86ad-a637951e8127",
+    "released_at": "2026-12-30T20:25:00Z",
     "stage": 291,
-    "outcome": "Recorded Stage 291 IVMAT verdict and reconciled self-generated PR396 opening event. Lease released."
+    "outcome": "Reconciled duplicate PR365 verdict webhook at recorded cursor 8233007347 and released the lease."
   },
   "latest_stage": 291,
   "pending_publication_pr": 396,
