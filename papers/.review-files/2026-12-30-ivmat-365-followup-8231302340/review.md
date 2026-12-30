@@ -2,7 +2,7 @@
 
 ## Event and scope
 
-This review processes PR365 comment 8231302340 at merged PR head `454e2ee2f75bb2b5d66f7b763de2f57c3294c767`. The paper pin remains `96d8479866e382fea4cf69fafed0fec904566ec7`. The response adds public GLP pins for the contracts, maGLP paper and implementation, plus attributed Lean evidence.
+This review processes PR365 comment 8231302340 at live PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The paper pin remains `96d8479866e382fea4cf69fafed0fec904566ec7`. The response adds public GLP pins for the contracts, maGLP paper and implementation, plus attributed Lean evidence.
 
 ## Paper
 
