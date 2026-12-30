@@ -1,0 +1,42 @@
+{
+  "stage": 291,
+  "project": "IVMAT",
+  "processed_pr": 365,
+  "processed_comment_id": 8232574764,
+  "processed_at": "2026-12-30T19:43:47Z",
+  "source_pins": {
+    "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "ivmat_claim": "b88a99559897d45481699c02a84b77078865c596",
+    "calculus_claim": "568615b4ad0d224be47e68ca2c63593b654215d9",
+    "lean_claim": "70dd980913cbef11711c8636b441d919744537e3",
+    "glp_app": "e2b710fc523fa69eb6940651193234cd5132e4cb",
+    "audit_records": "d930ad52c32bc2029ef3f67f354510632eb6c9da"
+  },
+  "project_claims": {
+    "app_tests": "13 test.sh and app_test.sh checks",
+    "steps": "11 test contracts, 21 runs, 4614 steps; Digital Children script 2175 steps; 0 faults",
+    "lean": "234 statements, whole check reported pass"
+  },
+  "independent_checks": {
+    "source_inspection": true,
+    "archive_headers": true,
+    "commands_executed": [],
+    "auditor_execution": false,
+    "limitations": [
+      "IVMAT, Calculus and Lean repositories not readable under authorized public GLP boundary",
+      "No Dart, GLP, app, step, random, contract or Lean command ran"
+    ]
+  },
+  "findings": {
+    "propose_binding": "open",
+    "fair_merge": "open",
+    "delivery_sender": "open at correspondence scope",
+    "late_no": "partial",
+    "destination": "source-level evidence, independent closure unchanged",
+    "phrase_ordering": "open",
+    "paper": "open at public-source audit scope",
+    "code_runs": "partial"
+  },
+  "outcome": "Published separate main-based audit PR396 and posted verdict comment 8233007347."
+}
