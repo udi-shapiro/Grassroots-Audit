@@ -1,31 +1,27 @@
-# CSSN follow-up review · PR 375 response 8229178391
+# CSSN PR375 follow-up · response 8230861544
 
-Date: 30 December 2026 UTC
-Audit repository head used for publication: main after PR 384 merge 2ff8e858a748e5185e71e1d69620cf58f9029a5c.
-Project response: https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229178391
+## Scope and pins
 
-## Scope
+This review processes the dated project response on merged PR375. The exact SGLP CSSN artefact file was fetched at `38b9b086fcf026ce4d84c0637294e2ab84e0a9a5` and `0aea50c4a271d81b22dd645a9d7b47f269309553`. Public GLP source was fetched at `6aa56024131526f9bbbc0e36a35f2ebc144af85d` and `52e1b319446145e61bf2d0de4b9334698e9ae202`. The archived outputs cited by the response are at Audit commit `6608b6433dee593499566b141be56d4a57951de2`.
 
-This review records the new EShapiro2 response and independently checks only the authorized public EShapiro2/GLP repository and its papers branch. The claimed SGLP, Children and Lean repositories are retained as attributed project sources. No private project repository was required.
+## Independent checks
 
-## Public source inspection
+The two SGLP files have 60 lines each. Exactly line 2 differs, changing “Children: those Alice is a guardian of.” to “Children: Alice is a guardian of Wendy.” No other line in that file changed. The paper-level closure therefore stands.
 
-- GLP commit 6aa56024131526f9bbbc0e36a35f2ebc144af85d is resolvable. Its changed files include the new no_adult scene and seen output, guardian_stays.seen, programs/tests/vglp/cvgi/children.term and test/run_all_tests.sh.
-- At that pin, programs/cssn/scenes/test.sh compiles the cited term, lists every *.scene when invoked without an explicit name, runs scenes and compares each generated trace with its .seen file. guardian_stays.scene and guardian_stays.seen are present at the same pin. The commit diff adds no_adult.scene and no_adult.seen and adds the no_adult expected result to test/run_all_tests.sh.
-- GLP commit 8955592371da88d0eaa6e7d50a55e314c0622c01 is resolvable. It changes programs/tests/vglp/cvgi/children.seen from the older digital_children_52 identifiers to digital_children_51 identifiers.
-- GLP merge 380b931c4a95e585f248d8bd2375f2878524a365 is resolvable. Its changed-file list includes the plural test inputs and expected output, calculus/tools/gcsas.py, nameslines.py, syntax.py, toglp.py and the cited digital logic pragmas.
-- The public GLP papers branch resolves to commit 45e21fe185fd2801b15f89135b76b5b91836cab5. Its CSSN PDF blob is 7d9c01fa065b7b21cb9ce0ea1567b91430fa6455. The binary artifact is pinned for continuity but does not prove that it is the SGLP 38b9b086 revision.
+The public GLP scene runner at `52e1b319` compiles `children.term`, enumerates all scenes when no names are supplied, runs them, compares committed/declined/arrow output against the `.seen` files, and fails on a mismatch. The current `children.term` is not byte-identical to the earlier `6aa560241`: three line positions differ, including a changed digital-acquaintance interface phrase and an added texts block. The response’s comparison of only the first line does not establish semantic identity of the complete term.
 
-## Executed checks
+## Verdicts
 
-- Source inspection of the three public GLP commits and the cited files.
-- The published status table was checked against the report's scope. The append is outside every Answer section, so the existing 43-report, 116-finding, 10-unanswered table remains unchanged.
-- No Dart, scene runner, app_term.py, 146-test suite, Lean build, private repository build or 32-run reproduction was executed in this audit.
+**Paper at SGLP `0aea50c4`: closed at paper level.** The exact file comparison verifies the stated one-line manuscript correction.
 
-## Verdict
+**#232: open.** The compiler correspondence and current-term execution remain unverified here.
 
-Paper at SGLP 38b9b086 remains open because the exact paper source revision is not independently readable within the authorized public GLP material. The specific open statement concerns the revised Child add wording and the claim that a child cannot add an adult to a group.
+**#233: partial.** The archived traces and reported counts remain project evidence. The changed term and changed act ordering require execution of the current pinned inputs before final acceptance.
 
-Code and runs are partial. The public GLP source-level additions and corrected trace identifiers are verified. The project’s 231 Lean statements, app-term hash, 32-run totals and runtime results remain attributed. G1/#361 retains source-level correction evidence. #232 remains partial for compiler correspondence and independent execution. #233/#234 and browser work remain open or partial.
+**Code and runs: partial.** I found no source-level fault in the inspected scene procedure. I did not execute Dart, GLP, `app_term.py`, `checks-w7.py`, `steps.sh`, the Lean build, or the 32-run reproduction. The reported zero-fault results and hashes remain attributed.
 
-Next action: obtain a readable exact paper revision and rerun the public Children term, scene, voter and step checks on a Dart-capable host.
+The retirement-mute correction remains a project claim at Children `2c5ef42` because that project source was not needed for this public GLP source-bound run.
+
+## Next action
+
+Run the exact current public GLP term, scene, voter and step checks on a Dart-capable host. Reconcile the compiler correspondence for #232 and the trace/runtime coverage for #233 before final acceptance.
