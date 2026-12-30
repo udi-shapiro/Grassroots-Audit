@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T19:49:00Z",
-  "active_run": {
-    "owner": "Grassroots GPT auditor",
-    "event_ids": [
-      "ff9e31dc-0488-11f2-85ec-7ef801968073"
-    ],
-    "started_at": "2026-12-30T19:49:00Z",
-    "lease_until": "2026-12-30T20:04:00Z",
-    "stage": 289
-  },
+  "updated_at": "2026-12-30T19:50:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10495,6 +10487,45 @@
       "notes": "Stage 288 publication opened from a main-based branch; pending review.",
       "evidence": "auditor/evidence/288-cssn-375-response-20261230.json",
       "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/392"
+    },
+    {
+      "number": 393,
+      "head_sha": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T19:41:23Z",
+      "observed_at": "2026-12-30T19:50:00Z",
+      "updated_at": "2026-12-30T19:50:00Z",
+      "own_publication": true,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:41:23Z",
+        "observed_at": "2026-12-30T19:50:00Z"
+      },
+      "notes": "Self-generated publication event reconciled at recorded head; no additional action.",
+      "source_pins": {
+        "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "publication_head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6"
+      }
     }
   ],
   "source_observed_after_tests": {
@@ -44402,6 +44433,38 @@
       "outcome": "Processed replacement GLP response, inspected public code at the new pin, preserved project-attributed paper and Lean claims, and published PR393. Finding 1 remains open.",
       "evidence": "auditor/evidence/289-glp-368-response-20261230.json",
       "delivery_id": "3ae5e268-0488-11f2-9a87-527bf2dec3c1"
+    },
+    {
+      "event_id": "ff9e31dc-0488-11f2-85ec-7ef801968073",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 393,
+      "comment_id": null,
+      "head_sha": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
+      "processed_at": "2026-12-30T19:50:00Z",
+      "stage": 289,
+      "discussion_version": {
+        "head_sha": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:41:23Z",
+        "observed_at": "2026-12-30T19:50:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated PR393 opening event at the recorded publication head and discussion version. No reply or additional publication action.",
+      "evidence": "auditor/evidence/289-glp-368-response-20261230.json",
+      "delivery_id": "ff9e31dc-0488-11f2-85ec-7ef801968073"
     }
   ],
   "source_observed_after_event": {
@@ -46657,6 +46720,21 @@
       "inline_versions": [],
       "latest_item_at": "2026-12-30T19:23:01Z",
       "observed_at": "2026-12-30T19:24:00Z"
+    },
+    "393": {
+      "head_sha": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T19:41:23Z",
+      "observed_at": "2026-12-30T19:50:00Z"
     }
   },
   "publication_head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
@@ -46670,10 +46748,10 @@
     "Keep GLP-Spec Finding 1 and its IGLP/TGLP correspondence open until independent verification."
   ],
   "last_run_release": {
-    "event_id": "3ae5e268-0488-11f2-9a87-527bf2dec3c1",
-    "released_at": "2026-12-30T19:46:00Z",
+    "event_id": "ff9e31dc-0488-11f2-85ec-7ef801968073",
+    "released_at": "2026-12-30T19:50:00Z",
     "stage": 289,
-    "outcome": "Processed PR368 replacement response, published PR393, updated evidence and handovers, and released the lease."
+    "outcome": "Reconciled self-generated PR393 opening event at the recorded publication head. No additional action."
   },
   "latest_stage": 289,
   "pending_publication_pr": 393,
