@@ -1434,3 +1434,12 @@ Processed new CSSN T25 response 8227002596 on PR375 at head 454e2ee2f75bb2b5d66f
 Published and merged audit PR382 at head 5a34cabe2c47def0e04023b21b2551b79f4d4a24, merge dbae6ad4d6037b2b031275c707c0cd40cbb4336f, preserving the dated response and independent checks in papers/CSSN.pdf.md. Processed new PR381 at head 8d94ad99fb5da34afc29bc31a2076a684cd3837e. Its report addition is complementary and identifies a GLP sphere/app pin mismatch plus a 1,241-versus-743 archived coverage discrepancy. It overlaps the merged report edit and is currently non-mergeable, so the branch remains intact for reconciliation. Auditor comment 8227386744 records the disposition.
 
 [Stage](stages/279-cssn-375-followup-20261230.json) · [Evidence](evidence/279-cssn-375-followup-20261230.json) · [CSSN handover](handover-cssn-20261230.md) · [PR382](https://github.com/udi-shapiro/Grassroots-Audit/pull/382) · [PR381](https://github.com/udi-shapiro/Grassroots-Audit/pull/381)
+
+
+## Stage 280 · Calculus PR363 T33 response · 30 December 2026 UTC
+
+Processed new project response 8227503750 at PR363 head 37afa041f22582bfa0164517d8635155d6164f3c. Public GLP e1da192cf changed abstract and digital Signing pragmas to require person conditions matching the public Signing contract, and its spheres.py carries the cited Warded Groups guard entries. The reported 80/103 contract scan, 183-contract assumptions scan, 21 plays and Lean T3 result remain attributed. No gcsas.py, syntax.py, assumptions.py, plays or Lean build ran, and digital-paper/private repositories were not used as independent sources. Auditor verdict 8227642964 was posted beginning “From Udi's chat”.
+
+Published and merged audit PR383 at head 79429d7bf2a59652e6a88059edd87c4065a42e8c, merge d2660f94b50c7b49958ff64f26bafc95e67c515f, preserving the dated response in papers/Calculus.pdf.md. Signing is verified at source scope. Universal contract sweep, exact paper correspondence, generated output, Directory/Organisation/Auction items and formal results remain pending. No Calculus finding independently closed.
+
+[Stage](stages/280-calculus-363-followup-20261230.json) · [Evidence](evidence/280-calculus-363-followup-20261230.json) · [Calculus handover](handover-calculus-20261230.md) · [PR383](https://github.com/udi-shapiro/Grassroots-Audit/pull/383)
