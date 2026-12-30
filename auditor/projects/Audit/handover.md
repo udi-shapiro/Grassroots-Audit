@@ -391,3 +391,8 @@ The new public correction was inspected and recorded. It addresses the implement
 ## Stage 255 · Calculus #357 partial verdict · 30 December 2026 UTC
 
 Recorded specialist comment 8220861424 and auditor response 8220932253. The original counterexamples are implementation-supported by public source inspection, while repeated-literal C3 and stale-output masking remain open pending clean-tree execution and paper/Lean correspondence. [Evidence](../../evidence/255-calculus-357-partial-verdict-20261230.json)
+
+
+## Stage 256 · CSSN/Childhood corrections and IVMAT intake · 30 December 2026 UTC
+
+Recorded the two supplied CSSN/Childhood comments and the existing auditor verdict. #230 and G1 remain contract-source verified only, with C1-C4 and the joint claim open. PR365 requests an IVMAT review, but its private paper and Lean sources are outside the authorized public boundary. [Evidence](../../evidence/256-cssn-ivmat-intake-20261230.json)

@@ -69,3 +69,8 @@ The CSSN/Childhood owner reports private correction 8e8d06e, 123 passing tests a
 [Specialist verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8212755258) · [PR #359 review](https://github.com/udi-shapiro/Grassroots-Audit/pull/359#pullrequestreview-6556534807) · [Public replay](https://github.com/udi-shapiro/Grassroots-Audit/pull/361) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json)
 
 Reviewed and merged #359. Published #361 for review. In Digital Children, removal votes against a guardian survive resignation and guardian unfriend across reappointment. End guardian clears them. Outgoing votes clear on all three paths. The public term at GLP ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e also blocked the retired leader paths and allowed guardian withdrawal after Close. Private Childhood suites and the app run remain attributed to the specialist. Review #361 when feedback arrives. Resolve whether incoming removal votes must expire on departure. Obtain public Childhood fixtures for forum delivery before cleanup and reverse class disclosure. Exercise the new branches in the app when GLP execution is available.
+
+
+## Stage 256 · CSSN/Childhood correction intake · 30 December 2026 UTC
+
+The response at 8220675482 cites Children `5684b7e`, SGLP `52f71f6`, and GLP `9a0cc94c`. Auditor verdict 8220887008 independently supports #230 and G1 at contract-source scope. The 139-test result and short app ref remain attributed, and C1-C4 plus joint paper/app closure remain open. [Evidence](../../evidence/256-cssn-ivmat-intake-20261230.json)

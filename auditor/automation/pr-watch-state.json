@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T12:38:18.144Z",
+  "updated_at": "2026-12-30T12:40:24.525Z",
   "active_run": {
     "started_at": "2026-12-30T12:38:18.144Z",
     "delivery_id": "8f6652ea-044d-11f2-9d76-142b09db7ea5",
@@ -8073,21 +8073,23 @@
       "updated_at": "2026-12-30T06:49:02Z",
       "merged_at": "2026-12-29T22:11:11Z",
       "merge_commit_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
-      "comment_cursor": 8212755258,
+      "comment_cursor": 8220887008,
       "review_cursor": null,
-      "notes": "Recorded attributed response 8203261185 and auditor boundary comment 8203307618. Public GLP c2400604 exists but changes only Stays pragmas, not the claimed Childhood/Growing Up correction. The 123-observation run and private correction remain unverified. Publication remains merged; no finding closed. Specialist verdict 8212755258 incorporated through #359. See the public Digital Children checks in #361. Childhood retirement, disclosure and vote lifetime remain open.",
+      "notes": "Recorded attributed CSSN/Childhood response 8220675482 and existing limited auditor verdict 8220887008. Contract-source corrections for #230 and G1 are independently supported. Project-reported 139-test run and app short ref remain unrerun or incomplete. C1-C4 and joint CSSN/Childhood closure remain open.",
       "own_publication": true,
       "own_merge": true,
       "discussion_version": {
         "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
         "state": "closed",
-        "comments": 5,
+        "comments": 7,
         "comment_ids": [
           8202326419,
           8202714533,
           8203261185,
           8203307618,
-          8212755258
+          8212755258,
+          8220675482,
+          8220887008
         ],
         "comment_versions": [
           {
@@ -8109,6 +8111,14 @@
           {
             "id": 8212755258,
             "updated_at": "2026-12-30T06:49:02Z"
+          },
+          {
+            "id": 8220675482,
+            "updated_at": "2026-12-30T12:21:03Z"
+          },
+          {
+            "id": 8220887008,
+            "updated_at": "2026-12-30T12:29:35Z"
           }
         ],
         "reviews": 0,
@@ -8116,8 +8126,8 @@
         "review_threads": 0,
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T06:49:02Z",
-        "observed_at": "2026-12-30T06:57:43Z"
+        "latest_item_at": "2026-12-30T12:29:35Z",
+        "observed_at": "2026-12-30T12:40:24.525Z"
       },
       "delivery_ids": [
         "b38a5992-03d4-11f2-911a-de137c3bd043",
@@ -8144,13 +8154,18 @@
           "glp_papers": "b02660f0aaa161be8dc5e0fee79f3ddb199a4e03",
           "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
           "audit_main": "be08120fe201bf15f02c21756c4f864aae64c467"
-        }
+        },
+        "cssn_manuscript": "52f71f64fb3c3cc8cc8eab3a02ebecfccee6af13",
+        "childhood_manuscript": "efa3ce53df58b65265955b6881be5679a4e90613",
+        "children_contract_correction": "5684b7efccd0fa7e16f29096859672687de5f108",
+        "glp_children_test_head": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac"
       },
       "own_comment_ids": [
         8202714533,
-        8203307618
+        8203307618,
+        8220887008
       ],
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/256-cssn-ivmat-intake-20261230.json",
       "base_sha": "83368880e588e294d7198409d2503f497dc91943",
       "own_review_ids": []
     },
@@ -8566,20 +8581,29 @@
       "discussion_version": {
         "head_sha": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
         "state": "open",
-        "comments": 0,
-        "comment_ids": [],
-        "comment_versions": [],
+        "comments": 1,
+        "comment_ids": [
+          8220675757
+        ],
+        "comment_versions": [
+          {
+            "id": 8220675757,
+            "updated_at": "2026-12-30T12:21:04Z"
+          }
+        ],
         "reviews": 0,
         "review_ids": [],
         "review_threads": 0,
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": null,
-        "observed_at": "2026-12-30T06:57:43Z"
+        "latest_item_at": "2026-12-30T12:21:04Z",
+        "observed_at": "2026-12-30T12:40:24.525Z"
       },
-      "comment_cursor": null,
+      "comment_cursor": 8220675757,
       "review_cursor": null,
-      "delivery_ids": [],
+      "delivery_ids": [
+        "7bf1e2f8-044b-11f2-8693-37507cc6619d"
+      ],
       "own_publication": true,
       "own_merge": false,
       "own_comment_ids": [],
@@ -8595,8 +8619,8 @@
           "audit_main": "be08120fe201bf15f02c21756c4f864aae64c467"
         }
       },
-      "notes": "Own verification publication based on merged #359. Public G1 replay and controls for #230 and #348. Await review.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json"
+      "notes": "Recorded attributed duplicate G1 publication comment 8220675757. PR361 republishes the G1 evidence already recorded under PR354; no new finding closure or auditor reply.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/256-cssn-ivmat-intake-20261230.json"
     },
     {
       "number": 360,
@@ -8647,6 +8671,47 @@
         "lean_replacement": "98ddc8f21e9537429b3625d5a80f91bebacb9bf5"
       },
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/251-calculus-357-360-20261230.json"
+    },
+    {
+      "number": 365,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+      "state": "open",
+      "updated_at": "2026-12-30T12:35:55Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-30T12:40:24.525Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "8f6652ea-044d-11f2-9d76-142b09db7ea5"
+      ],
+      "own_publication": false,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_base": "161cbf399f8322df626cb669503b769739f9ab47",
+        "pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "glp_public_code": "ade590179a3993c2dd56cd8239841f20d277212f",
+        "glp_public_canonical_blob": "a37ae7ab3ceab032107bd39f7f1f560af908c37d",
+        "glp_public_program_compilation_blob": "b81493a4c02bb1573452c86509cf0e7d8eb40d67"
+      },
+      "notes": "Review request intake recorded. The audit diff is only papers/.requests/2026-12-30-IVMAT.md. Public GLP code at ade590179 is accessible for source inspection, while the cited IVMAT, Calculus, and Lean repositories are outside the authorized public boundary. The short GLP ref 2a42eb3 was not resolvable as a full commit SHA. No build or test was run.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/256-cssn-ivmat-intake-20261230.json"
     }
   ],
   "source_observed_after_tests": {
@@ -36665,6 +36730,136 @@
       "own_merge": false,
       "outcome": "Partial verdict recorded. Original counterexamples are implementation-supported by public source inspection; repeated-literal C3 and stale-output masking remain open.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/255-calculus-357-partial-verdict-20261230.json"
+    },
+    {
+      "delivery_id": "7bf4248c-044b-11f2-959a-3c0a2dc55ae1",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "pull_request_number": 354,
+      "comment_id": 8220675482,
+      "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+      "processed_at": "2026-12-30T12:40:24.525Z",
+      "stage": 256,
+      "discussion_version": {
+        "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
+        "state": "closed",
+        "comments": 7,
+        "comment_ids": [
+          8202326419,
+          8202714533,
+          8203261185,
+          8203307618,
+          8212755258,
+          8220675482,
+          8220887008
+        ],
+        "comment_versions": [
+          {
+            "id": 8202326419,
+            "updated_at": "2026-12-29T22:44:14Z"
+          },
+          {
+            "id": 8202714533,
+            "updated_at": "2026-12-29T23:00:51Z"
+          },
+          {
+            "id": 8203261185,
+            "updated_at": "2026-12-29T23:29:51Z"
+          },
+          {
+            "id": 8203307618,
+            "updated_at": "2026-12-29T23:26:08Z"
+          },
+          {
+            "id": 8212755258,
+            "updated_at": "2026-12-30T06:49:02Z"
+          },
+          {
+            "id": 8220675482,
+            "updated_at": "2026-12-30T12:21:03Z"
+          },
+          {
+            "id": 8220887008,
+            "updated_at": "2026-12-30T12:29:35Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_threads": 0,
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T12:29:35Z",
+        "observed_at": "2026-12-30T12:40:24.525Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Attributed CSSN/Childhood answer recorded. Limited contract-source verification exists in subsequent auditor comment 8220887008; no new reply posted.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/256-cssn-ivmat-intake-20261230.json"
+    },
+    {
+      "delivery_id": "7bf1e2f8-044b-11f2-8693-37507cc6619d",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "pull_request_number": 361,
+      "comment_id": 8220675757,
+      "head_sha": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
+      "processed_at": "2026-12-30T12:40:24.525Z",
+      "stage": 256,
+      "discussion_version": {
+        "head_sha": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8220675757
+        ],
+        "comment_versions": [
+          {
+            "id": 8220675757,
+            "updated_at": "2026-12-30T12:21:04Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_threads": 0,
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T12:21:04Z",
+        "observed_at": "2026-12-30T12:40:24.525Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Duplicate G1 publication recorded. No new finding closure or auditor reply.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/256-cssn-ivmat-intake-20261230.json"
+    },
+    {
+      "delivery_id": "8f6652ea-044d-11f2-9d76-142b09db7ea5",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "EShapiro2",
+      "pull_request_number": 365,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "processed_at": "2026-12-30T12:40:24.525Z",
+      "stage": 256,
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": null,
+        "observed_at": "2026-12-30T12:40:24.525Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "IVMAT review request intake recorded. Public GLP source is partially accessible; private paper and Lean repositories are not required or treated as verified.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/256-cssn-ivmat-intake-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -37984,13 +38179,15 @@
     "354": {
       "head_sha": "4266fc82fe864fda4d7cf60e0b0dc43b3fd5b93a",
       "state": "closed",
-      "comments": 5,
+      "comments": 7,
       "comment_ids": [
         8202326419,
         8202714533,
         8203261185,
         8203307618,
-        8212755258
+        8212755258,
+        8220675482,
+        8220887008
       ],
       "comment_versions": [
         {
@@ -38012,6 +38209,14 @@
         {
           "id": 8212755258,
           "updated_at": "2026-12-30T06:49:02Z"
+        },
+        {
+          "id": 8220675482,
+          "updated_at": "2026-12-30T12:21:03Z"
+        },
+        {
+          "id": 8220887008,
+          "updated_at": "2026-12-30T12:29:35Z"
         }
       ],
       "reviews": 0,
@@ -38019,8 +38224,8 @@
       "review_threads": 0,
       "review_versions": [],
       "inline_versions": [],
-      "latest_item_at": "2026-12-30T06:49:02Z",
-      "observed_at": "2026-12-30T06:57:43Z"
+      "latest_item_at": "2026-12-30T12:29:35Z",
+      "observed_at": "2026-12-30T12:40:24.525Z"
     },
     "357": {
       "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
@@ -38176,27 +38381,48 @@
     "361": {
       "head_sha": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
       "state": "open",
-      "comments": 0,
-      "comment_ids": [],
-      "comment_versions": [],
+      "comments": 1,
+      "comment_ids": [
+        8220675757
+      ],
+      "comment_versions": [
+        {
+          "id": 8220675757,
+          "updated_at": "2026-12-30T12:21:04Z"
+        }
+      ],
       "reviews": 0,
       "review_ids": [],
       "review_threads": 0,
       "review_versions": [],
       "inline_versions": [],
+      "latest_item_at": "2026-12-30T12:21:04Z",
+      "observed_at": "2026-12-30T12:40:24.525Z"
+    },
+    "365": {
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
       "latest_item_at": null,
-      "observed_at": "2026-12-30T06:57:43Z"
+      "observed_at": "2026-12-30T12:40:24.525Z"
     }
   },
   "publication_head": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
   "latest_publication_pr": 361,
   "latest_publication_head": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
-  "evidence_latest": "auditor/evidence/255-calculus-357-partial-verdict-20261230.json",
+  "evidence_latest": "auditor/evidence/256-cssn-ivmat-intake-20261230.json",
   "next_work": [
-    "Apply set-based introductory comparison and add the repeated-person-literal fixture, then rerun the clean public newname and twonames controls.",
-    "Invalidate selected generated schemas and origins before compilation, stop on compiler failure, and rerun the stale-output fixture on a clean tree.",
-    "Obtain an accessible Lean table-comparison artifact and rerun it against the corrected paper/Lean pins.",
-    "Keep Calculus #10 open until execution and table correspondence are independently verified."
+    "Keep CSSN #230 and G1 at contract-source verification only until full app SHA and independent replay are available. Keep C1-C4 and the joint CSSN/Childhood claim open.",
+    "Review PR365's public GLP source at ade590179 where accessible, while treating the private IVMAT, Calculus, and Lean materials as unavailable through the authorized boundary.",
+    "Do not infer IVMAT paper, Lean, or code closure from the request text or attributed 154/432 test claims.",
+    "Continue the pending Calculus #10 clean-tree and paper-table verification queue."
   ],
   "last_run_release": {
     "delivery_id": "88353370-044c-11f2-975b-85b5dca4f600",

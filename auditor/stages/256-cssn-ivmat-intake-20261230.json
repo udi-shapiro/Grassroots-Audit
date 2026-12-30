@@ -1,0 +1,30 @@
+{
+  "stage": 256,
+  "date": "2026-12-30",
+  "title": "CSSN/Childhood correction intake and IVMAT review request",
+  "status": "CSSN follow-up recorded; PR361 duplicate noted; PR365 open as an IVMAT review request with public-source scope limited",
+  "evidence": "auditor/evidence/256-cssn-ivmat-intake-20261230.json",
+  "summary": "Recorded supplied CSSN/Childhood comments 8220675482 and 8220675757, reconciled existing auditor verdict 8220887008, and processed PR365 opened at 9a82f9ab. No source-app reply was posted in this run. CSSN #230 and G1 remain contract-source verified only. IVMAT remains unreviewed for paper/Lean closure.",
+  "source_pins": {
+    "cssn_manuscript": "52f71f64fb3c3cc8cc8eab3a02ebecfccee6af13",
+    "childhood_manuscript": "efa3ce53df58b65265955b6881be5679a4e90613",
+    "children_contract_correction": "5684b7efccd0fa7e16f29096859672687de5f108",
+    "glp_children_test_head": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+    "ivmat_audit_pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "ivmat_glp_public_head": "ade590179a3993c2dd56cd8239841f20d277212f",
+    "glp_canonical_blob": "a37ae7ab3ceab032107bd39f7f1f560af908c37d",
+    "glp_program_compilation_blob": "b81493a4c02bb1573452c86509cf0e7d8eb40d67"
+  },
+  "findings": {
+    "cssn": "#230 and G1 contract-source corrections independently supported; full app and paper closure pending.",
+    "cssn_open": "C1-C4 and joint CSSN/Childhood correctness claim remain open.",
+    "ivmat": "No finding closed. Public GLP source partially inspected; private IVMAT/Calculus/Lean materials unavailable and not required.",
+    "ivmat_next": "Review public GLP files where possible and keep all paper/Lean/code claims attributed until independently reproducible."
+  },
+  "next_work": [
+    "Keep CSSN #230 and G1 at contract-source verification only until full app SHA and independent replay are available. Keep C1-C4 and the joint CSSN/Childhood claim open.",
+    "Review PR365's public GLP source at ade590179 where accessible, while treating the private IVMAT, Calculus, and Lean materials as unavailable through the authorized boundary.",
+    "Do not infer IVMAT paper, Lean, or code closure from the request text or attributed 154/432 test claims.",
+    "Continue the pending Calculus #10 clean-tree and paper-table verification queue."
+  ]
+}
