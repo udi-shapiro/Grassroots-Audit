@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T20:10:39.780Z",
-  "active_run": {
-    "run_id": "run-20261230-pr395-8232791280",
-    "started_at": "2026-12-30T20:10:39.780Z",
-    "owner": "GPT-Auditor",
-    "events": [
-      "8a34fab4-048a-11f2-9846-396b8e338557",
-      "8a7d7c58-048a-11f2-80c6-4116c7c03ca6"
-    ],
-    "expected_head": "732b570e86ff3d0bf8700e090734e7e8d31d8bcf"
-  },
+  "updated_at": "2026-12-30T20:11:24.222Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9730,7 +9721,8 @@
         "c070b41c-0483-11f2-954b-2db19c482c44",
         "79b9f04e-0486-11f2-80e1-479aae4c01f4",
         "e484cd6e-0480-11f2-8cf7-429778abe165",
-        "96333778-0489-11f2-9815-476d5ca04437"
+        "96333778-0489-11f2-9815-476d5ca04437",
+        "8a7d7c58-048a-11f2-80c6-4116c7c03ca6"
       ],
       "own_publication": false,
       "own_merge": true,
@@ -10676,6 +10668,43 @@
         "pr_head": "b9d6d4417ba195fdc6105736dbf09176de23a3d2"
       },
       "evidence": "auditor/evidence/291-ivmat-365-response-20261230.json"
+    },
+    {
+      "number": 395,
+      "head_sha": "980a93723bf0381668108fff3d404444ce80b2ac",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "updated_at": "2026-12-30T19:52:25Z",
+      "merged_at": null,
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "980a93723bf0381668108fff3d404444ce80b2ac",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:52:25Z",
+        "observed_at": "2026-12-30T20:11:24.222Z"
+      },
+      "delivery_ids": [
+        "8a34fab4-048a-11f2-9846-396b8e338557"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "notes": "Alternate self-generated CSSN publication for the same PR375 response as canonical PR394. Its detailed review adds no new project answer or independently executed check. Preserved open for review; no reply or merge action.",
+      "evidence": "auditor/evidence/290-cssn-375-response-20261230.json",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/395",
+      "source_pins": {
+        "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "pr_head": "980a93723bf0381668108fff3d404444ce80b2ac"
+      }
     }
   ],
   "source_observed_after_tests": {
@@ -45339,6 +45368,148 @@
       "own_merge": false,
       "outcome": "Skipped duplicate webhook for already-recorded auditor verdict at same head and discussion version. No reply or publication action.",
       "delivery_id": "bed38bcc-048b-11f2-86ad-a637951e8127"
+    },
+    {
+      "event_id": "8a34fab4-048a-11f2-9846-396b8e338557",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 395,
+      "comment_id": null,
+      "head_sha": "980a93723bf0381668108fff3d404444ce80b2ac",
+      "processed_at": "2026-12-30T20:11:24.222Z",
+      "stage": 291,
+      "discussion_version": {
+        "head_sha": "980a93723bf0381668108fff3d404444ce80b2ac",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:52:25Z",
+        "observed_at": "2026-12-30T20:11:24.222Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled alternate self-generated CSSN publication PR395 at its recorded head. It duplicates the canonical PR394 evidence for response 8232621017, so no reply or additional publication action.",
+      "evidence": "auditor/evidence/290-cssn-375-response-20261230.json",
+      "delivery_id": "8a34fab4-048a-11f2-9846-396b8e338557"
+    },
+    {
+      "event_id": "8a7d7c58-048a-11f2-80c6-4116c7c03ca6",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 375,
+      "comment_id": 8232791280,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "processed_at": "2026-12-30T20:11:24.222Z",
+      "stage": 291,
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "closed",
+        "comments": 15,
+        "comment_ids": [
+          8225631398,
+          8225691430,
+          8227002596,
+          8227268749,
+          8227292954,
+          8229178391,
+          8229446451,
+          8229470062,
+          8230861544,
+          8231031448,
+          8231170482,
+          8231561291,
+          8232057335,
+          8232621017,
+          8232791280
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          },
+          {
+            "id": 8227002596,
+            "updated_at": "2026-12-30T16:24:03Z"
+          },
+          {
+            "id": 8227268749,
+            "updated_at": "2026-12-30T16:24:38Z"
+          },
+          {
+            "id": 8227292954,
+            "updated_at": "2026-12-30T16:25:30Z"
+          },
+          {
+            "id": 8229178391,
+            "updated_at": "2026-12-30T18:14:31Z"
+          },
+          {
+            "id": 8229446451,
+            "updated_at": "2026-12-30T17:44:40Z"
+          },
+          {
+            "id": 8229470062,
+            "updated_at": "2026-12-30T17:45:32Z"
+          },
+          {
+            "id": 8230861544,
+            "updated_at": "2026-12-30T18:40:14Z"
+          },
+          {
+            "id": 8231031448,
+            "updated_at": "2026-12-30T18:43:23Z"
+          },
+          {
+            "id": 8231170482,
+            "updated_at": "2026-12-30T18:48:45Z"
+          },
+          {
+            "id": 8231561291,
+            "updated_at": "2026-12-30T19:03:51Z"
+          },
+          {
+            "id": 8232057335,
+            "updated_at": "2026-12-30T19:23:20Z"
+          },
+          {
+            "id": 8232621017,
+            "updated_at": "2026-12-30T19:45:37Z"
+          },
+          {
+            "id": 8232791280,
+            "updated_at": "2026-12-30T19:59:00Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T19:59:00Z",
+        "latest_item_at": "2026-12-30T19:59:00Z",
+        "observed_at": "2026-12-30T20:00:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Skipped duplicate webhook for the already-recorded auditor verdict at the same head and discussion version. No reply or publication action.",
+      "evidence": "auditor/evidence/290-cssn-375-response-20261230.json",
+      "delivery_id": "8a7d7c58-048a-11f2-80c6-4116c7c03ca6"
     }
   ],
   "source_observed_after_event": {
@@ -47665,10 +47836,10 @@
   "evidence_latest": "auditor/evidence/291-ivmat-365-response-20261230.json",
   "next_work": "Review PR396. Then obtain permitted IVMAT paper/Lean correspondence evidence and execute pinned public GLP checks on a Dart-capable host.",
   "last_run_release": {
-    "event_id": "bed38bcc-048b-11f2-86ad-a637951e8127",
-    "released_at": "2026-12-30T20:25:00Z",
+    "event_id": "8a7d7c58-048a-11f2-80c6-4116c7c03ca6",
+    "released_at": "2026-12-30T20:11:24.222Z",
     "stage": 291,
-    "outcome": "Reconciled duplicate PR365 verdict webhook at recorded cursor 8233007347 and released the lease."
+    "outcome": "Reconciled alternate PR395 opening and duplicate PR375 verdict webhook at recorded heads and discussion versions. No source mutation, reply, merge, or additional publication action."
   },
   "latest_stage": 291,
   "pending_publication_pr": 396,
