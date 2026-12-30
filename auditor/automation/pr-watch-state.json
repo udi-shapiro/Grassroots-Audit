@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T14:52:00Z",
-  "active_run": {
-    "run_id": "github-issue-comment-363-8224004817",
-    "delivery_ids": [
-      "2f2ff826-045d-11f2-9a3a-ccd6fe59e2c2"
-    ],
-    "started_at": "2026-12-30T14:52:00Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "b49693790aa48868919caf439896509fcce35f8d"
-  },
+  "updated_at": "2026-12-30T14:58:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8804,11 +8796,14 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T14:22:00Z",
+      "updated_at": "2026-12-30T14:58:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
-        "comments": 7,
+        "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 10,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -8818,11 +8813,11 @@
           8223005589,
           8223381715,
           8223421343,
-          8223592131
+          8223592131,
+          8223954909,
+          8224004817,
+          8224050052
         ],
-        "latest_comment_updated_at": "2026-12-30T14:19:00Z",
-        "latest_item_at": "2026-12-30T14:19:00Z",
-        "review_ids": [],
         "comment_versions": [
           {
             "id": 8221518244,
@@ -8851,10 +8846,27 @@
           {
             "id": 8223592131,
             "updated_at": "2026-12-30T14:19:00Z"
+          },
+          {
+            "id": 8223954909,
+            "updated_at": "2026-12-30T14:25:58Z"
+          },
+          {
+            "id": 8224004817,
+            "updated_at": "2026-12-30T14:27:45Z"
+          },
+          {
+            "id": 8224050052,
+            "updated_at": "2026-12-30T14:54:00Z"
           }
-        ]
+        ],
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T14:27:45Z",
+        "latest_item_at": "2026-12-30T14:27:45Z"
       },
-      "comment_cursor": 8223592131,
+      "comment_cursor": 8224050052,
       "review_cursor": null,
       "delivery_ids": [
         "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
@@ -8864,7 +8876,8 @@
         "54026dda-0450-11f2-9449-3fd72d7e7d4a",
         "236d6c32-045b-11f2-8f64-b934ecd833c3",
         "420e5832-045a-11f2-8a16-d4d4f0ff05de",
-        "fed6ab76-0451-11f2-982f-c24b030b00be"
+        "fed6ab76-0451-11f2-982f-c24b030b00be",
+        "2f2ff826-045d-11f2-9a3a-ccd6fe59e2c2"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -8883,10 +8896,15 @@
         "auditor_comment": 8223421343,
         "cssn_dependency_claim": "9259a2fc269a3ad2c476781651118b24a975338f",
         "cssn_dependency_resolution": "not found in public EShapiro2/GLP",
-        "auditor_comment_8223381715": 8223592131
+        "auditor_comment_8223381715": 8223592131,
+        "glp_calculus_latest": "c0240647f6ec2643aa1920794ae591f69332df85",
+        "glp_digital_latest": "07d6ae4c30e5a1078df1e83a21c7d646f6e98e4a",
+        "glp_checker_latest": "662eef0ee4b6139161f45cc2280339a5e4bda7af",
+        "glp_rendezvous_latest": "cc69a3427ebd55954d5b8d67436b378d55515073",
+        "auditor_comment_8224004817": 8224050052
       },
-      "notes": "Processed substantive review/comment 8223381715. Stays correction retained and C1 remains partial. The claimed 57-case CSSN dependency execution is attributed but not independently verified because cited public GLP SHA 9259a2fc269a3ad2c476781651118b24a975338f is unresolved. Auditor response 8223592131 posted. No tests run.",
-      "evidence": "auditor/evidence/273-pr363-review-8223381715-20261230.json"
+      "notes": "Processed the substantive PR363 answers 8223954909 and 8224004817 while reconciling delivery 2f2ff826. Public GLP checker, Organisation, digital, and Rendezvous commits were source-inspected. No public tools or Dart scene ran, and private repositories were not read. Auditor response 8224050052 posted; execution/formal claims remain attributed and the verdict open.",
+      "evidence": "auditor/evidence/275-pr363-public-pins-20261230.json"
     },
     {
       "number": 367,
@@ -39131,6 +39149,94 @@
       "own_merge": false,
       "outcome": "Current PR timeline contained a newer IVMAT reply 8223838859. Public GLP 1188c491 was source-inspected, auditor response 8223944374 posted, and private/test claims remain unverified.",
       "evidence": "auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json"
+    },
+    {
+      "delivery_id": "2f2ff826-045d-11f2-9a3a-ccd6fe59e2c2",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 363,
+      "comment_id": 8224004817,
+      "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "processed_at": "2026-12-30T14:58:00Z",
+      "stage": 275,
+      "discovered_comment_ids": [
+        8223954909,
+        8224004817,
+        8224050052
+      ],
+      "discussion_version": {
+        "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 10,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8221518244,
+          8221555094,
+          8221871557,
+          8223005589,
+          8223381715,
+          8223421343,
+          8223592131,
+          8223954909,
+          8224004817,
+          8224050052
+        ],
+        "comment_versions": [
+          {
+            "id": 8221518244,
+            "updated_at": "2026-12-30T12:54:25Z"
+          },
+          {
+            "id": 8221555094,
+            "updated_at": "2026-12-30T12:55:44Z"
+          },
+          {
+            "id": 8221871557,
+            "updated_at": "2026-12-30T13:07:40Z"
+          },
+          {
+            "id": 8223005589,
+            "updated_at": "2026-12-30T14:00:17Z"
+          },
+          {
+            "id": 8223381715,
+            "updated_at": "2026-12-30T14:05:22Z"
+          },
+          {
+            "id": 8223421343,
+            "updated_at": "2026-12-30T14:10:54Z"
+          },
+          {
+            "id": 8223592131,
+            "updated_at": "2026-12-30T14:19:00Z"
+          },
+          {
+            "id": 8223954909,
+            "updated_at": "2026-12-30T14:25:58Z"
+          },
+          {
+            "id": 8224004817,
+            "updated_at": "2026-12-30T14:27:45Z"
+          },
+          {
+            "id": 8224050052,
+            "updated_at": "2026-12-30T14:54:00Z"
+          }
+        ],
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T14:27:45Z",
+        "latest_item_at": "2026-12-30T14:27:45Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Processed new project answers for PR363. Public GLP pins were source-inspected, auditor response 8224050052 posted, and tests/private formal claims remain unverified.",
+      "evidence": "auditor/evidence/275-pr363-public-pins-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -40672,7 +40778,10 @@
       "observed_at": "2026-12-30T12:40:24.525Z"
     },
     "363": {
-      "comments": 7,
+      "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+      "state": "open",
+      "comments": 10,
       "reviews": 0,
       "review_threads": 0,
       "comment_ids": [
@@ -40682,11 +40791,11 @@
         8223005589,
         8223381715,
         8223421343,
-        8223592131
+        8223592131,
+        8223954909,
+        8224004817,
+        8224050052
       ],
-      "latest_comment_updated_at": "2026-12-30T14:19:00Z",
-      "latest_item_at": "2026-12-30T14:19:00Z",
-      "review_ids": [],
       "comment_versions": [
         {
           "id": 8221518244,
@@ -40715,8 +40824,25 @@
         {
           "id": 8223592131,
           "updated_at": "2026-12-30T14:19:00Z"
+        },
+        {
+          "id": 8223954909,
+          "updated_at": "2026-12-30T14:25:58Z"
+        },
+        {
+          "id": 8224004817,
+          "updated_at": "2026-12-30T14:27:45Z"
+        },
+        {
+          "id": 8224050052,
+          "updated_at": "2026-12-30T14:54:00Z"
         }
-      ]
+      ],
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": "2026-12-30T14:27:45Z",
+      "latest_item_at": "2026-12-30T14:27:45Z"
     },
     "364": {
       "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
@@ -40931,18 +41057,18 @@
   "publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
   "latest_publication_pr": 370,
   "latest_publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
-  "evidence_latest": "auditor/evidence/274-pr365-ivmat-reply-8223838859-20261230.json",
+  "evidence_latest": "auditor/evidence/275-pr363-public-pins-20261230.json",
   "next_work": [
-    "Obtain a separate public commit pin for the claimed Stays fixture if needed.",
-    "Run public GLP tests when the required environment is available.",
-    "Keep private-paper and formal claims attributed until independently accessible evidence is supplied.",
+    "Run public Calculus tools and Rendezvous scene when the required environment is available.",
+    "Keep private Calculus, IVMAT, and Lean claims attributed until independently accessible evidence is supplied.",
+    "Track the remaining Directory/Auction points in the project response.",
     "Review PR372 before merge."
   ],
   "last_run_release": {
-    "delivery_id": "e978b376-0458-11f2-9256-728c0d62867c",
-    "released_at": "2026-12-30T14:46:00Z",
-    "head_before_release": "d1411942bafe45df9c82d64f6205be730c51500c",
-    "stage": 274,
-    "outcome": "Processed PR365 update and newer timeline reply. Public GLP source was inspected, response posted, and lease released."
+    "delivery_id": "2f2ff826-045d-11f2-9a3a-ccd6fe59e2c2",
+    "released_at": "2026-12-30T14:58:00Z",
+    "head_before_release": "2831909fb0dbb5a281b08dd95f03931048f5b70f",
+    "stage": 275,
+    "outcome": "Processed PR363 public-pin answers, posted an auditor response, updated Calculus/IVMAT handovers, and released the lease."
   }
 }
