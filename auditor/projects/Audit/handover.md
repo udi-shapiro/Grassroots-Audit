@@ -352,3 +352,7 @@ Stage 246 records report 8211452346 and auditor response 8211475949. The project
 # PR356 requested closure statuses — 30 December 2026
 
 Stage 247 records project comments 8211542295, 8211543500 and 8211544468 and auditor response 8211575458. The project reports successful public GLP runs for Findings 1 and 2 and a private Lean check for Finding 3. The reports are preserved separately from audit execution. Findings 1 and 2 remain open pending independent reproduction or a verifiable artifact. Finding 3 remains not checked because the Lean source and Actions log are outside the authorized public GLP source boundary. [Stage 247](../../stages/247-pr356-status-update-20261230.json) · [Evidence](../../evidence/247-pr356-status-update-20261230.json)
+
+# PR355 specialist verdict — 30 December 2026
+
+Stage 248 records verdict 8212279651 and auditor response 8212320338. Public GLP `3bc14f0f` contains the Rendezvous issuer/presenter exclusion, while public spheres `e466cf79` and platform `b810ea7e` retain the older rule. Finding 2 remains open for integration and independent runtime verification. Findings 1 and 3 remain not checked because their Lean/Calculus proof sources are outside the authorized public GLP boundary. [Stage 248](../../stages/248-pr355-specialist-verdict-20261230.json) · [Evidence](../../evidence/248-pr355-specialist-verdict-20261230.json)

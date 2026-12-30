@@ -1315,3 +1315,7 @@ Recorded project run report 8211452346 and auditor response 8211475949. The proj
 ## Stage 247 · PR356 requested closure statuses · 30 December 2026
 
 Recorded project comments 8211542295, 8211543500 and 8211544468 and auditor response 8211575458. The project reports independently run public GLP tests for Findings 1 and 2 and a private Lean Actions check for Finding 3. These are preserved as project evidence, separate from audit execution. Finding 1 remains **open, independent verification pending**; Finding 2 remains **open, independent verification pending**; Finding 3 remains **not checked** because the cited Lean source and Actions log are outside the authorized public GLP source boundary. No finding closed. [Evidence](../evidence/247-pr356-status-update-20261230.json)
+
+## Stage 248 · PR355 specialist verdict · 30 December 2026
+
+Recorded specialist verdict 8212279651 and auditor response 8212320338. Public GLP inspection confirms the Rendezvous negative presenter guard at `3bc14f0f4268d0bee77d9488887748aa515716ec`, one addition and one deletion versus `e466cf79ef8ab6c0a3132a8e8769418861573414` in the logic-pragmas and sent files. The cited public spheres `e466cf79` and checked-in platform `b810ea7e` still contain the older rule, so integration remains pending. Findings 1 and 3 are not checked because their Lean/Calculus sources are private or unavailable. Finding 2 remains open pending integration and independent runtime verification. No finding closed. [Evidence](../evidence/248-pr355-specialist-verdict-20261230.json)

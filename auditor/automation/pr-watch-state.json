@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T06:28:00Z",
-  "active_run": {
-    "delivery_id": "f5865068-0419-11f2-8670-365bec83820f",
-    "started_at": "2026-12-30T06:28:00Z",
-    "owner": "Grassroots GPT auditor",
-    "event_type": "issue_comment",
-    "pr_number": 355
-  },
+  "updated_at": "2026-12-30T06:28:29Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8110,13 +8104,13 @@
       "head_sha": "c574813ede3d2139e53a7b554bb675284276d422",
       "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
       "state": "open",
-      "updated_at": "2026-12-29T23:11:00Z",
+      "updated_at": "2026-12-30T06:28:29Z",
       "merged_at": null,
       "merge_commit_sha": null,
-      "comment_cursor": 8202809353,
+      "comment_cursor": 8212320338,
       "review_cursor": null,
       "discussion_version": {
-        "comments": 6,
+        "comments": 8,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -8125,10 +8119,13 @@
           8202462792,
           8202511479,
           8202532808,
-          8202809353
+          8202809353,
+          8212279651,
+          8212320338
         ],
         "review_ids": [],
-        "latest_item_at": "2026-12-29T23:04:52Z"
+        "latest_item_at": "2026-12-30T06:28:29Z",
+        "observed_at": "2026-12-30T06:28:29Z"
       },
       "delivery_ids": [
         "8e60f43e-03d7-11f2-8ce9-93e2c7cb9836",
@@ -8137,14 +8134,16 @@
         "3085f118-03da-11f2-8c63-b8699814d508",
         "7a071b5a-03da-11f2-95d4-ba0cc763136b",
         "9b14a4de-03da-11f2-86db-a102a4f8a0e7",
-        "41959308-03dc-11f2-9db4-41255a573dcf"
+        "41959308-03dc-11f2-9db4-41255a573dcf",
+        "f5865068-0419-11f2-8670-365bec83820f"
       ],
       "own_publication": true,
       "own_merge": false,
       "own_comment_ids": [
         8202411814,
         8202511479,
-        8202809353
+        8202809353,
+        8212320338
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -8160,10 +8159,15 @@
         "glp_verdicts_file": "calculus/contracts/VERDICTS.txt",
         "lean_branch": "claude/project-thread-1qengv",
         "lean_c3_claim": "8f25c6c",
-        "lean_inherited_claim": "afc967c"
+        "lean_inherited_claim": "afc967c",
+        "glp_rendezvous_correction": "3bc14f0f4268d0bee77d9488887748aa515716ec",
+        "glp_rendezvous_previous": "e466cf79ef8ab6c0a3132a8e8769418861573414",
+        "glp_rendezvous_platform": "b810ea7e493d0522dd5ffb275f6a6d71e0c9320f",
+        "lean_section4_claim": "db14ef14",
+        "calculus_section4_claim": "c2cd243d273b07f8dc21214a6ca5933c879d9587"
       },
-      "notes": "Own comment 8202809353 delivery coalesced as already-recorded publication activity. No reply loop. Private Lean response remains preserved and unverified.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/237-pr355-lean-response-20261229.json"
+      "notes": "Recorded specialist verdict 8212279651 and auditor response 8212320338. Public GLP inspection confirms the Rendezvous negative presenter guard at 3bc14f0f and a one-line change versus e466cf79 in the logic-pragmas and sent files. Public spheres e466cf79 and checked-in platform b810ea7e still contain the older rule, so integration remains pending. The 15-contract/34-syntax and runtime claims remain project-reported and unexecuted by audit. Private Lean C3 and Section 4 claims remain not checked. No finding closed.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/248-pr355-specialist-verdict-20261230.json"
     },
     {
       "number": 356,
@@ -36431,6 +36435,7 @@
     "Keep PR354 findings 232–233, Table 1, C1–C3, C4/R1–R3/P1 and G2/consent/citation open pending evidence.",
     "Keep PR356 Finding 3 open pending a public Lean artifact or reproducible source for 1f77ccb, then inspect/run the Protocol proof and the voter-selector, emitted-table, dispatcher and Compilation obligations.",
     "Independently reproduce PR356 Findings 1 and 2 at GLP 3a7eea5ff before closing them; retain the attributed regression output as project evidence, not audit execution.",
-    "Independently reproduce the public GLP Derived and Ward runs before closing Findings 1 and 2. Treat the private Lean source and Actions log as project evidence only until a public or authorized accessible artifact exists."
+    "Independently reproduce the public GLP Derived and Ward runs before closing Findings 1 and 2. Treat the private Lean source and Actions log as project evidence only until a public or authorized accessible artifact exists.",
+    "Keep PR355 Finding 2 open until the Rendezvous guard is integrated into the cited public spheres/platform and independently runtime-checked. Keep Findings 1 and 3 pending public or authorized Lean evidence."
   ]
 }

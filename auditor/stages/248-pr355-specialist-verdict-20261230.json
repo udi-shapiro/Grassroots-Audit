@@ -1,0 +1,121 @@
+{
+  "stage": 248,
+  "created_at": "2026-12-30T06:28:29Z",
+  "event": {
+    "delivery_id": "f5865068-0419-11f2-8670-365bec83820f",
+    "action": "created",
+    "event_type": "issue_comment",
+    "pr_number": 355,
+    "comment_id": 8212279651,
+    "actor_login": "udi-shapiro",
+    "author_login": "udi-shapiro"
+  },
+  "auditor_comment_id": 8212320338,
+  "pr": {
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/355",
+    "head_sha": "c574813ede3d2139e53a7b554bb675284276d422",
+    "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+    "state": "open"
+  },
+  "source_pins": {
+    "glp_rendezvous_correction": "3bc14f0f4268d0bee77d9488887748aa515716ec",
+    "glp_rendezvous_previous": "e466cf79ef8ab6c0a3132a8e8769418861573414",
+    "glp_rendezvous_platform": "b810ea7e493d0522dd5ffb275f6a6d71e0c9320f",
+    "lean_c3_claim": "8f25c6c",
+    "lean_inherited_claim": "afc967c",
+    "lean_section4_claim": "db14ef14",
+    "calculus_section4_claim": "c2cd243d273b07f8dc21214a6ca5933c879d9587"
+  },
+  "project_claims": {
+    "finding_1": {
+      "comment_id": 8212279651,
+      "status": "C3 corrected and inherited Acquaint checked in private Lean sources",
+      "pins": [
+        "8f25c6c",
+        "afc967c"
+      ],
+      "limits": [
+        "No two-parent union computation or full Encounters formalisation"
+      ]
+    },
+    "finding_2": {
+      "comment_id": 8212279651,
+      "status": "Rendezvous guard source and checks verified by project",
+      "pins": [
+        "3bc14f0f4268d0bee77d9488887748aa515716ec",
+        "f4c7235f"
+      ],
+      "reported_checks": [
+        "15 digital contracts",
+        "34 syntax self-tests",
+        "finite trace"
+      ]
+    },
+    "finding_3": {
+      "comment_id": 8212279651,
+      "status": "Section 4 operations_commute added in private Lean/Calculus sources",
+      "pins": [
+        "db14ef14",
+        "c2cd243d"
+      ],
+      "limits": [
+        "does not prove totality or executable compiler"
+      ]
+    }
+  },
+  "public_source_inspection": {
+    "compare": {
+      "base": "e466cf79ef8ab6c0a3132a8e8769418861573414",
+      "head": "3bc14f0f4268d0bee77d9488887748aa515716ec",
+      "status": "diverged",
+      "ahead_by": 1,
+      "behind_by": 69,
+      "files": [
+        "calculus/digital/Rendezvous/logic-pragmas.txt",
+        "calculus/tools/sent/Rendezvous-logic-pragmas.txt"
+      ],
+      "changes": "one addition and one deletion in each file"
+    },
+    "correction": "The public 3bc14f0f file adds Dave does not have Link registered for Bob to Use link.",
+    "old_public_spheres": "e466cf79 retains the older rule without issuer/presenter exclusion.",
+    "checked_in_platform": "b810ea7e still contains the older single-step exchange."
+  },
+  "audit_status": {
+    "finding_1": {
+      "status": "not checked",
+      "reason": "Private Lean sources are unavailable through the authorized public GLP boundary.",
+      "missing": "Public/versioned Lean artifact and proof output."
+    },
+    "finding_2": {
+      "status": "open",
+      "reason": "Public submitted-branch source correction is verified, but integration into public spheres/platform and independent runtime execution are pending.",
+      "missing": "Integrated public pins and independently observed runtime/compiler checks."
+    },
+    "finding_3": {
+      "status": "not checked",
+      "reason": "Private Lean and Calculus proof sources and reported kernel check are unavailable or unexecuted.",
+      "missing": "Public or authorized proof sources and executable proof output."
+    }
+  },
+  "execution_record": {
+    "project_reported": [
+      "15 contract regeneration and compiler comparisons",
+      "34 syntax self-tests",
+      "Rendezvous finite trace and link cases",
+      "36 active Calculus/Digital source-pattern scan"
+    ],
+    "audit_executed": [
+      "Fetched and compared public GLP Rendezvous files at e466cf79 and 3bc14f0f.",
+      "Inspected the guard text and checked-in platform pin b810ea7e."
+    ],
+    "audit_not_executed": [
+      "Compiler, syntax tests, Dart runtime and Lean/Lake proof build."
+    ]
+  },
+  "disposition": [
+    "Preserved specialist verdict and original finding identifiers.",
+    "No finding closed.",
+    "Rendezvous source correction is recorded as source-verified on its submitted public branch, with integration pending."
+  ],
+  "next_action": "Obtain integrated public GLP sphere/platform pins, run the focused Rendezvous checks, and obtain public or authorized Lean/Calculus proof artifacts before changing Findings 1 or 3."
+}

@@ -301,3 +301,8 @@ The new PR343 response placed `Calculus.txt` and `Digital.txt` beside the public
 ## Stage 241 · PR343 follow-up against PR355 · 30 December 2026
 
 PR343 comment 8204184396 points to the current PR355 review at `c574813ede3d2139e53a7b554bb675284276d422`, which records withdrawal of the earlier Tag objection and restricts the Digital Encounters claim to runs following the phone policy. I inspected the public Calculus and Digital text artifacts at papers `6ab92722d022032ddbe3f3e4f3cc7d25cb8faaff`. The wording and model details are present. The full commutation theorem, Lean proof and policy-preserving correspondence remain unverified. [Evidence](../../evidence/241-pr343-pr355-followup-20261230.json)
+
+
+## Stage 248 · PR355 Calculus/Digital verdict · 30 December 2026
+
+The specialist verdict 8212279651 reports private Lean C3, inherited Acquaint and Section 4 progress, plus a public Rendezvous correction. Public GLP `3bc14f0f` has the negative presenter guard, but spheres `e466cf79` and platform `b810ea7e` remain older. Keep Finding 2 open for integration and runtime verification. Keep Findings 1 and 3 not checked pending public or authorized Lean/Calculus proof artifacts. [Evidence](../../evidence/248-pr355-specialist-verdict-20261230.json)
