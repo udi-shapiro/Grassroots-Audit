@@ -1489,3 +1489,8 @@ The paper disposition remains open because the exact IVMAT manuscript and formal
 [Stage](stages/284-ivmat-365-followup-20261230.json) · [Evidence](evidence/284-ivmat-365-followup-20261230.json) · [IVMAT handover](handover-ivmat-20261230.md)
 
 Next action is to run the pinned public checks on a Dart-capable host and inspect a public manuscript/formal correspondence if published.
+
+
+## Stage 285 · CSSN PR375 follow-up · 30 December 2026
+
+Processed PR375 comment 8230861544 at merged head `454e2ee2f75bb2b5d66f7b763de2f57c3294c767`. The exact SGLP file comparison `38b9b086`→`0aea50c4` found only the claimed Children sentence change, retaining paper-level closure. Public GLP source at `52e1b319` was inspected, but its complete `children.term` is not byte-identical to `6aa560241`; only the response's first-line equality is established. Archived outputs remain project claims. No execution ran. #232 stays open and #233 partial. PR388 carries the report update and awaits review. [Evidence](evidence/285-cssn-375-followup-20261230.json) · [Stage](stages/285-cssn-375-followup-20261230.json)
