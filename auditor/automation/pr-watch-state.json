@@ -2,15 +2,7 @@
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
   "updated_at": "2026-12-30T14:57:46Z",
-  "active_run": {
-    "run_id": "github-issue-comment-363-8224855071-5b0a328c-0461-11f2-89c2-020ef19212a4",
-    "delivery_ids": [
-      "5b0a328c-0461-11f2-89c2-020ef19212a4"
-    ],
-    "started_at": "2026-12-30T14:57:46Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "1d77cfb058515974979c48caf051268828f897a1"
-  },
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8806,14 +8798,14 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T14:56:20Z",
+      "updated_at": "2026-12-30T14:57:46Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 12,
+        "comments": 13,
         "reviews": 0,
         "review_threads": 0,
         "comment_ids": [
@@ -8828,7 +8820,8 @@
           8224004817,
           8224050052,
           8224450107,
-          8224541726
+          8224541726,
+          8224855071
         ],
         "comment_versions": [
           {
@@ -8878,16 +8871,20 @@
           {
             "id": 8224541726,
             "updated_at": "2026-12-30T14:46:46Z"
+          },
+          {
+            "id": 8224855071,
+            "updated_at": "2026-12-30T14:57:37Z"
           }
         ],
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T14:46:46Z",
-        "latest_item_at": "2026-12-30T14:46:46Z",
-        "observed_at": "2026-12-30T14:47:14Z"
+        "latest_comment_updated_at": "2026-12-30T14:57:37Z",
+        "latest_item_at": "2026-12-30T14:57:37Z",
+        "observed_at": "2026-12-30T14:57:46Z"
       },
-      "comment_cursor": 8224541726,
+      "comment_cursor": 8224855071,
       "review_cursor": null,
       "delivery_ids": [
         "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
@@ -8902,7 +8899,8 @@
         "ef22a6d4-045c-11f2-9793-9d64f036fdd1",
         "687ba03a-045d-11f2-9dff-0099d8b2cc1f",
         "680f1242-045f-11f2-85c1-50371ab7929e",
-        "d6861518-045f-11f2-9452-1063f53030fa"
+        "d6861518-045f-11f2-9452-1063f53030fa",
+        "5b0a328c-0461-11f2-89c2-020ef19212a4"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -8923,19 +8921,20 @@
         "cssn_dependency_claim": "9259a2fc269a3ad2c476781651118b24a975338f",
         "cssn_dependency_resolution": "not found in public EShapiro2/GLP",
         "auditor_comment_8223381715": 8223592131,
-        "glp_calculus_latest": "c0240647f6ec2643aa1920794ae591f69332df85",
-        "glp_digital_latest": "07d6ae4c30e5a1078df1e83a21c7d646f6e98e4a",
+        "glp_calculus_latest": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+        "glp_digital_latest": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
         "glp_checker_latest": "662eef0ee4b6139161f45cc2280339a5e4bda7af",
-        "glp_rendezvous_latest": "cc69a3427ebd55954d5b8d67436b378d55515073",
+        "glp_rendezvous_latest": "ab550af2b1053c9f38db27ac91dfbc0490ee20e4",
         "auditor_comment_8224004817": 8224050052,
         "pr374_head": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
         "pr374_review_blob": "e14af03502da682c3066cdbb0a35a21c378a581f",
         "pr374_cases_blob": "3b2053f088eb93aa1d96a45b5426282b165244fe",
         "pr374_link_blob": "4d434e42761e09e2c771a1dac355be483bf16319",
-        "pr374_pdf_blob": "5b843377f1edb06867c51007390c744f26de4b3c"
+        "pr374_pdf_blob": "5b843377f1edb06867c51007390c744f26de4b3c",
+        "project_comment_8224855071": 8224855071
       },
-      "notes": "Processed PR363 verdict 8224450107 and auditor boundary response 8224541726. PR374 artifacts are source-inspected; partial verdict and execution/private-source boundaries remain.",
-      "evidence": "auditor/evidence/276-pr363-pr374-followup-20261230.json"
+      "notes": "Processed project correction 8224855071. Public GLP commits are source-inspected. No local execution occurred, private repositories were not read, and the attempted source-app boundary reply was blocked by connector policy.",
+      "evidence": "auditor/evidence/277-pr363-public-correction-8224855071-20261230.json"
     },
     {
       "number": 367,
@@ -39813,6 +39812,105 @@
       "own_merge": false,
       "outcome": "Skipped duplicate event: comment 8224541726 was already recorded at the same head and discussion version; no duplicate reply.",
       "evidence": null
+    },
+    {
+      "delivery_id": "5b0a328c-0461-11f2-89c2-020ef19212a4",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 363,
+      "comment_id": 8224855071,
+      "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "processed_at": "2026-12-30T14:57:46Z",
+      "stage": 277,
+      "discussion_version": {
+        "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 13,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8221518244,
+          8221555094,
+          8221871557,
+          8223005589,
+          8223381715,
+          8223421343,
+          8223592131,
+          8223954909,
+          8224004817,
+          8224050052,
+          8224450107,
+          8224541726,
+          8224855071
+        ],
+        "comment_versions": [
+          {
+            "id": 8221518244,
+            "updated_at": "2026-12-30T12:54:25Z"
+          },
+          {
+            "id": 8221555094,
+            "updated_at": "2026-12-30T12:55:44Z"
+          },
+          {
+            "id": 8221871557,
+            "updated_at": "2026-12-30T13:07:40Z"
+          },
+          {
+            "id": 8223005589,
+            "updated_at": "2026-12-30T14:00:17Z"
+          },
+          {
+            "id": 8223381715,
+            "updated_at": "2026-12-30T14:05:22Z"
+          },
+          {
+            "id": 8223421343,
+            "updated_at": "2026-12-30T14:10:54Z"
+          },
+          {
+            "id": 8223592131,
+            "updated_at": "2026-12-30T14:19:00Z"
+          },
+          {
+            "id": 8223954909,
+            "updated_at": "2026-12-30T14:25:58Z"
+          },
+          {
+            "id": 8224004817,
+            "updated_at": "2026-12-30T14:27:45Z"
+          },
+          {
+            "id": 8224050052,
+            "updated_at": "2026-12-30T14:54:00Z"
+          },
+          {
+            "id": 8224450107,
+            "updated_at": "2026-12-30T14:43:41Z"
+          },
+          {
+            "id": 8224541726,
+            "updated_at": "2026-12-30T14:46:46Z"
+          },
+          {
+            "id": 8224855071,
+            "updated_at": "2026-12-30T14:57:37Z"
+          }
+        ],
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T14:57:37Z",
+        "latest_item_at": "2026-12-30T14:57:37Z",
+        "observed_at": "2026-12-30T14:57:46Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Public GLP commits 04608e7f, 5dc43c1f and ab550af2 were source-inspected. Project runs and Lean claims remain attributed. Boundary reply was blocked by connector policy, so no source-app comment was posted.",
+      "evidence": "auditor/evidence/277-pr363-public-correction-8224855071-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -41357,7 +41455,7 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 12,
+      "comments": 13,
       "reviews": 0,
       "review_threads": 0,
       "comment_ids": [
@@ -41372,7 +41470,8 @@
         8224004817,
         8224050052,
         8224450107,
-        8224541726
+        8224541726,
+        8224855071
       ],
       "comment_versions": [
         {
@@ -41422,14 +41521,18 @@
         {
           "id": 8224541726,
           "updated_at": "2026-12-30T14:46:46Z"
+        },
+        {
+          "id": 8224855071,
+          "updated_at": "2026-12-30T14:57:37Z"
         }
       ],
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T14:46:46Z",
-      "latest_item_at": "2026-12-30T14:46:46Z",
-      "observed_at": "2026-12-30T14:47:14Z"
+      "latest_comment_updated_at": "2026-12-30T14:57:37Z",
+      "latest_item_at": "2026-12-30T14:57:37Z",
+      "observed_at": "2026-12-30T14:57:46Z"
     },
     "364": {
       "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
@@ -41659,19 +41762,19 @@
   "publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
   "latest_publication_pr": 370,
   "latest_publication_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
-  "evidence_latest": "auditor/evidence/276-pr363-pr374-followup-20261230.json",
+  "evidence_latest": "auditor/evidence/277-pr363-public-correction-8224855071-20261230.json",
   "next_work": [
-    "Independently review PR374 and run public Calculus and Rendezvous checks when the required environment is available.",
-    "Keep private Calculus, IVMAT, Lean, CI and recorded-run claims attributed until independently reproduced.",
-    "Preserve the unresolved Directory/Auction points and the approved-PDF dependency.",
+    "Run public cases.py, assumptions.py, syntax.py --test, tests.py, gcsas.py and the Rendezvous scene when the required environment is available.",
+    "Keep Lean, Dart and project-count claims attributed until independently reproduced.",
+    "Inspect the accessible public PDF and formal artifacts, preserving open points 10, 15, 16 and Join checks.",
     "Review PR372 before merge."
   ],
   "last_run_release": {
-    "delivery_id": "d6861518-045f-11f2-9452-1063f53030fa",
-    "released_at": "2026-12-30T14:56:20Z",
-    "head_before_release": "7445a4b5d673bbb3483467eac32e6dc295b3e539",
-    "stage": 276,
-    "outcome": "Skipped the already-recorded auditor comment 8224541726 at PR363 head 37afa041; no source-app reply or new evidence."
+    "delivery_id": "5b0a328c-0461-11f2-89c2-020ef19212a4",
+    "released_at": "2026-12-30T14:57:46Z",
+    "head_before_release": "6f37aa610a6d90a111c03fcf2e00c357a80dc569",
+    "stage": 277,
+    "outcome": "Recorded new public GLP correction pins and preserved the execution/formal boundary. Connector policy blocked the intended auditor reply; no source-app message was posted."
   },
-  "latest_stage": 276
+  "latest_stage": 277
 }
