@@ -1,0 +1,45 @@
+{
+  "stage": 275,
+  "observed_at": "2026-12-30T14:52:00Z",
+  "event": {
+    "delivery_id": "2f2ff826-045d-11f2-9a3a-ccd6fe59e2c2",
+    "event_type": "issue_comment",
+    "pr": 363,
+    "comment_id": 8224004817,
+    "actor": "EShapiro2"
+  },
+  "discovered_comments": [
+    8223954909,
+    8224004817
+  ],
+  "pins": {
+    "pr363_head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "glp_calculus": "c0240647f6ec2643aa1920794ae591f69332df85",
+    "glp_digital": "07d6ae4c30e5a1078df1e83a21c7d646f6e98e4a",
+    "glp_checker": "662eef0ee4b6139161f45cc2280339a5e4bda7af",
+    "glp_rendezvous": "cc69a3427ebd55954d5b8d67436b378d55515073"
+  },
+  "source_inspection": [
+    "662eef0ee adds gcsas.py, syntax.py and tests.py changes plus Probe Bond, Track, Value, Box, Again, Late and stale fixtures.",
+    "c0240647f and 07d6ae4c update public Organisation logic-pragmas.",
+    "cc69a342 adds the public Rendezvous uses_a_link scene, output and app-test fixture.",
+    "The 9259a2f Children pin is explicitly identified by the project as private Children, not public GLP."
+  ],
+  "execution": {
+    "status": "not_run",
+    "reason": "No gcsas.py, tests.py, syntax.py --test, Dart scene, or Lean build was executed by the auditor. Private Calculus, IVMAT, and Lean repositories were not read."
+  },
+  "outcomes": {
+    "public_code": "source-inspected",
+    "c1_checker": "source-inspected; execution unverified",
+    "rendezvous": "scene and fixture source-inspected; five-run result unverified",
+    "formal_and_private_claims": "unverified",
+    "overall": "C1 and Calculus review remain open for reproducible execution and private/formal evidence"
+  },
+  "auditor_comment": 8224050052,
+  "next_work": [
+    "Run the public Calculus tools and Rendezvous scene when the required environment is available.",
+    "Keep private Calculus, IVMAT and Lean claims attributed until independently accessible evidence is supplied.",
+    "Track the two remaining project points waiting for Udi and the Directory fault."
+  ]
+}
