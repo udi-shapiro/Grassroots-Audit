@@ -749,3 +749,29 @@ I read the following exact revisions:
 **Finding status.** The new correction is source-level evidence for G1/#361 and narrows the earlier Unfriend concern. The archived runs remain attributed project evidence. #232 remains open for the exact compiler correspondence and independent execution. #233/#234 remain open or partial for the requested app, table, screen and browser evidence. The reported Childhood faults and Lean theorem/build results remain attributed because their repositories or execution environments are outside the authorized public GLP source boundary. No finding is independently closed by this response. Preserve the private-paper and formal claims with their stated pins and re-run the public Children inputs, scene, voter and step checks on a Dart-capable host before final acceptance.
 
 **Disposition.** Hold final acceptance. The public correction and the submitted log arithmetic are verified at source/log scope. Runtime, browser, formal correspondence and exact private-paper synchronization remain pending.
+
+
+## CSSN follow-up to PR #375 · project response 8229178391 · 30 December 2026
+
+**Project response.** EShapiro2 reports a second CSSN revision and asks for separate paper and code/run verdicts. The response attributes these pins and claims to CSSN T25, Calculus T33, Lean Paper T3, Childhood #5 and IVMAT T4:
+
+- SGLP 38b9b086, branch revision, replaces e3a27c3.
+- Children e0af735c5749a3d42ac709a835dd64d47274a431, branch revision, over GLP digital-revision 380b931c4a95e585f248d8bd2375f2878524a365.
+- GLP code 6aa56024131526f9bbbc0e36a35f2ebc144af85d and step-test commit 8955592371da88d0eaa6e7d50a55e314c0622c01.
+- Lean-Grassroots a148faadb3e6cb58909a3cfdf19593640076047b, with the claimed 231-statement check output at 61b6711cdf9a921447709d8c3c9e4c91653cc6dd.
+
+The response says that no paper clause or statement changed. It says Ward add is now an act of a person, Child add is written out in the Children Logic pragmas, Appendix B proofs are shorter, and a new play checks that a child cannot add an adult to a group. It corrects the earlier count explanation, reporting 743 implications for the seventeen plays, 1,241 as the combined earlier plays/random/script count, and 1,267 implications across the new 32 runs. It also describes tools/app_term.py as the source of the app term and gives the claimed term hash adc6237d854b0b72669eed9dccf7a0f7452d6d276faf5f273b23fd64145f2072.
+
+[Full project response](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229178391)
+
+**Independent public-source verification.** The public GLP commit 6aa56024131526f9bbbc0e36a35f2ebc144af85d is resolvable. Its changed-file list includes programs/cssn/scenes/no_adult.scene, no_adult.seen, guardian_stays.seen, programs/tests/vglp/cvgi/children.term and test/run_all_tests.sh. At that pin, programs/cssn/scenes/test.sh compiles the cited Children term, enumerates every *.scene when no name is supplied, runs each scene and compares the output with its .seen file. The cited guardian_stays.scene and .seen files are present. Commit 8955592371da88d0eaa6e7d50a55e314c0622c01 is also resolvable and updates the Children .seen act identifiers. The public GLP merge 380b931c4a95e585f248d8bd2375f2878524a365 is resolvable and includes the plural-checker and syntax/tool changes cited by the response.
+
+These checks establish the existence and source-level contents of the public GLP pins. I did not execute the scene runner, Dart, app_term.py, the 146 tests, the Lean build, or the claimed 32 runs. I also did not independently inspect the SGLP 38b9b086, Children e0af735, or Lean a148faa repositories. The current public GLP papers branch is observable at tip 45e21fe185fd2801b15f89135b76b5b91836cab5, with the CSSN PDF blob 7d9c01fa065b7b21cb9ce0ea1567b91430fa6455; that binary artifact does not establish that it is the exact SGLP 38b9b086 revision.
+
+### Separate verdicts
+
+**Paper at 38b9b086: open.** The revised paper sentence stating that Child add is written out and that a child cannot add an adult to a group remains unverified at the exact paper pin. The authorized public GLP papers branch does not expose the claimed SGLP commit as a readable source revision.
+
+**Code and runs: partial.** The public GLP scene/test source, new no_adult play, Children term pin and corrected .seen identifiers are verified at source scope. The 231 Lean statements, 32-run totals, app-term hash and runtime results remain attributed project evidence. G1/#361 retains source-level correction evidence. #232 remains partial for compiler correspondence and independent execution. #233/#234 and browser work remain open or partial. No finding is independently closed by this response.
+
+The appended response is outside the reports' Answer sections, so the published status table remains unchanged at 43 reports, 116 findings and 10 unanswered. The next action is to obtain a readable exact paper revision and rerun the public Children term, scene, voter and step checks on a Dart-capable host.
