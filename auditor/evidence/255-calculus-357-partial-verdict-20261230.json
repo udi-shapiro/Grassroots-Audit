@@ -1,0 +1,47 @@
+{
+  "stage": 255,
+  "date": "2026-12-30",
+  "title": "Calculus #357 partial verdict and remaining checker failures",
+  "event": {
+    "delivery_id": "88353370-044c-11f2-975b-85b5dca4f600",
+    "comment_id": 8220861424,
+    "pr_number": 357,
+    "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+    "auditor_comment_id": 8220932253
+  },
+  "source_pins": {
+    "glp_original_correction": "1bcfda17ed4cd3d5d851b1768340c9058ae54c89",
+    "glp_digital_correction": "eb1473a46ce0077059eed1060f4a98e9beb39a84",
+    "glp_origins_harness_abstract": "6c75734ac36313552c2303c6a6273d80d733dbb6",
+    "glp_origins_harness_digital": "c4b28ce945a6faafeebb44f2147d8d51163b78a8",
+    "pr_head": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0"
+  },
+  "independently_verified_source_inspection": [
+    "The public origins harness records origin keys before and after printing and reports missing, ambiguous, or other origin mappings.",
+    "The corrected public source rejects duplicate locally declared parametric act names and includes the newname and twonames fixtures for the original rename and duplicate-Book counterexamples.",
+    "syntax.is_introductory compares sorted body lists while gcsas.norm deduplicates body literals, making the reported repeated-literal C3 bypass credible from source inspection.",
+    "The checker can reuse an old generated sasx after a failed compile unless outputs are invalidated and the pipeline stops on failure, making the stale-output masking report credible from source inspection."
+  ],
+  "attributed_project_execution": [
+    "The project reports 80 abstract and 103 digital contracts, 4,519 and 5,758 acts, zero origin faults, zero C3 faults, and 45/45 syntax cases.",
+    "The project reports the repeated-literal scratch correction and stale-output clean-tree behavior.",
+    "The project reports private paper/Lean commits and table comparisons, including 154 selected CI checks and 191 table rows with zero reported errors."
+  ],
+  "not_executed_by_auditor": [
+    "No local run of the new 86-case or 80-contract compilation was performed in this pass.",
+    "No local Lean or Lake execution was available.",
+    "The private paper/Lean table artifacts were not independently accessible through the authorized public boundary."
+  ],
+  "verdict": {
+    "original_counterexamples": "Implementation-supported by public source inspection, subject to fresh execution.",
+    "repeated_literal_c3": "Open. Requires set-based introductory comparison and a regression fixture.",
+    "stale_output_masking": "Open. Requires clean output invalidation and failure propagation with a regression fixture.",
+    "calculus_10": "Open until clean-tree execution and accessible paper/Lean correspondence are independently verified."
+  },
+  "next_work": [
+    "Apply set-based introductory comparison and add the repeated-person-literal fixture, then rerun the clean public newname and twonames controls.",
+    "Invalidate selected generated schemas and origins before compilation, stop on compiler failure, and rerun the stale-output fixture on a clean tree.",
+    "Obtain an accessible Lean table-comparison artifact and rerun it against the corrected paper/Lean pins.",
+    "Keep Calculus #10 open until execution and table correspondence are independently verified."
+  ]
+}

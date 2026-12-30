@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T12:29:33.132Z",
+  "updated_at": "2026-12-30T12:34:28.434Z",
   "active_run": {
     "started_at": "2026-12-30T12:29:33.132Z",
     "delivery_id": "88353370-044c-11f2-975b-85b5dca4f600",
@@ -8323,7 +8323,7 @@
       "discussion_version": {
         "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
         "state": "open",
-        "comments": 13,
+        "comments": 15,
         "comment_ids": [
           8212499336,
           8212576899,
@@ -8337,7 +8337,9 @@
           8220115463,
           8220190294,
           8220675186,
-          8220751083
+          8220751083,
+          8220861424,
+          8220932253
         ],
         "comment_versions": [
           {
@@ -8391,6 +8393,14 @@
           {
             "id": 8220751083,
             "updated_at": "2026-12-30T12:24:06Z"
+          },
+          {
+            "id": 8220861424,
+            "updated_at": "2026-12-30T12:28:33Z"
+          },
+          {
+            "id": 8220932253,
+            "updated_at": "2026-12-30T12:34:28.434Z"
           }
         ],
         "reviews": 0,
@@ -8398,14 +8408,15 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T12:24:06Z",
-        "observed_at": "2026-12-30T12:24:53.305Z"
+        "latest_item_at": "2026-12-30T12:34:28.434Z",
+        "observed_at": "2026-12-30T12:34:28.434Z"
       },
-      "comment_cursor": 8220751083,
+      "comment_cursor": 8220932253,
       "review_cursor": null,
       "delivery_ids": [
         "25fbf896-041b-11f2-8315-44d3a45a31df",
-        "27ec8880-041d-11f2-94d1-ddb28c4eda31"
+        "27ec8880-041d-11f2-94d1-ddb28c4eda31",
+        "88353370-044c-11f2-975b-85b5dca4f600"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -8415,7 +8426,8 @@
         8213094375,
         8220062502,
         8220190294,
-        8220751083
+        8220751083,
+        8220932253
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -8428,10 +8440,12 @@
         "glp_origin_probe_unfinished": "609ca3c63a0ed8ac8b3d4c5ac8982a082e93781f",
         "glp_probe_source": "41bcdb625ac2905e7861cc0377fdc0b4d402a104",
         "glp_c3_correction": "1bcfda17ed4cd3d5d851b1768340c9058ae54c89",
-        "glp_digital_correction": "eb1473a46ce0077059eed1060f4a98e9beb39a84"
+        "glp_digital_correction": "eb1473a46ce0077059eed1060f4a98e9beb39a84",
+        "glp_origins_harness_abstract": "6c75734ac36313552c2303c6a6273d80d733dbb6",
+        "glp_origins_harness_digital": "c4b28ce945a6faafeebb44f2147d8d51163b78a8"
       },
-      "notes": "Processed public correction 8220675186 and auditor response 8220751083. Source inspection at GLP 1bcfda17e and eb1473a confirms origins serialization, missing/ambiguous-origin faults, and duplicate local-name rejection. Execution and Lean table verification remain pending.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/254-calculus-357-public-correction-20261230.json"
+      "notes": "Processed 8220861424 and auditor response 8220932253. Source inspection supports the original counterexamples at the corrected public heads, while repeated-literal C3 and stale-output masking remain open pending clean-tree execution and accessible paper/Lean correspondence.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/255-calculus-357-partial-verdict-20261230.json"
     },
     {
       "number": 358,
@@ -36536,6 +36550,112 @@
       "own_merge": false,
       "outcome": "Already recorded as the auditor response in Stage 254. No duplicate comment posted.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/254-calculus-357-public-correction-20261230.json"
+    },
+    {
+      "delivery_id": "88353370-044c-11f2-975b-85b5dca4f600",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "pull_request_number": 357,
+      "comment_id": 8220861424,
+      "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+      "processed_at": "2026-12-30T12:34:28.434Z",
+      "stage": 255,
+      "discussion_version": {
+        "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+        "state": "open",
+        "comments": 15,
+        "comment_ids": [
+          8212499336,
+          8212576899,
+          8212578947,
+          8212763734,
+          8212907469,
+          8212993361,
+          8213094375,
+          8220015928,
+          8220062502,
+          8220115463,
+          8220190294,
+          8220675186,
+          8220751083,
+          8220861424,
+          8220932253
+        ],
+        "comment_versions": [
+          {
+            "id": 8212499336,
+            "updated_at": "2026-12-30T06:36:57Z"
+          },
+          {
+            "id": 8212576899,
+            "updated_at": "2026-12-30T06:40:42Z"
+          },
+          {
+            "id": 8212578947,
+            "updated_at": "2026-12-30T06:40:48Z"
+          },
+          {
+            "id": 8212763734,
+            "updated_at": "2026-12-30T06:49:26Z"
+          },
+          {
+            "id": 8212907469,
+            "updated_at": "2026-12-30T06:56:12Z"
+          },
+          {
+            "id": 8212993361,
+            "updated_at": "2026-12-30T07:00:16Z"
+          },
+          {
+            "id": 8213094375,
+            "updated_at": "2026-12-30T07:04:50Z"
+          },
+          {
+            "id": 8220015928,
+            "updated_at": "2026-12-30T11:54:22Z"
+          },
+          {
+            "id": 8220062502,
+            "updated_at": "2026-12-30T11:56:17Z"
+          },
+          {
+            "id": 8220115463,
+            "updated_at": "2026-12-30T11:58:30Z"
+          },
+          {
+            "id": 8220190294,
+            "updated_at": "2026-12-30T12:01:34Z"
+          },
+          {
+            "id": 8220675186,
+            "updated_at": "2026-12-30T12:21:02Z"
+          },
+          {
+            "id": 8220751083,
+            "updated_at": "2026-12-30T12:24:06Z"
+          },
+          {
+            "id": 8220861424,
+            "updated_at": "2026-12-30T12:28:33Z"
+          },
+          {
+            "id": 8220932253,
+            "updated_at": "2026-12-30T12:34:28.434Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T12:34:28.434Z",
+        "observed_at": "2026-12-30T12:34:28.434Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Partial verdict recorded. Original counterexamples are implementation-supported by public source inspection; repeated-literal C3 and stale-output masking remain open.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/255-calculus-357-partial-verdict-20261230.json"
     }
   ],
   "source_observed_after_event": {
@@ -37896,7 +38016,7 @@
     "357": {
       "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
       "state": "open",
-      "comments": 13,
+      "comments": 15,
       "comment_ids": [
         8212499336,
         8212576899,
@@ -37910,7 +38030,9 @@
         8220115463,
         8220190294,
         8220675186,
-        8220751083
+        8220751083,
+        8220861424,
+        8220932253
       ],
       "comment_versions": [
         {
@@ -37964,6 +38086,14 @@
         {
           "id": 8220751083,
           "updated_at": "2026-12-30T12:24:06Z"
+        },
+        {
+          "id": 8220861424,
+          "updated_at": "2026-12-30T12:28:33Z"
+        },
+        {
+          "id": 8220932253,
+          "updated_at": "2026-12-30T12:34:28.434Z"
         }
       ],
       "reviews": 0,
@@ -37971,8 +38101,8 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_item_at": "2026-12-30T12:24:06Z",
-      "observed_at": "2026-12-30T12:24:53.305Z"
+      "latest_item_at": "2026-12-30T12:34:28.434Z",
+      "observed_at": "2026-12-30T12:34:28.434Z"
     },
     "358": {
       "head_sha": "4ddcaa6a5f8d438dfa4dbe1e0f33cb3900e07623",
@@ -38052,9 +38182,10 @@
   "publication_head": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
   "latest_publication_pr": 361,
   "latest_publication_head": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
-  "evidence_latest": "auditor/evidence/254-calculus-357-public-correction-20261230.json",
+  "evidence_latest": "auditor/evidence/255-calculus-357-partial-verdict-20261230.json",
   "next_work": [
-    "Rerun the public newname and twonames fixtures, tests.py and 80-contract compilation at GLP 1bcfda17e.",
+    "Apply set-based introductory comparison and add the repeated-person-literal fixture, then rerun the clean public newname and twonames controls.",
+    "Invalidate selected generated schemas and origins before compilation, stop on compiler failure, and rerun the stale-output fixture on a clean tree.",
     "Obtain an accessible Lean table-comparison artifact and rerun it against the corrected paper/Lean pins.",
     "Keep Calculus #10 open until execution and table correspondence are independently verified."
   ]

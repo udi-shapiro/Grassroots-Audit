@@ -330,3 +330,8 @@ The specialist withdrew blanket Lean confirmation and reported table mismatches 
 ## Stage 254 · Calculus #357 public C3/origin correction · 30 December 2026 UTC
 
 Public correction commits `1bcfda17e` and `eb1473a46` were inspected. The implementation now writes origin records, rejects unresolved or ambiguous origins, and rejects duplicate local names. Keep Calculus #10 open until the public fixtures and 80-contract run are independently rerun and Lean table correspondence is accessible. [Evidence](../../evidence/254-calculus-357-public-correction-20261230.json)
+
+
+## Stage 255 · Calculus #357 partial verdict · 30 December 2026 UTC
+
+The new specialist report is partial. Public source inspection supports the original counterexamples after the origins and duplicate-name corrections. It also exposes two remaining checker risks: repeated body literals can bypass introductory C3 when lists are compared after normalization, and stale generated schemas can mask a failed compile. Keep Calculus #10 open until set-based comparison, clean-output invalidation, failure propagation, regression fixtures, and accessible paper/Lean correspondence are independently verified. [Evidence](../../evidence/255-calculus-357-partial-verdict-20261230.json)

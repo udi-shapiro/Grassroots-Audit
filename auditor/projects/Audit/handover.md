@@ -386,3 +386,8 @@ The new verdict withdraws blanket Lean confirmation. Public and private diagnost
 ## Stage 254 · Calculus #357 public C3/origin correction · 30 December 2026 UTC
 
 The new public correction was inspected and recorded. It addresses the implementation defect by source inspection, while execution and Lean table correspondence remain pending. Calculus #10 remains open. [Evidence](../../evidence/254-calculus-357-public-correction-20261230.json)
+
+
+## Stage 255 · Calculus #357 partial verdict · 30 December 2026 UTC
+
+Recorded specialist comment 8220861424 and auditor response 8220932253. The original counterexamples are implementation-supported by public source inspection, while repeated-literal C3 and stale-output masking remain open pending clean-tree execution and paper/Lean correspondence. [Evidence](../../evidence/255-calculus-357-partial-verdict-20261230.json)

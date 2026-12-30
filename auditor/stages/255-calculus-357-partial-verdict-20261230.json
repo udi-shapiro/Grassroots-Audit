@@ -1,0 +1,28 @@
+{
+  "stage": 255,
+  "date": "2026-12-30",
+  "title": "Calculus #357 partial verdict and remaining checker failures",
+  "status": "PR357 open; original counterexamples supported by source inspection; repeated-literal C3, stale-output masking, execution, and Lean table correspondence remain open",
+  "evidence": "auditor/evidence/255-calculus-357-partial-verdict-20261230.json",
+  "summary": "Processed 8220861424 and posted 8220932253. The corrected public origins harness and duplicate-name controls support the original counterexamples, while the new repeated-literal and stale-output failures are credible from public code inspection and require clean-tree fixes and regression tests.",
+  "source_pins": {
+    "glp_original_correction": "1bcfda17ed4cd3d5d851b1768340c9058ae54c89",
+    "glp_digital_correction": "eb1473a46ce0077059eed1060f4a98e9beb39a84",
+    "glp_origins_harness_abstract": "6c75734ac36313552c2303c6a6273d80d733dbb6",
+    "glp_origins_harness_digital": "c4b28ce945a6faafeebb44f2147d8d51163b78a8",
+    "pr_head": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0"
+  },
+  "findings": {
+    "original_counterexamples": "Implementation-supported by public source inspection, subject to fresh execution.",
+    "repeated_literal_c3": "Open. Requires set-based introductory comparison and a regression fixture.",
+    "stale_output_masking": "Open. Requires clean output invalidation and failure propagation with a regression fixture.",
+    "calculus_10": "Open until clean-tree execution and accessible paper/Lean correspondence are independently verified."
+  },
+  "attributed_execution": "86/45/80 counts, private paper/Lean checks, and table results remain project-attributed evidence. No local execution was performed in this pass.",
+  "next_work": [
+    "Apply set-based introductory comparison and add the repeated-person-literal fixture, then rerun the clean public newname and twonames controls.",
+    "Invalidate selected generated schemas and origins before compilation, stop on compiler failure, and rerun the stale-output fixture on a clean tree.",
+    "Obtain an accessible Lean table-comparison artifact and rerun it against the corrected paper/Lean pins.",
+    "Keep Calculus #10 open until execution and table correspondence are independently verified."
+  ]
+}

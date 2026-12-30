@@ -1349,3 +1349,8 @@ Processed new verdict `8220115463` and posted [auditor response](https://github.
 ## Stage 254 · Calculus #357 public C3/origin correction · 30 December 2026 UTC
 
 Processed correction `8220675186` and posted [auditor response](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8220751083). Public GLP `1bcfda17e` and digital merge `eb1473a46` now serialize origins, fault missing or ambiguous mappings, and reject duplicate local parametric act names. Source inspection supports the implementation correction. Independent execution and Lean table correspondence remain pending. Calculus #10 stays open. [Stage](stages/254-calculus-357-public-correction-20261230.json) · [Evidence](evidence/254-calculus-357-public-correction-20261230.json)
+
+
+## Stage 255 · Calculus #357 partial verdict · 30 December 2026 UTC
+
+Processed [specialist comment 8220861424](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8220861424) and posted [auditor response 8220932253](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8220932253). Public source inspection supports the original Acquaint/Meet and duplicate-Book counterexamples at GLP `1bcfda17e` and `eb1473a46`, with origins harnesses at `6c75734a` and `c4b28ce9`. The repeated-literal C3 bypass and stale generated-output masking remain open and require clean-tree fixes and regression fixtures. The reported 86/45/80 runs and private paper/Lean table results remain attributed evidence. Calculus #10 stays open. [Stage](stages/255-calculus-357-partial-verdict-20261230.json) · [Evidence](evidence/255-calculus-357-partial-verdict-20261230.json)
