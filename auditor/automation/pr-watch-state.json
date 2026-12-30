@@ -2,13 +2,7 @@
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
   "updated_at": "2026-12-30T19:25:00Z",
-  "active_run": {
-    "run_id": "repair-pr375-ledger-20261230",
-    "event_id": "c070b41c-0483-11f2-954b-2db19c482c44",
-    "started_at": "2026-12-30T19:25:00Z",
-    "lease_until": "2026-12-30T19:35:00Z",
-    "actor": "ChatGPT/Codex"
-  },
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9690,7 +9684,7 @@
       },
       "notes": "Processed CSSN output response 8231561291, published Stage 288 in PR392, and posted auditor verdict 8232057335.",
       "evidence": "auditor/evidence/288-cssn-375-response-20261230.json",
-      "comments": 11,
+      "comments": 13,
       "comment_ids": [
         8225631398,
         8225691430,
@@ -9702,9 +9696,11 @@
         8229470062,
         8230861544,
         8231031448,
-        8231170482
+        8231170482,
+        8231561291,
+        8232057335
       ],
-      "latest_comment_updated_at": "2026-12-30T18:48:45Z"
+      "latest_comment_updated_at": "2026-12-30T19:23:20Z"
     },
     {
       "number": 376,
@@ -46261,9 +46257,9 @@
   ],
   "last_run_release": {
     "event_id": "c070b41c-0483-11f2-954b-2db19c482c44",
-    "released_at": "2026-12-30T19:24:00Z",
+    "released_at": "2026-12-30T19:25:00Z",
     "stage": 288,
-    "outcome": "Processed the CSSN output response, published PR392 and reconciled the supplied PR390 synchronize events. Lease released."
+    "outcome": "Aligned PR375 top-level discussion fields with its recorded 13-comment version and released the lease."
   },
   "latest_stage": 288,
   "pending_publication_pr": 392,
