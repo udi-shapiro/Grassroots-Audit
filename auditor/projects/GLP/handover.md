@@ -94,3 +94,10 @@ Remaining work: actual typed compiler/runtime cases with Dart; remaining TGLP pa
 ## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
 
 Public cGLP excludes the original cyclic match. The published conversion guard and maGLP statement differ from the requested revision. Issue 31 remains open and PR171 conflicts. Auditor reply 8222473373. Check the matching public GLP build for maGLP Start, Input, per-agent deduction and waiting guards. Reconcile conflicting PR171 and rerun A44 and string_to_term tests with Dart. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)
+
+
+## Stage 289 · 30 December 2026 UTC · [PR #393](https://github.com/udi-shapiro/Grassroots-Audit/pull/393)
+
+PR #368 comment 8232375980 replaces the earlier GLP paper, Lean and code pins. The paper claim at `9b2cef0daeeea40783b2bd2299d5772dc5a69bfd` and Lean claim at `e9917695fa2f6cbc705b8cbb8264d8f7c9592277` were not read under this run's public GLP-and-papers source boundary. Public GLP code `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa` was read. `body_kernels.dart` contains the shared `termOfText` parser behind `_string_to_term/2`, and `programs/self.glp` declares `term_text(String?)`. The current public papers branch `05ee948922907de456ac7c4114ebfc4967a97f16` and GLP-Spec blob `ed1ece74bbf5810bd9dd0c2efd7e67a650ca92ac` were recorded, but the binary PDF was not independently read in this run.
+
+No Dart or Lean command ran. The reported test totals and Lean build remain project-attributed. GLP-Spec Finding 1 and its IGLP/TGLP correspondence remain open. Next action is to obtain a readable public paper revision and matching public build, then run A44 and guard checks on a Dart-capable host. [Evidence](../evidence/289-glp-368-response-20261230.json).
