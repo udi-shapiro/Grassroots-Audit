@@ -1,0 +1,62 @@
+{
+  "stage": 277,
+  "date": "2026-12-30",
+  "event": {
+    "delivery_id": "5b0a328c-0461-11f2-89c2-020ef19212a4",
+    "event_type": "issue_comment",
+    "action": "created",
+    "pull_request_number": 363,
+    "comment_id": 8224855071,
+    "actor_login": "EShapiro2",
+    "author_login": "eshapiro2",
+    "repository": "udi-shapiro/grassroots-audit"
+  },
+  "source": {
+    "pr363_head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "pr374_head": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
+    "glp_commits": {
+      "calculus": "04608e7f09f545728a6f8a2039c4dea99fd8c490",
+      "digital": "5dc43c1f62d6013cabbe538040f5939abf6319fe",
+      "rendezvous": "ab550af2b1053c9f38db27ac91dfbc0490ee20e4"
+    },
+    "observed_changes": [
+      "04608e7f adds Probe Owner, Rack, Tray, Card and stale-no fixtures and changes gcsas.py, syntax.py and tests.py.",
+      "5dc43c1f carries the calculus checker and fixtures into digital-revision.",
+      "ab550af2 updates the Rendezvous uses_a_link scene, recorded output and app-test evidence."
+    ]
+  },
+  "project_claims": {
+    "dispositions": "4, 7, 11, 12, 13 and 14 receive new claimed corrections; 10, 15 and 16 and Join checks remain open with the project.",
+    "execution_claims": [
+      "cases.py and assumptions.py seven-case comparison",
+      "syntax.py --test 49 cases",
+      "tests.py 90 cases",
+      "gcsas.py 80 abstract and 103 digital contracts",
+      "four recorded Dart runs"
+    ],
+    "formal_claims": [
+      "Lean 198 statements",
+      "Lean W7 and #10 proof updates"
+    ]
+  },
+  "audit_execution": {
+    "status": "not_run",
+    "checks": [],
+    "reason": "The required local public execution environment was unavailable. No cases.py, assumptions.py, syntax.py --test, tests.py, gcsas.py, Dart or Lean execution was performed. Private Lean, Calculus and IVMAT repositories were not read."
+  },
+  "response": {
+    "status": "blocked_by_connector_policy",
+    "attempted": false,
+    "reason": "The connector rejected posting an additional GitHub reply because this run context disallowed additional source-app communication.",
+    "planned_boundary": "Public commits are source-inspected. Project execution counts, Lean claims, Dart results and formal correspondence remain attributed. No finding independently closed."
+  },
+  "outcome": {
+    "finding_status": "Partial verdict retained. Open points 10, 15, 16, Join checks and remaining paper/formal correspondence are preserved.",
+    "no_merge": true,
+    "next_work": [
+      "Independently run the public checker, syntax, generator and Rendezvous checks when the environment is available.",
+      "Review the public PDF and the claimed Lean correspondence at accessible pins.",
+      "Do not infer closure from attributed runs or private-source claims."
+    ]
+  }
+}
