@@ -49,3 +49,12 @@ PR386 updated papers/CSSN.pdf.md and merged at b95494a4019c5eec46fe4c59ec5714b9e
 Next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs before closing implementation findings.
 
 [Stage](stages/283-cssn-375-correction-20261230.json) · [Evidence](evidence/283-cssn-375-correction-20261230.json) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [Report](../papers/CSSN.pdf.md) · [Review evidence](../papers/.review-files/2026-12-30-cssn-375-correction/review.md) · [Correction comment](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+
+## Stage 285 · CSSN PR375 follow-up · 30 December 2026
+
+Processed PR375 comment 8230861544 at merged head `454e2ee2f75bb2b5d66f7b763de2f57c3294c767`. The exact SGLP CSSN artefact file comparison between `38b9b086` and `0aea50c4` found exactly one changed line, the Children sentence in Appendix A, so the paper-level verdict remains closed.
+
+Public GLP `test.sh` and `children.term` were inspected at `52e1b3194`. The complete current term is not byte-identical to the earlier `6aa560241`, despite the response's first-line comparison. Archived run outputs at `6608b643` remain attributed project evidence. No Dart, GLP, app-term, voter, step, full contract, or Lean command ran here. #232 remains open for compiler correspondence and execution. #233 remains partial for trace and app coverage. No new finding was independently closed.
+
+Audit PR388 publishes the report update and awaits eligible review. Next action is to execute the current public GLP checks on a Dart-capable host and reconcile compiler correspondence.
