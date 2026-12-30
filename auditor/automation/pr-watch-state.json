@@ -1,18 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T18:11:30Z",
-  "active_run": {
-    "run_id": "ivmat-365-6b93f744-047c-11f2-8b57-b53aa96a3537",
-    "delivery_id": "6b93f744-047c-11f2-8b57-b53aa96a3537",
-    "delivery_ids": [
-      "6b93f744-047c-11f2-8b57-b53aa96a3537"
-    ],
-    "started_at": "2026-12-30T18:11:30Z",
-    "branch": "GPT-Auditor",
-    "expected_head_sha": "c3145b06b6d5cc46517465dd3fb108ae18417830",
-    "purpose": "Process PR365 comment 8230155689 and publish IVMAT paper/code disposition"
-  },
+  "updated_at": "2026-12-30T18:18:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8674,14 +8664,14 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T15:27:56Z",
+      "updated_at": "2026-12-30T18:18:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 8,
+        "comments": 10,
         "comment_ids": [
           8221773342,
           8222389803,
@@ -8690,7 +8680,9 @@
           8223838859,
           8223944374,
           8225298690,
-          8225701960
+          8225701960,
+          8230155689,
+          8230306333
         ],
         "comment_versions": [
           {
@@ -8724,6 +8716,14 @@
           {
             "id": 8225701960,
             "updated_at": "2026-12-30T15:27:56Z"
+          },
+          {
+            "id": 8230155689,
+            "updated_at": "2026-12-30T18:11:21Z"
+          },
+          {
+            "id": 8230306333,
+            "updated_at": "2026-12-30T18:18:00Z"
           }
         ],
         "review_threads": 0,
@@ -8731,11 +8731,11 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T15:27:56Z",
-        "latest_item_at": "2026-12-30T15:27:56Z",
-        "observed_at": "2026-12-30T15:33:42Z"
+        "latest_comment_updated_at": "2026-12-30T18:18:00Z",
+        "latest_item_at": "2026-12-30T18:18:00Z",
+        "observed_at": "2026-12-30T18:18:00Z"
       },
-      "comment_cursor": 8225701960,
+      "comment_cursor": 8230306333,
       "review_cursor": null,
       "delivery_ids": [
         "8f6652ea-044d-11f2-9d76-142b09db7ea5",
@@ -8744,12 +8744,14 @@
         "c44b62dc-0454-11f2-8baf-d1a22e35d150",
         "e978b376-0458-11f2-9256-728c0d62867c",
         "5e0da996-045c-11f2-8106-0698ecb385c3",
-        "e1c753c2-045c-11f2-8139-d7fc53637465"
+        "e1c753c2-045c-11f2-8139-d7fc53637465",
+        "6b93f744-047c-11f2-8b57-b53aa96a3537"
       ],
       "own_publication": false,
       "own_merge": false,
       "own_comment_ids": [
-        8225701960
+        8225701960,
+        8230306333
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -8757,11 +8759,11 @@
         "pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
         "glp_public": "019fddb534a94252d7f19a0f20c38a9752671fba",
         "glp_previous": "c19f8a325e672319f742617cdf63333d7962ae9b",
-        "calculus_claim": "c7c4ab46",
-        "lean_claim": "974b69f4912df64187102d8fd619f4c68e21c7bf",
+        "calculus_claim": "568615b4ad0d224be47e68ca2c63593b654215d9",
+        "lean_claim": "a148faadb3e6cb58909a3cfdf19593640076047b",
         "auditor_comment": 8223164021,
-        "publication_pr": 372,
-        "publication_head": "648881d5ed17c54a0564f4bbcf5ed6006d6861a8",
+        "publication_pr": 387,
+        "publication_head": "c37448c8fc1a67b6b92205cafe6fa71d7bf05fa7",
         "glp_public_latest": "1188c49155b398b85229deb67114e8332a001c06",
         "glp_public_latest_files": {
           "programs/vglp/cva/compiler/cvac.glp": "29c50a95b9056a5f55b82b60c8dad8f7a86d18d8",
@@ -8787,9 +8789,14 @@
           "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
           "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
           "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
-        }
+        },
+        "ivmat_project": "96d8479866e382fea4cf69fafed0fec904566ec7",
+        "glp_paper_claim": "2a42eb3",
+        "contracts_public": "380b931c4a95e585f248d8bd2375f2878524a365",
+        "glp_public_code": "7e3139642c445bcf2bd27fdc5b28887342da6ac7",
+        "publication_status": "open_pending_review"
       },
-      "notes": "Processed revised IVMAT pins 8225298690. Confirmed Stays provenance, first-tuple source change and step arithmetic. Replied in 8225701960. No Dart execution.",
+      "notes": "Processed IVMAT response 8230155689. Inspected public GLP procedure scripts at 7e3139642. Paper remains open at project-claim scope and code/runs remain partial because required execution tools were unavailable. Replied in 8230306333. Published PR387, pending review.",
       "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
     },
     {
@@ -42154,6 +42161,91 @@
       "outcome": "Confirmed expected-head merge of paper-verdict correction PR386.",
       "evidence": "auditor/evidence/283-cssn-375-correction-20261230.json",
       "delivery_id": "9d60c80e-0479-11f2-899d-76be7a28dbac"
+    },
+    {
+      "event_id": "6b93f744-047c-11f2-8b57-b53aa96a3537",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 365,
+      "comment_id": 8230155689,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "processed_at": "2026-12-30T18:18:00Z",
+      "stage": 284,
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 10,
+        "comment_ids": [
+          8221773342,
+          8222389803,
+          8223005968,
+          8223164021,
+          8223838859,
+          8223944374,
+          8225298690,
+          8225701960,
+          8230155689,
+          8230306333
+        ],
+        "comment_versions": [
+          {
+            "id": 8221773342,
+            "updated_at": "2026-12-30T13:03:57Z"
+          },
+          {
+            "id": 8222389803,
+            "updated_at": "2026-12-30T13:27:31Z"
+          },
+          {
+            "id": 8223005968,
+            "updated_at": "2026-12-30T13:51:13Z"
+          },
+          {
+            "id": 8223164021,
+            "updated_at": "2026-12-30T13:57:11Z"
+          },
+          {
+            "id": 8223838859,
+            "updated_at": "2026-12-30T14:21:55Z"
+          },
+          {
+            "id": 8223944374,
+            "updated_at": "2026-12-30T14:25:36Z"
+          },
+          {
+            "id": 8225298690,
+            "updated_at": "2026-12-30T15:13:30Z"
+          },
+          {
+            "id": 8225701960,
+            "updated_at": "2026-12-30T15:27:56Z"
+          },
+          {
+            "id": 8230155689,
+            "updated_at": "2026-12-30T18:11:21Z"
+          },
+          {
+            "id": 8230306333,
+            "updated_at": "2026-12-30T18:18:00Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T18:18:00Z",
+        "latest_item_at": "2026-12-30T18:18:00Z",
+        "observed_at": "2026-12-30T18:18:00Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Processed new IVMAT pins. Public GLP procedure source inspected. Paper remains open at project-claim scope, code/runs partial, and auditor verdict posted.",
+      "evidence": "auditor/evidence/284-ivmat-365-followup-20261230.json",
+      "delivery_id": "6b93f744-047c-11f2-8b57-b53aa96a3537"
     }
   ],
   "source_observed_after_event": {
@@ -42181,11 +42273,9 @@
     "evidence_blob": "auditor/evidence/218-pr319-calculus-citation-answers-20261220.json"
   },
   "latest_source_observed": {
-    "observed_at": "2026-12-30T06:57:43Z",
-    "audit_main": "be08120fe201bf15f02c21756c4f864aae64c467",
-    "glp_main": "1697746c76dd160394a323360686a19f247e4ec0",
-    "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
-    "glp_papers": "b02660f0aaa161be8dc5e0fee79f3ddb199a4e03"
+    "observed_at": "2026-12-30T18:18:00Z",
+    "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "glp_public_code": "7e3139642c445bcf2bd27fdc5b28887342da6ac7"
   },
   "discussion_versions": {
     "27": {
@@ -43878,7 +43968,7 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 8,
+      "comments": 10,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -43887,7 +43977,9 @@
         8223838859,
         8223944374,
         8225298690,
-        8225701960
+        8225701960,
+        8230155689,
+        8230306333
       ],
       "comment_versions": [
         {
@@ -43921,6 +44013,14 @@
         {
           "id": 8225701960,
           "updated_at": "2026-12-30T15:27:56Z"
+        },
+        {
+          "id": 8230155689,
+          "updated_at": "2026-12-30T18:11:21Z"
+        },
+        {
+          "id": 8230306333,
+          "updated_at": "2026-12-30T18:18:00Z"
         }
       ],
       "review_threads": 0,
@@ -43928,9 +44028,9 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T15:27:56Z",
-      "latest_item_at": "2026-12-30T15:27:56Z",
-      "observed_at": "2026-12-30T15:33:42Z"
+      "latest_comment_updated_at": "2026-12-30T18:18:00Z",
+      "latest_item_at": "2026-12-30T18:18:00Z",
+      "observed_at": "2026-12-30T18:18:00Z"
     },
     "366": {
       "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
@@ -44247,25 +44347,24 @@
   "publication_head": "416676f3e84f1c432d5671fa3b1ddaca3dc773b3",
   "latest_publication_pr": 386,
   "latest_publication_head": "416676f3e84f1c432d5671fa3b1ddaca3dc773b3",
-  "evidence_latest": "auditor/evidence/283-cssn-375-correction-20261230.json",
+  "evidence_latest": "auditor/evidence/284-ivmat-365-followup-20261230.json",
   "next_work": [
-    "CSSN paper verdict is closed at paper level. Keep implementation acceptance partial and retain #232 compiler correspondence, #233 archived trace/count limits, #234 and browser/runtime work as open or partial.",
-    "Rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs before closing implementation findings.",
-    "Check corrected plural handling and regenerated Rendezvous fixtures when available. Repeat both Directory modes after freshness and reservation changes. Keep service eligibility, Organisation propagation, 10, 15, 16, Lean and live execution pending.",
+    "IVMAT #365: run the pinned public test.sh, app_test.sh, pragmas_test.sh, steps.sh and planted controls on a Dart-capable host. Keep reported counts attributed until execution is observed.",
+    "IVMAT #365: independently inspect a public IVMAT manuscript and formal correspondence if published. The exact 96d8479 manuscript and Lean correspondence remain outside the public GLP papers branch used here.",
+    "Review and merge PR387 only after an eligible review. No IVMAT finding is independently closed.",
     "All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171."
   ],
   "last_run_release": {
-    "delivery_id": "9d60c80e-0479-11f2-899d-76be7a28dbac",
+    "delivery_id": "6b93f744-047c-11f2-8b57-b53aa96a3537",
     "delivery_ids": [
-      "b1522520-0478-11f2-9ae5-475e3e353923",
-      "bd94f2fe-0478-11f2-9e5d-b18caebd2308",
-      "d086a682-0478-11f2-8679-843da6efb3ed",
-      "8dcffcca-0479-11f2-8e6f-79888a50f7d8",
-      "9d60c80e-0479-11f2-899d-76be7a28dbac"
+      "6b93f744-047c-11f2-8b57-b53aa96a3537"
     ],
-    "released_at": "2026-12-30T18:05:00Z",
-    "stage": 283,
-    "outcome": "Processed correction 8229470062, published and merged expected-head PR386, and released the lease."
+    "released_at": "2026-12-30T18:18:00Z",
+    "stage": 284,
+    "outcome": "Processed PR365 comment 8230155689, inspected public GLP procedure source, published PR387, posted 8230306333, and released the lease. PR387 remains open pending review."
   },
-  "latest_stage": 283
+  "latest_stage": 284,
+  "pending_publication_pr": 387,
+  "pending_publication_head": "c37448c8fc1a67b6b92205cafe6fa71d7bf05fa7",
+  "pending_publication_status": "open pending review"
 }
