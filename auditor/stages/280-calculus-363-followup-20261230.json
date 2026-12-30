@@ -1,0 +1,57 @@
+{
+  "stage": 280,
+  "date": "2026-12-30T17:05:00Z",
+  "main": "d2660f94b50c7b49958ff64f26bafc95e67c515f",
+  "lease": {
+    "run_id": "calculus-363-b832c700-046e-11f2-8f94-c47a6cf8991d",
+    "branch": "GPT-Auditor"
+  },
+  "events": [
+    {
+      "delivery_id": "b832c700-046e-11f2-8f94-c47a6cf8991d",
+      "pr": 363,
+      "comment_id": 8227503750,
+      "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "auditor_comment": 8227642964,
+      "outcome": "new Calculus T33 response inspected and source-level verdict posted"
+    },
+    {
+      "delivery_id": "5875c97e-046f-11f2-95e2-ff46dd085b8a",
+      "pr": 383,
+      "head_sha": "79429d7bf2a59652e6a88059edd87c4065a42e8c",
+      "merge_sha": "d2660f94b50c7b49958ff64f26bafc95e67c515f",
+      "outcome": "own publication merged; event reconciled"
+    }
+  ],
+  "source_pins": {
+    "glp": "e1da192cf0abb01c1f8ecdfc26bc71796c33ac97",
+    "signing_abstract": "e1da192cf0abb01c1f8ecdfc26bc71796c33ac97",
+    "signing_digital": "e1da192cf0abb01c1f8ecdfc26bc71796c33ac97",
+    "spheres_tool": "e1da192cf0abb01c1f8ecdfc26bc71796c33ac97",
+    "audit_pr363": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "audit_pr383": "79429d7bf2a59652e6a88059edd87c4065a42e8c"
+  },
+  "checks": {
+    "executed": [
+      "static inspection of public abstract and digital Signing pragmas",
+      "static comparison with public Signing contract person declarations",
+      "static inspection of public spheres.py correction entries"
+    ],
+    "not_executed": [
+      "gcsas.py",
+      "syntax.py",
+      "assumptions.py",
+      "21 plays",
+      "Lean build",
+      "digital-paper and private project repositories"
+    ],
+    "project_claims": [
+      "80 abstract and 103 digital contracts with zero gcsas faults",
+      "183-contract assumptions scan",
+      "21 plays",
+      "Lean T3 230 statements"
+    ]
+  },
+  "disposition": "Public Signing person guards verified at source scope. Universal contract sweep, paper correspondence, generated output and formal results remain attributed or pending. No Calculus finding independently closed.",
+  "next_action": "Run the public GLP generator/checkers at e1da192cf and reconcile generated output with the authorized papers branch. Recheck Directory, Organisation and Auction pending items."
+}
