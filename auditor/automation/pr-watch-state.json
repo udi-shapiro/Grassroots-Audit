@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T19:08:00Z",
+  "updated_at": "2026-12-30T19:07:00Z",
   "active_run": null,
   "pending_events": [],
   "automation": {
@@ -10334,16 +10334,16 @@
     },
     {
       "number": 390,
-      "head_sha": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+      "head_sha": "219937d65be192284dc67c915a93a690eabeb617",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
-      "updated_at": "2026-12-30T19:03:31Z",
+      "updated_at": "2026-12-30T19:06:01Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "comment_cursor": null,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+        "head_sha": "219937d65be192284dc67c915a93a690eabeb617",
         "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
         "state": "open",
         "comments": 0,
@@ -10354,12 +10354,13 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T19:03:31Z",
-        "observed_at": "2026-12-30T19:04:00Z"
+        "latest_item_at": "2026-12-30T19:06:01Z",
+        "observed_at": "2026-12-30T19:07:00Z"
       },
       "delivery_ids": [
         "64958276-0483-11f2-984b-f22b421e7046",
-        "b0673bfe-0483-11f2-97fa-7962dde1d453"
+        "b0673bfe-0483-11f2-97fa-7962dde1d453",
+        "05f201f8-0484-11f2-9879-b47d42abd52c"
       ],
       "own_publication": true,
       "own_merge": false,
@@ -10368,8 +10369,8 @@
       "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
       "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/390",
       "source_pins": {
-        "previous_head": "4b7e3e30c8d2751ca83377a66d2f3629650c6b2e",
-        "publication_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17"
+        "previous_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+        "publication_head": "219937d65be192284dc67c915a93a690eabeb617"
       }
     }
   ],
@@ -43127,6 +43128,38 @@
       "outcome": "Reconciled self-generated synchronize event at corrected PR390 publication head. No additional action.",
       "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
       "delivery_id": "b0673bfe-0483-11f2-97fa-7962dde1d453"
+    },
+    {
+      "event_id": "05f201f8-0484-11f2-9879-b47d42abd52c",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 390,
+      "comment_id": null,
+      "head_sha": "219937d65be192284dc67c915a93a690eabeb617",
+      "processed_at": "2026-12-30T19:07:00Z",
+      "stage": 286,
+      "discussion_version": {
+        "head_sha": "219937d65be192284dc67c915a93a690eabeb617",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:06:01Z",
+        "observed_at": "2026-12-30T19:07:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated synchronize event after removing auditor-only records from PR390. Publication now contains only report and review files.",
+      "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
+      "delivery_id": "05f201f8-0484-11f2-9879-b47d42abd52c"
     }
   ],
   "source_observed_after_event": {
@@ -45311,7 +45344,7 @@
       "observed_at": "2026-12-30T18:52:00Z"
     },
     "390": {
-      "head_sha": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+      "head_sha": "219937d65be192284dc67c915a93a690eabeb617",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
       "comments": 0,
@@ -45322,13 +45355,13 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_item_at": "2026-12-30T19:03:31Z",
-      "observed_at": "2026-12-30T19:04:00Z"
+      "latest_item_at": "2026-12-30T19:06:01Z",
+      "observed_at": "2026-12-30T19:07:00Z"
     }
   },
-  "publication_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+  "publication_head": "219937d65be192284dc67c915a93a690eabeb617",
   "latest_publication_pr": 390,
-  "latest_publication_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+  "latest_publication_head": "219937d65be192284dc67c915a93a690eabeb617",
   "evidence_latest": "auditor/evidence/286-ivmat-365-followup-20261230.json",
   "next_work": [
     "Review PR390 before merge.",
@@ -45342,12 +45375,12 @@
       "5b806846-0482-11f2-83d5-1cbeb06cbf7a",
       "64958276-0483-11f2-984b-f22b421e7046"
     ],
-    "released_at": "2026-12-30T19:06:00Z",
+    "released_at": "2026-12-30T19:07:00Z",
     "stage": 286,
-    "outcome": "Reconciled self-generated PR390 synchronize event at corrected head; no publication or reply loop."
+    "outcome": "Reconciled self-generated PR390 synchronize event after removing auditor-only records; PR390 now has report and review only."
   },
   "latest_stage": 286,
   "pending_publication_pr": 390,
-  "pending_publication_head": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+  "pending_publication_head": "219937d65be192284dc67c915a93a690eabeb617",
   "pending_publication_status": "open pending review"
 }
