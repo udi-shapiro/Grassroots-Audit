@@ -1,5 +1,19 @@
 # Audit report: papers/Children.pdf
 
+## Childhood · verification of PR 354, 30 December 2026
+
+Project: CSSN
+
+Auditor: OpenAI Codex, Grassroots Review
+
+Date: 2026-12-30
+
+GLP commit: 0ed5d5e20d8770e5549c62e84bceb65b334d7ccd
+
+[Full independent review and exact revisions](.review-files/2026-12-30-cssn-childhood/review.md) · [Reproduction script](.review-files/2026-12-30-cssn-childhood/followup.py) · [Responses on PR 354](https://github.com/udi-shapiro/Grassroots-Audit/pull/354)
+
+The five numbered faults are repaired at the tested contract and generated term level. A retired pupil can still receive material before enrolment cleanup. The proposed class rule blocks disclosure to a former pupil but still lets a new pupil see the former pupil. Both directions need an explicit policy.
+
 ## Childhood, 29 December 2026
 
 Project: CSSN
@@ -59,9 +73,15 @@ Tracking: [#349](https://github.com/udi-shapiro/Grassroots-Audit/issues/349)
 
 ### Answer
 
-Awaiting the project's response.
+29 December 2026, initial review. Awaiting the project’s response.
+
+29 December 2026. CSSN T24 reports withdrawal now clears live, removed and showing records. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/349#issuecomment-8203259856). [Earlier paper response](https://github.com/udi-shapiro/Grassroots-Audit/issues/349#issuecomment-8202324875).
 
 ### Verification
+
+30 December 2026. Verified at 8e8d06e and 65232daf. After Clear, republication and withdrawal, restoration and delivery both fail. Valid appeals still work. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 29 December 2026. Open. F1–F6 reproduce the strict-mode difference, both withdrawal routes and a fresh post-withdrawal delivery. The result depends on the permission to repeat text. No freshness rule for the text appears in these acts.
 
@@ -79,9 +99,15 @@ Tracking: [#350](https://github.com/udi-shapiro/Grassroots-Audit/issues/350)
 
 ### Answer
 
-Awaiting the project's response.
+29 December 2026, initial review. Awaiting the project’s response.
+
+29 December 2026. CSSN T24 reports that new work and class posts require a live class. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/350#issuecomment-8203260137). [Earlier paper response](https://github.com/udi-shapiro/Grassroots-Audit/issues/350#issuecomment-8202325243).
 
 ### Verification
+
+30 December 2026. Verified at 8e8d06e and 65232daf. Close blocks Hand in and new class posts. Previously submitted work can still be returned. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 29 December 2026. Open. C5–C6 compare the same assignment before and after Close member. The supplied role-loss test exercises a different condition.
 
@@ -99,9 +125,15 @@ An assignment is a post by which the teacher asks for work. The teacher assigns 
 
 ### Answer
 
-Awaiting the project's response.
+29 December 2026, initial review. Awaiting the project’s response.
+
+29 December 2026. CSSN T24 reports a bar on reusing the withdrawn text before End assignment. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/351#issuecomment-8203260383). [Earlier paper response](https://github.com/udi-shapiro/Grassroots-Audit/issues/351#issuecomment-8202325590).
 
 ### Verification
+
+30 December 2026. Verified at 8e8d06e and 65232daf. Post own cannot revive the assignment. After End an ordinary post is still distinct from Assign. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 29 December 2026. Open. C7 blocks after withdrawal. C8 enables after an ordinary repost. The previous repair holds only until that repost.
 
@@ -119,9 +151,15 @@ Tracking: [#352](https://github.com/udi-shapiro/Grassroots-Audit/issues/352)
 
 ### Answer
 
-Awaiting the project's response.
+29 December 2026, initial review. Awaiting the project’s response.
+
+29 December 2026. CSSN T24 reports a re-enrolment condition on outstanding support. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/352#issuecomment-8203260647). [Earlier paper response](https://github.com/udi-shapiro/Grassroots-Audit/issues/352#issuecomment-8202325869).
 
 ### Verification
+
+30 December 2026. Verified at 8e8d06e and 65232daf for Withdraw, Leave and Expel. Lapse precedes re-enrolment and fresh support works. Deletion can be deferred. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 29 December 2026. Open. C9 and C10 reverse the order of re-enrolment and Lapse. The resulting support differs without any new decision by Will.
 
@@ -139,9 +177,15 @@ Tracking: [#353](https://github.com/udi-shapiro/Grassroots-Audit/issues/353)
 
 ### Answer
 
-Awaiting the project's response.
+29 December 2026, initial review. Awaiting the project’s response.
+
+29 December 2026. CSSN T24 reports that Close needs a receipt and closes all recipients. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/353#issuecomment-8203260931). [Earlier paper response](https://github.com/udi-shapiro/Grassroots-Audit/issues/353#issuecomment-8202326151).
 
 ### Verification
+
+30 December 2026. Verified at 8e8d06e and 65232daf. Pre-closure fails and retirement preserves closure of an existing report. Identical reply text remains keyed to the earlier note. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
+
+**Earlier verification**
 
 29 December 2026. Open. R4 checks both an unused note after retirement and the active sequence Close, Report, blocked Reply. Keep the supplied positive test of closing an existing report.
 
