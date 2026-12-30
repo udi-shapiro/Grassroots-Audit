@@ -160,3 +160,28 @@ No independent numbered fault is established in this pass. The current compilati
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+
+## IVMAT PR365 follow-up · project response 8232574764 · 30 December 2026
+
+**Project response.** The project supplied a new IVMAT revision `b88a99559897d45481699c02a84b77078865c596`, Lean claim `70dd980913cbef11711c8636b441d919744537e3`, public GLP application `e2b710fc523fa69eb6940651193234cd5132e4cb`, and archived outputs at `d930ad52c32bc2029ef3f67f354510632eb6c9da`. It attributes corrections for proposer binding, fair merge/message service, finite delivery state, cold-call sender, late “no” retention, the PR356 destination issue and phrase ordering. It reports 13 application checks, 21 test-contract runs totaling 4,614 steps, one Digital Children script totaling 2,175 steps and zero reported faults.
+
+**Independent public-source verification.** The public GLP comparison from `94c8fa299` to `e2b710fc5` is readable. The new source contains the cited multiway merge and fair test, request-numbered late-no/late-yes cases, sender-bearing `hello` and `started` wires, receiver-directed network delivery and the updated CVGI step checker. The audit archive headers and output lines are readable. These are source and record inspections. No Dart, GLP, app, step, random, contract or Lean command ran in this audit run.
+
+### Finding disposition
+
+- **Propose binding equivalence: open.** The public compiler does not independently establish equivalence with Lean's stronger local-atom condition.
+- **Fair merge and message service: open.** The source encodes the reported test, but the fair-service assumption and runtime behavior remain unexecuted.
+- **Finite delivery state and cold-call sender: open at correspondence scope.** The public source contains the sender and receiver changes, while the paper/Lean correspondence remains attributed.
+- **Late “no” retention: partial.** The new test case and request numbering are present, but the pass is a project record.
+- **PR356 destination correction: source-level evidence present, independent closure unchanged.**
+- **Fewest-place phrase ordering: open.** The Calculus condition and 103-contract check are attributed and were not independently run.
+- **Shortening edits: recorded as project changes without a separate correctness claim.**
+
+**Paper verdict: open at public-source audit scope.** The exact IVMAT paper and Lean revision are outside the authorized public GLP source boundary. Earlier verified paper findings remain preserved in this report.
+
+**Code and runs verdict: partial.** Public GLP source corrections and output headers are inspectable. The reported application, step and fault results remain attributed. The full GLP suite, all digital-contract compilation, random runs and independent Lean build remain pending.
+
+No existing finding is independently closed by this response. The next action is to obtain a permitted reproducible paper/Lean correspondence package and run the pinned public GLP checks on a Dart-capable host.
+
+[Review](.review-files/2026-12-30-ivmat-365-response-8232574764/review.md) · [response 8232574764](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8232574764)
