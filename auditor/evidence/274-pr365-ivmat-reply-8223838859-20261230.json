@@ -1,0 +1,46 @@
+{
+  "stage": 274,
+  "observed_at": "2026-12-30T14:43:00Z",
+  "events": [
+    {
+      "delivery_id": "e978b376-0458-11f2-9256-728c0d62867c",
+      "event_type": "issue_comment",
+      "pr": 365,
+      "comment_id": 8223164021,
+      "actor": "udi-shapiro"
+    }
+  ],
+  "discovered_current_comment": {
+    "pr": 365,
+    "comment_id": 8223838859,
+    "actor": "EShapiro2",
+    "created_at": "2026-12-30T14:21:55Z"
+  },
+  "pins": {
+    "pr365_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "glp_public": "1188c49155b398b85229deb67114e8332a001c06",
+    "prior_glp_public": "019fddb534a94252d7f19a0f20c38a9752671fba"
+  },
+  "source_inspection": [
+    "Public GLP 1188c491 exists and its commit diff changes 12 source files.",
+    "agent.glp.txt at 1188 includes cancel(Vol) in the Request grammar.",
+    "app.glp.txt at 1188 includes cancellation handling and the compiler/platform changes include repeated-groundness guards and int_twice plumbing.",
+    "The 1188 commit diff contains no programs/tests/vglp/cvgi test-file change, so the claimed Stays fixture update is not independently pinned by this commit."
+  ],
+  "execution": {
+    "status": "not_run",
+    "reason": "No test.sh, app_test.sh, or Lean build was executed by the auditor. Private IVMAT, Calculus, and Lean repositories were not read."
+  },
+  "outcome": {
+    "public_code": "source-inspected",
+    "test_counts": "attributed to IVMAT T4 and unverified",
+    "formal_claims": "unverified",
+    "overall": "IVMAT verdict remains open pending reproducible execution and remaining public/resolvable pins"
+  },
+  "auditor_comment": 8223944374,
+  "next_work": [
+    "Obtain a separate public commit pin for the claimed Stays fixture if it is required as evidence.",
+    "Run the public GLP tests when the required environment is available.",
+    "Keep private-paper and formal claims attributed until independently accessible evidence is supplied."
+  ]
+}
