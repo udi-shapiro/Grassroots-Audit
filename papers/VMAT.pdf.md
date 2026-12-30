@@ -160,3 +160,14 @@ No independent numbered fault is established in this pass. The current compilati
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+
+## IVMAT follow-up at the 30 December 2026 response
+
+**Project response.** Comment [8230155689](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8230155689) supersedes the earlier IVMAT pins. It attributes the manuscript to private repository commit `96d8479866e382fea4cf69fafed0fec904566ec7`, the Calculus to `568615b4ad0d224be47e68ca2c63593b654215d9`, Lean to `a148faadb3e6cb58909a3cfdf19593640076047b`, the contracts to public GLP `380b931c4a95e585f248d8bd2375f2878524a365`, and the public vGLP code to `7e3139642c445bcf2bd27fdc5b28887342da6ac7`. The response reports 231 Lean statements with exit 0, 0 faults in its step checks, five planted Friendship faults detected, 57 Digital Children acts committed in some run, and passing `test.sh`, `app_test.sh` and `pragmas_test.sh`. It also records that the full GLP suite was not run and that one Section 8 sentence remains awaiting Udi.
+
+**Paper verdict.** **Open, project evidence recorded but not independently verified.** The exact IVMAT manuscript and its formal correspondence are outside the public GLP papers branch available for this audit. The attributed commit and Lean Paper T3 statement therefore do not close the paper review. The earlier VMAT findings 1 and 2 remain independently verified at their recorded scope. Findings 3 and 4 retain their prior status.
+
+**Code and runs verdict.** **Partial.** I independently inspected the public GLP source at `7e3139642c445bcf2bd27fdc5b28887342da6ac7`. The pinned `platform/steps.sh` invokes `compiler/cvgi_steps.py` over generated runs and planted Friendship faults. The pinned `test.sh`, `app_test.sh` and `pragmas_test.sh` contain the reported platform, scene and pragma checks. This confirms the submitted procedure and source pin. I did not execute Dart, GLP, the step checker, the 104-contract sweep, the full GLP suite, or Lean in this run because the required execution environment was unavailable. The reported counts and zero-fault result remain attributed evidence. No existing finding is independently closed.
+
+**Text review.** I did not add a shortening recommendation for the current IVMAT manuscript because its exact text was not available in the public source boundary. The prior dated findings and project contributions remain intact.
