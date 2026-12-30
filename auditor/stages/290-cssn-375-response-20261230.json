@@ -1,0 +1,43 @@
+{
+  "stage": 290,
+  "title": "CSSN response 8232621017",
+  "project": "CSSN",
+  "date": "2026-12-30",
+  "processed_events": [
+    {
+      "delivery_id": "96333778-0489-11f2-9815-476d5ca04437",
+      "pr": 375,
+      "comment_id": 8232621017,
+      "actor": "EShapiro2"
+    }
+  ],
+  "publication": {
+    "pr": 394,
+    "head_sha": "93f84ee453ba3ed7cae7e9946075827e825fbcf9",
+    "status": "open pending review",
+    "files": [
+      "papers/CSSN.pdf.md",
+      "papers/.review-files/2026-12-30-cssn-375-response-8232621017/review.md"
+    ]
+  },
+  "evidence": "auditor/evidence/290-cssn-375-response-20261230.json",
+  "verdicts": {
+    "232": "open",
+    "233": "partial/open",
+    "234": "open or partial",
+    "paper": "closed at SGLP 0aea50c4, unchanged"
+  },
+  "checks": {
+    "source_inspection": [
+      "public GLP fd0f2aa12 tree and five-commit change set from 52e1b3194",
+      "audit archive headers and counts at 55f7348"
+    ],
+    "executed": [],
+    "project_attributed": [
+      "plays.txt 19 ok scenes",
+      "steps.txt 12461 steps, 0 faults",
+      "voters.txt goal succeeds"
+    ]
+  },
+  "next_work": "Run exact current public term, scene, voter and step commands on Dart-capable host, retain logs, reconcile CSSN compiler correspondence for #232 and trace/runtime coverage for #233/#234."
+}
