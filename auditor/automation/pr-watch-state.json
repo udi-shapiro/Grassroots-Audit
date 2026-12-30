@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T19:04:00Z",
+  "updated_at": "2026-12-30T19:06:00Z",
   "active_run": null,
   "pending_events": [],
   "automation": {
@@ -10358,7 +10358,8 @@
         "observed_at": "2026-12-30T19:04:00Z"
       },
       "delivery_ids": [
-        "64958276-0483-11f2-984b-f22b421e7046"
+        "64958276-0483-11f2-984b-f22b421e7046",
+        "b0673bfe-0483-11f2-97fa-7962dde1d453"
       ],
       "own_publication": true,
       "own_merge": false,
@@ -43094,6 +43095,38 @@
       "outcome": "Reconciled self-generated PR390 opening event at recorded publication head. No additional action.",
       "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
       "delivery_id": "64958276-0483-11f2-984b-f22b421e7046"
+    },
+    {
+      "event_id": "b0673bfe-0483-11f2-97fa-7962dde1d453",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 390,
+      "comment_id": null,
+      "head_sha": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+      "processed_at": "2026-12-30T19:06:00Z",
+      "stage": 286,
+      "discussion_version": {
+        "head_sha": "877901a6fdf04f1f04db5c8b29cb39e643bd3d17",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T19:03:31Z",
+        "observed_at": "2026-12-30T19:04:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated synchronize event at corrected PR390 publication head. No additional action.",
+      "evidence": "auditor/evidence/286-ivmat-365-followup-20261230.json",
+      "delivery_id": "b0673bfe-0483-11f2-97fa-7962dde1d453"
     }
   ],
   "source_observed_after_event": {
@@ -45309,9 +45342,9 @@
       "5b806846-0482-11f2-83d5-1cbeb06cbf7a",
       "64958276-0483-11f2-984b-f22b421e7046"
     ],
-    "released_at": "2026-12-30T19:04:00Z",
+    "released_at": "2026-12-30T19:06:00Z",
     "stage": 286,
-    "outcome": "Processed IVMAT replacement response, published PR390, corrected the inherited PR365 head pin to live head 9a82f9a, and kept the lease released."
+    "outcome": "Reconciled self-generated PR390 synchronize event at corrected head; no publication or reply loop."
   },
   "latest_stage": 286,
   "pending_publication_pr": 390,
