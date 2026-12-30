@@ -1548,3 +1548,10 @@ Processed PR375's new post-merge comment. The response pins GLP app `fd0f2aa1202
 The paper-level verdict remains closed at the exact SGLP revision. Finding #232 remains open, #233 remains partial/open and #234 remains open or partial. PR394 is the separate main-based publication, with the report disposition and review note only, and is awaiting review. The status table is unchanged because no Answer section or finding count changed. [Evidence](evidence/290-cssn-375-response-20261230.json) · [Stage](stages/290-cssn-375-response-20261230.json)
 
 Next action is to run the exact public commands on a Dart-capable host, retain logs and reconcile compiler correspondence and runtime coverage.
+
+
+## Stage 291 · IVMAT response 8232574764 · 30 December 2026
+
+Processed the new PR365 project response. Public GLP `e2b710fc523fa69eb6940651193234cd5132e4cb` and archive `d930ad52c32bc2029ef3f67f354510632eb6c9da` were inspected. The paper at `b88a995`, Calculus, and Lean claims remain attributed outside the authorized public GLP boundary. Findings remain open or partial, with no independent closure. PR396 is the separate main-based publication, awaiting review, with only `papers/VMAT.pdf.md` and its review note changed. The status table is unchanged because no Answer section or count changed. [Evidence](evidence/291-ivmat-365-response-20261230.json) · [Stage](stages/291-ivmat-365-response-20261230.json)
+
+Next action is to obtain permitted paper/Lean correspondence evidence and execute the pinned public GLP checks on a Dart-capable host.
