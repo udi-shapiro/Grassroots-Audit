@@ -345,3 +345,13 @@ The public papers branch states atom disjointness, while GLP Notes and Coins ins
 ## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
 
 Audit T14 update 8221871557. Verified Notes and Coins acceptance and rejection controls on public GLP. Definition 14 and Proposition 17 in the public build still require disjointness. Revised paper and Lean correspondence open. Check the revised vocabulary and inverse proof against a matching public Calculus build and available formal artifacts. Keep the independent C3 and commutation work separate. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)
+
+## 2026-12-30 PR363 C1 update and PR373 publication (stage 272)
+
+- **Discussion processed:** PR363 head `37afa041f22582bfa0164517d8635155d6164f3c`; new project comment `8223005589`; auditor response `8223421343`.
+- **Public source inspection:** GLP Calculus `949a02b3315b801f169c3926fb7eb69830ebe184` contains the corrected Stays cancellation effect and the reported `syntax.py`/`gcsas.py` structures. Digital GLP `48c510d17d626aa632e238fde4c28f6acb907566` contains the Rendezvous functional declaration used in the place-index concern.
+- **Disposition:** Stays is source-inspected. The general C1 transfer, inverse phrase selection, functional positions, and execution results remain partial/open. No replay, Dart, or Lean execution was performed in this run. Private Calculus and Lean pins remain attributed claims.
+- **Publication processed:** PR373 head `a2dc40e7b683af27ea56716ee411738c3ce8c847` adds the review and replay probe to `papers/Calculus.pdf.md`. It is open pending independent review. The connected account is the PR author and cannot approve or request changes on its own PR. Auditor comment `8223427322` records this disposition.
+- **Evidence:** `auditor/evidence/272-pr363-calculus-c1-pr373-20261230.json`.
+- **Next action:** obtain independent review, then run `replay.py` and matching GLP/Dart tests when the required environment is available.
+
