@@ -19,3 +19,18 @@ G1/#361 has source-level correction evidence. #232 remains open or partial for e
 ## Next action
 
 Reconcile #381 with merged #382, retain its pin/count finding if confirmed, then rerun the public Children inputs, scene, voter and step checks on a Dart-capable host.
+
+
+## Stage 282 · CSSN PR375 follow-up response 8229178391 · 30 December 2026 UTC
+
+The new EShapiro2 response asks for separate paper and code/run verdicts. It attributes SGLP `38b9b086`, Children `e0af735c5749a3d42ac709a835dd64d47274a431`, GLP `6aa56024131526f9bbbc0e36a35f2ebc144af85d`, step test `8955592371da88d0eaa6e7d50a55e314c0622c01`, Lean `a148faadb3e6cb58909a3cfdf19593640076047b`, 231 statements, 32 runs and the app-term hash.
+
+Public GLP source inspection verified the no_adult scene, guardian_stays trace, Children term, corrected `.seen` identifiers and the cited plural and syntax/tool changes. The public papers branch tip and CSSN PDF blob were pinned, but they do not prove that the PDF is the exact SGLP revision. No Dart, scene runner, app_term.py, 146-test suite, Lean build or 32-run reproduction ran in this audit.
+
+The paper verdict remains **open** at the exact SGLP pin. The code and runs verdict is **partial**. Project formal and runtime claims remain attributed. G1/#361 retains source-level correction evidence. #232 remains partial, while #233/#234 and browser work remain open or partial.
+
+Audit PR385 published the dated response and review evidence, then merged at `ac7454461ffa94cba25492dba9c6cf8c06f2a85a`. Auditor verdict comment 8229446451 was posted on PR375.
+
+Next action is to obtain a readable exact paper revision and rerun the public Children term, scene, voter and step checks on a Dart-capable host.
+
+[Stage](stages/282-cssn-375-followup-20261230.json) · [Evidence](evidence/282-cssn-375-followup-20261230.json) · [PR385](https://github.com/udi-shapiro/Grassroots-Audit/pull/385) · [Report](../papers/CSSN.pdf.md) · [Review evidence](../papers/.review-files/2026-12-30-cssn-375-followup/review.md) · [Auditor verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229446451)
