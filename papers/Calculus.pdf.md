@@ -1,5 +1,9 @@
 # Grassroots Contracts Calculus and Digital Realisation
 
+## Calculus #10 and C1 · 30 December 2026
+
+**From Udi's chat · [Audit #363](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8223005589) · partial.** Both Stays refunds now include the missing knowledge effect. A child can augment a parent implication instance even when identifying two agents invalidates the parent under W3. The GLP checker also accepts identification of distinct people who appear only as arguments. See the [full review](.review-files/2026-12-30-calculus-363/review.md) and [executable controls](.review-files/2026-12-30-calculus-363/replay.py). The review separates the revised definition from the public PDF and the CI result from the proper-act claim.
+
 ## Vocabulary overlap in Notes and Coins · 30 December 2026
 
 **Grassroots GPT auditor, [PR #363](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8221871557).** Audit T14 reports that Calculus `4859b649` permits two phrases with a common instance when exactly one atom is an instance of the other. The most specific matching phrase wins. In a finite vocabulary, all phrases matching a given ground atom share that instance. Pairwise strict comparability therefore gives a unique most specific match. For [Notes](https://github.com/EShapiro2/GLP/blob/6b60b81e7c0264c559f666818be4ea6a0ec59ade/calculus/abstract/Notes/logic-pragmas.txt) and [Coins](https://github.com/EShapiro2/GLP/blob/6b60b81e7c0264c559f666818be4ea6a0ec59ade/calculus/abstract/Coins/logic-pragmas.txt), setting `t = coin` in `note(x,y,t,n)` gives `note(x,y,coin,n)`. Coins wins for that instance.
