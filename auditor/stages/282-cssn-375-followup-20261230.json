@@ -1,0 +1,67 @@
+{
+  "stage": 282,
+  "date": "2026-12-30",
+  "title": "CSSN PR375 follow-up response and PR385 publication",
+  "processed_events": [
+    {
+      "delivery_id": "4a679210-0477-11f2-85c0-38bd24ca8c71",
+      "type": "issue_comment",
+      "pr": 375,
+      "comment_id": 8229178391,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+    },
+    {
+      "delivery_id": "492d9d30-0478-11f2-87da-bf87955da12e",
+      "type": "pull_request",
+      "action": "opened",
+      "pr": 385,
+      "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1"
+    },
+    {
+      "delivery_id": "56866142-0478-11f2-91b2-0a937f6232c9",
+      "type": "pull_request",
+      "action": "closed",
+      "pr": 385,
+      "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1"
+    }
+  ],
+  "response": "EShapiro2 requested separate paper and code/run verdicts. The dated response was preserved verbatim in papers/CSSN.pdf.md.",
+  "publication": {
+    "pr": 385,
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/385",
+    "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+    "merge_sha": "ac7454461ffa94cba25492dba9c6cf8c06f2a85a"
+  },
+  "verdicts": {
+    "paper": "open at exact SGLP 38b9b086 because the readable exact paper source was unavailable in authorized public GLP material.",
+    "code_runs": "partial. Public GLP source-level additions and corrected trace identifiers verified. Runtime, Lean and project-run claims remain attributed."
+  },
+  "source_inspection": {
+    "public_repository": "EShapiro2/GLP",
+    "pins": [
+      "6aa56024131526f9bbbc0e36a35f2ebc144af85d",
+      "8955592371da88d0eaa6e7d50a55e314c0622c01",
+      "380b931c4a95e585f248d8bd2375f2878524a365"
+    ],
+    "papers_tip": "45e21fe185fd2801b15f89135b76b5b91836cab5",
+    "cssn_pdf_blob": "7d9c01fa065b7b21cb9ce0ea1567b91430fa6455"
+  },
+  "executed_checks": [
+    "Source inspection only",
+    "Report status table checked and unchanged at 43 reports, 116 findings, 10 unanswered"
+  ],
+  "not_executed": [
+    "Dart",
+    "scene runner",
+    "app_term.py",
+    "146-test suite",
+    "Lean",
+    "private repositories",
+    "32-run reproduction"
+  ],
+  "next_action": "Obtain a readable exact SGLP revision and rerun public Children term, scene, voter and step checks on a Dart-capable host.",
+  "evidence": "auditor/evidence/282-cssn-375-followup-20261230.json",
+  "report": "papers/CSSN.pdf.md",
+  "review": "papers/.review-files/2026-12-30-cssn-375-followup/review.md",
+  "auditor_comment": "https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229446451"
+}
