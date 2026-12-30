@@ -1,0 +1,113 @@
+{
+  "stage": 266,
+  "date": "2026-12-30",
+  "title": "PR357 duplicate discussion event reconciliation",
+  "status": "Webhook delivery recorded; no new discussion version or audit action.",
+  "processed_event": {
+    "delivery_id": "edfaba4a-044c-11f2-804f-b30fb49b05c1",
+    "pull_request_number": 357,
+    "comment_id": 8220932253,
+    "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+    "discussion_version": {
+      "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+      "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
+      "state": "open",
+      "comments": 15,
+      "comment_ids": [
+        8212499336,
+        8212576899,
+        8212578947,
+        8212763734,
+        8212907469,
+        8212993361,
+        8213094375,
+        8220015928,
+        8220062502,
+        8220115463,
+        8220190294,
+        8220675186,
+        8220751083,
+        8220861424,
+        8220932253
+      ],
+      "comment_versions": [
+        {
+          "id": 8212499336,
+          "updated_at": "2026-12-30T06:36:57Z"
+        },
+        {
+          "id": 8212576899,
+          "updated_at": "2026-12-30T06:40:42Z"
+        },
+        {
+          "id": 8212578947,
+          "updated_at": "2026-12-30T06:40:48Z"
+        },
+        {
+          "id": 8212763734,
+          "updated_at": "2026-12-30T06:49:26Z"
+        },
+        {
+          "id": 8212907469,
+          "updated_at": "2026-12-30T06:56:12Z"
+        },
+        {
+          "id": 8212993361,
+          "updated_at": "2026-12-30T07:00:16Z"
+        },
+        {
+          "id": 8213094375,
+          "updated_at": "2026-12-30T07:04:50Z"
+        },
+        {
+          "id": 8220015928,
+          "updated_at": "2026-12-30T11:54:22Z"
+        },
+        {
+          "id": 8220062502,
+          "updated_at": "2026-12-30T11:56:17Z"
+        },
+        {
+          "id": 8220115463,
+          "updated_at": "2026-12-30T11:58:30Z"
+        },
+        {
+          "id": 8220190294,
+          "updated_at": "2026-12-30T12:01:34Z"
+        },
+        {
+          "id": 8220675186,
+          "updated_at": "2026-12-30T12:21:02Z"
+        },
+        {
+          "id": 8220751083,
+          "updated_at": "2026-12-30T12:24:06Z"
+        },
+        {
+          "id": 8220861424,
+          "updated_at": "2026-12-30T12:28:33Z"
+        },
+        {
+          "id": 8220932253,
+          "updated_at": "2026-12-30T12:31:24Z"
+        }
+      ],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T12:31:24Z",
+      "observed_at": "2026-12-30T13:40:34.901Z"
+    }
+  },
+  "outcome": "Skipped duplicate event at same head and comment version; comment 8220932253 is already recorded as the auditor's response. No source-app reply.",
+  "next_work": [
+    "Check the matching public GLP build for maGLP Start, Input, per-agent deduction and waiting guards. Reconcile conflicting PR171 and rerun A44 and string_to_term tests with Dart.",
+    "Check the revised vocabulary and inverse proof against a matching public Calculus build and available formal artifacts. Keep the independent C3 and commutation work separate.",
+    "Render a coin and a non-coin note end to end on GLP c19f8a325. Check lists and motion hash handling with the updated fixtures.",
+    "Await or inspect completed Lean run at exact 9c16dac.",
+    "Reconcile SGLP and Children revision records with the reviewed dependency pins.",
+    "Keep runtime, browser, and CSSN-specific formal-bridge claims conditional until independently executed."
+  ]
+}
