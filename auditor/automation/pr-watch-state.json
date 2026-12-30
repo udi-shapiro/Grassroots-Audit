@@ -1,18 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T18:19:00Z",
-  "active_run": {
-    "run_id": "reconcile-own-pr387-27d6eaba-047d-11f2-926c-91895f7a5578",
-    "delivery_id": "27d6eaba-047d-11f2-926c-91895f7a5578",
-    "delivery_ids": [
-      "27d6eaba-047d-11f2-926c-91895f7a5578"
-    ],
-    "started_at": "2026-12-30T18:19:00Z",
-    "branch": "GPT-Auditor",
-    "expected_head_sha": "8f498ff64656158a782464a15d86a4c14bf20284",
-    "purpose": "Reconcile self-generated PR387 opening event"
-  },
+  "updated_at": "2026-12-30T18:20:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10185,6 +10175,43 @@
       },
       "notes": "Merged expected-head CSSN paper-verdict correction. Paper is closed at paper level, implementation remains partial.",
       "evidence": "auditor/evidence/283-cssn-375-correction-20261230.json"
+    },
+    {
+      "number": 387,
+      "head_sha": "c37448c8fc1a67b6b92205cafe6fa71d7bf05fa7",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "updated_at": "2026-12-30T18:20:00Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "c37448c8fc1a67b6b92205cafe6fa71d7bf05fa7",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T18:16:38Z",
+        "observed_at": "2026-12-30T18:20:00Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "27d6eaba-047d-11f2-926c-91895f7a5578"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "notes": "Self-generated opening event for audit publication PR387. No additional action. PR remains open pending review.",
+      "evidence": "auditor/evidence/284-ivmat-365-followup-20261230.json",
+      "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/387"
     }
   ],
   "source_observed_after_tests": {
@@ -42256,6 +42283,39 @@
       "outcome": "Processed new IVMAT pins. Public GLP procedure source inspected. Paper remains open at project-claim scope, code/runs partial, and auditor verdict posted.",
       "evidence": "auditor/evidence/284-ivmat-365-followup-20261230.json",
       "delivery_id": "6b93f744-047c-11f2-8b57-b53aa96a3537"
+    },
+    {
+      "event_id": "27d6eaba-047d-11f2-926c-91895f7a5578",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 387,
+      "comment_id": null,
+      "head_sha": "c37448c8fc1a67b6b92205cafe6fa71d7bf05fa7",
+      "processed_at": "2026-12-30T18:20:00Z",
+      "stage": 284,
+      "discussion_version": {
+        "head_sha": "c37448c8fc1a67b6b92205cafe6fa71d7bf05fa7",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-30T18:16:38Z",
+        "observed_at": "2026-12-30T18:20:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Skipped self-generated publication opening event. No additional comment or reply.",
+      "evidence": "auditor/evidence/284-ivmat-365-followup-20261230.json",
+      "delivery_id": "27d6eaba-047d-11f2-926c-91895f7a5578"
     }
   ],
   "source_observed_after_event": {
@@ -44352,6 +44412,22 @@
       "latest_comment_updated_at": null,
       "latest_item_at": "2026-12-30T16:51:49Z",
       "observed_at": "2026-12-30T16:52:55Z"
+    },
+    "387": {
+      "head_sha": "c37448c8fc1a67b6b92205cafe6fa71d7bf05fa7",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2026-12-30T18:16:38Z",
+      "observed_at": "2026-12-30T18:20:00Z"
     }
   },
   "publication_head": "416676f3e84f1c432d5671fa3b1ddaca3dc773b3",
@@ -44365,13 +44441,13 @@
     "All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171."
   ],
   "last_run_release": {
-    "delivery_id": "6b93f744-047c-11f2-8b57-b53aa96a3537",
+    "delivery_id": "27d6eaba-047d-11f2-926c-91895f7a5578",
     "delivery_ids": [
-      "6b93f744-047c-11f2-8b57-b53aa96a3537"
+      "27d6eaba-047d-11f2-926c-91895f7a5578"
     ],
-    "released_at": "2026-12-30T18:18:00Z",
+    "released_at": "2026-12-30T18:20:00Z",
     "stage": 284,
-    "outcome": "Processed PR365 comment 8230155689, inspected public GLP procedure source, published PR387, posted 8230306333, and released the lease. PR387 remains open pending review."
+    "outcome": "Recorded the self-generated PR387 opening event without additional action and released the lease."
   },
   "latest_stage": 284,
   "pending_publication_pr": 387,
