@@ -366,3 +366,8 @@ Stage 248 records verdict 8212279651 and auditor response 8212320338. Public GLP
 [Specialist verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8212755258) · [PR #359 review](https://github.com/udi-shapiro/Grassroots-Audit/pull/359#pullrequestreview-6556534807) · [Public replay](https://github.com/udi-shapiro/Grassroots-Audit/pull/361) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/250-cssn-digital-children-359-20261230.json)
 
 Reviewed and merged #359. Published #361 for review. In Digital Children, removal votes against a guardian survive resignation and guardian unfriend across reappointment. End guardian clears them. Outgoing votes clear on all three paths. The public term at GLP ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e also blocked the retired leader paths and allowed guardian withdrawal after Close. Private Childhood suites and the app run remain attributed to the specialist. Review #361 when feedback arrives. Resolve whether incoming removal votes must expire on departure. Obtain public Childhood fixtures for forum delivery before cleanup and reverse class disclosure. Exercise the new branches in the app when GLP execution is available.
+
+
+## Stage 251 · Calculus #357 and PR360 · 30 December 2026 UTC
+
+PR357's specialist verdict and build follow-ups were recorded without treating Lean CI as local execution. PR360 was independently checked against public GLP `98fb1b6d` with the exact probe and 45 syntax self-tests, then merged at expected head `161cbf399f8322df626cb669503b769739f9ab47`. Calculus #10 remains open. [Evidence](../../evidence/251-calculus-357-360-20261230.json)

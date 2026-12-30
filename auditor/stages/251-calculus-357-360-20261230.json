@@ -1,0 +1,33 @@
+{
+  "stage": 251,
+  "date": "2026-12-30",
+  "title": "Calculus #357 specialist verdict and PR360 independent probe",
+  "status": "PR360 merged after independent public checks; PR357 open; Calculus #10 open",
+  "evidence": "auditor/evidence/251-calculus-357-360-20261230.json",
+  "summary": "Processed the new PR357 verdict and follow-ups. Independently reran PR360's public GLP probe and syntax self-tests. No finding closed.",
+  "source_pins": {
+    "glp_calculus": "98fb1b6d8eb1d01d95f2dfb38c0cc87c52d42513",
+    "glp_probe_rerun": "41bcdb625ac2905e7861cc0377fdc0b4d402a104",
+    "lean_initial": "49cec063f694d85d0b98c6a713e167a2aa68e1d9",
+    "lean_replacement": "98ddc8f21e9537429b3625d5a80f91bebacb9bf5"
+  },
+  "executed_checks": [
+    {
+      "command": "PR360 probe.py reconstructed against public GLP calculus tools and fixtures, including Acquaintance.txt and Identity.txt",
+      "result": "4 contracts, 0 with a fault; commute/return/recover passed; Acquaint control fails C3 while renamed Meet passes; pure rename accepted; two distinct Book-origin schemas observed"
+    },
+    {
+      "command": "python3 tools/syntax.py --test",
+      "result": "45 cases, 0 differences"
+    }
+  ],
+  "project_claims": [
+    "Lean-Grassroots GitHub Action reported success for 152 and 154 statements at 49cec063 and 98ddc8f2 in comments 8212907469 and 8212993361",
+    "No local Lean or Dart run was available"
+  ],
+  "next_work": [
+    "Review PR358 when feedback arrives.",
+    "Keep Calculus #10 open until origin identifiers survive expansion/serialization, unresolved origins diagnose, and full text/parser/canonicalisation correspondence is demonstrated.",
+    "Distinguish attributed Lean CI from executed local checks."
+  ]
+}
