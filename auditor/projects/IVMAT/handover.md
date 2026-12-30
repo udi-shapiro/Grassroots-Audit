@@ -61,3 +61,12 @@ The merged CSSN review records an unresolved ward/operator mapping between Calcu
 ## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
 
 Inspected the two Appendix B updates 8221773342 and 8222389803. Public IVMAT source orders specialised phrases first and consumes the first match. Motion, list and rendering execution and formal correspondence pending. Render a coin and a non-coin note end to end on GLP c19f8a325. Check lists and motion hash handling with the updated fixtures. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)
+
+## 2026-12-30 PR365 update (stage 271)
+
+- **Discussion processed:** PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`; new Claude reply `8223005968` and auditor verdict `8223164021`.
+- **Public source inspection:** GLP commit `019fddb534a94252d7f19a0f20c38a9752671fba` exists. Its diff adds the `programs/tests/vglp/cvgi` `disputes` fixture, adds `SCENES` selection to `programs/vglp/cva/platform/app_test.sh`, and propagates `Computable` declarations through the compiler and type path so motion phrases with no act can enter the generated set.
+- **Evidence status:** This corroborates the public code-change claim. The platform pass counts are attributed to IVMAT T4. The auditor did not run `test.sh` or `app_test.sh` at this source pin. Calculus `c7c4ab46` and Lean `974b69f4912df64187102d8fd619f4c68e21c7bf` remain claims pending independently accessible verification.
+- **Publication:** audit PR [372](https://github.com/udi-shapiro/Grassroots-Audit/pull/372) records the source inspection on a main-based branch. Overall IVMAT verdict remains open.
+- **Next action:** review PR372, then execute the matching GLP platform tests at `019fddb534a94252d7f19a0f20c38a9752671fba` when the required environment is available and independently check the formal pins.
+
