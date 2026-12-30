@@ -1,0 +1,44 @@
+{
+  "stage": 268,
+  "date": "2026-12-30",
+  "title": "PR370 and PR368 duplicate event reconciliation",
+  "status": "Both webhook deliveries recorded; no new discussion version or audit action.",
+  "processed_events": [
+    {
+      "delivery_id": "1b4b4aac-0455-11f2-85d7-58dca128d8a3",
+      "pull_request_number": 370,
+      "comment_id": null,
+      "head_sha": "39dab59b5bbf342244e6f09443e4a1399d867c49",
+      "outcome": "Skipped event produced solely by the already-recorded PR370 publication and merge; no reply."
+    },
+    {
+      "delivery_id": "397907da-0455-11f2-9820-8a48091c6b95",
+      "pull_request_number": 368,
+      "comment_id": 8222473373,
+      "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+      "outcome": "Skipped event for the already-recorded auditor comment 8222473373; no duplicate reply."
+    }
+  ],
+  "next_work": [
+    "Check the matching public GLP build for maGLP Start, Input, per-agent deduction and waiting guards. Reconcile conflicting PR171 and rerun A44 and string_to_term tests with Dart.",
+    "Check the revised vocabulary and inverse proof against a matching public Calculus build and available formal artifacts. Keep the independent C3 and commutation work separate.",
+    "Render a coin and a non-coin note end to end on GLP c19f8a325. Check lists and motion hash handling with the updated fixtures.",
+    "Await or inspect completed Lean run at exact 9c16dac.",
+    "Reconcile SGLP and Children revision records with the reviewed dependency pins.",
+    "Keep runtime, browser, and CSSN-specific formal-bridge claims conditional until independently executed."
+  ],
+  "source_pins": {
+    "pr370_head": "39dab59b5bbf342244e6f09443e4a1399d867c49",
+    "pr370_merge": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+    "pr368_head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+    "audit_branch_before": "2724f9bf88371950433243caa3821dcfcde64040"
+  },
+  "observed": {
+    "pr370_state": "closed",
+    "pr370_merged": true,
+    "pr368_comment_ids": [
+      8222473373
+    ]
+  },
+  "limitations": "Both supplied events were already represented by the publication, merge, or auditor comment. No source-app reply was posted."
+}
