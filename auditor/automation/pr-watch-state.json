@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T11:55:47.442Z",
-  "active_run": {
-    "started_at": "2026-12-30T11:55:47.441Z",
-    "delivery_id": "c17e4b12-0447-11f2-81bb-4d6bedcbc8d0",
-    "owner": "Grassroots GPT auditor",
-    "pr_number": 357,
-    "event_type": "issue_comment"
-  },
+  "updated_at": "2026-12-30T11:57:11.309Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8317,13 +8311,13 @@
       "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
       "base_sha": "799a8879d4cb113cb0d27d32533774ade83cc25f",
       "state": "open",
-      "updated_at": "2026-12-30T07:04:50Z",
+      "updated_at": "2026-12-30T11:56:17Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
         "state": "open",
-        "comments": 7,
+        "comments": 9,
         "comment_ids": [
           8212499336,
           8212576899,
@@ -8331,7 +8325,9 @@
           8212763734,
           8212907469,
           8212993361,
-          8213094375
+          8213094375,
+          8220015928,
+          8220062502
         ],
         "comment_versions": [
           {
@@ -8361,6 +8357,14 @@
           {
             "id": 8213094375,
             "updated_at": "2026-12-30T07:04:50Z"
+          },
+          {
+            "id": 8220015928,
+            "updated_at": "2026-12-30T11:54:22Z"
+          },
+          {
+            "id": 8220062502,
+            "updated_at": "2026-12-30T11:56:17Z"
           }
         ],
         "reviews": 0,
@@ -8368,10 +8372,10 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T07:04:50Z",
-        "observed_at": "2026-12-30T07:14:19.259Z"
+        "latest_item_at": "2026-12-30T11:56:17Z",
+        "observed_at": "2026-12-30T11:57:11.309Z"
       },
-      "comment_cursor": 8213094375,
+      "comment_cursor": 8220062502,
       "review_cursor": null,
       "delivery_ids": [
         "25fbf896-041b-11f2-8315-44d3a45a31df",
@@ -8382,7 +8386,8 @@
       "own_comment_ids": [
         8212578947,
         8212993361,
-        8213094375
+        8213094375,
+        8220062502
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -8391,10 +8396,11 @@
         "calculus_text_blob": "32fcf90b04fe3c2d3db19c4914cd53d225ba1685",
         "manuscript_claim": "465894fd20a129b817370c8ad5d3f5189b079e5c",
         "lean_initial_claim": "49cec063f694d85d0b98c6a713e167a2aa68e1d9",
-        "lean_replacement_claim": "98ddc8f21e9537429b3625d5a80f91bebacb9bf5"
+        "lean_replacement_claim": "98ddc8f21e9537429b3625d5a80f91bebacb9bf5",
+        "glp_origin_probe_unfinished": "609ca3c63a0ed8ac8b3d4c5ac8982a082e93781f"
       },
-      "notes": "New specialist verdict 8212763734 and Lean build follow-ups 8212907469/8212993361 processed. Public PR360 probe independently rerun at GLP 98fb1b6d with 45 syntax self-tests. Calculus #10 remains open.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/251-calculus-357-360-20261230.json"
+      "notes": "Processed correction 8220015928 and auditor response 8220062502. Public GLP commit 609ca3c63a adds only an explicitly unfinished origins_probe.py diagnostic. Private table-report and unfinished Lean revision remain unverified. Calculus #10 stays open.",
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/252-calculus-357-c3-correction-20261230.json"
     },
     {
       "number": 358,
@@ -35983,16 +35989,93 @@
       "own_merge": false,
       "outcome": "Already recorded in Stage 251 as attributed Lean build evidence. No duplicate comment posted.",
       "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/251-calculus-357-360-20261230.json"
+    },
+    {
+      "processed_at": "2026-12-30T11:57:11.309Z",
+      "stage": 252,
+      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/252-calculus-357-c3-correction-20261230.json",
+      "pull_request_number": 357,
+      "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+      "discussion_version": {
+        "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+        "state": "open",
+        "comments": 9,
+        "comment_ids": [
+          8212499336,
+          8212576899,
+          8212578947,
+          8212763734,
+          8212907469,
+          8212993361,
+          8213094375,
+          8220015928,
+          8220062502
+        ],
+        "comment_versions": [
+          {
+            "id": 8212499336,
+            "updated_at": "2026-12-30T06:36:57Z"
+          },
+          {
+            "id": 8212576899,
+            "updated_at": "2026-12-30T06:40:42Z"
+          },
+          {
+            "id": 8212578947,
+            "updated_at": "2026-12-30T06:40:48Z"
+          },
+          {
+            "id": 8212763734,
+            "updated_at": "2026-12-30T06:49:26Z"
+          },
+          {
+            "id": 8212907469,
+            "updated_at": "2026-12-30T06:56:12Z"
+          },
+          {
+            "id": 8212993361,
+            "updated_at": "2026-12-30T07:00:16Z"
+          },
+          {
+            "id": 8213094375,
+            "updated_at": "2026-12-30T07:04:50Z"
+          },
+          {
+            "id": 8220015928,
+            "updated_at": "2026-12-30T11:54:22Z"
+          },
+          {
+            "id": 8220062502,
+            "updated_at": "2026-12-30T11:56:17Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T11:56:17Z",
+        "observed_at": "2026-12-30T11:57:11.309Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "delivery_id": "c17e4b12-0447-11f2-81bb-4d6bedcbc8d0",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "comment_id": 8220015928,
+      "outcome": "New correction processed. Public 609ca3c63a is an unfinished diagnostic only; private table and Lean artifacts remain unverified."
     }
   ],
   "source_observed_after_event": {
-    "observed_at": "2026-12-30T07:14:19.259Z",
+    "observed_at": "2026-12-30T11:57:11.309Z",
     "audit_main": "a2bc5421f6ff5c4074e17ce854d3748fd1974303",
     "glp_main": "c92233a6965b5143c7d9b53c10f198d026b0c3c7",
     "glp_spheres": "394c3712a50b4280641d7cec2a8e446019137863",
     "glp_papers": "fcaf310937e716964cbfa160b53717fd9d80a3a2",
     "pr360_merge": "161cbf399f8322df626cb669503b769739f9ab47",
-    "glp_calculus": "98fb1b6d8eb1d01d95f2dfb38c0cc87c52d42513"
+    "glp_calculus": "98fb1b6d8eb1d01d95f2dfb38c0cc87c52d42513",
+    "glp_origin_probe_unfinished": "609ca3c63a0ed8ac8b3d4c5ac8982a082e93781f"
   },
   "ledger_reconciliation": {
     "recorded_at": "2026-12-20T17:48:30.000Z",
@@ -37342,7 +37425,7 @@
     "357": {
       "head_sha": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
       "state": "open",
-      "comments": 7,
+      "comments": 9,
       "comment_ids": [
         8212499336,
         8212576899,
@@ -37350,7 +37433,9 @@
         8212763734,
         8212907469,
         8212993361,
-        8213094375
+        8213094375,
+        8220015928,
+        8220062502
       ],
       "comment_versions": [
         {
@@ -37380,6 +37465,14 @@
         {
           "id": 8213094375,
           "updated_at": "2026-12-30T07:04:50Z"
+        },
+        {
+          "id": 8220015928,
+          "updated_at": "2026-12-30T11:54:22Z"
+        },
+        {
+          "id": 8220062502,
+          "updated_at": "2026-12-30T11:56:17Z"
         }
       ],
       "reviews": 0,
@@ -37387,8 +37480,8 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_item_at": "2026-12-30T07:04:50Z",
-      "observed_at": "2026-12-30T07:14:19.259Z"
+      "latest_item_at": "2026-12-30T11:56:17Z",
+      "observed_at": "2026-12-30T11:57:11.309Z"
     },
     "358": {
       "head_sha": "4ddcaa6a5f8d438dfa4dbe1e0f33cb3900e07623",
@@ -37468,10 +37561,10 @@
   "publication_head": "5324fae0c6399779aff5effe8aa69d39fc29f09d",
   "latest_publication_pr": 361,
   "latest_publication_head": "e4a8a0a8e25e9089726fd0094bc0537c5829307c",
-  "evidence_latest": "auditor/evidence/251-calculus-357-360-20261230.json",
+  "evidence_latest": "auditor/evidence/252-calculus-357-c3-correction-20261230.json",
   "next_work": [
-    "Review PR358 when feedback arrives.",
-    "Keep Calculus #10 open until origin identifiers survive expansion/serialization, unresolved origins diagnose, and full text/parser/canonicalisation correspondence is demonstrated.",
-    "Distinguish attributed Lean CI from executed local checks."
+    "Keep Calculus #10 open until a public correction preserves origin identity through serialization and its three C3 tests are reproducible.",
+    "Obtain a public table-comparison report or accessible authorized artifact for the claimed 19/11/11 paper-table mismatches.",
+    "Review PR358 when feedback arrives and distinguish attributed Lean CI from executed local checks."
   ]
 }

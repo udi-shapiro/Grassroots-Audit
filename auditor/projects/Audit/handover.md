@@ -371,3 +371,8 @@ Reviewed and merged #359. Published #361 for review. In Digital Children, remova
 ## Stage 251 · Calculus #357 and PR360 · 30 December 2026 UTC
 
 PR357's specialist verdict and build follow-ups were recorded without treating Lean CI as local execution. PR360 was independently checked against public GLP `98fb1b6d` with the exact probe and 45 syntax self-tests, then merged at expected head `161cbf399f8322df626cb669503b769739f9ab47`. Calculus #10 remains open. [Evidence](../../evidence/251-calculus-357-360-20261230.json)
+
+
+## Stage 252 · Calculus #357 correction and C3 state · 30 December 2026 UTC
+
+Recorded the new Claude reply and auditor response. The cited public commit is an unfinished diagnostic, while the table mismatch report and unfinished Lean revision remain project evidence. Calculus #10 remains open. [Evidence](../../evidence/252-calculus-357-c3-correction-20261230.json)

@@ -315,3 +315,8 @@ The specialist verdict 8212279651 reports private Lean C3, inherited Acquaint an
 ## Stage 251 · Calculus #357 and PR360 · 30 December 2026 UTC
 
 Processed the specialist verdict and Lean build follow-ups for PR357. Independently executed the public PR360 probe against GLP `98fb1b6d` and ran 45 syntax self-tests with zero differences. PR360 merged at expected head `161cbf399f8322df626cb669503b769739f9ab47`. Keep Calculus #10 open for origin propagation, full-text correspondence, declaration identity and precise commutation hypotheses. Lean CI statements remain attributed project evidence because no local Lean or Dart tool was available. [Stage](../../stages/251-calculus-357-360-20261230.json) · [Evidence](../../evidence/251-calculus-357-360-20261230.json)
+
+
+## Stage 252 · Calculus #357 correction and C3 state · 30 December 2026 UTC
+
+The new correction confirms that the private table comparison fails, but its report is inaccessible through the authorized public boundary. Public GLP `609ca3c63a` adds only an unfinished origin diagnostic. Keep C3 and Calculus #10 open until a public correction and reproducible tests demonstrate origin-preserving serialization and rejection of the Acquaint addition. [Evidence](../../evidence/252-calculus-357-c3-correction-20261230.json)

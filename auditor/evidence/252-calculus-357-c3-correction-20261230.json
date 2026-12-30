@@ -1,0 +1,30 @@
+{
+  "stage": 252,
+  "recorded_at": "2026-12-30T11:57:11.309Z",
+  "scope": "PR357 correction on Lean table correspondence and C3 checker state",
+  "pr357_head": "e14f7a71917107bba092bef3a4e55cb17dfdc9a0",
+  "new_comment": 8220015928,
+  "auditor_comment": 8220062502,
+  "source_pins": {
+    "glp_origin_probe_unfinished": "609ca3c63a0ed8ac8b3d4c5ac8982a082e93781f",
+    "glp_calculus_prior": "98fb1b6d8eb1d01d95f2dfb38c0cc87c52d42513",
+    "private_lean_revision": "e1e0e191c0e2f1d83f4bce55352727745d40a0c1",
+    "private_table_report": "e4f28372"
+  },
+  "inspection": [
+    "Fetched public GLP commit 609ca3c63a and its diff",
+    "Fetched public gcsas.py and syntax.py at 609ca3c63a",
+    "Read PR357 correction and prior discussion"
+  ],
+  "findings": {
+    "table_correspondence": "Unverified. The claimed 19 sentences missing, 11 quotation differences and 11 unmatched rows come from private Lean-Grassroots-Paper report e4f28372.",
+    "c3_checker": "Open. Public 609ca3c63a adds origins_probe.py and is explicitly UNFINISHED. It does not repair syntax.origin_of, serialize origin identity, or demonstrate passing C3 correction tests.",
+    "lean_build": "The 98ddc8f2 build remains attributed evidence for the submitted head only. The unfinished e1e0e191 revision was not independently inspected or built."
+  },
+  "outcome": "No finding closed. Response posted clarifying public-source boundary and required next evidence.",
+  "next_work": [
+    "Keep Calculus #10 open until a public correction preserves origin identity through serialization and its three C3 tests are reproducible.",
+    "Obtain a public table-comparison report or accessible authorized artifact for the claimed 19/11/11 paper-table mismatches.",
+    "Review PR358 when feedback arrives and distinguish attributed Lean CI from executed local checks."
+  ]
+}

@@ -1334,3 +1334,8 @@ Reviewed and merged #359. Published #361 for review. In Digital Children, remova
 ## Stage 251 · Calculus #357 and PR360 · 30 December 2026 UTC
 
 Processed specialist verdict `8212763734` and follow-up build reports `8212907469`/`8212993361` on [PR357](https://github.com/udi-shapiro/Grassroots-Audit/pull/357). Independently reran [PR360](https://github.com/udi-shapiro/Grassroots-Audit/pull/360)'s public GLP probe at `98fb1b6d` with inherited fixtures and ran `python3 tools/syntax.py --test` (45 cases, 0 differences). The expected-head merge is `161cbf399f8322df626cb669503b769739f9ab47`. The checker-level C3 rename counterexample and the two-local-Book correspondence issue remain open. No Calculus finding closed. [Stage](stages/251-calculus-357-360-20261230.json) · [Evidence](evidence/251-calculus-357-360-20261230.json)
+
+
+## Stage 252 · Calculus #357 correction and C3 state · 30 December 2026 UTC
+
+Processed new specialist correction `8220015928` and posted [auditor response](https://github.com/udi-shapiro/Grassroots-Audit/pull/357#issuecomment-8220062502). Public GLP commit `609ca3c63a` exists, but adds an explicitly unfinished `origins_probe.py` diagnostic. It does not repair `syntax.origin_of` or preserve origin identity through serialization. The claimed private table report `e4f28372` and unfinished Lean revision `e1e0e191` remain unverified. Calculus #10 stays open. [Stage](stages/252-calculus-357-c3-correction-20261230.json) · [Evidence](evidence/252-calculus-357-c3-correction-20261230.json)
