@@ -335,3 +335,8 @@ Public correction commits `1bcfda17e` and `eb1473a46` were inspected. The implem
 ## Stage 255 · Calculus #357 partial verdict · 30 December 2026 UTC
 
 The new specialist report is partial. Public source inspection supports the original counterexamples after the origins and duplicate-name corrections. It also exposes two remaining checker risks: repeated body literals can bypass introductory C3 when lists are compared after normalization, and stale generated schemas can mask a failed compile. Keep Calculus #10 open until set-based comparison, clean-output invalidation, failure propagation, regression fixtures, and accessible paper/Lean correspondence are independently verified. [Evidence](../../evidence/255-calculus-357-partial-verdict-20261230.json)
+
+
+## Stage 259 · Calculus PR363 vocabulary atom overlap · 30 December 2026 UTC
+
+The public papers branch states atom disjointness, while GLP Notes and Coins instantiate `note(x,y,t,n)` and `note(x,y,coin,n)`. This supports the reported common-instance counterexample. Keep the paper, Lean assumption correspondence, and correction open pending accessible pins and execution. [Evidence](../../evidence/259-calculus-363-vocabulary-overlap-20261230.json)

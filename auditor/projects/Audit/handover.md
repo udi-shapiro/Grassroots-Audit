@@ -406,3 +406,8 @@ PR366 was reviewed and merged at expected head `7247fa74`, preserving the specia
 ## Stage 258 · CSSN PR364 follow-up · 30 December 2026 UTC
 
 Recorded the new CSSN response and auditor reply. Public GLP test-script structure is inspected, while reported runs and cross-paper semantics remain attributed. Findings #231/#232 remain open or partial, #233/#234 unchecked, and the joint claim remains open. [Evidence](../../evidence/258-cssn-364-followup-20261230.json)
+
+
+## Stage 259 · Calculus PR363 vocabulary atom overlap · 30 December 2026 UTC
+
+Recorded the new vocabulary-atom report and auditor reply. Public source supports the overlap mechanism. The exact paper and Lean correspondence remain unavailable, so Calculus #10 stays open. [Evidence](../../evidence/259-calculus-363-vocabulary-overlap-20261230.json)

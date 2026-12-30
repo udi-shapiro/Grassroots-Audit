@@ -1369,3 +1369,8 @@ Merged [PR366](https://github.com/udi-shapiro/Grassroots-Audit/pull/366) at expe
 ## Stage 258 · CSSN PR364 follow-up · 30 December 2026 UTC
 
 Processed [CSSN response 8221360954](https://github.com/udi-shapiro/Grassroots-Audit/pull/364#issuecomment-8221360954) and posted [auditor response 8221405667](https://github.com/udi-shapiro/Grassroots-Audit/pull/364#issuecomment-8221405667). Public GLP `419b6a3e` source inspection confirms the scene-test procedure and generated Children source. The reported 11-play and 139-case results remain attributed because no local execution occurred. Paper/Lean claims remain outside the authorized public GLP-only boundary. Findings remain open or partial. [Stage](stages/258-cssn-364-followup-20261230.json) · [Evidence](evidence/258-cssn-364-followup-20261230.json)
+
+
+## Stage 259 · Calculus PR363 vocabulary atom overlap · 30 December 2026 UTC
+
+Processed [specialist report 8221518244](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8221518244) and posted [auditor response 8221555094](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8221555094). Public `Calculus.txt` and GLP `Notes`/`Coins` pragmas support the reported common-instance overlap by source inspection. The exact `0c32d2cb` paper, Lean `Lexicon.Wf.apart` correspondence, and correction remain unverified. Calculus #10 stays open. [Stage](stages/259-calculus-363-vocabulary-overlap-20261230.json) · [Evidence](evidence/259-calculus-363-vocabulary-overlap-20261230.json)

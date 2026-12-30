@@ -1,0 +1,26 @@
+{
+  "stage": 259,
+  "date": "2026-12-30",
+  "title": "Calculus PR363 vocabulary atom overlap",
+  "status": "PR363 open; public source supports overlap mechanism; exact paper, Lean correspondence, correction, and execution remain pending",
+  "evidence": "auditor/evidence/259-calculus-363-vocabulary-overlap-20261230.json",
+  "summary": "Processed 8221518244 and posted 8221555094. Public Calculus text and Notes/Coins pragmas show a generic note atom instantiated by coin, supporting the reported overlap. Calculus #10 remains open.",
+  "source_pins": {
+    "pr363_head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "audit_base": "161cbf399f8322df626cb669503b769739f9ab47",
+    "glp_calculus_code": "6c75734ac36313552c2303c6a6273d80d733dbb6",
+    "glp_papers_calculus_text": "32fcf90b04fe3c2d3db19c4914cd53d225ba1685",
+    "glp_notes_logic": "e5e7a32c9ed1d51b7768fba63cf472f4448314b4",
+    "glp_coins_logic": "dd50b4180d883ebb2b61aad902ad5b95354a9ba0"
+  },
+  "findings": {
+    "vocabulary_atoms": "Open. The public source supports the overlap, but the paper definition and proof must be corrected and reconciled with Lean.",
+    "calculus_10": "Open. Existing repeated-literal C3, stale-output masking, and vocabulary-overlap issues all require accessible corrections and independent execution."
+  },
+  "next_work": [
+    "Resolve the vocabulary atom disjointness defect in the Calculus paper, predicate definition, affected proof text, Lean Lexicon.Wf.apart correspondence, and generated-code controls at accessible pins.",
+    "Keep Calculus #10 open until the repeated-literal C3, stale-output, and vocabulary-overlap issues are corrected and independently executed.",
+    "Keep CSSN findings and PR365 paper/Lean claims at their recorded source and attribution boundaries.",
+    "Obtain accessible reproducible artifacts before closing any paper or Lean finding."
+  ]
+}
