@@ -724,3 +724,48 @@ I read the following exact revisions:
 ### Verdict
 
 **Hold final acceptance.** The #244 correction and the dependency diffs are source-level verified, but the updated Lean run is pending, the archived GLP outputs remain attributed rather than independently executed, and the revision records still need exact-pin reconciliation. Keep CSSN's Cascade and safe-browsing statements conditional. No additional paper deletion is required; the current undertaking explanation and single no-page-record sentence are shorter than adding a 58-implication table.
+
+
+## Follow-up review at the revised source pins (2026-12-30)
+
+**Scope and exact revisions.** This follow-up responds to PR #364 comment 8222678955 and records the independently checked revisions, not merely the authors' report.
+
+- Audit main at review start: `3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01`.
+- SGLP: `9715ae00dccd6bc5ed22647612941f00c328b2a4`.
+- Children: `9259a2fc269a3ad2c476781651118b24a975338f`.
+- Calculus: `c7c4ab4661f1f55ec4ea948a17fe76295f313453`.
+- Lean-Grassroots: `9c16dac5d71fe0231d34ac823ca4e7ae5e028412`.
+- GLP app/compiler: `419b6a3e55b70133a1f1fddaadcf5c2a0afb969f`.
+- GLP spheres: `9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac`.
+- CSSN requests script: `f93b0cc5579a08850e2135a122c942bbd353a11f`.
+- SGLP revision record: `19279e33f99797cd9ace378165ce060b6d330e61`; Children revision record: `23e2e9e6a9a9dea7fb7966dfdf345d495b94d1bb`.
+
+### Paper and contract comparison
+
+The SGLP comparison from the previous CSSN pin to `9715ae0` changes documentation and prose in Sections 4.6.2, 5, 6 and Appendix A. I found no CSSN clause change. The substantive wording corrections are consistent with the revised calculus: the request count is stated as 51 transactions; the simulation says “the other three”; pragma/button wording uses “agent” and explicitly identifies whose will is needed; and child-phone state is described as agent state. The manuscript continues to model a child as a ward operated by a minor, with acts attributed to the operator's will. It does not call the child a person in the revised CSSN text.
+
+The Children comparison to `9259a2f` changes the Safe-Places contract's Logic-pragmas vocabulary/effects only (equivalent subject/object phrasing); no clause or act was added, removed, or changed. The child-rights prose likewise receives the agent-state wording correction. This verifies the reported contract correction at source level, but not its execution in the application.
+
+The cited Calculus revision `c7c4ab4` is not textually inert: its vocabulary definition and well-formed-contract condition C1 were revised (including the supercontract implication/term conditions). The directly cited CSSN statements do not change in the comparison, but this is a foundational cross-paper change. CSSN's compatibility with the new C1 should remain conditional on the Calculus specialist's verification; the three-way source check is not a substitute for that proof.
+
+### Lean-Grassroots
+
+The GitHub Actions run for `9c16dac` completed successfully (run 52755783147; job 163283795105). The repository README and source contain no CSSN- or Child-Safe-specific theorem entry. `scripts/compare/cssn-children.py` is an ad-hoc parser/check for implication and mutuality predicates, not a formal CSSN proof. Thus Lean establishes a successful generic build/check at this SHA, but it does not prove the CSSN paper, the 51-request claim, the child-ward semantics, or the application cascade.
+
+### GLP implementation and tests
+
+I inspected `programs/cssn/scenes/test.sh`, `requests.py`, `children.term`, `village.scene`, and `village.seen` at the cited app/compiler revision. The scripts' stated logic is coherent: the scene runner compiles and compares committed/declined/arrow traces, while `requests.py` parses committed acts and checks request/taken counters. I did not execute Dart/glpc in this environment, so this is source inspection only.
+
+The archived voter output (`papers/.requests/2026-12-30-CSSN-runs/voters.txt`) and 11 play outputs (`plays-11.txt`) are attributed runs, not independently reproduced here. More importantly, `tests-139.txt` still records old SGLP/Children pins (`1d16cb8` and `efa3ce5`) while the submission claims a rerun at `9715ae0`/`9259a2f`. The wording-only nature of the Children diff makes identical output plausible, but the exact current run is not evidenced by the archived file. Safe browsing, browser redirects/subresources, restored tabs, revocation/close, crash recovery, Byzantine/adversarial orderings, and the pending Section 4.6.3/screens and Section 6 runs (233/234) remain unverified.
+
+### Finding disposition
+
+- The prior wording findings (#244 and #348) are independently confirmed closed at source level.
+- The narrowed paper claim (#347) is confirmed only for the revised manuscript; browser/runtime behavior remains unverified.
+- The old pending execution findings (#231/#232 and the requested #233/#234) remain open.
+- New finding **CSSN-REPRO-2026-12-30**: the archived 139-test record does not pin the exact SGLP/Children revisions claimed in this submission. Repair by rerunning and archiving the output with `9715ae0`/`9259a2f` headers, or explicitly state that the archived run is evidence only for the older pins.
+- The source-level GLP scripts are reviewed; no runtime verdict is asserted.
+
+### Verdict
+
+**Hold final acceptance (conditional).** The revised paper and Children wording correction are source-level verified, and the Lean build is independently confirmed successful, but no CSSN-specific Lean theorem exists, GLP execution remains attributed rather than independently reproduced, the 139-test archive has stale pins, and the stated Section 4.6.3/6 runs are pending. Keep CSSN's cascade and safe-browsing claims conditional until those records and executions are updated. No further paper deletion is required; the current undertaking explanation and single no-page-record sentence remain the shorter adequate presentation.
