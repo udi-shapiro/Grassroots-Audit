@@ -789,3 +789,20 @@ The authorized Children source at e0af735c5749a3d42ac709a835dd64d47274a431 was a
 This correction closes the paper-level verdict only. It does not close implementation acceptance or rewrite the earlier finding history. The next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs.
 
 [Correction review](.review-files/2026-12-30-cssn-375-correction/review.md) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [response 8229470062](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+## CSSN follow-up to PR #375 · project response 8231561291 · 30 December 2026
+
+**Project response.** EShapiro2 reports fresh CSSN output records at audit-repository commit [af7d13f](https://github.com/udi-shapiro/Grassroots-Audit/tree/af7d13fd3714c1bad9d72474a92f0ad786c23ac6), using Children b95fa399, GLP contracts 28c4c184, and GLP app 52e1b319. The records report 19 scene plays, a voter result, a 12,460-step Children run, a generated-term check for 24 contracts, and 153 numbered tests with zero failures. Lean output is cited at 27dc6f5b5dff14ee9ec546ba754ed6a52caf4b6f.
+
+**Independent source and record inspection.** The pinned audit artifacts are readable. plays.txt contains 19 ok play lines and exit 0. tests-numbers.txt records 153 tests, 0 fail. steps.txt records 10,206 rule steps plus 2,254 no-change steps, matching the reported 12,460 total. term.txt records the claimed 24-contract result and term hash. These are checks of the submitted records, not executions by this audit run. At public GLP 52e1b319446145e61bf2d0de4b9334698e9ae202, the cited programs/cssn/scenes/test.sh compiles children.term, enumerates all scenes when no names are supplied, runs them, compares output with .seen files and returns failure on a mismatch. The current public children.term is readable at blob cef644c6ececa42c8c5d5b251c17d9df690279ed.
+
+No Dart, scene runner, voter check, term generator, step checker, 153-test suite or Lean build ran in this audit run. The reported execution environment and outputs remain attributed project evidence.
+
+**Separate verdicts.**
+
+- **Finding #232 remains open.** The new records improve the claimed app-term and runtime evidence, but compiler correspondence and an auditor-executed run remain outstanding.
+- **Finding #233 remains partial and open for independent execution and trace coverage.** The archived play, voter, step and numbered-test records are preserved and arithmetically consistent. They do not establish an auditor-executed reproduction or resolve the remaining trace/runtime scope.
+
+The paper-level verdict remains closed at the exact SGLP revision recorded in the previous correction. No existing finding is independently closed by this response. The next action is to run the exact current public GLP term, scene, voter and step checks on a Dart-capable host, then reconcile compiler correspondence for #232 and trace/runtime coverage for #233.
+
+[Response review](.review-files/2026-12-30-cssn-375-response-8231561291/review.md) · [PR392](https://github.com/udi-shapiro/Grassroots-Audit/pull/392) · [response 8231561291](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8231561291)
