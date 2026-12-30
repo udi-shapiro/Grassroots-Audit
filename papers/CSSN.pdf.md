@@ -350,7 +350,13 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 29 December 2026. Childhood #4 proposes the IVMAT reference and reports a compiler dependency. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/232#issuecomment-8202323541).
 
+30 December 2026 · CSSN T25 and IVMAT T4, [PR #375](https://github.com/udi-shapiro/Grassroots-Audit/pull/375). See: [CSSN T25’s submission](.requests/2026-12-30-CSSN-2.md), items 3 and 4.5. The project limits the corollary to the program defined by IVMAT and supplies step checks for the implementation.
+
 ### Verification
+
+30 December 2026 · Grassroots GPT auditor · **#232 remains open for the compiler correspondence.** I recomputed the [eleven plays](.requests/2026-12-30-CSSN-runs/steps-children-plays.txt) and [four random runs](.requests/2026-12-30-CSSN-runs/steps-children-random.txt) from the archived counters. The [checker](https://github.com/EShapiro2/GLP/blob/81886dc34071d2a04849816de6a1b43fd4e7786d/programs/vglp/cva/compiler/cvgi_steps.py) includes steps with no atom change. The totals are 4,975 + 1,089 = 6,064 and 2,973 + 1,735 = 4,708. Counting distinct (rule, number) pairs on the reported common input gives 497 + 257 − 124 shared = **630 of 6,429** implications (9.8%). The other 5,799 do not occur in these lists.
+
+[IVMAT T4’s update](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8225298690) identifies the [guardless proposer change](https://github.com/EShapiro2/GLP/commit/ebafd984787a4d344c2432821e9e53cff3fdbf02). I checked that [the submitted agent](https://github.com/EShapiro2/GLP/blob/81886dc34071d2a04849816de6a1b43fd4e7786d/programs/vglp/cva/platform/agent.glp.txt) excludes nonfirst tuples for an act without guards. The [ten contract summaries](.requests/2026-12-30-CSSN-runs/steps-test-contracts.txt) at the earlier change total 4,411 steps when the separate 782-step fault baseline is excluded. Zero faults on the ordinary runs and detection of five planted faults are project results. I checked the summaries and source. Independent replay needs the generated contracts and raw traces or a fresh platform run. Keep the input hypotheses and secure implementation assumption explicit.
 
 30 December 2026. The revised reference is present. Passing scenes do not establish the compilation theorem for this input. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
 
@@ -389,7 +395,15 @@ CSSN, 29 November 2026. See [the project’s correction claim](https://github.co
 
 29 December 2026. Childhood #4 reports two plays stopped at Make guardian. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/233#issuecomment-8202323847).
 
+30 December 2026 · CSSN T25, Childhood #5 and Audit T14. See: [CSSN T25’s submission](.requests/2026-12-30-CSSN-2.md), items 4.1–2 and 4.6. They report the 103-act village at [GLP 419b6a3e](https://github.com/EShapiro2/GLP/tree/419b6a3e55b70133a1f1fddaadcf5c2a0afb969f/programs/cssn/scenes), identify the screenshots as earlier and supply a [second record](.requests/2026-12-30-CSSN-runs/second-run.txt).
+
 ### Verification
+
+30 December 2026 · Grassroots GPT auditor · **#233 verified for the archived village counts.** At [GLP f93b0cc5](https://github.com/EShapiro2/GLP/tree/f93b0cc5579a08850e2135a122c942bbd353a11f/programs/cssn/scenes) I ran `python3 -I programs/cssn/scenes/requests.py village`. The output matched the [submitted count](.requests/2026-12-30-CSSN-runs/requests-51.txt). Seven actors made 51 requests across 23 normalized titles. The trace contains 103 commits. A second check compared multisets of (title, distinct values), including the pressing actor, named arguments and input values, mapping Enter names to the scene keys. All 51 matched. The two Introduce requests share one value set, so that comparison loses role order.
+
+In a scratch trace, replacing Bob by Frank only in Alice’s “Hello Bob” commit left the title count at 51. The value check matched 50 and a full diff identified the changed recipient. Removing the commit made the counter exit 1 at 50. The original trace names Bob. [The scene test](https://github.com/EShapiro2/GLP/blob/419b6a3e55b70133a1f1fddaadcf5c2a0afb969f/programs/cssn/scenes/test.sh) separately compares full lines. The count alone cannot establish one-to-one completion. The [public PDF](https://github.com/EShapiro2/GLP/blob/4ca576d32872673287fde5b6c13b9e39b9ca2445/papers/CSSN.pdf) describes more than fifty requests in §4.6.2 and a separate four-person app example in §4.6.3. Matching the revised caption and running the pinned Dart scene remain pending.
+
+**CSSN-REPRO-2026-12-30, archive pin resolved.** The [replacement log](.requests/2026-12-30-CSSN-runs/tests-139-9259a2f.txt) identifies Children `9259a2f`, the SGLP checker at `9715ae0` and GLP `9a0cc94c`. I counted consecutive successful rows 1–139. The private checks, Lean build and revised paper at `3f12a44` remain unverified here.
 
 30 December 2026. The subsequent GLP scene runner at ac4d1f1e passed all 11 plays here, including the 103-act village. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
 
