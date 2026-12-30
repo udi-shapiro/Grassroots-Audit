@@ -99,3 +99,8 @@ Merged PR364 at `52b3b6f8`. The archived outputs are preserved as attributed pro
 ## Stage 262 · CSSN PR369 follow-up publication · 30 December 2026 UTC
 
 PR369 merged at `1e1e48a2`. The follow-up records the SGLP correction, updated dependency diffs, and pending Lean run. #244 is narrowed at paper wording level, while runtime, browser, formal-bridge, attributed-run, and stale-pin conditions remain open or conditional. [Evidence](../../evidence/262-cssn-369-followup-20261230.json)
+
+
+## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
+
+Reviewed 8222057090. CSSN follow-up already published in PR369. Retain stage 262 limitations and exact-pin checks. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)

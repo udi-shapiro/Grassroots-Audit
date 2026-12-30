@@ -340,3 +340,8 @@ The new specialist report is partial. Public source inspection supports the orig
 ## Stage 259 · Calculus PR363 vocabulary atom overlap · 30 December 2026 UTC
 
 The public papers branch states atom disjointness, while GLP Notes and Coins instantiate `note(x,y,t,n)` and `note(x,y,coin,n)`. This supports the reported common-instance counterexample. Keep the paper, Lean assumption correspondence, and correction open pending accessible pins and execution. [Evidence](../../evidence/259-calculus-363-vocabulary-overlap-20261230.json)
+
+
+## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
+
+Audit T14 update 8221871557. Verified Notes and Coins acceptance and rejection controls on public GLP. Definition 14 and Proposition 17 in the public build still require disjointness. Revised paper and Lean correspondence open. Check the revised vocabulary and inverse proof against a matching public Calculus build and available formal artifacts. Keep the independent C3 and commutation work separate. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)

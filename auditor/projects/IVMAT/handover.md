@@ -56,3 +56,8 @@ PR365 opens an IVMAT review request at audit head `9a82f9abd2f9303cdc9ad618f73c8
 ## Stage 257 · CSSN review cross-paper note · 30 December 2026 UTC
 
 The merged CSSN review records an unresolved ward/operator mapping between Calculus and Children. IVMAT remains a cited cross-paper dependency, with no IVMAT paper or Lean closure inferred from the CSSN publication. [Evidence](../../evidence/257-cssn-review-publication-20261230.json)
+
+
+## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
+
+Inspected the two Appendix B updates 8221773342 and 8222389803. Public IVMAT source orders specialised phrases first and consumes the first match. Motion, list and rendering execution and formal correspondence pending. Render a coin and a non-coin note end to end on GLP c19f8a325. Check lists and motion hash handling with the updated fixtures. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)

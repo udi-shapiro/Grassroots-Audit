@@ -426,3 +426,8 @@ Merged the attributed PR364 answer at `52b3b6f8`, preserving the archived output
 ## Stage 262 · CSSN PR369 follow-up publication · 30 December 2026 UTC
 
 Merged PR369 at `1e1e48a2`, preserving the specialist follow-up and dated source pins. #244 is narrowed at paper wording level. Lean, runtime, archived-output, and exact-pin limits remain explicit. [Evidence](../../evidence/262-cssn-369-followup-20261230.json)
+
+
+## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
+
+PR370 merged. Partial verification. Issue 31 and vocabulary review remain open. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)

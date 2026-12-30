@@ -89,3 +89,8 @@ Remaining work: actual typed compiler/runtime cases with Dart; remaining TGLP pa
 
 [PR #5](https://github.com/udi-shapiro/Grassroots-Audit/pull/5) is merged and verified at `ab6fc2642f673d8993ea10bf32744574cf343b93`. Evidence is fixed at `f41ab3efdb7511e870452dd1b95df85e7b45ee14`. Main totals are 10 reports, 7 findings and 7 unanswered; these totals are not a count of completed component audits. No project correction has been verified in this batch. Read any subsequent response PRs before continuing. The first sweep is complete, with the unexamined work above still open.
 
+
+
+## Stage 263 · 30 December 2026 UTC · [PR #370](https://github.com/udi-shapiro/Grassroots-Audit/pull/370)
+
+Public cGLP excludes the original cyclic match. The published conversion guard and maGLP statement differ from the requested revision. Issue 31 remains open and PR171 conflicts. Auditor reply 8222473373. Check the matching public GLP build for maGLP Start, Input, per-agent deduction and waiting guards. Reconcile conflicting PR171 and rerun A44 and string_to_term tests with Dart. [Evidence](../../evidence/263-glp-368-calculus-363-20261230.json)
