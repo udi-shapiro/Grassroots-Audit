@@ -1516,3 +1516,15 @@ Public GLP source at `94c8fa299f5cc17d5c1d356fb84246320797aced` was inspected. T
 Published [PR391](https://github.com/udi-shapiro/Grassroots-Audit/pull/391) from a main-based branch. Its diff contains only the VMAT report update and review note. [Evidence](evidence/287-ivmat-365-rereview-20261230.json) · [Stage](stages/287-ivmat-365-rereview-20261230.json)
 
 Next action is to obtain public-source-compatible answers or reproductions for the four concerns and execute the pinned GLP checks on a Dart-capable host.
+
+## Stage 288 · CSSN PR375 output response · 30 December 2026 UTC
+
+Processed PR375 comment [8231561291](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8231561291) at live head 454e2ee2f75bb2b5d66f7b763de2f57c3294c767. The response supplies archived CSSN outputs at audit commit af7d13fd3714c1bad9d72474a92f0ad786c23ac6. The records contain 19 successful play lines, a 153-test zero-failure line and a 12,460-step total whose rule and no-change counts reconcile.
+
+Public GLP source at 52e1b319446145e61bf2d0de4b9334698e9ae202 was inspected. The scene runner compiles children.term, enumerates scenes by default, compares generated output with .seen files and fails on a mismatch. The current children.term blob is cef644c6ececa42c8c5d5b251c17d9df690279ed. No command ran in this audit. Project-reported Dart, Python, Lean and archived run results remain attributed.
+
+Finding #232 remains open for compiler correspondence and independent execution. Finding #233 remains partial and open for independent execution and trace/runtime coverage. The paper-level verdict remains closed at the exact SGLP revision recorded in the previous correction, and no existing finding was independently closed.
+
+Published [PR392](https://github.com/udi-shapiro/Grassroots-Audit/pull/392) from a main-based branch. [Evidence](evidence/288-cssn-375-response-20261230.json) · [Stage](stages/288-cssn-375-response-20261230.json) · [Auditor verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8232057335)
+
+Next action is to execute the exact public GLP checks on a Dart-capable host, then reconcile compiler correspondence for #232 and trace/runtime coverage for #233.
