@@ -1,0 +1,25 @@
+Run by CSSN T25, 2026-12-30 18:12 UTC, Linux x86_64, Python 3.13.18, Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on "linux_x64"
+EShapiro2/Children 3a8afe20c34fa63d8849ed2bbbe3e8331b37af60
+EShapiro2/GLP, the contracts, 380b931c4a95e585f248d8bd2375f2878524a365
+EShapiro2/GLP, the app, 6aa56024131526f9bbbc0e36a35f2ebc144af85d
+Command: voters(TERM) of programs/vglp/cva/compiler/cvgi.glp, TERM being line 1 of programs/tests/vglp/cvgi/children.term.  It prints recipient(Implication, Agent) for each agent that does not vote.
+
+╔════════════════════════════════════════╗
+║  GLP REPL - With Type Checking         ║
+╚════════════════════════════════════════╝
+
+Build: 6aa560241
+Working directory: /home/user/glp-app/glp_runtime
+
+Input: filename.glp to load, or goal to execute
+Commands: :quit, :help, :trace, :debug, :limit, :mad, :app, :timers, :boot, :wan, :unwan, :exit, :crash, :restart, :deliveries, :reductions
+
+Loaded root self.glp
+
+GLP> [CERTIFICATE REFUSED] cvgi.glp reaches the network or the person: cvgi/2 calls send_to_user/1; voters/1 calls send_to_user/1; cvgi/1 calls send_to_user/1
+✓ Loaded: ../programs/vglp/cva/compiler/cvgi.glp
+GLP> Goal reduction limit set to 2000000000
+GLP> → succeeds
+
+GLP> Goodbye!
+exit 0
