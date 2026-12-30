@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-30T17:40:00Z",
-  "active_run": {
-    "run_id": "cssn-375-reply-4a679210-0477-11f2-85c0-38bd24ca8c71",
-    "delivery_ids": [
-      "4a679210-0477-11f2-85c0-38bd24ca8c71"
-    ],
-    "started_at": "2026-12-30T17:40:00Z",
-    "expires_at": "2026-12-30T18:00:00Z",
-    "branch": "GPT-Auditor",
-    "expected_state_sha": "632cba776f533ac91e612cc95bd5899142ce92a1"
-  },
+  "updated_at": "2026-12-30T17:50:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -46,8 +37,8 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 384,
-  "publication_merge_sha": "2ff8e858a748e5185e71e1d69620cf58f9029a5c",
+  "publication_pr": 385,
+  "publication_merge_sha": "ac7454461ffa94cba25492dba9c6cf8c06f2a85a",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
     {
@@ -9516,20 +9507,21 @@
       "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
       "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
       "state": "closed",
-      "updated_at": "2026-12-30T16:24:38Z",
+      "updated_at": "2026-12-30T17:34:38Z",
       "merged_at": "2026-12-30T15:19:18Z",
       "merge_commit_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
       "discussion_version": {
         "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
-        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "base_sha": "3e8f36dcf0b2cf49958ff64f26bafc95e67c515f",
         "state": "closed",
-        "comments": 5,
+        "comments": 6,
         "comment_ids": [
           8225631398,
           8225691430,
           8227002596,
           8227292954,
-          8227268749
+          8227268749,
+          8229178391
         ],
         "comment_versions": [
           {
@@ -9551,6 +9543,10 @@
           {
             "id": 8227268749,
             "updated_at": "2026-12-30T16:24:38Z"
+          },
+          {
+            "id": 8229178391,
+            "updated_at": "2026-12-30T17:34:38Z"
           }
         ],
         "review_threads": 0,
@@ -9558,25 +9554,27 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T16:24:38Z",
-        "latest_item_at": "2026-12-30T16:24:38Z",
-        "observed_at": "2026-12-30T16:45:00Z"
+        "latest_comment_updated_at": "2026-12-30T17:34:38Z",
+        "latest_item_at": "2026-12-30T17:34:38Z",
+        "observed_at": "2026-12-30T17:50:00Z"
       },
-      "comment_cursor": 8227292954,
+      "comment_cursor": 8229178391,
       "review_cursor": null,
       "delivery_ids": [
         "64247100-0463-11f2-9470-957d31b4f3e6",
         "6203abec-0464-11f2-9ec9-2b5caf40859c",
         "2f6b76f8-046c-11f2-9103-b0cc028a3a91",
         "82e77542-046d-11f2-9453-b1033fe3556f",
-        "a1d26570-046d-11f2-8cab-b18743ea457d"
+        "a1d26570-046d-11f2-8cab-b18743ea457d",
+        "4a679210-0477-11f2-85c0-38bd24ca8c71"
       ],
       "own_publication": false,
       "own_merge": true,
       "own_comment_ids": [
         8225691430,
         8227292954,
-        8227268749
+        8227268749,
+        8229446451
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -9599,8 +9597,8 @@
           "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
         }
       },
-      "notes": "Processed the substantive auditor comment 8227268749, which matches PR381's source-level verdict and adds no new project evidence. Repeated #382 close and own reply were reconciled without action.",
-      "evidence": "auditor/evidence/278-cssn-calculus-20261230.json"
+      "notes": "Processed new EShapiro2 CSSN response 8229178391, published scoped verification in merged PR385 and posted auditor verdict 8229446451.",
+      "evidence": "auditor/evidence/282-cssn-375-followup-20261230.json"
     },
     {
       "number": 376,
@@ -10046,6 +10044,56 @@
       "notes": "Merged the specialist review at the expected head. Confirmed 15 person tests on 14 acts. Reproduced Finding 4 plural typing discrepancy, Finding 14 fixture drift and Finding 16 stale delivery. Earlier scoped results stand.",
       "evidence": "auditor/evidence/281-calculus-384-20261230.json",
       "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/384"
+    },
+    {
+      "number": 385,
+      "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+      "base_sha": "2ff8e858a748e5185e71e1d69620cf58f9029a5c",
+      "state": "closed",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "review_threads": 0,
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-30T17:42:09Z",
+      "observed_at": "2026-12-30T17:50:00Z",
+      "merged_at": "2026-12-30T17:42:09Z",
+      "merge_commit_sha": "ac7454461ffa94cba25492dba9c6cf8c06f2a85a",
+      "discussion_version": {
+        "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+        "base_sha": "2ff8e858a748e5185e71e1d69620cf58f9029a5c",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T17:42:09Z",
+        "observed_at": "2026-12-30T17:50:00Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "492d9d30-0478-11f2-87da-bf87955da12e",
+        "56866142-0478-11f2-91b2-0a937f6232c9"
+      ],
+      "own_publication": true,
+      "own_merge": true,
+      "own_comment_ids": [],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_main": "2ff8e858a748e5185e71e1d69620cf58f9029a5c",
+        "publication_head": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+        "publication_merge": "ac7454461ffa94cba25492dba9c6cf8c06f2a85a",
+        "pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+      },
+      "notes": "Merged expected-head CSSN follow-up publication. Paper remains open and code/runs partial."
     }
   ],
   "source_observed_after_tests": {
@@ -41657,6 +41705,135 @@
       "own_merge": false,
       "outcome": "Specialist EShapiro2 reply was already independently reviewed and published through merged PR384. Delivery reconciled without a duplicate reply.",
       "evidence": "auditor/evidence/281-calculus-384-20261230.json"
+    },
+    {
+      "event_id": "492d9d30-0478-11f2-87da-bf87955da12e",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 385,
+      "comment_id": null,
+      "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+      "processed_at": "2026-12-30T17:50:00Z",
+      "stage": 282,
+      "discussion_version": {
+        "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+        "base_sha": "2ff8e858a748e5185e71e1d69620cf58f9029a5c",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T17:42:09Z",
+        "observed_at": "2026-12-30T17:50:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Recorded publication PR385 opened from main with expected base.",
+      "evidence": "auditor/evidence/282-cssn-375-followup-20261230.json",
+      "delivery_id": "492d9d30-0478-11f2-87da-bf87955da12e"
+    },
+    {
+      "event_id": "56866142-0478-11f2-91b2-0a937f6232c9",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 385,
+      "comment_id": null,
+      "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+      "processed_at": "2026-12-30T17:50:00Z",
+      "stage": 282,
+      "discussion_version": {
+        "head_sha": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+        "base_sha": "2ff8e858a748e5185e71e1d69620cf58f9029a5c",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-30T17:42:09Z",
+        "observed_at": "2026-12-30T17:50:00Z"
+      },
+      "own_publication": true,
+      "own_merge": true,
+      "outcome": "Confirmed expected-head merge of CSSN follow-up publication PR385.",
+      "evidence": "auditor/evidence/282-cssn-375-followup-20261230.json",
+      "delivery_id": "56866142-0478-11f2-91b2-0a937f6232c9"
+    },
+    {
+      "event_id": "4a679210-0477-11f2-85c0-38bd24ca8c71",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 375,
+      "comment_id": 8229178391,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "processed_at": "2026-12-30T17:50:00Z",
+      "stage": 282,
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf49958ff64f26bafc95e67c515f",
+        "state": "closed",
+        "comments": 6,
+        "comment_ids": [
+          8225631398,
+          8225691430,
+          8227002596,
+          8227292954,
+          8227268749,
+          8229178391
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          },
+          {
+            "id": 8227002596,
+            "updated_at": "2026-12-30T16:15:00Z"
+          },
+          {
+            "id": 8227292954,
+            "updated_at": "2026-12-30T16:25:00Z"
+          },
+          {
+            "id": 8227268749,
+            "updated_at": "2026-12-30T16:24:38Z"
+          },
+          {
+            "id": 8229178391,
+            "updated_at": "2026-12-30T17:34:38Z"
+          }
+        ],
+        "review_threads": 0,
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-30T17:34:38Z",
+        "latest_item_at": "2026-12-30T17:34:38Z",
+        "observed_at": "2026-12-30T17:50:00Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Processed new EShapiro2 CSSN response, published scoped verification in merged PR385 and posted auditor verdict.",
+      "evidence": "auditor/evidence/282-cssn-375-followup-20261230.json",
+      "delivery_id": "4a679210-0477-11f2-85c0-38bd24ca8c71"
     }
   ],
   "source_observed_after_event": {
@@ -43747,23 +43924,25 @@
       "observed_at": "2026-12-30T16:52:55Z"
     }
   },
-  "publication_head": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
-  "latest_publication_pr": 384,
-  "latest_publication_head": "ec966b2e816cce61a2c6642f4f2ab511da1399b0",
-  "evidence_latest": "auditor/evidence/281-calculus-384-20261230.json",
+  "publication_head": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+  "latest_publication_pr": 385,
+  "latest_publication_head": "ff45a47bf3550e68be1e3f1ab3f9daea36c7a1e1",
+  "evidence_latest": "auditor/evidence/282-cssn-375-followup-20261230.json",
   "next_work": [
+    "CSSN paper at SGLP 38b9b086 remains open. Obtain a readable exact paper revision and rerun the public Children term, scene, voter and step checks on a Dart-capable host.",
+    "CSSN code and runs remain partial. Retain the project claims for 231 Lean statements, 32-run totals and app-term hash as attributed until executable evidence is available. Keep #232 partial, #233/#234 and browser work open or partial.",
     "Check corrected plural handling and regenerated Rendezvous fixtures when available. Repeat both Directory modes after freshness and reservation changes. Keep service eligibility, Organisation propagation, 10, 15, 16, Lean and live execution pending.",
-    "CSSN #232 and #233: regenerate Children inputs and run the pinned Dart scene, voters and steps with retained traces. Keep #234 and browser work separate.",
     "All six core answers present. Continue application-first work and the existing verification queue for #323, #93, #78 and #171."
   ],
   "last_run_release": {
-    "delivery_id": "c6298a9a-0470-11f2-835b-779411977dd8",
+    "delivery_id": "56866142-0478-11f2-91b2-0a937f6232c9",
     "delivery_ids": [
-      "c6298a9a-0470-11f2-835b-779411977dd8"
+      "4a679210-0477-11f2-85c0-38bd24ca8c71",
+      "56866142-0478-11f2-91b2-0a937f6232c9"
     ],
-    "released_at": "2026-12-30T17:03:00Z",
-    "stage": 281,
-    "outcome": "Specialist EShapiro2 reply was already independently reviewed and published through merged PR384. Delivery reconciled without a duplicate reply."
+    "released_at": "2026-12-30T17:50:00Z",
+    "stage": 282,
+    "outcome": "Published and merged CSSN follow-up verification PR385, posted separate verdict 8229446451, and released the lease."
   },
-  "latest_stage": 281
+  "latest_stage": 282
 }
