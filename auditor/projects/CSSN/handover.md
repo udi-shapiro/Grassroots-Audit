@@ -94,3 +94,8 @@ PR367 merged at `2ea73522`. The re-review closes the ward/operator wording issue
 ## Stage 261 · CSSN PR364 archived runs and updated answer · 30 December 2026 UTC
 
 Merged PR364 at `52b3b6f8`. The archived outputs are preserved as attributed project evidence. Public GLP procedure was inspected, while independent execution and private-paper/Lean verification remain pending. [Evidence](../../evidence/261-cssn-364-archived-runs-20261230.json)
+
+
+## Stage 262 · CSSN PR369 follow-up publication · 30 December 2026 UTC
+
+PR369 merged at `1e1e48a2`. The follow-up records the SGLP correction, updated dependency diffs, and pending Lean run. #244 is narrowed at paper wording level, while runtime, browser, formal-bridge, attributed-run, and stale-pin conditions remain open or conditional. [Evidence](../../evidence/262-cssn-369-followup-20261230.json)

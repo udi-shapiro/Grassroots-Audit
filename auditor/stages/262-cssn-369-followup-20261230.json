@@ -1,0 +1,35 @@
+{
+  "stage": 262,
+  "date": "2026-12-30",
+  "title": "CSSN PR369 follow-up publication",
+  "status": "PR369 merged; #244 narrowed at paper wording level; Lean, runtime, and exact-pin checks remain pending",
+  "evidence": "auditor/evidence/262-cssn-369-followup-20261230.json",
+  "summary": "Merged the main-based CSSN follow-up publication. It records the SGLP 6f10f2a wording correction, updated Calculus and IVMAT dependencies, pending Lean build, preserved attributed GLP outputs, and the remaining revision-record mismatch.",
+  "source_pins": {
+    "pr369_head": "745b86b985c984b482de216e1b8639f04dff1c0f",
+    "audit_base": "52b3b6f84920f7c599a734d8fc381fddc152207b",
+    "merge": "1e1e48a249775dd8b317187344b7d46b93356785",
+    "sglp": "6f10f2af6aff8bbe5a56278465bcee6c1cff2da0",
+    "calculus": "4859b64993fbd239fe35f27acf3e24c75af41d09",
+    "ivmat": "38d0b53584038d4455e8cf9b504b7c3959d52d60",
+    "children_docs": "bfdeadda67600ddafd97316ddbedeabda37fdec1",
+    "children_contract": "efa3ce53df58b65265955b6881be5679a4e90613",
+    "lean": "9c16dac5d71fe0231d34ac823ca4e7ae5e028412",
+    "glp_app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f"
+  },
+  "findings": {
+    "finding_244": "Closed at paper wording level; no external witness claim remains.",
+    "finding_231": "Partial; generic result documented, CSSN-specific formal instantiation unverified.",
+    "finding_232": "Partial; generic Cascade support documented, Children voter/app execution attributed.",
+    "finding_233_234": "Not checked.",
+    "finding_347": "Narrowed paper claim; implementation unverified.",
+    "finding_348": "Wording-level disposition retained.",
+    "G1": "Source correction retained; runtime and adversarial reappointment orderings unexecuted.",
+    "reproducibility": "SGLP and Children revision records still carry older Calculus pins."
+  },
+  "next_work": [
+    "Await or inspect completed Lean run at exact 9c16dac.",
+    "Reconcile SGLP and Children revision records with the reviewed dependency pins.",
+    "Keep runtime/browser/formal-bridge claims conditional until independently executed."
+  ]
+}

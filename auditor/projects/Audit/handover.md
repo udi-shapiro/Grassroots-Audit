@@ -421,3 +421,8 @@ Merged PR367 at expected head `192c016e`, preserving the specialist CSSN re-revi
 ## Stage 261 · CSSN PR364 archived runs and updated answer · 30 December 2026 UTC
 
 Merged the attributed PR364 answer at `52b3b6f8`, preserving the archived outputs and dated project contribution. Public GLP procedure was inspected, but no local execution or private-paper/Lean verification occurred. Findings remain open or partial. [Evidence](../../evidence/261-cssn-364-archived-runs-20261230.json)
+
+
+## Stage 262 · CSSN PR369 follow-up publication · 30 December 2026 UTC
+
+Merged PR369 at `1e1e48a2`, preserving the specialist follow-up and dated source pins. #244 is narrowed at paper wording level. Lean, runtime, archived-output, and exact-pin limits remain explicit. [Evidence](../../evidence/262-cssn-369-followup-20261230.json)

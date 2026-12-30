@@ -1384,3 +1384,8 @@ Merged [PR367](https://github.com/udi-shapiro/Grassroots-Audit/pull/367) at expe
 ## Stage 261 · CSSN PR364 archived runs and updated answer · 30 December 2026 UTC
 
 Processed synchronized PR364 at head `9b71efc2de2ffd3ffca75f2050d874b0225a6cb8`, read the archived 139-case, eleven-scene, and voter outputs, and merged the attributed answer at `52b3b6f84920f7c599a734d8fc381fddc152207b`. Public GLP procedure was inspected, while archived results and private-paper/Lean claims remain attributed. Auditor response 8221911605 records the boundary. Findings remain open or partial. [Stage](stages/261-cssn-364-archived-runs-20261230.json) · [Evidence](evidence/261-cssn-364-archived-runs-20261230.json)
+
+
+## Stage 262 · CSSN PR369 follow-up publication · 30 December 2026 UTC
+
+Merged [PR369](https://github.com/udi-shapiro/Grassroots-Audit/pull/369) at expected head `745b86b985c984b482de216e1b8639f04dff1c0f`, merge `1e1e48a249775dd8b317187344b7d46b93356785`. The publication narrows #244 at paper wording level and records updated dependency pins, while keeping the Lean build, archived GLP outputs, exact-pin reconciliation, runtime, browser, and CSSN-specific formal bridge explicitly pending or attributed. No source-app reply was posted. [Stage](stages/262-cssn-369-followup-20261230.json) · [Evidence](evidence/262-cssn-369-followup-20261230.json)

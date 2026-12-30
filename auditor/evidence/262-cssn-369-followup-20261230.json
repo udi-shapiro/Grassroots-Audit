@@ -1,0 +1,48 @@
+{
+  "stage": 262,
+  "event": {
+    "delivery_id": "e922d1f0-0452-11f2-8da4-cc387b9502be",
+    "event_type": "pull_request",
+    "action": "opened",
+    "pull_request_number": 369,
+    "head_sha": "745b86b985c984b482de216e1b8639f04dff1c0f"
+  },
+  "publication": {
+    "pr": 369,
+    "merge_sha": "1e1e48a249775dd8b317187344b7d46b93356785",
+    "base": "52b3b6f84920f7c599a734d8fc381fddc152207b"
+  },
+  "source_pins": {
+    "pr369_head": "745b86b985c984b482de216e1b8639f04dff1c0f",
+    "audit_base": "52b3b6f84920f7c599a734d8fc381fddc152207b",
+    "merge": "1e1e48a249775dd8b317187344b7d46b93356785",
+    "sglp": "6f10f2af6aff8bbe5a56278465bcee6c1cff2da0",
+    "calculus": "4859b64993fbd239fe35f27acf3e24c75af41d09",
+    "ivmat": "38d0b53584038d4455e8cf9b504b7c3959d52d60",
+    "children_docs": "bfdeadda67600ddafd97316ddbedeabda37fdec1",
+    "children_contract": "efa3ce53df58b65265955b6881be5679a4e90613",
+    "lean": "9c16dac5d71fe0231d34ac823ca4e7ae5e028412",
+    "glp_spheres": "9a0cc94c708ea1ba56fb7550d5a8246d06c2f8ac",
+    "glp_app": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f"
+  },
+  "independent_checks": [
+    "Read the merged CSSN follow-up diff and verified its exact pin list and disposition.",
+    "Confirmed PR369 merged with expected head 745b86b9.",
+    "The publication states that the Lean Actions run was still in progress, that archived GLP outputs were not executed by the auditor, and that revision records remain unsynchronized."
+  ],
+  "attributed_claims": [
+    "The project reports the updated SGLP/Calculus/IVMAT/Children and Lean revisions.",
+    "The archived 139-case, eleven-play, and voter outputs are project-run evidence."
+  ],
+  "not_executed": [
+    "No local Dart, scene runner, 139-case checker, or voter command execution.",
+    "No independent private-paper or Lean source verification.",
+    "No browser, CSSN-specific formal bridge, or adversarial runtime tests."
+  ],
+  "verdict": "Merged as a reviewed audit publication. #244 is narrowed at paper wording level, but final CSSN acceptance remains held pending Lean completion, independent execution, and exact-pin reconciliation.",
+  "next_work": [
+    "Check the exact-pin reconciliation in future accessible source updates.",
+    "Keep #231/#232 partial, #233/#234 unchecked, and runtime/browser/formal claims conditional until independently executed.",
+    "Do not treat PR369 merge as verification of attributed runs or private-paper/Lean claims."
+  ]
+}
