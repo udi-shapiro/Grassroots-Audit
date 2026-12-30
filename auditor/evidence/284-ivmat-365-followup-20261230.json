@@ -1,0 +1,52 @@
+{
+  "stage": 284,
+  "date": "2026-12-30",
+  "event": {
+    "delivery_id": "6b93f744-047c-11f2-8b57-b53aa96a3537",
+    "pr": 365,
+    "comment_id": 8230155689,
+    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c"
+  },
+  "source_pins": {
+    "ivmat": "96d8479866e382fea4cf69fafed0fec904566ec7",
+    "calculus": "568615b4ad0d224be47e68ca2c63593b654215d9",
+    "glp_paper": "2a42eb3",
+    "lean": "a148faadb3e6cb58909a3cfdf19593640076047b",
+    "contracts": "380b931c4a95e585f248d8bd2375f2878524a365",
+    "glp_code": "7e3139642c445bcf2bd27fdc5b28887342da6ac7"
+  },
+  "inspected_public_files": [
+    [
+      "programs/vglp/cva/platform/steps.sh",
+      "7ef016ffab62fc6bb170f3ce4b05b141155a4c06"
+    ],
+    [
+      "programs/vglp/cva/compiler/cvgi_steps.py",
+      "1c1e3439afb4fe120b63884ea96008946956df04"
+    ],
+    [
+      "programs/vglp/cva/platform/test.sh",
+      "a778b7e224bdb062b30dcda40bd4f95498604c67"
+    ],
+    [
+      "programs/vglp/cva/platform/app_test.sh",
+      "ba8d95effccc558c174feb0a3126a96a64760b49"
+    ],
+    [
+      "programs/vglp/cva/platform/pragmas_test.sh",
+      "eab44fb9a4cb16e4192531f42c503974a73dde58"
+    ]
+  ],
+  "executed_checks": [],
+  "project_claims": {
+    "lean": "sh scripts/check.sh exit 0, 231 statements, output blob 61b6711cdf9a921447709d8c3c9e4c91653cc6dd",
+    "runs": "0 faults in eleven test contracts and Digital Children, five planted Friendship faults found",
+    "platform": "test.sh, app_test.sh and pragmas_test.sh pass at 7e3139642",
+    "limits": "full GLP suite not run, one Section 8 Own acts sentence awaits Udi"
+  },
+  "verdict": {
+    "paper": "open, project evidence only",
+    "code_and_runs": "partial, public procedure and source inspected, execution unperformed"
+  },
+  "next_action": "Run the pinned public checks on a Dart-capable host and inspect a public manuscript/formal correspondence if published"
+}
