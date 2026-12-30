@@ -1,0 +1,44 @@
+{
+  "stage": 271,
+  "observed_at": "2026-12-30T13:58:30Z",
+  "event": {
+    "delivery_id": "1437bbe4-0458-11f2-91e5-e9d4ec021ef9",
+    "pr": 365,
+    "comment_id": 8223005968,
+    "actor": "EShapiro2"
+  },
+  "pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+  "audit_main": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+  "source": {
+    "repository": "EShapiro2/GLP",
+    "commit": "019fddb534a94252d7f19a0f20c38a9752671fba",
+    "prior_project_pin": "c19f8a325e672319f742617cdf63333d7962ae9b",
+    "inspection_url": "https://github.com/EShapiro2/GLP/commit/019fddb534a94252d7f19a0f20c38a9752671fba",
+    "findings": [
+      "Commit exists and changes public GLP source.",
+      "Adds programs/tests/vglp/cvgi disputes fixture files.",
+      "Adds SCENES support to programs/vglp/cva/platform/app_test.sh.",
+      "Changes compiler/pragmas/types path so Computable declarations can add motion phrases with no act."
+    ],
+    "execution": {
+      "status": "not_run",
+      "reason": "Required GLP test execution at this exact source pin was not available in this run",
+      "claimed_by_project": "IVMAT T4 reports platform tests pass"
+    }
+  },
+  "formal_pins": {
+    "calculus": "c7c4ab46 (project claim, not independently verified)",
+    "lean": "974b69f4912df64187102d8fd619f4c68e21c7bf (project claim; build reported running)"
+  },
+  "outcomes": {
+    "source_inspection": "corroborated",
+    "tests": "pending",
+    "overall_ivmat_verdict": "open"
+  },
+  "publication_pr": {
+    "number": 372,
+    "head_sha": "648881d5ed17c54a0564f4bbcf5ed6006d6861a8",
+    "url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/372"
+  },
+  "discussion_comment_id": 8223164021
+}
