@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T08:17:00Z",
-  "active_run": {
-    "run_id": "run-20261231-pr399-8248271615",
-    "started_at": "2026-12-31T08:17:00Z",
-    "event_ids": [
-      "5a5b1f7e-04f0-11f2-80a3-ebb968f5592c"
-    ],
-    "scope": "reconcile PR399 publication pointer comment 8248271615"
-  },
+  "updated_at": "2026-12-31T08:19:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10843,24 +10836,33 @@
       "head_sha": "558df3847763975b8121feada79c60830010dfdb",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "closed",
-      "updated_at": "2026-12-31T07:55:24Z",
+      "updated_at": "2026-12-31T08:19:00Z",
       "merged_at": "2026-12-31T07:55:24Z",
       "merge_commit_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
       "discussion_version": {
         "head_sha": "558df3847763975b8121feada79c60830010dfdb",
         "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
         "state": "closed",
-        "comments": 0,
-        "comment_ids": [],
-        "comment_versions": [],
+        "comments": 1,
+        "comment_ids": [
+          8248271615
+        ],
+        "comment_versions": [
+          {
+            "id": 8248271615,
+            "updated_at": "2026-12-31T08:01:14Z"
+          }
+        ],
         "reviews": 0,
         "review_ids": [],
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "observed_at": "2026-12-31T07:58:41.975Z"
+        "observed_at": "2026-12-31T08:19:00Z",
+        "latest_comment_updated_at": "2026-12-31T08:01:14Z",
+        "latest_item_at": "2026-12-31T08:01:14Z"
       },
-      "comment_cursor": null,
+      "comment_cursor": 8248271615,
       "review_cursor": null,
       "notes": "Merged the dated Childhood request and eight answers. Direct revision checks pending.",
       "own_publication": false,
@@ -10879,7 +10881,13 @@
           "prior_ivmat": "e95eeae48b38406df5b05eb3200b3a8f1c02e495"
         },
         "pr_head": "558df3847763975b8121feada79c60830010dfdb"
-      }
+      },
+      "comments": 1,
+      "comment_ids": [
+        8248271615
+      ],
+      "latest_comment_updated_at": "2026-12-31T08:01:14Z",
+      "observed_at": "2026-12-31T08:19:00Z"
     },
     {
       "number": 400,
@@ -46660,6 +46668,45 @@
       },
       "outcome": "Skipped because comment 8247655848 was already recorded at the same PR375 head and discussion version. No new audit action or reply.",
       "evidence": "auditor/evidence/296-cssn-375-response-20261231.json"
+    },
+    {
+      "event_id": "5a5b1f7e-04f0-11f2-80a3-ebb968f5592c",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 399,
+      "comment_id": 8248271615,
+      "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+      "processed_at": "2026-12-31T08:19:00Z",
+      "stage": 298,
+      "own_publication": true,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "closed",
+        "comments": 1,
+        "comment_ids": [
+          8248271615
+        ],
+        "comment_versions": [
+          {
+            "id": 8248271615,
+            "updated_at": "2026-12-31T08:01:14Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T08:19:00Z",
+        "latest_comment_updated_at": "2026-12-31T08:01:14Z",
+        "latest_item_at": "2026-12-31T08:01:14Z"
+      },
+      "outcome": "Reconciled the self-generated PR399 pointer to the independent PR401 publication. No additional reply or publication action.",
+      "evidence": "auditor/evidence/298-glp-368-response-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -49026,15 +49073,24 @@
       "head_sha": "558df3847763975b8121feada79c60830010dfdb",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "closed",
-      "comments": 0,
-      "comment_ids": [],
-      "comment_versions": [],
+      "comments": 1,
+      "comment_ids": [
+        8248271615
+      ],
+      "comment_versions": [
+        {
+          "id": 8248271615,
+          "updated_at": "2026-12-31T08:01:14Z"
+        }
+      ],
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "observed_at": "2026-12-31T07:58:41.975Z"
+      "observed_at": "2026-12-31T08:19:00Z",
+      "latest_comment_updated_at": "2026-12-31T08:01:14Z",
+      "latest_item_at": "2026-12-31T08:01:14Z"
     },
     "400": {
       "head_sha": "a746388518a1402273afd6a3f99ad096e17ed24b",
@@ -49072,10 +49128,10 @@
   "evidence_latest": "auditor/evidence/298-glp-368-response-20261231.json",
   "next_work": "Review PR398 and PR401. Correct positive fractional wait rounding, require termOfText to consume one ground term through end of input, add focused tests and rerun the guard/runtime and public suites on a Dart-capable host.",
   "last_run_release": {
-    "event_id": "080b8af0-04ec-11f2-82d9-df7ea57b8874",
-    "released_at": "2026-12-31T08:15:00Z",
-    "stage": 296,
-    "outcome": "Skipped already-recorded PR375 comment 8247655848 at the same head and discussion version. Lease released."
+    "event_id": "5a5b1f7e-04f0-11f2-80a3-ebb968f5592c",
+    "released_at": "2026-12-31T08:19:00Z",
+    "stage": 298,
+    "outcome": "Reconciled the PR399 comment pointing to the already-published PR401 review. Lease released without a reply loop."
   },
   "latest_stage": 298,
   "pending_publication_pr": 398,
