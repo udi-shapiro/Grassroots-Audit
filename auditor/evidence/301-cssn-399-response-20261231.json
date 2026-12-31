@@ -1,0 +1,56 @@
+{
+  "stage": 301,
+  "date": "2026-12-31",
+  "run_id": "run-20261231-pr399-8249471960",
+  "trigger_event_ids": [
+    "518d52f6-04f8-11f2-917b-c8b699bc2236",
+    "5b15bf98-04f8-11f2-8841-6c399d0bf082",
+    "62453456-04f8-11f2-84b9-e98a8d74f5ad",
+    "6d667836-04f8-11f2-9ca3-6a3f09870326"
+  ],
+  "response": {
+    "pr": 399,
+    "comments": [
+      8249367712,
+      8249471960
+    ],
+    "merged_head": "558df3847763975b8121feada79c60830010dfdb"
+  },
+  "publication": {
+    "pr": 401,
+    "head": "21f8f653d2baa6e16bef46254f4d939418010d1a",
+    "base": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+    "own_publication": true
+  },
+  "source_boundary": "EShapiro2/GLP at 28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+  "project_claims": {
+    "checker": "Children 707ebce569b93cdab1366a683572f31c0a13dd1a, 160 tests, 0 fail",
+    "lean_output": "63b5e47eaf50166c6f0c1565dee12e2daa6bb742, 1853 jobs, 234 statements, exit 0",
+    "app": "Childhood app explicitly outside the review"
+  },
+  "public_inspection": [
+    {
+      "path": "README.md",
+      "ref": "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+      "sha": "9b012b7603b4a0f340f07361f9811bf0d8af6ec4",
+      "finding": "GLP tree and testing layout inspected"
+    },
+    {
+      "path": "calculus/digital/Childhood/logic-pragmas.txt",
+      "ref": "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+      "result": "404 not present"
+    },
+    {
+      "path": "calculus/abstract/Childhood/logic-pragmas.txt",
+      "ref": "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+      "result": "404 not present"
+    },
+    {
+      "path": "programs/tests/vglp/cvgi/children.term",
+      "ref": "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+      "result": "404 not present"
+    }
+  ],
+  "disposition": "The response materially strengthens attributed project evidence and resolves the earlier Lean artifact availability issue through the later archive claim. No independent execution was performed. Keep C4, #230, G1, P1, R1-R3, person/child status and app implementation open. Keep the formalisation gap open. Existing PR401 publication already records the follow-up.",
+  "commands_run": []
+}
