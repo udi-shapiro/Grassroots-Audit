@@ -102,3 +102,12 @@ Sections 4–6 have now been read. Proposition 6.41 explicitly makes a Reduce pr
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+
+### Project answer — 2026-12-31 (PR #405)
+
+EShapiro2 supplied a dated response for original Findings [#32](https://github.com/udi-shapiro/Grassroots-Audit/issues/32) and [#33](https://github.com/udi-shapiro/Grassroots-Audit/issues/33), pointing to CGLP revision `681e572295fb59368e3618319ad98691cff0dd84`, Lean-Grassroots `72fc49aff9b987f4eedcadfd3bb2e0ef36039caf`, and public GLP `22078e11758d7b666fe07faa4d9bfc180506b1ac`. The response claims `original_dglp_image`, hand-checked liveness and madGLP correspondence, 5,000 random runs, 4,000 index-rule cases, and a restart run. It also claims that a join removes a request only when the request is held and that this is corrected in the public code with a test.
+
+The two original finding identifiers and the project contribution are preserved. The private CGLP and Lean repositories are outside this run's authorized public source boundary. Public GLP source inspection at `22078e11758d7b666fe07faa4d9bfc180506b1ac` found the multiagent link-protocol test and the held-request assertions, and the observed public Actions run at `b416040466f7db7fb0455dd3c0f0c31bc1a43db2` succeeded for all five jobs. This is source inspection plus observed external workflow evidence. It does not independently verify the paper, Lean formalisation, random-run claims, or the exact dGLP-to-cGLP correspondence.
+
+**Disposition.** Findings #32 and #33 remain open pending direct verification within the authorized source boundary or a public reproducible artifact for the private-paper and Lean claims. The PR changes only `papers/.requests/2026-12-31-IGLP.md`, so this report preserves the answer without treating the request-only PR as a merged finding amendment. Evidence: [auditor/evidence/303-glp-tglp-iglp-20261231.json](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/303-glp-tglp-iglp-20261231.json).
