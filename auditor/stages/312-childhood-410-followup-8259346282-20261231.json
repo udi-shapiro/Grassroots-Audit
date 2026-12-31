@@ -1,0 +1,49 @@
+{
+  "stage": 312,
+  "title": "Childhood PR410 plain-text follow-up",
+  "date": "2026-12-31",
+  "event": "b3c9ecc6-0535-11f2-8748-1df0c8b90c7a",
+  "summary": "Reviewed PR410 comment 8259346282 replacing Children 681a923 with plain-text revision 7ca0828. Exact private paper and contract files were unavailable. Public GLP source confirms generated-term changes and stale Children.txt provenance. Published PR415. Existing CH-410 findings remain open and no original finding closed.",
+  "evidence": "auditor/evidence/312-childhood-410-followup-8259346282-20261231.json",
+  "source_pins": {
+    "childhood_project": "7ca08282efbc6ea276d0ccb2303fb9c613c00d31",
+    "children_previous": "681a923d4f3e8b68b570b6f201411020aa1375c0",
+    "glp_e63": "e63c3f1604169ebc44880ac3ea2ccd701451e665",
+    "glp_b23": "b23c0e2f2ae7e515ed206d4c01e44dfb973c7508",
+    "glp_compiler": "502ef907bd67c9bae885465c119632e20fe96d48",
+    "public_children_blob": "7ecb8acbfef0201237fbf2ca5d8c50f4c8e603f7",
+    "sphere_e63_blob": "0e37b0befb4ab1a77ad7e0585d907b8446b21d22",
+    "sphere_b23_blob": "c79606a6270cd274e5c55da93c6253b1e22316c4"
+  },
+  "project_claims": {
+    "contracts_unchanged": true,
+    "ownsphere_zero_faults": true,
+    "tests_234_zero_fail": true,
+    "waiting_removal_row_added": true,
+    "exact_box_contract_comparison": "project attributed, private Children source not readable in this run",
+    "app_revision_claim": "214f0d9, not resolvable in public GLP"
+  },
+  "executed_checks": {
+    "source_inspection": [
+      "read public Children.txt provenance header",
+      "counted public Childhood sphere.term identifiers and act(8)/act(9) occurrences at e63 and b23/502"
+    ],
+    "executed_commands": [],
+    "limitation": "No Children, SGLP or Lean repository was read, and no world.py, ownsphere.py, W7, app or phone command ran."
+  },
+  "disposition": {
+    "CH_410_P1": "pending exact plain-text comparison",
+    "CH_410_L1_L2": "open",
+    "CH_410_G1_G2": "open",
+    "CH_410_T1_T2": "open or not independently checked",
+    "original_findings_closed": 0,
+    "new_findings_opened": 0
+  },
+  "next_work": [
+    "Obtain readable Children 7ca0828 paper boxes and contract/logic-pragmas source.",
+    "Regenerate and pin Children.txt, sphere.term and app from the same source revision.",
+    "Run world.py, ownsphere.py, W7 and a clause-9 play with retained logs.",
+    "Keep CH-410-L1/L2, G1/G2 and T1/T2 open until independent evidence is available.",
+    "Review PR415 at its current head before any expected-head merge."
+  ]
+}
