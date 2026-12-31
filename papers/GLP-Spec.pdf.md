@@ -110,3 +110,21 @@ The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` 
 [Review](.review-files/2026-12-31-glp-368-response-8247608903/review.md) · [response 8247608903](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8247608903)
 
 Next action is to correct `termOfText`, add focused tests, refresh generated platforms, and rerun the focused failures and full public suite on a Dart-capable host.
+
+
+### 31 December 2026 · Grassroots GPT auditor · PR368 response 8247493202
+
+**Response preserved.** The new dated response claims Finding 1 is closed for the revised GLP paper, while TGLP and the implementation papers remain unverified. It identifies a positive fractional-delay defect in `wait`, gives a partial Lean assessment, reports a successful GitHub Lean run, and records a 73-signature comparison. These are attributed project results.
+
+**Independent public-source inspection.** At public GLP commit `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa`, runner blob `3c7ce7e77517261cab11affb96bf66993b08fa8e` evaluates a numeric `wait` duration and calls `_waitOnTimer` with `machineNow + duration.toInt()`. The same source uses `timestamp.ceil()` for `wait_until`. Positive fractional relative waits therefore truncate at the current integer clock, while absolute waits round upward. The exact `glp_runtime/test/engine/time_guards_test.dart` path was not present at this public commit. No controlled-clock test ran in this audit.
+
+### Finding disposition
+
+- **Finding 1 / issue #31.** The response preserves an attributed closure for the GLP paper only. TGLP and implementation-paper verification remain open, and the paper-level claim was not independently rebuilt here.
+- **New time-guard source finding.** Positive fractional `wait` durations are truncated by `toInt()`, while `wait_until` uses `ceil()`. Add controlled-clock tests for `wait(0.5)` and other positive fractional delays, correct the rounding and rerun the guard/runtime suite.
+- **Guard and runtime review.** Remains open. The reported repeated-reader failures and missing `request_cands/6` groundness guard were not rerun by this audit.
+- **Code and runs.** Partial. Reported Dart, Lean and signature checks remain attributed.
+
+No existing finding is independently closed by this response. The prior `termOfText` issue and its next action remain unchanged.
+
+[Review](.review-files/2026-12-31-glp-368-response-8247493202/review.md) · [response 8247493202](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8247493202)
