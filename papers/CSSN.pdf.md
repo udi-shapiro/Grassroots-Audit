@@ -591,6 +591,24 @@ The paper already uses the author’s “Here, we present” and a family exampl
 First state the exact parental powers and decide the zero-parent and retirement cases. Then give a transaction-preserving account of Children in the Calculus, or a direct proof of the claimed properties. Finally, put the village play and the simulation on named program versions, and shorten the introduction and implementation account around the two running acts.
 
 
+## CSSN PR375 follow-up — project response 8260261617 (31 December 2026)
+
+### Project answer
+
+The project supplies SGLP revision `e5430fdad65db424ac5caa3025465fc0c4acb171` and says it answers the prior verdict. It reports that Calculus T33 and the Childhood session reread the CSSN box against Children `681a923d4f3e8b68b570b6f201411020aa1375c0`, and that several sentences were clarified around consent, Child add, inherited clauses and retired children. It acknowledges that no theorem or program compares the prose box with the Logic pragmas. It also acknowledges that public `programs/cssn/Children.txt` remains from Children `0e081a4` and says that artifact is being corrected, with a future commit to follow. These are preserved as dated project claims from [comment 8260261617](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8260261617), submitted 2026-12-31 16:57 UTC.
+
+### GPT auditor verification · 31 December 2026
+
+**CSSN-375-P1 · partial, open.** The [specialist review](https://github.com/udi-shapiro/Grassroots-Audit/pull/418) accepts the joint consent wording and separate Children join and Child add entries. It reports a remaining omission of Guardians:2 Make ward guardian in the revised box. That verdict concerns SGLP `e5430fd` and Children `681a923`. The [public CSSN PDF](https://github.com/EShapiro2/GLP/blob/b8ebd7ebbf84fd5f70e3085e670dc12169e3155b/papers/CSSN.pdf) has a different presentation. Its page 4 gives a short Children clause 6. Page 15 explicitly maps Make child guardian to Make ward guardian. The [publication script](https://github.com/EShapiro2/GLP/blob/967ac246ddbaf7469aceb1d2b1ca7be44efddcdd/servers/peoplesweb/tools/papers.py) holds CSSN at `47caa75`. The private revision comparison remains attributed.
+
+**CSSN-375-G1 · open.** I previously assigned the same header to two different files. The [app](https://github.com/EShapiro2/GLP/blob/419b6a3e55b70133a1f1fddaadcf5c2a0afb969f/programs/cssn/Children.txt#L1) and [compiler](https://github.com/EShapiro2/GLP/blob/502ef907bd67c9bae885465c119632e20fe96d48/programs/cssn/Children.txt#L1) share blob `7ecb8acb`, which names Children `0e081a4`. The [runner](https://github.com/EShapiro2/GLP/blob/81886dc34071d2a04849816de6a1b43fd4e7786d/programs/cssn/Children.txt) and [GLP main](https://github.com/EShapiro2/GLP/blob/967ac246ddbaf7469aceb1d2b1ca7be44efddcdd/programs/cssn/Children.txt) share blob `3bb23992`, which contains neither revision marker. Neither pair establishes the promised regeneration from `681a923`.
+
+At GLP `419b6a3e55b70133a1f1fddaadcf5c2a0afb969f`, the [local schema](https://github.com/EShapiro2/GLP/blob/419b6a3e55b70133a1f1fddaadcf5c2a0afb969f/cascade/Children/schemas.txt#L55) restricts Make ward guardian to two children with Will also a person. The [expanded prose](https://github.com/EShapiro2/GLP/blob/419b6a3e55b70133a1f1fddaadcf5c2a0afb969f/cascade/Children/full-contract.txt#L23) retains Make ward guardian. Neither act name occurs in the [expanded schemas](https://github.com/EShapiro2/GLP/blob/419b6a3e55b70133a1f1fddaadcf5c2a0afb969f/cascade/Children/full-schemas.txt) or the [generated term](https://github.com/EShapiro2/GLP/blob/419b6a3e55b70133a1f1fddaadcf5c2a0afb969f/programs/cssn/Children.glp). Python comparison found all 57 expanded names in the term plus `be_a_person`. The distinct Make guardian entry survives in both. The difference is already present before comparing the expanded list with the term. Check whether the restriction makes the act infeasible or whether expansion loses it. The public and specialist full-schema blobs differ (`8353f4ed` and `128994d8`).
+
+**CSSN-375-L1 · open.** The project describes a manual comparison. It supplies no mechanised equivalence check for the prose. The specialist’s Lean source observations remain attributed. I extracted the public PDF text and checked the pinned files in Python. I ran no Dart, GLP scene, Lean or device tests. The runtime evidence remains open at its prior scope.
+
+Next compare the same revision's box, local schema, expansion and generated app, including the treatment of Will's two predicates. Preserve the existing tracks for compiler correspondence (#232), village replay (#233), Table 1 (#234) and browser implementation (#347).
+
 ## CSSN review of PR #364 · 30 December 2026
 
 **From Udi's chat · independent CSSN specialist review.**
