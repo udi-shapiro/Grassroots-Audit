@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T08:09:00Z",
+  "updated_at": "2026-12-31T08:10:00Z",
   "active_run": null,
   "pending_events": [],
   "automation": {
@@ -9358,7 +9358,7 @@
       "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
       "base_sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
       "state": "open",
-      "updated_at": "2026-12-31T08:09:00Z",
+      "updated_at": "2026-12-31T08:10:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
@@ -9432,8 +9432,8 @@
         "glp_papers_branch": "05ee948922907de456ac7c4114ebfc4967a97f16",
         "glp_spec_blob": "ed1ece74bbf5810bd9dd0c2efd7e67a650ca92ac"
       },
-      "notes": "Processed GLP response 8247608903, inspected public source, identified a new termOfText text-reader defect, and published Stage294/PR398. Original Finding 1 remains attributed; guard/runtime review remains open.",
-      "evidence": "auditor/evidence/294-glp-368-response-20261231.json",
+      "notes": "Processed PR368 response 8247493202 in Stage298. Fractional wait defect remains open; paper closure claim remains attributed.",
+      "evidence": "auditor/evidence/298-glp-368-response-20261231.json",
       "comments": 5,
       "comment_ids": [
         8222473373,
@@ -10796,7 +10796,7 @@
       "merge_commit_sha": null,
       "comment_cursor": null,
       "review_cursor": null,
-      "notes": "Stage294 publication for PR368 response 8247608903; open pending review.",
+      "notes": "Stage298 update for PR368 response 8247493202; open pending review.",
       "discussion_version": {
         "head_sha": "c225fa54093a77eb721af7f65eaa63cf08140e21",
         "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
@@ -10813,13 +10813,15 @@
         "observed_at": "2026-12-31T08:07:00Z"
       },
       "delivery_ids": [
-        "3b753250-04ed-11f2-9d2d-19b3e7938b26"
+        "3b753250-04ed-11f2-9d2d-19b3e7938b26",
+        "990e572c-04f0-11f2-8cfb-7c3ef6a9b71d",
+        "a6a7686a-04f0-11f2-8170-38f93d81970f"
       ],
       "own_publication": true,
       "own_merge": false,
       "source_pins": {
         "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
-        "pr_head": "25849347474d87b10f320d0a92afb1ff9baf17d1"
+        "pr_head": "c225fa54093a77eb721af7f65eaa63cf08140e21"
       },
       "evidence": "auditor/evidence/294-glp-368-response-20261231.json",
       "observed_at": "2026-12-31T08:07:00Z"
@@ -10944,7 +10946,10 @@
         "observed_at": "2026-12-31T08:07:00Z"
       },
       "own_publication": true,
-      "evidence": "auditor/evidence/298-glp-368-response-20261231.json"
+      "evidence": "auditor/evidence/298-glp-368-response-20261231.json",
+      "delivery_ids": [
+        "4b11e926-04f0-11f2-92fd-c15ddee493ee"
+      ]
     }
   ],
   "source_observed_after_tests": {
