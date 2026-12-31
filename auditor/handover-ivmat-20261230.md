@@ -34,3 +34,13 @@ Processed PR365 comment 8247452860 at head `9a82f9abd2f9303cdc9ad618f73c81cae1d0
 Publication PR396 was updated on its existing main-based branch to include the new report section and review note. Its current publication head is `3315b815b94e985452f32635dc5d5e51bc484bfb`, open pending review. [Stage](stages/292-ivmat-365-response-20261231.json) · [Evidence](evidence/292-ivmat-365-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
 
 Next action is to run the pinned public GLP checks on a Dart-capable host and obtain a permitted public paper/correspondence package if one is published.
+
+## Stage 293 · 31 December 2026
+
+Processed PR365 comment 8247568603 at head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The response qualifies the submitted run evidence across two judgment policies and reports 54 of 57 numbered Digital Children acts covered by 27 random and village/scene runs, with five rare-act runs supplying entries for 27, 47 and 53. It reports 1,336 mapped rule/index pairs, 6,179 implications, 58,533 steps over 32 runs, a 104-row sweep and 10,495 passed / 394 failed suite cases. These remain attributed analyses of submitted outputs.
+
+Public GLP `steps.sh`, `gcsas.py` and `syntax.py` were inspected at exact blob pins. The public script confirms the special `children_acts` judgment policy. No executable check ran. The phrase-ordering objection is withdrawn at attributed analysis/source-generation scope, with executable reproduction pending. The exact IVMAT paper and formal correspondence remain outside the authorized public source boundary. Paper verdict remains open, code and runs remain partial, and no existing finding was independently closed.
+
+Updated PR396 on its main-based branch to head `e95eeae48b38406df5b05eb3200b3a8f1c02e495` with the Stage293 report section and review note. [Stage](stages/293-ivmat-365-response-20261231.json) · [Evidence](evidence/293-ivmat-365-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
+
+Next action is to execute the pinned public GLP checks on a Dart-capable host, retain logs, and obtain a permitted public IVMAT/formal correspondence package if published.
