@@ -789,3 +789,14 @@ The authorized Children source at e0af735c5749a3d42ac709a835dd64d47274a431 was a
 This correction closes the paper-level verdict only. It does not close implementation acceptance or rewrite the earlier finding history. The next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs.
 
 [Correction review](.review-files/2026-12-30-cssn-375-correction/review.md) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [response 8229470062](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+
+## CSSN follow-up to PR #375 · project response 8232621017 · 30 December 2026
+
+**Paper verdict: closed at SGLP 0aea50c.** The new response introduces no new CSSN manuscript claim beyond the previously reviewed clarification. Children e3977f02 differs from the cited 2c5ef42 only in workflow/documentation files relevant here; the contract files are unchanged.
+
+**Implementation verdict: partial; hold acceptance.** I checked GLP app/compiler fd0f2aa1, contracts 28c4c184, Lean 8ab0bd2, and current artifacts at Audit 55f7348. The 19 scene records and 12,461-step record are internally consistent, and the source-level agent/test corrections are visible. They remain project-submitted artifacts: I did not independently run Dart, the scene runner, voter command, step checker, Lean, or the 153-numbered suite. The Children term blob is unchanged from the prior app (cef644c6). Root term.txt and tests-153.txt in the artifact directory are from older app 6aa56024, not fd0f2aa.
+
+**Finding status.** #232 (compiler correspondence) remains open. #233 (runtime/trace coverage) remains partial/open. No finding is independently closed by this response. Archive the current term hash and current 153-test output under at-fd0f2aa12 (or mark them unavailable), and use one pinned runner wrapper to prevent stale-root artifacts and duplicated evidence paths.
+
+[Full review](.review-files/2026-12-30-cssn-375-app-8232621017/review.md) · [Audit PR 375 response](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8232621017)
