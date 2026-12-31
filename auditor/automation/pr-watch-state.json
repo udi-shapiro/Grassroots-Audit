@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T11:28:46.696Z",
-  "active_run": {
-    "event_id": "9c178410-050a-11f2-8db9-3ec6b06b4fb8",
-    "run_id": "pr408-comment-8252281551",
-    "started_at": "2026-12-31T11:28:46.696Z",
-    "expires_at": "2026-12-31T11:58:46.696Z",
-    "pull_request_number": 408,
-    "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
-    "scope": "Reconcile already-recorded PR408 comment version"
-  },
+  "updated_at": "2026-12-31T11:29:19.980Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -11299,7 +11291,8 @@
       "delivery_ids": [
         "5ed49a80-0509-11f2-8f21-520b3cc85f2c",
         "dd59c500-050a-11f2-8db0-7a1f63e2a8e4",
-        "e4680942-050a-11f2-9dca-e532ed032edd"
+        "e4680942-050a-11f2-9dca-e532ed032edd",
+        "9c178410-050a-11f2-8db9-3ec6b06b4fb8"
       ],
       "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
@@ -11337,9 +11330,9 @@
         "review_threads": 0,
         "latest_comment_updated_at": "2026-12-31T11:11:13Z",
         "latest_item_at": "2026-12-31T11:11:13Z",
-        "observed_at": "2026-12-31T11:21:50.694Z"
+        "observed_at": "2026-12-31T11:29:19.980Z"
       },
-      "notes": "PR408 comment 8252326019 was already recorded at the same head and comment version. No reply or publication action.",
+      "notes": "PR408 comment 8252281551 was already recorded at the same head and comment version. No reply or publication action.",
       "evidence": "auditor/evidence/305-cssn-408-20261231.json"
     }
   ],
@@ -48225,6 +48218,50 @@
         "observed_at": "2026-12-31T11:23:33.808Z"
       },
       "evidence": "auditor/evidence/305-cssn-408-20261231.json"
+    },
+    {
+      "event_id": "9c178410-050a-11f2-8db9-3ec6b06b4fb8",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 408,
+      "comment_id": 8252281551,
+      "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
+      "processed_at": "2026-12-31T11:29:19.980Z",
+      "stage": 305,
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Already recorded in Stage 305 at the same PR head and comment version. No reply, no finding change, and no publication action.",
+      "discussion_version": {
+        "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8252281551,
+          8252326019
+        ],
+        "comment_versions": [
+          {
+            "id": 8252281551,
+            "updated_at": "2026-12-31T11:09:11Z"
+          },
+          {
+            "id": 8252326019,
+            "updated_at": "2026-12-31T11:11:13Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T11:11:13Z",
+        "latest_item_at": "2026-12-31T11:11:13Z",
+        "observed_at": "2026-12-31T11:29:19.980Z"
+      },
+      "evidence": "auditor/evidence/305-cssn-408-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -50821,7 +50858,7 @@
       "review_threads": 0,
       "latest_comment_updated_at": "2026-12-31T11:11:13Z",
       "latest_item_at": "2026-12-31T11:11:13Z",
-      "observed_at": "2026-12-31T11:21:50.694Z"
+      "observed_at": "2026-12-31T11:29:19.980Z"
     }
   },
   "publication_head": "47723a8585e779ed83716b4bae700b73d311a96f",
@@ -50830,10 +50867,10 @@
   "evidence_latest": "auditor/evidence/305-cssn-408-20261231.json",
   "next_work": "PR408 corrected the iPhone result. Check the residual #234 browser heading and #233 replay attribution on revision. Merge PR407 at 47723a8585e779ed83716b4bae700b73d311a96f only after eligible review. Retain the PR402 and PR406 review queue. Recheck browser installation and UI behaviour on a successful run. Obtain matching public paper, printed contracts and Lean inputs. Resolve the Table 1 program reference and mixed request denominator. Keep general compiler correspondence open. All six original core responses are present. Continue the recorded core queue after application work.",
   "last_run_release": {
-    "event_id": "ca1e0aec-0509-11f2-980e-307b3b076132",
-    "released_at": "2026-12-31T11:23:33.808Z",
+    "event_id": "9c178410-050a-11f2-8db9-3ec6b06b4fb8",
+    "released_at": "2026-12-31T11:29:19.980Z",
     "stage": 305,
-    "outcome": "Reconciled PR375 comment 8252153320 already present at the same head and timestamp. No mutation to reports or PR discussion."
+    "outcome": "Reconciled PR408 comment 8252281551 already present at the same head and timestamp. No mutation to reports or PR discussion."
   },
   "latest_stage": 305,
   "pending_publication_pr": 407,
