@@ -1,0 +1,60 @@
+{
+  "stage": 316,
+  "date": "2026-12-31",
+  "project": "CSSN",
+  "trigger": {
+    "delivery_id": "64ef8238-053e-11f2-99e1-7b2fd6a6f235",
+    "action": "opened",
+    "pr": 419,
+    "actor_login": "udi-shapiro",
+    "author_login": "udi-shapiro"
+  },
+  "audit_repo": {
+    "main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr417": "9f1f0144bbb06492ad995600c9028320df51f40c",
+    "pr419": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+    "pr419_base": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86"
+  },
+  "discussion": {
+    "pr419": {
+      "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+      "comments": 0,
+      "reviews": 0
+    },
+    "pr417": {
+      "head_sha": "9f1f0144bbb06492ad995600c9028320df51f40c",
+      "new_comment_id": 8260765862,
+      "new_comment_updated_at": "2026-12-31T17:20:19Z"
+    },
+    "linked_pr418": {
+      "head_sha": "a14cfa11f011eedb7fe7bdabe44a648288b4bf03",
+      "comment_id": 8260671122
+    }
+  },
+  "source_pins": {
+    "glp_public_main": "967ac246ddbaf7469aceb1d2b1ca7be44efddcdd",
+    "glp_public_papers": "b8ebd7ebbf84fd5f70e3085e670dc12169e3155b",
+    "glp_cssn_snapshot": "419b6a3e55b70133a1f1fddaadcf5c2a0afb969f",
+    "schemas": "28bf3158dfc9af5d3e3e204d9d438d9e1a252724",
+    "full_contract": "5b5ab9f6faa90f48809be6c235aa93c9a4a367d6",
+    "full_schemas": "8353f4edeb6b37019dce743ee01552aee525f9b5",
+    "generated_term": "b41364c8969a2941449c348a3e76db0e37552987",
+    "cssn_pdf": "560f00b5076f95c3dd2808faa7319c6cb65959d2"
+  },
+  "inspected": {
+    "schemas_line_55": "Children:6 Make child guardian: Guardians:2 Make ward guardian <- child(Wendy), child(Will), person(Will).",
+    "full_contract_line_23_contains_make_ward": true,
+    "full_schemas_contains_make_ward": false,
+    "generated_term_contains_make_ward": false,
+    "finding": "CSSN-375-G2 remains open because the public contract/prose includes Make ward guardian while expanded schemas and generated Children.glp omit it. The checked artifacts do not establish whether this is an intentional expansion boundary or a generator omission.",
+    "p1": "CSSN-375-P1 remains partial/open after correcting the earlier full-schemas claim.",
+    "l1": "CSSN-375-L1 remains open.",
+    "g1": "CSSN-375-G1 remains open and narrowed to app/compiler provenance."
+  },
+  "checks": {
+    "source_inspection": "Fetched PR419 diff, PR417 current head and discussion, main README.md, CONTRIBUTING.md, papers/CSSN.pdf.md, and four public GLP files at pinned snapshots.",
+    "execution": "No Dart, Lean, scene, browser, device, or project test command executed in this run.",
+    "status": "No status table change observed. Existing published count remains 43 reports, 116 findings, 10 unanswered."
+  },
+  "disposition": "Record PR419 as an open audit publication pending independent review. Preserve the new G2 identifier and all prior CSSN finding history. Do not merge or close any finding."
+}
