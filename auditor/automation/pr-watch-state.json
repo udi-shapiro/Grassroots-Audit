@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T08:27:00Z",
-  "active_run": {
-    "run_id": "run-20261231-pr396-sync-4bc55c16",
-    "started_at": "2026-12-31T08:27:00Z",
-    "event_ids": [
-      "4bc55c16-04f2-11f2-9cea-1f0e0bdaf11a"
-    ],
-    "scope": "reconcile self-generated PR396 synchronize event"
-  },
+  "updated_at": "2026-12-31T08:29:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10712,7 +10705,7 @@
       "head_sha": "5030ba71dd2149c8ae311b7a2c2c46138c593bee",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
-      "updated_at": "2026-12-31T08:25:00Z",
+      "updated_at": "2026-12-31T08:29:00Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
@@ -10729,7 +10722,7 @@
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "observed_at": "2026-12-31T08:25:00Z",
+        "observed_at": "2026-12-31T08:29:00Z",
         "latest_item_at": "2026-12-31T08:15:10Z"
       },
       "delivery_ids": [
@@ -10765,7 +10758,7 @@
       },
       "evidence": "auditor/evidence/299-ivmat-365-response-20261231.json",
       "merge_commit_sha": null,
-      "observed_at": "2026-12-31T08:25:00Z"
+      "observed_at": "2026-12-31T08:29:00Z"
     },
     {
       "number": 395,
@@ -46883,6 +46876,36 @@
       },
       "outcome": "Reconciled self-generated PR396 synchronize event after Stage299 update. No reply or additional publication action.",
       "evidence": "auditor/evidence/299-ivmat-365-response-20261231.json"
+    },
+    {
+      "event_id": "4bc55c16-04f2-11f2-9cea-1f0e0bdaf11a",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 396,
+      "head_sha": "5030ba71dd2149c8ae311b7a2c2c46138c593bee",
+      "processed_at": "2026-12-31T08:29:00Z",
+      "stage": 299,
+      "own_publication": true,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "5030ba71dd2149c8ae311b7a2c2c46138c593bee",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T08:29:00Z",
+        "latest_item_at": "2026-12-31T08:15:10Z"
+      },
+      "outcome": "Reconciled duplicate self-generated PR396 synchronize event at the recorded publication head. No reply or additional publication action.",
+      "evidence": "auditor/evidence/299-ivmat-365-response-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -49233,7 +49256,7 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "observed_at": "2026-12-31T08:25:00Z",
+      "observed_at": "2026-12-31T08:29:00Z",
       "latest_item_at": "2026-12-31T08:15:10Z"
     },
     "398": {
@@ -49310,10 +49333,10 @@
   "evidence_latest": "auditor/evidence/299-ivmat-365-response-20261231.json",
   "next_work": "Review PR396. Clarify the ten compilation failures as missing implementations versus intentional open parameters, then execute pinned public GLP checks on a Dart-capable host and retain logs.",
   "last_run_release": {
-    "event_id": "3e322804-04f2-11f2-80c0-e778c4e7852b",
-    "released_at": "2026-12-31T08:25:00Z",
+    "event_id": "4bc55c16-04f2-11f2-9cea-1f0e0bdaf11a",
+    "released_at": "2026-12-31T08:29:00Z",
     "stage": 299,
-    "outcome": "Processed PR365 response 8248023838, updated PR396, reconciled its self-generated synchronize event and released the lease."
+    "outcome": "Reconciled self-generated PR396 synchronize event and released the lease."
   },
   "latest_stage": 299,
   "pending_publication_pr": 396,
