@@ -1,0 +1,491 @@
+{
+  "stage": 305,
+  "date": "2026-12-31",
+  "title": "CSSN browser correction, replay counts and October request classes",
+  "summary": "Stage 304 correction. Childhood #5 identifies a contributing session. Issue #353 concerns Close/Reply and remains closed. The green iPhone job at 8ce82c15 failed during installation. Android emulators passed. Corrected PR407 and requested corrections on PR408.",
+  "publication_pr": 407,
+  "publication_head": "47723a8585e779ed83716b4bae700b73d311a96f",
+  "pr408_comment": "https://github.com/udi-shapiro/Grassroots-Audit/pull/408#issuecomment-8252281551",
+  "evidence": "auditor/evidence/305-cssn-408-20261231.json",
+  "source_pins": {
+    "observed_at": "2026-12-31T11:15:01Z",
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "glp_cssn": "24306d5e68e72865c6ee30fa68dfec720a46abe3",
+    "glp_app": "fd0f2aa12027c6734e62598d1777944272bb18da",
+    "glp_papers": "6f51aafc4415b1ffd8bb9c6864d05ccf64f6977a",
+    "glp_browser": "8ce82c15af030e2c00511c0bf909347741d88e42",
+    "browser_workflow_runs": [
+      52949489006,
+      52949489035
+    ],
+    "later_browser": "dfcaea9788a134287badaa6f31cdddcca766f0df",
+    "later_run": 52952761958,
+    "october_archive": "ca26ad219f104c8d8761db9810983974e4897a12",
+    "public_pdf": "https://github.com/EShapiro2/GLP/blob/6f51aafc4415b1ffd8bb9c6864d05ccf64f6977a/papers/CSSN.pdf",
+    "cssn_pdf_blob": "e42424059d0708fd25ab295fd8b6fe3f364931ea"
+  },
+  "discussion_versions": {
+    "375": {
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+      "state": "closed",
+      "comments": 20,
+      "comment_ids": [
+        8225631398,
+        8225691430,
+        8227002596,
+        8227268749,
+        8227292954,
+        8229178391,
+        8229446451,
+        8229470062,
+        8230861544,
+        8231031448,
+        8231170482,
+        8231561291,
+        8232057335,
+        8232621017,
+        8232791280,
+        8247503600,
+        8247655848,
+        8251954421,
+        8252097245,
+        8252153320
+      ],
+      "comment_versions": [
+        {
+          "id": 8225631398,
+          "updated_at": "2026-12-30T15:25:24Z"
+        },
+        {
+          "id": 8225691430,
+          "updated_at": "2026-12-30T15:27:33Z"
+        },
+        {
+          "id": 8227002596,
+          "updated_at": "2026-12-30T16:24:03Z"
+        },
+        {
+          "id": 8227268749,
+          "updated_at": "2026-12-30T16:24:38Z"
+        },
+        {
+          "id": 8227292954,
+          "updated_at": "2026-12-30T16:25:30Z"
+        },
+        {
+          "id": 8229178391,
+          "updated_at": "2026-12-30T18:14:31Z"
+        },
+        {
+          "id": 8229446451,
+          "updated_at": "2026-12-30T17:44:40Z"
+        },
+        {
+          "id": 8229470062,
+          "updated_at": "2026-12-30T17:45:32Z"
+        },
+        {
+          "id": 8230861544,
+          "updated_at": "2026-12-30T18:40:14Z"
+        },
+        {
+          "id": 8231031448,
+          "updated_at": "2026-12-30T18:43:23Z"
+        },
+        {
+          "id": 8231170482,
+          "updated_at": "2026-12-30T18:48:45Z"
+        },
+        {
+          "id": 8231561291,
+          "updated_at": "2026-12-30T19:03:51Z"
+        },
+        {
+          "id": 8232057335,
+          "updated_at": "2026-12-30T19:23:20Z"
+        },
+        {
+          "id": 8232621017,
+          "updated_at": "2026-12-30T20:12:16Z"
+        },
+        {
+          "id": 8232791280,
+          "updated_at": "2026-12-30T19:52:26Z"
+        },
+        {
+          "id": 8247503600,
+          "updated_at": "2026-12-31T07:22:30Z"
+        },
+        {
+          "id": 8247655848,
+          "updated_at": "2026-12-31T07:30:19Z"
+        },
+        {
+          "id": 8251954421,
+          "updated_at": "2026-12-31T11:00:30Z"
+        },
+        {
+          "id": 8252097245,
+          "updated_at": "2026-12-31T11:00:47Z"
+        },
+        {
+          "id": 8252153320,
+          "updated_at": "2026-12-31T11:03:19Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_comment_updated_at": "2026-12-31T11:03:19Z",
+      "latest_item_at": "2026-12-31T11:03:19Z",
+      "observed_at": "2026-12-31T11:15:01Z"
+    },
+    "407": {
+      "head_sha": "47723a8585e779ed83716b4bae700b73d311a96f",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2026-12-31T11:08:32Z",
+      "observed_at": "2026-12-31T11:15:01Z"
+    },
+    "408": {
+      "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 2,
+      "comment_ids": [
+        8252281551,
+        8252326019
+      ],
+      "comment_versions": [
+        {
+          "id": 8252281551,
+          "updated_at": "2026-12-31T11:09:11Z"
+        },
+        {
+          "id": 8252326019,
+          "updated_at": "2026-12-31T11:11:13Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_comment_updated_at": "2026-12-31T11:11:13Z",
+      "latest_item_at": "2026-12-31T11:11:13Z",
+      "observed_at": "2026-12-31T11:15:01Z"
+    }
+  },
+  "processed_events": [
+    "5ed49a80-0509-11f2-8f21-520b3cc85f2c",
+    "6b44591c-050a-11f2-91a3-85761db90094",
+    "dd59c500-050a-11f2-8db0-7a1f63e2a8e4"
+  ],
+  "original_pr408_head": "b36a6ce53960df966a2ca15a09f8195ca57966b5",
+  "specialist_reply": "https://github.com/udi-shapiro/Grassroots-Audit/pull/408#issuecomment-8252326019",
+  "next_work": [
+    "PR408 corrected the iPhone result. Check the residual #234 browser heading and #233 replay attribution on revision. Merge PR407 at 47723a8585e779ed83716b4bae700b73d311a96f only after eligible review. Retain the PR402 and PR406 review queue.",
+    "Recheck browser installation and UI behaviour on a successful run. Obtain matching public paper, printed contracts and Lean inputs. Resolve the Table 1 program reference and mixed request denominator. Keep general compiler correspondence open.",
+    "All six original core responses are present. Continue the recorded core queue after application work."
+  ],
+  "observed_at": "2026-12-31T11:15:01Z",
+  "lease_commit": "2f4e22805bcb119c6d60589c72a0d43d3afd1d31",
+  "previous_publication_head": "6836587c461a0c358f350038c12387d3de76307f",
+  "notes": {
+    "375": "Read the 11:00:30Z edit of 8251954421, specialist verdict 8252097245 and GUI T5 correction 8252153320. Corrected the simulator result and session attribution in PR407. Childhood #353 stays closed.",
+    "407": "Updated own main-based PR407 by expected-head commit. Verified the diff and regenerated status. Own synchronization reconciled. Await eligible review.",
+    "408": "Distinct specialist review from the same account. Requested the Table 1, browser CI and replay attribution corrections in comment 8252281551. Read follow-up 8252326019 and checked revised head. It corrects the iPhone failure, describes the mixed denominator and adds #347, but still labels #234 as browser implementation and attributes the village counts to the later response. Preserve for review without repeating the request."
+  },
+  "checks": {
+    "executed": [
+      "Verified report input hashes against the main tree and scene script, scene, archive and Children term against GLP blob IDs.",
+      "python3 -I programs/cssn/scenes/requests.py at fd0f2aa12027c6734e62598d1777944272bb18da (checked-in record): 7 agents, 51 requests, 51 acts taken by them. Counted 103 committed events, zero declines and final suspension in village.seen.",
+      "Extracted public PDF using pdftotext and compared pp. 8, 11 and 12 with the claims and the four archive records.",
+      "Parsed each measures.json and asserted the two request classes and their commits sum to each printed denominator and numerator. Missing commit classes counted as zero.",
+      "Executed reports/bin/status.py with Python runpy on 43 main reports including the proposed CSSN changes and checked has_answer on the six original findings. All six have project responses. Table hash matches main."
+    ],
+    "table": {
+      "script": "bin/status.py",
+      "at": "2026-12-31T11:15:01Z",
+      "reports": 43,
+      "findings": 116,
+      "unanswered": 10,
+      "changed": false,
+      "blob": "ec2cfab868e68f029d6c5d05d928b88d7cd22b31"
+    },
+    "scene_blobs": [
+      {
+        "path": "programs/cssn/scenes/requests.py",
+        "sha": "53b25083f90e4e455b5b687229d98b809b352b65"
+      },
+      {
+        "path": "programs/cssn/scenes/village.scene",
+        "sha": "e5aa053e0e4225a40f8d4d8b008efe797ab99506"
+      },
+      {
+        "path": "programs/cssn/scenes/village.seen",
+        "sha": "0d462a1b4c250639a67052f5e33c590b346d2909"
+      },
+      {
+        "path": "programs/tests/vglp/cvgi/children.term",
+        "sha": "cef644c6ececa42c8c5d5b251c17d9df690279ed"
+      }
+    ],
+    "table_1": {
+      "base": "https://github.com/EShapiro2/GLP/tree/ca26ad219f104c8d8761db9810983974e4897a12/simulation/CSSN/2026-10-25",
+      "files": "<name>/measures.json, fields requests_by_class, child_friendship_requests_by_class and commits_by_class. Each pair is [committed, requested] for child_befriend, child_adult_befriend or the sum.",
+      "results": [
+        {
+          "name": "strict_choosy",
+          "child_child": [
+            0,
+            84
+          ],
+          "child_adult": [
+            0,
+            21
+          ],
+          "combined": [
+            0,
+            105
+          ]
+        },
+        {
+          "name": "strict_keen",
+          "child_child": [
+            0,
+            85
+          ],
+          "child_adult": [
+            0,
+            20
+          ],
+          "combined": [
+            0,
+            105
+          ]
+        },
+        {
+          "name": "permissive_choosy",
+          "child_child": [
+            1,
+            87
+          ],
+          "child_adult": [
+            1,
+            17
+          ],
+          "combined": [
+            2,
+            104
+          ]
+        },
+        {
+          "name": "permissive_keen",
+          "child_child": [
+            9,
+            72
+          ],
+          "child_adult": [
+            0,
+            20
+          ],
+          "combined": [
+            9,
+            92
+          ]
+        }
+      ],
+      "assessment": "Public caption identifies the archive. The program reference and mixed counts remain open under CSSN 7 (#234). Permissive/choosy includes one child–adult commit among the two."
+    },
+    "external_logs": [
+      {
+        "head": "8ce82c15af030e2c00511c0bf909347741d88e42",
+        "url": "https://github.com/EShapiro2/GLP/actions/runs/52949489006",
+        "jobs": {
+          "30": 163935287863,
+          "35": 163935287447
+        },
+        "result": "PASSED per emulator job, each 18 emulator, 6 link, 3 machine."
+      },
+      {
+        "head": "8ce82c15af030e2c00511c0bf909347741d88e42",
+        "url": "https://github.com/EShapiro2/GLP/actions/runs/52949489035/job/163935287928",
+        "job": 163935287928,
+        "conclusion": "success",
+        "log_excerpt": [
+          "2026-12-31T10:44:50.8964010Z FAILED",
+          "2026-12-31T10:44:50.9039420Z install: An error was encountered processing the command (domain=IXErrorDomain, code=2):",
+          "2026-12-31T10:44:50.9147740Z install: Simulator device failed to install the application.",
+          "2026-12-31T10:44:50.9252160Z install: Invalid placeholder attributes."
+        ],
+        "result": "Installation failed with invalid placeholder attributes for BrowserPage.appex before UI tests."
+      },
+      {
+        "url": "https://github.com/EShapiro2/GLP/actions/runs/52952761958/job/163946197028",
+        "job": 163946197028,
+        "head": "dfcaea9788a134287badaa6f31cdddcca766f0df",
+        "conclusion": "success",
+        "log_excerpt": [
+          "2026-12-31T11:14:14.4146300Z FAILED",
+          "2026-12-31T11:14:14.4272230Z install: An error was encountered processing the command (domain=IXErrorDomain, code=2):",
+          "2026-12-31T11:14:14.4273060Z install: Simulator device failed to install the application.",
+          "2026-12-31T11:14:14.4273890Z install: Invalid placeholder attributes.",
+          "2026-12-31T11:14:15.3139510Z ##[error]The tests do not pass."
+        ],
+        "description": "The [later simulator job](https://github.com/EShapiro2/GLP/actions/runs/52952761958/job/163946197028) at `dfcaea9788a134287badaa6f31cdddcca766f0df` also reported FAILED before UI tests with IXErrorDomain code 2, despite its green conclusion."
+      }
+    ],
+    "source_inspection": [
+      "At 8ce82c15 browser/iphone/test.sh exits zero on the reported installation failure and .github/workflows/browser-iphone.yml uses continue-on-error.",
+      "The public paper still has Child Browser in clause 2, the narrower guardian undertaking in clause 3 and a future browser on p. 12. It cannot verify the private revision."
+    ],
+    "attributed": {
+      "response": "https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8251954421",
+      "correction": "https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8252153320",
+      "specialist": "https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8252097245",
+      "earlier_checks": "https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8247655848",
+      "SGLP": "0f7c5ba268587b94838947d0fe3da6da2bf20008",
+      "Children": "bf6abfdf14037b9868b9343cae581008a4c5918a",
+      "Lean": "6cbe9ce93460b37231fedae6ae2e24d4245ee6da",
+      "scope": "Paper-only acceptance by specialist. 24 contracts, 161 tests and 234 Lean statements are project claims. The prior specialist reports 62 mappings and 19 scene matches. #232 and #233 scoped to those mappings and the revised replay. Compiler correspondence open in PR365. No private source read, mobile execution, Dart replay, simulation rerun or Lean build in Stage 305."
+    }
+  },
+  "observed_changes": [
+    {
+      "id": 8251954421,
+      "updated_at": "2026-12-31T11:00:30Z",
+      "user": "EShapiro2"
+    },
+    {
+      "id": 8252097245,
+      "updated_at": "2026-12-31T11:00:47Z",
+      "user": "udi-shapiro"
+    },
+    {
+      "id": 8252153320,
+      "updated_at": "2026-12-31T11:03:19Z",
+      "user": "EShapiro2"
+    }
+  ],
+  "own_comment_id": 8252281551,
+  "prior_events_checked": [
+    {
+      "pr": 363,
+      "head": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "comments": 21,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 365,
+      "head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "comments": 19,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 368,
+      "head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+      "comments": 6,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 394,
+      "head": "53d2e1a9e6e1fea1dabc221ae8f19c981e32390d",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 395,
+      "head": "980a93723bf0381668108fff3d404444ce80b2ac",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 396,
+      "head": "5030ba71dd2149c8ae311b7a2c2c46138c593bee",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 398,
+      "head": "c225fa54093a77eb721af7f65eaa63cf08140e21",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 399,
+      "head": "558df3847763975b8121feada79c60830010dfdb",
+      "comments": 3,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 400,
+      "head": "a746388518a1402273afd6a3f99ad096e17ed24b",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 401,
+      "head": "21f8f653d2baa6e16bef46254f4d939418010d1a",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 402,
+      "head": "76511edec6398f35ea505fd43257de93bc2d63a7",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 403,
+      "head": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 404,
+      "head": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 405,
+      "head": "d5261a00c185b2aa368d2d245e07d5de05f675d1",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    },
+    {
+      "pr": 406,
+      "head": "99b8c2eb741707439ae581ea63733978f465f82b",
+      "comments": 0,
+      "reviews": 0,
+      "action": "already recorded"
+    }
+  ]
+}

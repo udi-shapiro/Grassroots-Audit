@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T11:05:21Z",
-  "active_run": {
-    "event_id": "5ed49a80-0509-11f2-8f21-520b3cc85f2c",
-    "run_id": "pr408-5ed49a80-0509-11f2-8f21-520b3cc85f2c",
-    "started_at": "2026-12-31T11:05:21Z",
-    "expires_at": "2026-12-31T11:35:21.000Z",
-    "pull_request_number": 408,
-    "head_sha": "b36a6ce53960df966a2ca15a09f8195ca57966b5",
-    "scope": "CSSN PR408 review and linked PR375 correction to PR407"
-  },
+  "updated_at": "2026-12-31T11:15:01Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9692,14 +9684,14 @@
       "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
       "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
       "state": "closed",
-      "updated_at": "2026-12-31T11:03:00Z",
+      "updated_at": "2026-12-31T11:03:19Z",
       "merged_at": "2026-12-30T15:19:18Z",
       "merge_commit_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
       "discussion_version": {
         "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
         "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
         "state": "closed",
-        "comments": 18,
+        "comments": 20,
         "comment_ids": [
           8225631398,
           8225691430,
@@ -9718,7 +9710,9 @@
           8232791280,
           8247503600,
           8247655848,
-          8251954421
+          8251954421,
+          8252097245,
+          8252153320
         ],
         "comment_versions": [
           {
@@ -9791,19 +9785,27 @@
           },
           {
             "id": 8251954421,
-            "updated_at": "2026-12-31T10:54:18Z"
+            "updated_at": "2026-12-31T11:00:30Z"
+          },
+          {
+            "id": 8252097245,
+            "updated_at": "2026-12-31T11:00:47Z"
+          },
+          {
+            "id": 8252153320,
+            "updated_at": "2026-12-31T11:03:19Z"
           }
         ],
         "reviews": 0,
-        "review_threads": 0,
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-31T10:54:18Z",
-        "latest_item_at": "2026-12-31T10:54:18Z",
-        "observed_at": "2026-12-31T11:03:00Z"
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T11:03:19Z",
+        "latest_item_at": "2026-12-31T11:03:19Z",
+        "observed_at": "2026-12-31T11:15:01Z"
       },
-      "comment_cursor": 8251954421,
+      "comment_cursor": 8252153320,
       "review_cursor": null,
       "delivery_ids": [
         "64247100-0463-11f2-9470-957d31b4f3e6",
@@ -9870,8 +9872,8 @@
           52949489035
         ]
       },
-      "notes": "Processed CSSN response 8251954421 in Stage304. Public GLP source and external browser workflows corroborate source-side artifacts. Private paper, Children, Lean and submitted command outputs remain unverified. Finding #353 and linked CSSN implementation findings remain open.",
-      "evidence": "auditor/evidence/304-cssn-375-response-20261231.json",
+      "notes": "Read the 11:00:30Z edit of 8251954421, specialist verdict 8252097245 and GUI T5 correction 8252153320. Corrected the simulator result and session attribution in PR407. Childhood #353 stays closed.",
+      "evidence": "auditor/evidence/305-cssn-408-20261231.json",
       "comments": 18,
       "comment_ids": [
         8225631398,
@@ -11249,21 +11251,22 @@
     },
     {
       "number": 407,
-      "head_sha": "6836587c461a0c358f350038c12387d3de76307f",
+      "head_sha": "47723a8585e779ed83716b4bae700b73d311a96f",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2026-12-31T11:03:00Z",
+      "updated_at": "2026-12-31T11:08:32Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "comment_cursor": null,
       "review_cursor": null,
       "delivery_ids": [
-        "fbba104c-0508-11f2-81c0-379bba073f2e"
+        "fbba104c-0508-11f2-81c0-379bba073f2e",
+        "6b44591c-050a-11f2-91a3-85761db90094"
       ],
       "own_publication": true,
       "own_merge": false,
       "discussion_version": {
-        "head_sha": "6836587c461a0c358f350038c12387d3de76307f",
+        "head_sha": "47723a8585e779ed83716b4bae700b73d311a96f",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
         "comments": 0,
@@ -11274,12 +11277,59 @@
         "review_versions": [],
         "inline_versions": [],
         "review_threads": 0,
-        "latest_item_at": "2026-12-31T11:03:00Z",
         "latest_comment_updated_at": null,
-        "observed_at": "2026-12-31T11:03:00Z"
+        "latest_item_at": "2026-12-31T11:08:32Z",
+        "observed_at": "2026-12-31T11:15:01Z"
       },
-      "notes": "Own publication PR407 event reconciled at recorded head. Publication remains open pending eligible independent review; no reply.",
-      "evidence": "auditor/evidence/304-cssn-375-response-20261231.json"
+      "notes": "Updated own main-based PR407 by expected-head commit. Verified the diff and regenerated status. Own synchronization reconciled. Await eligible review.",
+      "evidence": "auditor/evidence/305-cssn-408-20261231.json"
+    },
+    {
+      "number": 408,
+      "delivery_ids": [
+        "5ed49a80-0509-11f2-8f21-520b3cc85f2c",
+        "dd59c500-050a-11f2-8db0-7a1f63e2a8e4"
+      ],
+      "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "updated_at": "2026-12-31T11:11:13Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "comment_cursor": 8252326019,
+      "review_cursor": null,
+      "own_publication": false,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8252281551,
+          8252326019
+        ],
+        "comment_versions": [
+          {
+            "id": 8252281551,
+            "updated_at": "2026-12-31T11:09:11Z"
+          },
+          {
+            "id": 8252326019,
+            "updated_at": "2026-12-31T11:11:13Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T11:11:13Z",
+        "latest_item_at": "2026-12-31T11:11:13Z",
+        "observed_at": "2026-12-31T11:15:01Z"
+      },
+      "notes": "Distinct specialist review from the same account. Requested the Table 1, browser CI and replay attribution corrections in comment 8252281551. Read follow-up 8252326019 and checked revised head. It corrects the iPhone failure, describes the mixed denominator and adds #347, but still labels #234 as browser implementation and attributes the village counts to the later response. Preserve for review without repeating the request.",
+      "evidence": "auditor/evidence/305-cssn-408-20261231.json"
     }
   ],
   "source_observed_after_tests": {
@@ -47747,6 +47797,111 @@
       "own_merge": false,
       "outcome": "Reconciled own publication event at recorded head. No reply or additional publication action.",
       "evidence": "auditor/evidence/304-cssn-375-response-20261231.json"
+    },
+    {
+      "event_id": "5ed49a80-0509-11f2-8f21-520b3cc85f2c",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 408,
+      "head_sha": "b36a6ce53960df966a2ca15a09f8195ca57966b5",
+      "processed_at": "2026-12-31T11:15:01Z",
+      "stage": 305,
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Reviewed distinct specialist submission. Recorded the original #408 head and requested correction in comment 8252281551.",
+      "discussion_version": {
+        "head_sha": "b36a6ce53960df966a2ca15a09f8195ca57966b5",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-31T11:00:19Z",
+        "observed_at": "2026-12-31T11:05:21Z"
+      },
+      "evidence": "auditor/evidence/305-cssn-408-20261231.json"
+    },
+    {
+      "event_id": "6b44591c-050a-11f2-91a3-85761db90094",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 407,
+      "head_sha": "47723a8585e779ed83716b4bae700b73d311a96f",
+      "processed_at": "2026-12-31T11:15:01Z",
+      "stage": 305,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Updated own main-based PR407 by expected-head commit. Verified the diff and regenerated status. Own synchronization reconciled. Await eligible review.",
+      "discussion_version": {
+        "head_sha": "47723a8585e779ed83716b4bae700b73d311a96f",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2026-12-31T11:08:32Z",
+        "observed_at": "2026-12-31T11:15:01Z"
+      },
+      "evidence": "auditor/evidence/305-cssn-408-20261231.json"
+    },
+    {
+      "event_id": "dd59c500-050a-11f2-8db0-7a1f63e2a8e4",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 408,
+      "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
+      "processed_at": "2026-12-31T11:15:01Z",
+      "stage": 305,
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Distinct specialist review from the same account. Requested the Table 1, browser CI and replay attribution corrections in comment 8252281551. Read follow-up 8252326019 and checked revised head. It corrects the iPhone failure, describes the mixed denominator and adds #347, but still labels #234 as browser implementation and attributes the village counts to the later response. Preserve for review without repeating the request.",
+      "discussion_version": {
+        "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8252281551,
+          8252326019
+        ],
+        "comment_versions": [
+          {
+            "id": 8252281551,
+            "updated_at": "2026-12-31T11:09:11Z"
+          },
+          {
+            "id": 8252326019,
+            "updated_at": "2026-12-31T11:11:13Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T11:11:13Z",
+        "latest_item_at": "2026-12-31T11:11:13Z",
+        "observed_at": "2026-12-31T11:15:01Z"
+      },
+      "evidence": "auditor/evidence/305-cssn-408-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -47774,14 +47929,18 @@
     "evidence_blob": "auditor/evidence/218-pr319-calculus-citation-answers-20261220.json"
   },
   "latest_source_observed": {
-    "observed_at": "2026-12-31T11:03:00Z",
+    "observed_at": "2026-12-31T11:15:01Z",
     "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
     "glp_cssn": "24306d5e68e72865c6ee30fa68dfec720a46abe3",
+    "glp_app": "fd0f2aa12027c6734e62598d1777944272bb18da",
+    "glp_papers": "6f51aafc4415b1ffd8bb9c6864d05ccf64f6977a",
     "glp_browser": "8ce82c15af030e2c00511c0bf909347741d88e42",
     "browser_workflow_runs": [
       52949489006,
       52949489035
-    ]
+    ],
+    "later_browser": "dfcaea9788a134287badaa6f31cdddcca766f0df",
+    "later_run": 52952761958
   },
   "discussion_versions": {
     "27": {
@@ -49733,7 +49892,7 @@
       "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
       "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
       "state": "closed",
-      "comments": 18,
+      "comments": 20,
       "comment_ids": [
         8225631398,
         8225691430,
@@ -49752,7 +49911,9 @@
         8232791280,
         8247503600,
         8247655848,
-        8251954421
+        8251954421,
+        8252097245,
+        8252153320
       ],
       "comment_versions": [
         {
@@ -49825,17 +49986,25 @@
         },
         {
           "id": 8251954421,
-          "updated_at": "2026-12-31T10:54:18Z"
+          "updated_at": "2026-12-31T11:00:30Z"
+        },
+        {
+          "id": 8252097245,
+          "updated_at": "2026-12-31T11:00:47Z"
+        },
+        {
+          "id": 8252153320,
+          "updated_at": "2026-12-31T11:03:19Z"
         }
       ],
       "reviews": 0,
-      "review_threads": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-31T10:54:18Z",
-      "latest_item_at": "2026-12-31T10:54:18Z",
-      "observed_at": "2026-12-31T11:03:00Z"
+      "review_threads": 0,
+      "latest_comment_updated_at": "2026-12-31T11:03:19Z",
+      "latest_item_at": "2026-12-31T11:03:19Z",
+      "observed_at": "2026-12-31T11:15:01Z"
     },
     "376": {
       "head_sha": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
@@ -50288,7 +50457,7 @@
       "observed_at": "2026-12-31T10:50:00Z"
     },
     "407": {
-      "head_sha": "6836587c461a0c358f350038c12387d3de76307f",
+      "head_sha": "47723a8585e779ed83716b4bae700b73d311a96f",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
       "comments": 0,
@@ -50299,38 +50468,67 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_item_at": "2026-12-31T11:03:00Z",
       "latest_comment_updated_at": null,
-      "observed_at": "2026-12-31T11:03:00Z"
+      "latest_item_at": "2026-12-31T11:08:32Z",
+      "observed_at": "2026-12-31T11:15:01Z"
+    },
+    "408": {
+      "head_sha": "5b5723de3c7c100f90d1c1a9503d69022456d073",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 2,
+      "comment_ids": [
+        8252281551,
+        8252326019
+      ],
+      "comment_versions": [
+        {
+          "id": 8252281551,
+          "updated_at": "2026-12-31T11:09:11Z"
+        },
+        {
+          "id": 8252326019,
+          "updated_at": "2026-12-31T11:11:13Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_comment_updated_at": "2026-12-31T11:11:13Z",
+      "latest_item_at": "2026-12-31T11:11:13Z",
+      "observed_at": "2026-12-31T11:15:01Z"
     }
   },
-  "publication_head": "6836587c461a0c358f350038c12387d3de76307f",
+  "publication_head": "47723a8585e779ed83716b4bae700b73d311a96f",
   "latest_publication_pr": 407,
-  "latest_publication_head": "6836587c461a0c358f350038c12387d3de76307f",
-  "evidence_latest": "auditor/evidence/304-cssn-375-response-20261231.json",
-  "next_work": "Review PR407 at 6836587c461a0c358f350038c12387d3de76307f and obtain an eligible independent review before merging. Keep PR406 and PR402 pending review. Keep Childhood #353 and linked CSSN implementation findings open where private paper, Children, Lean and submitted command evidence remains unverified.",
+  "latest_publication_head": "47723a8585e779ed83716b4bae700b73d311a96f",
+  "evidence_latest": "auditor/evidence/305-cssn-408-20261231.json",
+  "next_work": "PR408 corrected the iPhone result. Check the residual #234 browser heading and #233 replay attribution on revision. Merge PR407 at 47723a8585e779ed83716b4bae700b73d311a96f only after eligible review. Retain the PR402 and PR406 review queue. Recheck browser installation and UI behaviour on a successful run. Obtain matching public paper, printed contracts and Lean inputs. Resolve the Table 1 program reference and mixed request denominator. Keep general compiler correspondence open. All six original core responses are present. Continue the recorded core queue after application work.",
   "last_run_release": {
-    "event_id": "fbba104c-0508-11f2-81c0-379bba073f2e",
-    "released_at": "2026-12-31T11:03:00Z",
-    "stage": 304,
-    "outcome": "Preserved PR375 response and opened publication PR407. Reconciled own PR407 webhook without reply. Lease released; no source-app notification sent."
+    "event_id": "5ed49a80-0509-11f2-8f21-520b3cc85f2c",
+    "released_at": "2026-12-31T11:15:01Z",
+    "stage": 305,
+    "outcome": "Stage 304 correction. Childhood #5 identifies a contributing session. Issue #353 concerns Close/Reply and remains closed. The green iPhone job at 8ce82c15 failed during installation. Android emulators passed. Corrected PR407 and requested corrections on PR408."
   },
-  "latest_stage": 304,
+  "latest_stage": 305,
   "pending_publication_pr": 407,
-  "pending_publication_head": "6836587c461a0c358f350038c12387d3de76307f",
+  "pending_publication_head": "47723a8585e779ed83716b4bae700b73d311a96f",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
     "pr": 407,
-    "head_sha": "6836587c461a0c358f350038c12387d3de76307f",
+    "head_sha": "47723a8585e779ed83716b4bae700b73d311a96f",
     "reason": "No eligible independent review recorded",
     "required_next_action": "Obtain eligible independent review, then retry expected-head merge"
   },
   "status_table_regenerated": {
     "script": "bin/status.py",
-    "at": "2026-12-31T11:03:00Z",
+    "at": "2026-12-31T11:15:01Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
-    "changed": false
+    "changed": false,
+    "blob": "ec2cfab868e68f029d6c5d05d928b88d7cd22b31"
   }
 }
