@@ -1729,3 +1729,13 @@ Processed substantive PR375 response 8259174314 at merged head 454e2ee2f75bb2b5d
 ## Stage 312 · Childhood PR410 plain-text follow-up · 31 December 2026 UTC
 
 Processed PR410 response 8259346282, replacing Children 681a923 with project-claimed plain-text revision 7ca0828. Exact Children/SGLP/Lean sources were unavailable through the authorized public GLP boundary. Public GLP `Children.txt` at 502ef907 still names source 0e081a4, while the public Childhood term changed between e63c3f1 (blob 0e37b0be) and b23c0e2/502ef907 (blob c79606a6). Published [PR415](https://github.com/udi-shapiro/Grassroots-Audit/pull/415) at 40a21ad7. CH-410-L1/L2, G1/G2 and T1/T2 remain open; P1 remains pending exact comparison. No original finding closed. [Stage](stages/312-childhood-410-followup-8259346282-20261231.json) · [Evidence](evidence/312-childhood-410-followup-8259346282-20261231.json).
+
+## Stage 313 · IVMAT PR365 follow-up response 8259317943 · 31 December 2026 UTC
+
+Processed PR365 comment [8259317943](https://github.com/udi-shapiro/grassroots-audit/pull/365#issuecomment-8259317943) at audit head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The project reports a new “each voter is asked first” rule at claimed IVMAT `d4b5239c4f5cfb96553682812f5afe957898d58c`, a small random test, an unexamined Veil run and Python printed-contract scenario totals. The response states that the new rules are not yet proved in Lean and that the public code follows the old rules.
+
+I inspected public GLP merge `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4`, including `agent.glp.txt` blob `6675d419d07a0cc5d965c64d6548569f8ae51b21`, `pragmas.glp.txt` blob `9bcba7ee02304e226787ea9576c84ec2a33931bf` and `app.glp.txt` blob `dc54a0210e0d55903e4358aaf8849cf8d9d66f0f`. The public `up_vote`/`up_propose` path remains the prior rule path, consistent with the project statement. No Dart, Veil, Lean or contract-run command ran. Existing proposer-binding, liveness/fairness, paper/formal correspondence, compilation and qualified-act coverage remain open or partial. No original finding was independently closed and no new finding was opened. Published [PR416](https://github.com/udi-shapiro/Grassroots-Audit/pull/416) at `bdeedcafd1a87211aa70a5af8591f5793b6c5425`, pending eligible independent review.
+
+[Stage](stages/313-pr365-ivmat-response-8259317943-20261231.json) · [Evidence](evidence/313-pr365-ivmat-response-8259317943-20261231.json)
+
+Next action is to obtain a readable IVMAT revision and public code/test pins for the new rule, inspect retained Veil settings and trace, and run focused proposer/liveness/planted-fault checks in an eligible environment. Formal Lean claims remain attributed unless a public pinned artifact is supplied.
