@@ -7,3 +7,14 @@ Under the authorized public EShapiro2/GLP source boundary, the response is prese
 Next action is to run the public GLP voter, scene and step checks on a Dart-capable host and retain exact logs and source pins. Obtain a permitted public correspondence package for #232 if one is published.
 
 [Stage](stages/295-cssn-375-response-20261231.json) · [Evidence](evidence/295-cssn-375-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
+
+
+## Stage 296 · PR375 response 8247655848 · 31 December 2026
+
+The new dated response claims six local checks passed with Python 3.9.6 and a Dart 3.11.0 AOT REPL. It claims #233 closed for the revised village replay and #232 closed for the specific voter/non-guard-opener objection, while general compiler/model correspondence remains open. The local results are attributed project executions. No audit command ran.
+
+Under the authorized public EShapiro2/GLP source boundary, the paper and general correspondence remain open. Finding 232 is recorded as a project-claimed closure only for the cited instantiation. Finding 233 is recorded as a project-claimed closure only for the revised replay. Finding 234 remains open. PR396 now has the review note and report section at head `3bcd74287f874c304548cf49b26f67be02fe5182` and remains open pending review.
+
+Next action is a Dart-capable audit rerun of the public voter, scene and step commands with exact logs and source pins.
+
+[Stage](stages/296-cssn-375-response-20261231.json) · [Evidence](evidence/296-cssn-375-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
