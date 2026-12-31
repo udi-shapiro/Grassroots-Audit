@@ -1833,3 +1833,12 @@ The response is appended to [PR423](https://github.com/udi-shapiro/Grassroots-Au
 [Stage](stages/323-pr365-ivmat-verification-8262858735-20261231.json) · [Evidence](evidence/323-pr365-ivmat-verification-8262858735-20261231.json)
 
 Next action is review PR423 at its new exact head, obtain the permitted public paper artifact, retain the Veil trace and settings, fix or explain the missing fixture and older-compiler failures, and obtain Lean proof of the new ask-before-proposal protocol.
+
+
+## Stage 324 · PR423 attribution correction 8262889618 · 31 December 2026 UTC
+
+Processed the Udi-authored correction [8262889618](https://github.com/udi-shapiro/Grassroots-Audit/pull/423#issuecomment-8262889618) and the synchronized PR423 event. Stage 321 is preserved as a dated historical account, with an appended correction separating the sources. The PR365 reviewer ran the 15-of-27 sets, 100 ordinary runs, 23 detections in 25 planted cases and the 8-of-21 cleanup check. The project separately reported 34,903 new-rule trials without withdrawals or stops. The report now labels the former contribution as “PR365 reviewer” and leaves R5 and Veil open. The correction does not change older numbered VMAT findings.
+
+The updated [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) head is `b627f8e51de59aeca2b5ab51d14e0d0daa7fb094`. [Stage](stages/324-pr423-attribution-8262889618-20261231.json) · [Evidence](evidence/324-pr423-attribution-8262889618-20261231.json)
+
+Next action is review PR423 at its exact head while retaining the source separation, R5, Veil and all older numbered findings.
