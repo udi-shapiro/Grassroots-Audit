@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T07:55:00Z",
-  "active_run": {
-    "run_id": "run-20261231-pr396-self-sync",
-    "started_at": "2026-12-31T07:58:00Z",
-    "event_ids": [
-      "af2bf6ce-04ee-11f2-9aeb-1e86e8ba0c84",
-      "b8a7aed2-04ee-11f2-8c41-5fb87dac8f1b"
-    ],
-    "scope": "reconcile self-generated PR396 synchronize events"
-  },
+  "updated_at": "2026-12-31T07:59:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10686,7 +10678,7 @@
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
-      "notes": "Stage296 publication update for PR365 response 8247655848; self-generated synchronize events reconciled at current publication head; open pending review.",
+      "notes": "Stage296 publication update for PR365 response 8247655848; all observed synchronize events reconciled at current publication head; open pending review.",
       "discussion_version": {
         "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
         "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
@@ -10719,7 +10711,7 @@
         "publication_head": "3bcd74287f874c304548cf49b26f67be02fe5182",
         "previous_publication_head": "3315b815b94e985452f32635dc5d5e51bc484bfb"
       },
-      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json"
+      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json"
     },
     {
       "number": 395,
@@ -45981,6 +45973,40 @@
       "outcome": "Reconciled self-generated PR396 synchronize event after Stage296 publication update. No reply or additional publication action.",
       "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
       "delivery_id": "6819781a-04ee-11f2-8918-a085695ed83d"
+    },
+    {
+      "processed_at": "2026-12-31T07:59:00Z",
+      "event_id": "af2bf6ce-04ee-11f2-9aeb-1e86e8ba0c84",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 396,
+      "comment_id": null,
+      "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
+      "stage": 296,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated PR396 synchronize event at the recorded publication head. No reply or additional publication action.",
+      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "delivery_id": "af2bf6ce-04ee-11f2-9aeb-1e86e8ba0c84"
+    },
+    {
+      "processed_at": "2026-12-31T07:59:00Z",
+      "event_id": "b8a7aed2-04ee-11f2-8c41-5fb87dac8f1b",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 396,
+      "comment_id": null,
+      "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
+      "stage": 296,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled duplicate self-generated PR396 synchronize event at the recorded publication head. No reply or additional publication action.",
+      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "delivery_id": "b8a7aed2-04ee-11f2-8c41-5fb87dac8f1b"
     }
   ],
   "source_observed_after_event": {
@@ -48337,10 +48363,10 @@
   "evidence_latest": "auditor/evidence/296-cssn-375-response-20261231.json",
   "next_work": "Review PR396. The project claims specific closures for CSSN #232 and #233, but no audit commands ran. Rerun the public voter, scene and step checks on a Dart-capable host, retain exact logs and source pins, and keep general compiler/model correspondence and #234 open.",
   "last_run_release": {
-    "event_id": "f13d5408-04ea-11f2-9dc8-6932e80478fa",
-    "released_at": "2026-12-31T07:55:00Z",
+    "event_id": "b8a7aed2-04ee-11f2-8c41-5fb87dac8f1b",
+    "released_at": "2026-12-31T07:59:00Z",
     "stage": 296,
-    "outcome": "Processed PR375 responses 8247503600 and 8247655848, updated PR396, reconciled self-generated PR396 synchronizations, and released the lease."
+    "outcome": "Reconciled self-generated PR396 synchronize events at the current publication head and released the lease."
   },
   "latest_stage": 296,
   "pending_publication_pr": 398,
