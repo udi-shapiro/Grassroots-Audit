@@ -1,27 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T17:34:00Z",
-  "active_run": {
-    "event_id": "e7721a40-053e-11f2-8997-889e16bd4ee0",
-    "delivery_ids": [
-      "e7721a40-053e-11f2-8997-889e16bd4ee0",
-      "230d7a22-053f-11f2-8d21-e46e12c09aca",
-      "e753a802-053f-11f2-97a9-74d049fbe712"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 375,
-    "comment_ids": [
-      8260836698,
-      8260873823
-    ],
-    "actor_login": "udi-shapiro/EShapiro2",
-    "author_login": "udi-shapiro/eshapiro2",
-    "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
-    "started_at": "2026-12-31T17:34:00Z",
-    "purpose": "correct PR375 event head pins and release lease"
-  },
+  "updated_at": "2026-12-31T17:35:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -53991,7 +53972,7 @@
       },
       "processed_at": "2026-12-31T17:32:00Z",
       "stage": 317,
-      "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
       "comment_id": 8260836698,
       "discussion_version": {
         "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
@@ -54159,7 +54140,11 @@
       "own_publication": false,
       "own_merge": false,
       "outcome": "Own correction recorded; no duplicate response or publication.",
-      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json"
+      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json",
+      "source_pins": {
+        "pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "publication_head": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448"
+      }
     },
     {
       "event_id": "230d7a22-053f-11f2-8d21-e46e12c09aca",
@@ -54179,7 +54164,7 @@
       },
       "processed_at": "2026-12-31T17:32:00Z",
       "stage": 317,
-      "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
       "comment_id": 8260873823,
       "discussion_version": {
         "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
@@ -54347,7 +54332,11 @@
       "own_publication": false,
       "own_merge": false,
       "outcome": "New attributed CSSN response preserved and independently assessed; publication opened.",
-      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json"
+      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json",
+      "source_pins": {
+        "pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "publication_head": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448"
+      }
     },
     {
       "event_id": "e753a802-053f-11f2-97a9-74d049fbe712",
@@ -57349,8 +57338,8 @@
   "next_work": "Review PR420 at bd8f16574ac6e948c9ec1dd8b0136697f7cc7448 before expected-head merge. Obtain a readable exact paper revision or authorized public copy for CSSN-375-P1, document the mini-app/Childhood Sphere generation boundary or align artifacts for CSSN-375-G2, and retain CSSN-375-L1/T1/T2 as open or attributed pending formal/runtime checks.",
   "last_run_release": {
     "event_id": "e7721a40-053e-11f2-8997-889e16bd4ee0",
-    "released_at": "2026-12-31T17:32:00Z",
-    "outcome": "Processed PR375 comments 8260836698 and 8260873823. Preserved the project response, independently verified public G1 at 5c182..., narrowed G2, opened PR420, and released the lease."
+    "released_at": "2026-12-31T17:35:00Z",
+    "outcome": "Processed PR375 comments 8260836698 and 8260873823 with PR375 head 454e2ee2f75bb2b5d66f7b763de2f57c3294c767. Preserved the project response, independently verified public G1 at 5c182..., narrowed G2, opened PR420, and released the lease."
   },
   "latest_stage": 317,
   "pending_publication_pr": 420,
