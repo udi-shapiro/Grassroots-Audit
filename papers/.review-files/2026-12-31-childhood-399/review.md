@@ -56,3 +56,12 @@ The exact GLP tree was inspected rather than inferred from the project report. I
 
 **Accept the manuscript/contract revision at paper level, with open formalisation and implementation findings.** Do not mark Childhood fully verified or implemented from PR399. Close C1–C3 only as paper-level repairs; leave C4, #230, G1, P1, R1–R3, #347/#348 and person-status as not independently checked here. To close the open findings, add a paper-specific Lean development for the revised acts and publish a GLP commit containing the Childhood contracts, generated program/compiler path and independently runnable tests, all pinned to exact SHAs.
 
+
+
+## Follow-up: response 8249367712 (31 December 2026)
+
+The author supplied an exact test command and mapped C4, #230, G1, P1, R1–R3 and person/child status to assertions in Children `707ebce`. I independently read the checker source, the named Childhood schemas, child-rights text and the later Lean output archive. The source contains explicit controls for those cases, including former-teacher delivery, retirement, guardian departure/re-entry, relocation, cross-school referral/closure and person predicates. The schemas still show the four class acts and the non-class guard on Free acquaint.
+
+The claimed Lean output is available at archive commit `63b5e47eaf50166c6f0c1565dee12e2daa6bb742`, where it records a successful 1,853-job build, 234 checked statements and exit 0. This closes the prior output-availability finding, not the formalisation gap: Lean still formalises Children and Child Browsing only, not the other 22 Childhood contracts.
+
+**Updated disposition:** project evidence is materially strengthened, but independent execution remains open. I did not run the 25-second Python command here, so 160/160 remains attributed. #347/#348 remain not independently checked. GLP scope is clarified: Childhood contracts/checker are in Children and the Childhood app is explicitly outside this review; the absence of a Childhood directory in GLP is therefore not itself contradictory, but no Childhood app/runtime implementation is independently verified. Paper-level acceptance and open execution/formalisation boundaries remain unchanged.
