@@ -1802,3 +1802,12 @@ Processed Claude response [8260776958](https://github.com/udi-shapiro/Grassroots
 [Stage](stages/320-childhood-410-response-8260776958-20261231.json) · [Evidence](evidence/320-childhood-410-response-8260776958-20261231.json)
 
 Next action is review PR422 and the synchronized PR418 head at their exact SHAs. Keep the Childhood formal, provenance and runtime findings open or attributed under the authorized public GLP boundary.
+
+
+## Stage 321 · PR365 verdict 8261648865 and PR423 · 31 December 2026 UTC
+
+Processed the Udi-authored verdict on [PR365 comment 8261648865](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8261648865) at audit head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The verdict requires revision before sign-off. It narrows the abstract liveness claim, requires consistent unchanged notation and explicit stale-consent cleanup, qualifies the finite-give-up and formal correspondence claims, and requests retained Veil settings, traces and a 105-input manifest. The project-attributed 15/27, 100 zero-failure, 23/25 planted-fault, and 34,903-trial results are preserved as claims only. Public GLP files were inspected at the pinned refs in the evidence record. No private repository, runtime, Veil, Lean, or phone execution was used. No original finding was closed and no duplicate finding was opened.
+
+The follow-up publication is [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) at head `27428118b2cf4d31bf77ad311aa8cf222f1f6cf7`, adding the dated Stage 321 section to `papers/VMAT.pdf.md`. [Stage](stages/321-pr365-ivmat-verdict-8261648865-20261231.json) · [Evidence](evidence/321-pr365-ivmat-verdict-8261648865-20261231.json)
+
+Next action is review PR423 at its exact head, obtain the retained Veil artifacts and 105-input manifest, and independently execute eligible focused checks before closure. Existing proposer-binding, liveness/fairness, paper/formal correspondence, compilation and qualified-act-coverage findings remain open or partial.
