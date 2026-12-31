@@ -1,0 +1,41 @@
+{
+  "stage": 285,
+  "date": "2026-12-30",
+  "title": "CSSN PR375 follow-up response 8230861544",
+  "event": {
+    "pr": 375,
+    "comment_id": 8230861544,
+    "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "delivery_id": "fe10e106-047f-11f2-8466-04592566c147"
+  },
+  "source_pins": {
+    "sglp_old": "38b9b086fcf026ce4d84c0637294e2ab84e0a9a5",
+    "sglp_new": "0aea50c4a271d81b22dd645a9d7b47f269309553",
+    "children": "2c5ef424ae6cb1907b217cd202c0718e4d8d59ab",
+    "glp_old": "6aa56024131526f9bbbc0e36a35f2ebc144af85d",
+    "glp_new": "52e1b319446145e61bf2d0de4b9334698e9ae202",
+    "archived": "6608b6433dee593499566b141be56d4a57951de2"
+  },
+  "independent_checks": [
+    "Exact SGLP file comparison found one changed line only: the Children sentence in Appendix A.",
+    "GLP test.sh at 52e1 compiles children.term, enumerates scenes, runs them, compares output with .seen and fails on mismatch.",
+    "GLP children.term differs at three line positions between 6aa5 and 52e1, including a changed interface phrase and an added texts block. First-line equality does not prove complete-term identity."
+  ],
+  "executed_checks": [],
+  "project_claims": [
+    "Lean check: 231 statements exit 0",
+    "app_term.py --check hash d6b2...",
+    "19 plays, 153 tests, voters, 24 contracts, 54,536 steps report zero faults"
+  ],
+  "disposition": {
+    "paper": "closed at paper level",
+    "code_runs": "partial, attributed runs only",
+    "finding_232": "open",
+    "finding_233": "partial"
+  },
+  "limits": [
+    "No Dart, GLP, app-term, voter, step, full contract or Lean command executed in this audit run.",
+    "Archived outputs remain project evidence."
+  ],
+  "next_action": "Execute current public GLP checks on a Dart-capable host and reconcile compiler correspondence and trace coverage."
+}
