@@ -221,3 +221,10 @@ The public GLP run was independently inspected through the four job logs of run 
 The response narrows the warning count to four newly flagged act IDs if the lists are complete, while the all-literal scan remains unpinned and other contracts were not searched. The 104 digital rows and separate Digital Relay are preserved as project claims. No new-rule agent or compiler implementation was verified. R5 remains open. All original IVMAT findings stay open or partial pending new-rule Lean proof, retained Veil artifacts and resolution of the public vGLP failures.
 
 Next action is to review the updated PR423 head, require the permitted public artifact for the paper corrections, retain the Veil model and trace, fix or explain the missing Warded-Groups fixture and the four older-compiler failures, and obtain formal proof of the new ask-before-proposal protocol.
+
+
+## IVMAT PR423 attribution correction 8262889618 · 31 December 2026
+
+This dated correction preserves Stage 321 while separating its sources. The 15-of-27 sets, 100 ordinary runs and 23 detections in 25 planted cases were run by the PR365 reviewer. The reviewer also performed the 8-of-21 cleanup check. The project separately reported 34,903 trials of the new rules without withdrawals or stops. These are distinct contributions and are no longer grouped as one source.
+
+The report uses “PR365 reviewer” for the reviewer contribution. Stage 322 remains the dated account of the public checks. The subsequent private-source verdict at the revision pin recorded in Stage 323 closes IVMAT-365-R1 through R4 for the manuscript. R5 and the Veil report remain open. The correction does not change the older numbered VMAT findings.
