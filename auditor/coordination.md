@@ -1641,3 +1641,10 @@ Updated PR396 at head `5030ba71dd2149c8ae311b7a2c2c46138c593bee` with the report
 [Stage](stages/299-ivmat-365-response-20261231.json) · [Evidence](evidence/299-ivmat-365-response-20261231.json) · [IVMAT handover](handover-ivmat-20261231.md)
 
 Next action is to clarify the ten compilation failures as missing implementations versus intentional open parameters, then execute the pinned public GLP checks on a Dart-capable host and retain logs.
+
+
+## Stage 300 · 31 December 2026 UTC
+
+Processed PR #363 comment [8249348140](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8249348140) at head `37afa041f22582bfa0164517d8635155d6164f3c`. The attributed Calculus response pins GCC `b0fd3ecf6096831bc8432c64c924acfd95200dbf`, Lean `2421986fe1d8b34bd329d34e53cc6052a9cdac8a`, and public GLP `9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d`, and says eight of 28 implication updates are deferred. Public GLP source inspection corroborated person preconditions, service and Directory clauses, and observed the cited Rendezvous/Encounters fixtures and platform script. No execution ran because the required Dart-capable environment was unavailable. Private manuscript/Lean claims remain attributed and outside the public GLP boundary. No finding was independently closed.
+
+Publication PR [#402](https://github.com/udi-shapiro/Grassroots-Audit/pull/402) was opened from main at head `45afa43e254c1e07b088f776281a1952a4fbf96d`, adding the report section and review file. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/300-calculus-363-response-20261231.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/300-calculus-363-response-20261231.json) · [Handover](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/handover-calculus-20261231.md). Next action is eligible review of PR402, then pinned public GLP execution with retained logs. Digital paper review remains deferred.
