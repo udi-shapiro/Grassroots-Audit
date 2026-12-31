@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T10:50:00Z",
+  "updated_at": "2026-12-31T10:53:00Z",
   "active_run": null,
   "pending_events": [],
   "automation": {
@@ -50198,15 +50198,21 @@
   "latest_publication_pr": 406,
   "latest_publication_head": "99b8c2eb741707439ae581ea63733978f465f82b",
   "evidence_latest": "auditor/evidence/303-glp-tglp-iglp-20261231.json",
-  "next_work": "Review PR406 at 99b8c2eb741707439ae581ea63733978f465f82b and retain PR402 at 76511edec6398f35ea505fd43257de93bc2d63a7 pending review. Keep PR404 and PR405 open as request-only submissions. Findings GLP-Spec #31, IGLP #32/#33 and the TGLP extension of GLP-Spec Finding 1 remain open pending independent paper/Lean verification.",
+  "next_work": "PR406 is open at 99b8c2eb741707439ae581ea63733978f465f82b. A merge attempt was rejected because no eligible independent review is recorded. Obtain an eligible review before merging. Retain PR402 at 76511edec6398f35ea505fd43257de93bc2d63a7 pending review. Keep PR404 and PR405 open as request-only submissions. Findings GLP-Spec #31, IGLP #32/#33 and the TGLP extension of GLP-Spec Finding 1 remain open pending independent paper/Lean verification.",
   "last_run_release": {
     "event_id": "58868ce4-0507-11f2-8bfa-b13be3527167",
-    "released_at": "2026-12-31T10:50:00Z",
+    "released_at": "2026-12-31T10:53:00Z",
     "stage": 303,
-    "outcome": "Preserved PR368, PR404 and PR405 answers and opened publication PR406. Reconciled own PR406 webhook without reply. Findings remain open where independent verification is incomplete."
+    "outcome": "Stage303 publication PR406 opened and self-reviewed by source inspection. Merge was rejected by the approval gate because no eligible independent review exists. Lease released; no source-app reply or notification sent."
   },
   "latest_stage": 303,
   "pending_publication_pr": 402,
   "pending_publication_head": "76511edec6398f35ea505fd43257de93bc2d63a7",
-  "pending_publication_status": "open_pending_review; PR406 additionally open_pending_review"
+  "pending_publication_status": "open_pending_review",
+  "merge_blocker": {
+    "pr": 406,
+    "head_sha": "99b8c2eb741707439ae581ea63733978f465f82b",
+    "reason": "No eligible independent review recorded; merge action rejected by automatic approval review",
+    "required_next_action": "Obtain eligible independent review, then retry expected-head merge"
+  }
 }
