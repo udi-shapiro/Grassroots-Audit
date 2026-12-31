@@ -22,3 +22,16 @@ Next action is a Dart-capable audit rerun of the public voter, scene and step co
 ## Stage 297 correction
 
 The two PR 375 reviews belong to [CSSN](handover-cssn-20261231.md). PR 396 at `475f0978c12cc29c1f05891e81738964ee8628d9` restores the IVMAT-only tree. Stage 293 governs the IVMAT work.
+
+
+## Stage 299 · PR365 response 8248023838 · 31 December 2026
+
+The response adds local Dart execution claims and qualifies the IVMAT verdict. It reports 13/13 focused scripts, 4,614 steps over 21 runs with planted-fault detection, 32 Digital Children runs totaling 58,533 steps, controls covering 56 of 57 acts, a 104-contract sweep with ten reproduced failures and nine controls, and an archived whole-suite result of 10,495 passes and 394 failures. General compiler correspondence and runtime fairness remain open. These are attributed project results.
+
+Public GLP commit `e2b710fc523fa69eb6940651193234cd5132e4cb` was inspected. The goal retains one multiway merge, fair.test exercises delayed-message service, network.test preserves receiver and sender, agent.glp.txt carries request numbers, and steps.sh contains the children_acts judgment-policy switch. These observations support the described source changes. The exact root test.sh and app_test.sh paths were absent at this public commit. No Dart, GLP runtime, app, step, contract-sweep or full-suite command ran.
+
+Propose correspondence, fairness, finite-delivery correspondence and paper/formal findings remain open. Late-no remains partial. Phrase ordering is withdrawn only at attributed analysis/source-generation scope. The ten compilation failures remain open for precise disposition. PR396 now carries the dated review and report update at head `5030ba71dd2149c8ae311b7a2c2c46138c593bee`, pending review.
+
+[Stage](stages/299-ivmat-365-response-20261231.json) · [Evidence](evidence/299-ivmat-365-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
+
+Next action is to clarify the ten compilation failures as missing implementations versus intentional open parameters, then execute the pinned public GLP checks on a Dart-capable host and retain logs.
