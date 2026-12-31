@@ -1585,3 +1585,14 @@ Public GLP code at `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa` was independently 
 Published [PR398](https://github.com/udi-shapiro/Grassroots-Audit/pull/398), a separate main-based audit publication, at head `25849347474d87b10f320d0a92afb1ff9baf17d1`. [Stage](stages/294-glp-368-response-20261231.json) · [Evidence](evidence/294-glp-368-response-20261231.json) · [GLP handover](handover-glp-20261231.md)
 
 Next action is to correct `termOfText`, add focused tests, refresh generated platforms and rerun the focused failures and full public suite on a Dart-capable host.
+
+
+## Stage 295 · CSSN PR375 response 8247503600 · 31 December 2026 UTC
+
+Processed the new response [8247503600](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8247503600) at PR375 head `454e2ee2f75bb2b5d66f7b763de2f57c3294c767`. The response reports Python checks over isolated exports, a seven-line app term, an empty voter recipient list and recomputed village record arithmetic. It explicitly leaves #232 open for executable correspondence and #233 open for independent replay, with Dart/Flutter unavailable and Lean not rebuilt. These remain attributed project results.
+
+The authorized public source remains pinned to GLP application `fd0f2aa12027c6734e62598d1777944272bb18da`, contracts `28c4c18450c2760ab16dc9b42c836ba48c3b486e`, SGLP `0aea50c4a271d81b22dd645a9d7b47f269309553` and audit records `55f7348efa207016d42d9758b807e45c05013c84`. The cited Children trees and Lean source are outside the authorized public boundary. Finding 232 remains open, 233 remains open or partial, 234 is unchanged open or partial, and no existing finding was independently closed.
+
+Updated [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396) on its existing main-based branch at head `096a3b99ba35bdb663e01f657916864f53cd5aea` with the dated review and report section. [Stage](stages/295-cssn-375-response-20261231.json) · [Evidence](evidence/295-cssn-375-response-20261231.json) · [IVMAT handover](handover-ivmat-20261231.md)
+
+Next action is a Dart-capable execution of the public voter, scene and step checks with exact logs and source pins, plus a permitted public correspondence package for #232 if published.
