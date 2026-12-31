@@ -1664,3 +1664,10 @@ Merged independently reviewed #403 at 91a8bba78d521c0f3d267f3cf3a7c6d159392e86. 
 [Specialist review](https://github.com/udi-shapiro/Grassroots-Audit/pull/403) at `438bdba428e44a0b0820e0439a01e4c4209273bd` follows [#363](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8249795848). GLP `9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d` yielded 11 abstract and 14 digital expansions. Python replay only. Paper and Lean comparisons beyond the public PDF remain attributed. Status regenerated at 43/116/10.
 
 Review #402 at 76511edec6398f35ea505fd43257de93bc2d63a7 and #401. Retest Agora keeper withdrawal and cleanup, Directory direct use before handoff and contradictory bodies after revision. Keep 10 and 15 pending. All six core answers present. Continue application and recorded core queues. [Stage](stages/302-calculus-403-20261231.json) · [Evidence](evidence/302-calculus-403-20261231.json)
+
+
+## Stage 303 — 2026-12-31 — GLP, TGLP and IGLP response preservation
+
+Processed PR368 comment 8251593511, PR404 at head `e0e66ccfcd80bfafac25465e688f19c3a5616a7b`, and PR405 at head `d5261a00c185b2aa368d2d245e07d5de05f675d1`. PR404 and PR405 are request-only submissions that change only `papers/.requests/`; their dated project answers are preserved in the affected reports through main-based PR406. Public GLP code was inspected at `22078e11758d7b666fe07faa4d9bfc180506b1ac`; observed Actions run 52925034924 at `b416040466f7db7fb0455dd3c0f0c31bc1a43db2` completed all five jobs. No local Dart or Lean execution occurred. Paper and Lean claims remain attributed. GLP-Spec Finding 1/#31 and IGLP #32/#33 remain open. TGLP adds no new numbered finding.
+
+[Stage](stages/303-glp-tglp-iglp-20261231.json) · [Evidence](evidence/303-glp-tglp-iglp-20261231.json) · [PR406](https://github.com/udi-shapiro/Grassroots-Audit/pull/406)
