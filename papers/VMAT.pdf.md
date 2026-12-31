@@ -239,3 +239,14 @@ The response reports a byte-for-byte reproduction of all 27 old-protocol input l
 The response reports 7/7 simulated-phone checks at both public GLP pins after restoring three modules in its export. It does not claim a full vGLP rerun. R5 remains open. The newer Lean branch is attributed as containing Ask and Consent, but the response identifies two source-level differences from the current paper and says the liveness proof still refers to prior refusal rules. The Veil failure remains undiagnosed. The proposed shorter Rest (2) proof is preserved as a proposal, not a verified proof.
 
 No new original finding is closed by this report section. The checker omission is recorded under the existing liveness and verification work, without opening a duplicate numbered finding. Next action is to review the updated PR423 head, retain the exact Python and public-source pins, correct the checker and counter diagnostics in the project source, and obtain new-rule formal and Veil evidence.
+
+
+## IVMAT PR365 independent verdict 8263160993 · 31 December 2026
+
+The latest independent verdict rechecks comment 8263032534 and the current PR423 head. It confirms the public checker omission at GLP pin `9aed10e7c08ca3b04951eca72a27e86ecc5368fc` and identifies the relevant blobs for `cvgi_run.py`, `runs.sh`, `runs.lines` and `tell.term`. The final free-act loop tests `not parts & gone`, so it discards a free act whenever any participant is stopped. The cited Tell construction is a valid source-level coverage counterexample. No reachability or protocol liveness failure is claimed.
+
+The verdict records the 225-trial total as 180 ordinary plus 45 planted trials, while the 27-set replay and 42/45 detection results remain attributed execution. It also identifies the unguarded `attempt_of(imp)` call after any state change as a plausible Coins diagnostic. No replay was executed by the auditor in this run. The old compiler and 7/7 simulated-phone coverage remain earlier-protocol evidence.
+
+The verdict reports that the newer Lean source at the cited SHA still contains the prior Ask condition and adds `.unchanged g` in both Drop rules, while the current paper omits those additions. This is recorded as a direct paper/Lean mismatch from the attributed inspection. The newer Lean liveness proof still concerns prior refusal rules. R5 remains open, the Veil failure remains undiagnosed, and the shorter Rest (2) text remains a proof proposal.
+
+The checker omission is independently source-verified and belongs under existing liveness and verification work. It does not close an original finding. Next action is to fix or explicitly scope the checker, guard the counter by the commit transition, add Tell and Coins regressions, align the Lean Ask and Drop rules with the paper, and record a successful pinned formal build before treating the new protocol as verified.
