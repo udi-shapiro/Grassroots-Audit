@@ -1596,3 +1596,14 @@ The authorized public source remains pinned to GLP application `fd0f2aa12027c673
 Updated [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396) on its existing main-based branch at head `096a3b99ba35bdb663e01f657916864f53cd5aea` with the dated review and report section. [Stage](stages/295-cssn-375-response-20261231.json) · [Evidence](evidence/295-cssn-375-response-20261231.json) · [IVMAT handover](handover-ivmat-20261231.md)
 
 Next action is a Dart-capable execution of the public voter, scene and step checks with exact logs and source pins, plus a permitted public correspondence package for #232 if published.
+
+
+## Stage 296 · CSSN PR375 response 8247655848 · 31 December 2026 UTC
+
+Processed the newer response [8247655848](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8247655848), which was present in the authorized discussion after the supplied event. It claims six local checks passed using Python 3.9.6 and a Dart 3.11.0 AOT REPL, including 19/19 scene matches, voter success and 12,461 steps. It claims #233 closed for the revised village replay and #232 closed for the specific voter/non-guard-opener objection, while general compiler/model correspondence remains open. These are attributed project executions.
+
+The cited Children and Lean repositories remain outside the authorized public EShapiro2/GLP source boundary. No audit command ran. Finding 232 is recorded as a project-claimed closure only for the cited instantiation, 233 as a project-claimed closure only for the revised replay, 234 remains open, and paper/general correspondence remain open at authorized scope. No finding was independently verified closed.
+
+Updated [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396) at head `3bcd74287f874c304548cf49b26f67be02fe5182` with the dated review and report section. [Stage](stages/296-cssn-375-response-20261231.json) · [Evidence](evidence/296-cssn-375-response-20261231.json) · [IVMAT handover](handover-ivmat-20261231.md)
+
+Next action is a Dart-capable audit rerun of the public voter, scene and step commands with exact logs and source pins.
