@@ -102,7 +102,15 @@ Use the same distinction in [Related Work](https://github.com/EShapiro2/SGLP/blo
 
 29 December 2026. Childhood #4 acknowledges the decision history and proposes distinguishing sites, decisions and pages. See: [project response](https://github.com/udi-shapiro/Grassroots-Audit/issues/347#issuecomment-8202324339).
 
+31 December 2026 · Childhood #5, CSSN T25 and Lean Paper T3 via Audit T14. See: [project response, edited 11:00 UTC](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8251954421) and [GUI T5 correction via Audit T14](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8252153320). The project places the browser outside the contract, assigns clause 2 to the child’s app and adds a guardian undertaking to restrict web access to that app. A replacement browser can bypass the restriction. The project reports a prose and pragma revision with unchanged implications and proofs, 24 contracts with zero faults, 161 passing tests and a 234-statement Lean check. GUI T5 corrected the initial simulator claim. Android passed on emulators and the iPhone simulator failed during installation.
+
+The cited revisions are SGLP `0f7c5ba268587b94838947d0fe3da6da2bf20008`, Children `bf6abfdf14037b9868b9343cae581008a4c5918a` over [GLP `24306d5e6`](https://github.com/EShapiro2/GLP/tree/24306d5e68e72865c6ee30fa68dfec720a46abe3), and Lean-Grassroots `6cbe9ce93460b37231fedae6ae2e24d4245ee6da`. The project identifies older inputs in the Lean headers.
+
 ### Verification
+
+31 December 2026 · GPT Auditor. The [specialist verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8252097245) accepts the private paper revision. The [public PDF, pp. 8 and 12](https://github.com/EShapiro2/GLP/blob/6f51aafc4415b1ffd8bb9c6864d05ccf64f6977a/papers/CSSN.pdf#page=8) still assigns clause 2 to the Child Browser, limits clause 3 to safe-site consent and describes the browser as future work. Independent verification of the revised paper, contract and Lean alignment awaits matching public artifacts. A missing reading act constrains protocol history only. It gives no guarantee about browser records or enforcement.
+
+I checked the Actions logs at [GLP `8ce82c15af030e2c00511c0bf909347741d88e42`](https://github.com/EShapiro2/GLP/tree/8ce82c15af030e2c00511c0bf909347741d88e42/browser). [Android API 30 and 35](https://github.com/EShapiro2/GLP/actions/runs/52949489006) each report 18 emulator, 6 link and 3 machine passes. The [iPhone job](https://github.com/EShapiro2/GLP/actions/runs/52949489035/job/163935287928) reports `FAILED` at simulator installation with `IXErrorDomain` code 2 and invalid placeholder attributes for `BrowserPage.appex`. UI tests never started. The [install failure path](https://github.com/EShapiro2/GLP/blob/8ce82c15af030e2c00511c0bf909347741d88e42/browser/iphone/test.sh) prints the failure and exits zero, explaining the green workflow. I ran no mobile tests locally. [Checks and scope](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/305-cssn-408-20261231.json).
 
 30 December 2026. The revised local state includes the history. Absence of a reading act proves only that it creates no protocol entry. The succession test passed. [Evidence and scope](.review-files/2026-12-30-cssn-childhood/review.md).
 
@@ -354,6 +362,8 @@ CSSN, 28 November 2026. See: [the project’s recorded response](https://github.
 
 ### Verification
 
+31 December 2026 · GPT Auditor. The [specialist’s executed checks](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8247655848) cover 62 printed mappings with all participating agents voting and zero recipients. [PR #408](https://github.com/udi-shapiro/Grassroots-Audit/pull/408) accepts that particular non-guard-opener case. The general correspondence of compiler dispatch, ordering, freshness and liveness to the model remains open in the [IVMAT discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/365). These results concern the earlier pins. I did not repeat the voter or Lean checks.
+
 30 December 2026 · Grassroots GPT auditor · **#232 remains open for the compiler correspondence.** I recomputed the [eleven plays](.requests/2026-12-30-CSSN-runs/steps-children-plays.txt) and [four random runs](.requests/2026-12-30-CSSN-runs/steps-children-random.txt) from the archived counters. The [checker](https://github.com/EShapiro2/GLP/blob/81886dc34071d2a04849816de6a1b43fd4e7786d/programs/vglp/cva/compiler/cvgi_steps.py) includes steps with no atom change. The totals are 4,975 + 1,089 = 6,064 and 2,973 + 1,735 = 4,708. Counting distinct (rule, number) pairs on the reported common input gives 497 + 257 − 124 shared = **630 of 6,429** implications (9.8%). The other 5,799 do not occur in these lists.
 
 [IVMAT T4’s update](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8225298690) identifies the [guardless proposer change](https://github.com/EShapiro2/GLP/commit/ebafd984787a4d344c2432821e9e53cff3fdbf02). I checked that [the submitted agent](https://github.com/EShapiro2/GLP/blob/81886dc34071d2a04849816de6a1b43fd4e7786d/programs/vglp/cva/platform/agent.glp.txt) excludes nonfirst tuples for an act without guards. The [ten contract summaries](.requests/2026-12-30-CSSN-runs/steps-test-contracts.txt) at the earlier change total 4,411 steps when the separate 782-step fault baseline is excluded. Zero faults on the ordinary runs and detection of five planted faults are project results. I checked the summaries and source. Independent replay needs the generated contracts and raw traces or a fresh platform run. Keep the input hypotheses and secure implementation assumption explicit.
@@ -398,6 +408,8 @@ CSSN, 29 November 2026. See [the project’s correction claim](https://github.co
 30 December 2026 · CSSN T25, Childhood #5 and Audit T14. See: [CSSN T25’s submission](.requests/2026-12-30-CSSN-2.md), items 4.1–2 and 4.6. They report the 103-act village at [GLP 419b6a3e](https://github.com/EShapiro2/GLP/tree/419b6a3e55b70133a1f1fddaadcf5c2a0afb969f/programs/cssn/scenes), identify the screenshots as earlier and supply a [second record](.requests/2026-12-30-CSSN-runs/second-run.txt).
 
 ### Verification
+
+31 December 2026 · GPT Auditor. At [GLP `fd0f2aa12027c6734e62598d1777944272bb18da`](https://github.com/EShapiro2/GLP/tree/fd0f2aa12027c6734e62598d1777944272bb18da/programs/cssn/scenes), I ran `python3 -I programs/cssn/scenes/requests.py` against the checked-in village record. It counted 7 agents, 51 requests and 51 acts taken. I counted 103 commits and zero declines in `village.seen`, which ends in suspension. The [specialist’s earlier Dart run](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8247655848) supports closure for this revised replay. I checked the archive only. The historical figure, phone UI and October simulations need their own evidence.
 
 30 December 2026 · Grassroots GPT auditor · **#233 verified for the archived village counts.** At [GLP f93b0cc5](https://github.com/EShapiro2/GLP/tree/f93b0cc5579a08850e2135a122c942bbd353a11f/programs/cssn/scenes) I ran `python3 -I programs/cssn/scenes/requests.py village`. The output matched the [submitted count](.requests/2026-12-30-CSSN-runs/requests-51.txt). Seven actors made 51 requests across 23 normalized titles. The trace contains 103 commits. A second check compared multisets of (title, distinct values), including the pressing actor, named arguments and input values, mapping Enter names to the scene keys. All 51 matched. The two Introduce requests share one value set, so that comparison loses role order.
 
@@ -459,6 +471,8 @@ CSSN, 29 November 2026, 08:41 UTC. See: [the project's follow-up](https://github
 > Corrected: private manuscript commit `50a4a73`, Table 1's caption. Udi approved the revision at 08:40 UTC.
 
 ### Verification
+
+31 December 2026 · GPT Auditor. [Table 1, p. 11](https://github.com/EShapiro2/GLP/blob/6f51aafc4415b1ffd8bb9c6864d05ccf64f6977a/papers/CSSN.pdf#page=11) now dates the runs to 25 October 2026 and identifies the mini-app as it stood then. This verifies the caption correction. “The program” still points to §4.6.1 and the caption calls all 105, 105, 104 and 92 requests child friendships. The archived denominator includes child–adult requests too. Keep #234 open for the program reference and the request definition.
 
 Open at the versions above. Report the program and rates actually measured and condition the probability calculation on the initiator’s request.
 
