@@ -1,25 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T19:04:00Z",
-  "active_run": {
-    "event_id": "2d0b8a52-054c-11f2-885f-d7b085bec7b3",
-    "delivery_ids": [
-      "2d0b8a52-054c-11f2-885f-d7b085bec7b3",
-      "310fa3fe-054c-11f2-9f24-b564a9781f1e"
-    ],
-    "event_type": "mixed",
-    "action": "created+synchronize",
-    "pr_number": 423,
-    "comment_ids": [
-      8262889618
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "eshapiro2",
-    "head_sha": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
-    "started_at": "2026-12-31T19:07:00Z",
-    "purpose": "record PR423 attribution correction and synchronize event"
-  },
+  "updated_at": "2026-12-31T19:10:30Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12450,31 +12433,40 @@
     },
     {
       "number": 423,
-      "head_sha": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
+      "head_sha": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2026-12-31T19:04:00Z",
+      "updated_at": "2026-12-31T19:01:32Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
+        "head_sha": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 0,
-        "comment_ids": [],
-        "comment_versions": [],
+        "comments": 1,
+        "comment_ids": [
+          8262889618
+        ],
+        "comment_versions": [
+          {
+            "id": 8262889618,
+            "updated_at": "2026-12-31T18:58:32Z"
+          }
+        ],
         "reviews": 0,
         "review_ids": [],
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2026-12-31T19:04:00Z",
-        "observed_at": "2026-12-31T19:04:00Z"
+        "latest_comment_updated_at": "2026-12-31T18:58:32Z",
+        "latest_item_at": "2026-12-31T19:01:32Z",
+        "observed_at": "2026-12-31T19:10:30Z"
       },
       "delivery_ids": [
         "d54c5a8c-0544-11f2-85d9-fdf3eb4bb052",
-        "16dbd12a-0546-11f2-89e5-e2a763e671dc"
+        "16dbd12a-0546-11f2-89e5-e2a763e671dc",
+        "979d051c-054c-11f2-9be1-0e4d355a68db"
       ],
       "own_publication": true,
       "own_merge": false,
@@ -55904,6 +55896,102 @@
       "own_merge": false,
       "outcome": "Udi verification closes R1-R4 for the paper and retains R5 open. Public CI logs and missing fixture were independently inspected. Updated PR423 without duplicate publication.",
       "evidence": "auditor/evidence/323-pr365-ivmat-verification-8262858735-20261231.json"
+    },
+    {
+      "event_id": "2d0b8a52-054c-11f2-885f-d7b085bec7b3",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8262889618,
+        "delivery_id": "2d0b8a52-054c-11f2-885f-d7b085bec7b3",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "423",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T19:10:30Z",
+      "stage": 324,
+      "head_sha": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
+      "comment_id": 8262889618,
+      "discussion_version": {
+        "head_sha": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8262889618
+        ],
+        "comment_versions": [
+          {
+            "id": 8262889618,
+            "updated_at": "2026-12-31T18:58:32Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-31T18:58:32Z",
+        "latest_item_at": "2026-12-31T19:01:32Z",
+        "observed_at": "2026-12-31T19:10:30Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Attribution correction recorded and appended to PR423. No duplicate publication or reply.",
+      "evidence": "auditor/evidence/324-pr423-attribution-8262889618-20261231.json"
+    },
+    {
+      "event_id": "310fa3fe-054c-11f2-9f24-b564a9781f1e",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": null,
+        "delivery_id": "310fa3fe-054c-11f2-9f24-b564a9781f1e",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "423",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T19:10:30Z",
+      "stage": 324,
+      "head_sha": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8262889618
+        ],
+        "comment_versions": [
+          {
+            "id": 8262889618,
+            "updated_at": "2026-12-31T18:58:32Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-31T18:58:32Z",
+        "latest_item_at": "2026-12-31T19:01:32Z",
+        "observed_at": "2026-12-31T19:10:30Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own PR423 synchronized at exact head after attribution correction. No reply loop.",
+      "evidence": "auditor/evidence/324-pr423-attribution-8262889618-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -58924,19 +59012,19 @@
       "observed_at": "2026-12-31T17:55:00Z"
     }
   },
-  "publication_head": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
+  "publication_head": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
   "latest_publication_pr": 423,
-  "latest_publication_head": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
-  "evidence_latest": "auditor/evidence/323-pr365-ivmat-verification-8262858735-20261231.json",
-  "next_work": "Review PR423 at 0216fed0f4c93bafdac137ae86c9dd15f4273b80. Keep R5 and all original IVMAT findings open or partial. Require public paper artifact, retained Veil evidence, resolution of the five public vGLP failures and Lean proof of the new rules.",
+  "latest_publication_head": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
+  "evidence_latest": "auditor/evidence/324-pr423-attribution-8262889618-20261231.json",
+  "next_work": "Review PR423 at b627f8e51de59aeca2b5ab51d14e0d0daa7fb094. Retain source separation, R5, Veil and all older numbered IVMAT findings.",
   "last_run_release": {
-    "event_id": "f8588918-054b-11f2-88bc-75fcec338dab",
-    "released_at": "2026-12-31T19:04:00Z",
-    "outcome": "Recorded Udi verification 8262858735, updated PR423 at its new head, preserved open findings and released the lease."
+    "event_id": "979d051c-054c-11f2-9be1-0e4d355a68db",
+    "released_at": "2026-12-31T19:10:30Z",
+    "outcome": "Recorded PR423 attribution correction 8262889618 and synchronized head b627f8e. Lease released with no reply loop."
   },
-  "latest_stage": 323,
+  "latest_stage": 324,
   "pending_publication_pr": 423,
-  "pending_publication_head": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
+  "pending_publication_head": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
     "pr": 423,
@@ -59071,10 +59159,17 @@
       "status": "open_pending_review",
       "updated_at": "2026-12-31T19:04:00Z",
       "evidence": "auditor/evidence/323-pr365-ivmat-verification-8262858735-20261231.json"
+    },
+    {
+      "pr": 423,
+      "head_sha": "b627f8e51de59aeca2b5ab51d14e0d0daa7fb094",
+      "status": "open_pending_review",
+      "updated_at": "2026-12-31T19:10:30Z",
+      "evidence": "auditor/evidence/324-pr423-attribution-8262889618-20261231.json"
     }
   ],
   "status": {
-    "at": "2026-12-31T19:04:00Z",
+    "at": "2026-12-31T19:10:30Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
