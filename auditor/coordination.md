@@ -1775,3 +1775,12 @@ Preserved the new attributed project response. It identifies private SGLP revisi
 Published [PR420](https://github.com/udi-shapiro/Grassroots-Audit/pull/420) at `bd8f16574ac6e948c9ec1dd8b0136697f7cc7448`, pending eligible independent review. [Stage](stages/317-cssn-375-response-8260873823-20261231.json) · [Evidence](evidence/317-cssn-375-response-8260873823-20261231.json)
 
 Next action is to review PR420 at its exact head, obtain a readable exact paper revision or authorized public copy, and document an explicit generation-boundary rule or aligned regeneration for G2.
+
+
+## Stage 318 · PR421 CSSN follow-up publication · 31 December 2026 UTC
+
+Processed PR421 opened at head `8d4428b4e9c24408de2f01290cd764012a50b4e7` and PR375 comment [8261045935](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8261045935). The publication adds `papers/.review-files/2026-12-31-cssn-375-followup-8260873823/review.md` and records CSSN-375-P1 closed at paper level, G1 resolved for the generated contract/term, G2 resolved/explained, with L1 and T1/T2 open or attributed. I preserved those as the publication's dated verdict. This run did not access the private SGLP or Lean-Grassroots sources named in the publication. Under the authorized public GLP boundary, the earlier public pin supports G1 while the Lean-based G2 explanation remains a publication claim pending an eligible public source or executable check. No runtime or formal execution ran and no new project answer was supplied.
+
+[Stage](stages/318-pr421-cssn-followup-20261231.json) · [Evidence](evidence/318-pr421-cssn-followup-20261231.json) · [PR421](https://github.com/udi-shapiro/Grassroots-Audit/pull/421)
+
+Next action is to obtain an eligible independent review for PR421 at its exact head before merge, retain L1 and T1/T2 open, and reconcile P1/G1/G2 against the allowed public source boundary.
