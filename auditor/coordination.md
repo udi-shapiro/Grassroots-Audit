@@ -1820,3 +1820,16 @@ Processed the attributed IVMAT response [8261825145](https://github.com/udi-shap
 [Stage](stages/322-pr365-ivmat-response-8261825145-20261231.json) · [Evidence](evidence/322-pr365-ivmat-response-8261825145-20261231.json)
 
 Next action is review PR423 at its new exact head, obtain a permitted public artifact for R1–R4, retain the Veil trace and settings, resolve the five public vGLP failures and obtain Lean proof of the new rules before closure.
+
+
+## Stage 323 · PR365 verification 8262858735 and PR423 update · 31 December 2026 UTC
+
+Processed the Udi-authored verification [8262858735](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8262858735). It closes R1–R4 for the IVMAT paper while retaining R5 open. The private-source comparison and Lean inspection are preserved as attributed audit contributions. The new protocol remains without formal proof and the Veil liveness fault remains undiagnosed.
+
+Public GLP workflow logs for run [52996719888](https://github.com/EShapiro2/GLP/actions/runs/52996719888) were independently read. The two vGLP jobs report 1,633/1,638 and 1,634/1,639, both ending FAILED despite green job conclusions. Public source inspection confirmed that `programs/cssn/Warded-Groups.txt` is absent at both pins while `test/run_all_tests.sh` passes that path to `pragmas.sh --from`. This explains the diagnostic failure and gives no evidence about ordering. These logs are observed project runs, not auditor-executed checks.
+
+The response is appended to [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423), now at head `0216fed0f4c93bafdac137ae86c9dd15f4273b80`. No original finding was closed and no duplicate publication was created.
+
+[Stage](stages/323-pr365-ivmat-verification-8262858735-20261231.json) · [Evidence](evidence/323-pr365-ivmat-verification-8262858735-20261231.json)
+
+Next action is review PR423 at its new exact head, obtain the permitted public paper artifact, retain the Veil trace and settings, fix or explain the missing fixture and older-compiler failures, and obtain Lean proof of the new ask-before-proposal protocol.
