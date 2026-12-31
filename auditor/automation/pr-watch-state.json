@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T09:35:00Z",
-  "active_run": {
-    "run_id": "run-20261231-pr399-8249367712-duplicate",
-    "event_id": "b86df56c-04f7-11f2-95fc-59c7d39ab4b2",
-    "pr_number": 399,
-    "comment_id": 8249367712,
-    "started_at": "2026-12-31T09:35:00Z",
-    "lease_expires_at": "2026-12-31T09:45:00Z"
-  },
+  "updated_at": "2026-12-31T09:37:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -47271,6 +47264,55 @@
       },
       "outcome": "Processed the new response. It strengthens attributed evidence and resolves the earlier Lean artifact availability issue through a later archive claim. No independent execution or formalisation/app closure.",
       "evidence": "auditor/evidence/301-cssn-399-response-20261231.json"
+    },
+    {
+      "event_id": "b86df56c-04f7-11f2-95fc-59c7d39ab4b2",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 399,
+      "comment_id": 8249367712,
+      "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+      "processed_at": "2026-12-31T09:37:00Z",
+      "stage": 301,
+      "own_publication": false,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "closed",
+        "comments": 3,
+        "comment_ids": [
+          8248271615,
+          8249367712,
+          8249471960
+        ],
+        "comment_versions": [
+          {
+            "id": 8248271615,
+            "updated_at": "2026-12-31T08:01:14Z"
+          },
+          {
+            "id": 8249367712,
+            "updated_at": "2026-12-31T08:53:58Z"
+          },
+          {
+            "id": 8249471960,
+            "updated_at": "2026-12-31T08:59:02Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T09:28:00Z",
+        "latest_comment_updated_at": "2026-12-31T08:59:02Z",
+        "latest_item_at": "2026-12-31T08:59:02Z"
+      },
+      "outcome": "Skipped because comment 8249367712 was already recorded at the same merged PR399 head and discussion version. No new audit action or reply.",
+      "evidence": "auditor/evidence/301-cssn-399-response-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -49733,10 +49775,10 @@
   "evidence_latest": "auditor/evidence/301-cssn-399-response-20261231.json",
   "next_work": "Review PR401 at head 21f8f653d2baa6e16bef46254f4d939418010d1a and PR402 at head 45afa43e254c1e07b088f776281a1952a4fbf96d. Merge only after eligible review. Keep paper acceptance, execution boundaries, formalisation gaps and app scope explicit.",
   "last_run_release": {
-    "event_id": "6d667836-04f8-11f2-9ca3-6a3f09870326",
-    "released_at": "2026-12-31T09:28:00Z",
+    "event_id": "b86df56c-04f7-11f2-95fc-59c7d39ab4b2",
+    "released_at": "2026-12-31T09:37:00Z",
     "stage": 301,
-    "outcome": "Processed PR399 response and reconciled three self-generated PR401 synchronize events. Released the lease."
+    "outcome": "Reconciled duplicate PR399 comment event and released the lease."
   },
   "latest_stage": 301,
   "pending_publication_pr": 401,
