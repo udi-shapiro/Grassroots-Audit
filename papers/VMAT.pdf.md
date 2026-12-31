@@ -208,3 +208,16 @@ The public GLP run named in the response was inspected through its GitHub Action
 The response attributes seven additional childhood acts from a warning-tool copy and says the other contracts were not searched in the same way. The 104 digital rows and suspended Digital Relay are preserved as project claims. No new-rule app, private-paper, Lean or Veil fix was independently verified. R1–R4 remain attributed claims pending public evidence, R5 remains explicitly open, and all original IVMAT findings stay open or partial.
 
 Next action is to review the updated PR423 head, require the public source or a permitted artifact for the revised paper, retain the Veil trace and settings, resolve the five public vGLP failures, and obtain a fresh Lean proof of the ask-before-proposal rules before any finding can close.
+
+
+## IVMAT PR365 verification 8262858735 · 31 December 2026
+
+The latest Udi-authored verification closes R1–R4 for the paper and documents R5 as open. It reports a private comparison of revision `dc9174ac0c889efb55470e63724d09b549a41bd4` with `d4b5239`, confirms the abstract, reset notation, stale-consent cleanup and rest ordering corrections, and qualifies the paper's Lean statement. This private-source inspection is preserved as an attributed audit contribution. The private project source was not accessed in this run.
+
+The verification checks Lean statements and proof bodies for Conditions, nonconflict, Locality, Rests and The Check in Check, Conflict and OfCalculus. It distinguishes the protocol Rest claim from the Lean Rests lemma. The new protocol remains without formal proof. The Veil liveness failure at `44d4a8b` remains undiagnosed because model, trace and settings are unavailable.
+
+The public GLP run was independently inspected through the four job logs of run [52996719888](https://github.com/EShapiro2/GLP/actions/runs/52996719888). The pinned runs report 7/7 sphere tests and partial vGLP results of 1,633/1,638 and 1,634/1,639. Both logs end FAILED despite green job conclusions. The failures include four checks using the older compiler's `compile.sh --check` output and the `pragmas.sh --from` check. At both public pins, `programs/cssn/Warded-Groups.txt` is absent, while `test/run_all_tests.sh` passes that path to `pragmas.sh --from`, whose line 18 requires a regular file. This explains the diagnostic failure and gives no evidence about inheritance ordering. The observed workflow logs are source inspection, not auditor-executed tests.
+
+The response narrows the warning count to four newly flagged act IDs if the lists are complete, while the all-literal scan remains unpinned and other contracts were not searched. The 104 digital rows and separate Digital Relay are preserved as project claims. No new-rule agent or compiler implementation was verified. R5 remains open. All original IVMAT findings stay open or partial pending new-rule Lean proof, retained Veil artifacts and resolution of the public vGLP failures.
+
+Next action is to review the updated PR423 head, require the permitted public artifact for the paper corrections, retain the Veil model and trace, fix or explain the missing Warded-Groups fixture and the four older-compiler failures, and obtain formal proof of the new ask-before-proposal protocol.
