@@ -1720,3 +1720,8 @@ Checked Childhood removal and the completed SGLP replay in #411. Updated #396 an
 ## Stage 310 · 31 December 2026 UTC
 
 Reviewed [PR412](https://github.com/udi-shapiro/Grassroots-Audit/pull/412) and [PR413](https://github.com/udi-shapiro/Grassroots-Audit/pull/413) against public GLP pins. Added scoped verdicts to both discussions. Generated Childhood assets and stale provenance were independently checked. Private formal claims and execution remain attributed. No original finding closed. [Stage](stages/310-childhood-review-pr412-413-20261231.json) · [Evidence](evidence/310-childhood-review-pr412-413-20261231.json). Next work is eligible review, exact 8–9 source mapping, committed consent probe, offline/reconnect trace and tagged CSSN replay.
+
+
+## Stage 311 · CSSN PR375 follow-up and superseding paper · 31 December 2026 UTC
+
+Processed substantive PR375 response 8259174314 at merged head 454e2ee2f75bb2b5d66f7b763de2f57c3294c767. The project then supplied superseding SGLP paper commit d78d1a0249fa5243e5dec3b221b553376bd2af43 in 8259318238. Public GLP source inspection checked app 2f8d162a, compiler 502ef907, the 19-scene wrapper and the recorded village output. The public Children artifact still names 0e081a4, not the attributed Children 681a923. No runtime, Lean or device command ran. Published the independent review and report addendum in PR414 at 8031bf7b5121ccfd9cad818b443e453ece757765, pending eligible review. CSSN-375-P1, CSSN-375-L1 and CSSN-375-G1 remain open. No original finding closed. [Stage](stages/311-cssn-375-response-8259174314-20261231.json) · [Evidence](evidence/311-cssn-375-response-8259174314-20261231.json).
