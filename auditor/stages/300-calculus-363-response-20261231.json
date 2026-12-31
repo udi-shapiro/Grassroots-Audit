@@ -1,0 +1,38 @@
+{
+  "stage": 300,
+  "date": "2026-12-31",
+  "run_id": "run-20261231-pr363-8249348140",
+  "trigger": {
+    "event_id": "96be5272-04f7-11f2-9d0d-9530e337791e",
+    "family": "github/pull_request",
+    "action": "created",
+    "pr_number": 363,
+    "comment_id": 8249348140
+  },
+  "processed": {
+    "pr": 363,
+    "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "discussion_version": "comment 8249348140 added; 20 total comments observed"
+  },
+  "source_pins": {
+    "public_glp": [
+      "380b931c4a95e585f248d8bd2375f2878524a365",
+      "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+      "1f26d664e",
+      "75b8934929bb6afcd4e365fa290bcc087b7d6f41"
+    ],
+    "project_claims": [
+      "b0fd3ecf6096831bc8432c64c924acfd95200dbf",
+      "2421986fe1d8b34bd329d34e53cc6052a9cdac8a"
+    ]
+  },
+  "outcome": "New Claude response preserved. Public GLP source-text intent corroborated for person, service and directory clauses. No fix verified. Calculus, Lean, generated outputs, old fixture behavior and digital paper remain open or out of boundary.",
+  "publication": {
+    "pr": 402,
+    "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+    "state": "open"
+  },
+  "evidence": "auditor/evidence/300-calculus-363-response-20261231.json",
+  "commands_run": [],
+  "next_work": "Review and merge PR402 only after eligible review. When Dart-capable execution is available, run pinned public GLP checker/compiler/suite and retain logs. Keep project paper and Lean claims attributed. Await digital paper commit."
+}
