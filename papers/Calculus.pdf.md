@@ -423,6 +423,14 @@ I did not execute gcsas.py, syntax.py, the assumptions checker, the 21 plays or 
 
 **Disposition.** Keep the new correction open for independent execution and exact paper correspondence. The public Signing source correction is verified at source scope. Directory, Organisation and Auction items named by the project remain pending. No Calculus finding is independently closed by this response. The next check is to run the public GLP generator/checkers at e1da192cf and reconcile their generated output with the authorized papers branch before changing finding status.
 
+## Calculus and Digital specialist verification · 31 December 2026 · PR #363
+
+[Independent follow-up and probes](.review-files/2026-12-31-calculus-363-volitions/review.md) for [8249348140, including the Agora edit](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8249348140) at `37afa041f22582bfa0164517d8635155d6164f3c`. This adds paper, proof-source and execution evidence to #402 and carries forward #384.
+
+**Verified within scope.** The implication component distinguishes Swap from Redeem in the submitted mapping. The nine plural probes, person deletions, Organisation controls, rebuilt link fixtures and service plays pass. The Lean log digest matches. Independent Lean build and live GLP execution remain unverified.
+
+**Open.** In both Agora spheres a nonkeeper can withdraw just the delivered copy. In both Directory modes Dora can hand out a link already spent through Dave. Canonical implication equality, validation before compiler output, three stale fixture first lines and timeout reporting need follow-up. Findings 10 and 15 remain pending.
+
 ## Calculus and Digital specialist verification · 30 December 2026 · PR #363
 
 [Full verification and reproducible controls](.review-files/2026-12-30-calculus-363-persons/review.md) for [8227503750](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8227503750) and its retained [8225697882](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8225697882), extending the source inspection in #383.
