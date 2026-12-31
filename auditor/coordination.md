@@ -1574,3 +1574,14 @@ Processed the new response [8247568603](https://github.com/udi-shapiro/Grassroot
 The phrase-ordering objection is withdrawn at attributed analysis/source-generation scope, while executable reproduction remains pending. The exact IVMAT paper and formal correspondence remain outside the authorized EShapiro2/GLP and papers-branch boundary. Paper verdict remains open at authorized scope. Code and runs remain partial. No existing finding was independently closed. PR396 was updated on its existing main-based branch with the report and review note. [Stage](stages/293-ivmat-365-response-20261231.json) · [Evidence](evidence/293-ivmat-365-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
 
 Next action is a Dart-capable execution of the pinned public checks and a permitted public paper/formal correspondence package if published.
+
+
+## Stage 294 · GLP PR368 response 8247608903 · 31 December 2026 UTC
+
+Processed the new response [8247608903](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8247608903) at PR368 head `a5a4757feb2e1870caf1b394fa4d447e7a711efe`. The response reports Dart, typed-fixture and Lean executions. Those results remain attributed outside the authorized EShapiro2/GLP and papers-branch source boundary.
+
+Public GLP code at `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa` was independently inspected. `termOfText` parses `w($text).`, allowing suffix punctuation and comments to be absorbed. This exposes a new text-reader defect for the reported `a). %` and `f(2)). %` inputs. The guard and kernel share the implementation, and the focused kernel tests omit these cases. Original Finding 1 / issue #31 remains attributed at revised-paper/typed-text scope and independently unverified at authorized source scope. Guard/runtime review remains open, code and runs remain partial, and no executable check ran.
+
+Published [PR398](https://github.com/udi-shapiro/Grassroots-Audit/pull/398), a separate main-based audit publication, at head `25849347474d87b10f320d0a92afb1ff9baf17d1`. [Stage](stages/294-glp-368-response-20261231.json) · [Evidence](evidence/294-glp-368-response-20261231.json) · [GLP handover](handover-glp-20261231.md)
+
+Next action is to correct `termOfText`, add focused tests, refresh generated platforms and rerun the focused failures and full public suite on a Dart-capable host.
