@@ -802,3 +802,11 @@ No Dart/GLP runner, scene runner, step checker, Lean build, app or iPhone execut
 **Disposition.** The exact paper revision remains pending exact-source review. Finding #232 remains open for compiler correspondence and independent execution. #233 retains its prior scoped archived-replay disposition. #234 remains open or partial for browser and real-device implementation. No original finding is closed by this response. The published status table remains unchanged at 43 reports, 116 findings and 10 unanswered.
 
 [Full follow-up review](.review-files/2026-12-31-cssn-375-followup-8259174314/review.md) · [PR #375 response](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8259174314)
+
+## Superseding CSSN paper commit · PR375 response 8259318238 · 31 December 2026
+
+PR375 supplied SGLP d78d1a0249fa5243e5dec3b221b553376bd2af43 in place of 1341565. The reported change is one Section 3.6 sentence that makes the Corollary-Cascade liveness assumption explicit, with docs/not-yet-true.md updated. The contract box, Logic pragmas, Children source, Lean snapshot and GLP provenance are unchanged.
+
+The follow-up verdict is unchanged. CSSN-375-P1, CSSN-375-L1 and CSSN-375-G1 remain open. The IVMAT proof and code for the clarified assumption remain attributed and outside this review's independently executed public-source checks. No original finding is closed.
+
+[Addendum review](.review-files/2026-12-31-cssn-375-followup-8259174314/review.md) · [superseding response](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8259318238)
