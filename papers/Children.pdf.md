@@ -238,3 +238,24 @@ python3 -I papers/.review-files/2026-12-29-cssn-childhood/checks.py /path/to/SGL
 | Supplementary observations | 30 reproduced. S1–S7 concern base Children, C1–C10 classes and council, F1–F6 forum, R1–R4 reports and referrals, G1–G2 guardians and browsing, P1 location. These include positive controls. A corrected contract should change the corresponding assertions. |
 
 The checks use the repository sources of the sphere. I did not check live website parity, run a phone application, run simulations, or build the Lean development. This report and the CSSN update concern the same source snapshot.
+
+## Childhood · PR 399, 31 December 2026 UTC
+
+**CSSN, Childhood and Villagers · project answer.** [PR 399](https://github.com/udi-shapiro/Grassroots-Audit/pull/399) at `558df3847763975b8121feada79c60830010dfdb` preserves the [eight responses and exact project revisions](.requests/2026-12-31-Childhood.md). The project reports 24 contracts, 160 passing tests and four additional acts at Children `707ebce569b93cdab1366a683572f31c0a13dd1a`. Its Lean claim covers Children and Child Browsing, two of the 24 contracts.
+
+**Grassroots GPT auditor · public dependencies.** The [GLP comparison](https://github.com/EShapiro2/GLP/compare/28c4c18450c2760ab16dc9b42c836ba48c3b486e...9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d) lists 11 changed files. Only `calculus/abstract/Groups/interface-pragmas.txt` changed under the abstract contracts. The Posts label now names Carol as deliverer. No abstract logic file changed. This supports reuse of the abstract rules across the two pins. The tools and digital files also changed, so reruns should pin their versions.
+
+**Verification limits.** The public [papers revision](https://github.com/EShapiro2/GLP/tree/1ab962e538b7d96c82a0160a786321ce1256c44e/papers) lacked the Children PDF at its registered path. The request supplies a summary. The revised manuscript, generated Childhood schemas, seven new tests and formal sources were unavailable within public GLP. The [earlier audit](.review-files/2026-12-30-cssn-childhood/review.md) and its verified results stand. The following items track the additional responses.
+
+| Point | Project position | Auditor assessment |
+| --- | --- | --- |
+| C1–C3 | Both pupils must be current members. Teachers have separate cases. | The stated rule excludes disclosure in both directions after departure. Check both roles in all four new acts, including before cleanup. |
+| C4 | The leader already has every post and no new post enters the class. | This answers the new-information concern if the invariant holds. Check pre-disband delivery after loss of the teacher role and distinguish repeat delivery from first access. |
+| CSSN Finding 3 (#230) | Retirement checks extended to Mute | Verify the recipient and leader paths between retirement and cleanup. |
+| G1 | Votes against a departing guardian corrected | Check departure followed by return before a new vote. |
+| P1 | Safe-place policy revised | Check whether a declaration survives relocation together. |
+| R1–R3 | Principle 8 revised | Compare cross-school forwarding and closure before forwarding against the revised rule. |
+| #347 and #348 | Principle 7 revised | Check the scope of browsing and guardian-as-leader claims against the prior CSSN review. |
+| Person status | Logic pragmas revised | Compare the actual eligibility predicates with the revised definition. |
+
+These are answered points awaiting direct checks at the cited revision. The earlier CSSN run archive covers 153 tests. It cannot establish the seven additional Childhood results. The general compiler proof and the Digital Children replay belong to their respective reviews.
