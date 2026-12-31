@@ -1750,3 +1750,10 @@ I inspected public GLP `Children.txt` at main blob `3bb239922b9665c0e4b7a70966fa
 [Stage](stages/314-pr375-cssn-response-8260261617-20261231.json) · [Evidence](evidence/314-pr375-cssn-response-8260261617-20261231.json)
 
 Next action is a public pinned replacement Children artifact and readable paper revision, followed by retained scene/compiler logs.
+
+
+## Stage 315 · CSSN · 31 December 2026 UTC
+
+Correction to Stage 314. GLP main and the runner share 3bb23992 without either source marker. The app and compiler share 7ecb8acb headed 0e081a4. [PR417](https://github.com/udi-shapiro/Grassroots-Audit/pull/417) at 9f1f0144bbb06492ad995600c9028320df51f40c now carries only the CSSN report. Stage 314 and evidence restored on GPT-Auditor. [Review of PR418](https://github.com/udi-shapiro/Grassroots-Audit/pull/418#issuecomment-8260671122) at a14cfa11f011eedb7fe7bdabe44a648288b4bf03 covers the [specialist reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8260523443). The older public contract retains Make ward guardian in prose and restricts it locally as Make child guardian. Neither name occurs among the 57 expanded names or 58 term entries. All 57 names match, plus be_a_person. Public PDF pages 4 and 15 checked. Private revision comparison remains attributed. Status regenerated at 43/116/10. No scene, device, Dart or Lean execution. Check the PR418 correction and exact current Make ward guardian schema against the Children:6 restriction. Review PR417 at 9f1f0144bbb06492ad995600c9028320df51f40c before expected-head merge. Obtain matched public text, generated term, scene and app checks. Keep P1 partial, L1/G1 open. Continue the existing PR416 and core verification queues (six answers present).
+
+[Stage](stages/315-cssn-418-20261231.json) · [Evidence](evidence/315-cssn-418-20261231.json)
