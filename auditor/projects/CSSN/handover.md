@@ -144,3 +144,7 @@ PR408 corrected the iPhone result. Check the residual #234 browser heading and #
 ## Stage 309 · 31 December 2026 UTC
 
 Request and clarification 8258236765 reviewed. Partial response 8258508196 and #411. Obtain public 8–9 mapping and an offline removal / reconnect trace. Independent suites and wider Lean coverage pending. Audit T14 follow-up 8258536784 identifies a forthcoming plain-language revision with unchanged contracts. Retain the contract check and await the next pin for replaced formal sections. [Stage, heads and next checks](../../stages/309-childhood-and-recovery-20261231.json) · [Evidence and logs](../../evidence/309-childhood-and-recovery-20261231.json).
+
+## Stage 310 · 31 December 2026 UTC
+
+Reviewed [PR412](https://github.com/udi-shapiro/Grassroots-Audit/pull/412) and [PR413](https://github.com/udi-shapiro/Grassroots-Audit/pull/413). Public GLP checks support the generated-term and stale-provenance dispositions. Private manuscript, Lean, phone and project-run assertions remain attributed. No original finding closed. [Stage](../../stages/310-childhood-review-pr412-413-20261231.json) · [Evidence](../../evidence/310-childhood-review-pr412-413-20261231.json).

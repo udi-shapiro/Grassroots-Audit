@@ -1716,3 +1716,7 @@ Processed PR363 comment 8253795773, preserved the attributed Calculus/Digital/Le
 ## Stage 309 · 31 December 2026 UTC
 
 Checked Childhood removal and the completed SGLP replay in #411. Updated #396 and #406. Recorded the specialist #409 review separately. All await review. [Stage](stages/309-childhood-and-recovery-20261231.json) · [Evidence](evidence/309-childhood-and-recovery-20261231.json). Review #411, #396 and #406 at the recorded heads. Obtain public Childhood 8–9 mapping and removal/reconnect traces. Reproduce the tagged CSSN first day with compatible platform and printer. Retain the IVMAT liveness controls. Coordinate #402 with #409 and preserve both contributions. Core gate 6/6 answered. Continue public verification with paper and formal claims attributed.
+
+## Stage 310 · 31 December 2026 UTC
+
+Reviewed [PR412](https://github.com/udi-shapiro/Grassroots-Audit/pull/412) and [PR413](https://github.com/udi-shapiro/Grassroots-Audit/pull/413) against public GLP pins. Added scoped verdicts to both discussions. Generated Childhood assets and stale provenance were independently checked. Private formal claims and execution remain attributed. No original finding closed. [Stage](stages/310-childhood-review-pr412-413-20261231.json) · [Evidence](evidence/310-childhood-review-pr412-413-20261231.json). Next work is eligible review, exact 8–9 source mapping, committed consent probe, offline/reconnect trace and tagged CSSN replay.

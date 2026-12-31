@@ -435,3 +435,7 @@ PR370 merged. Partial verification. Issue 31 and vocabulary review remain open. 
 ## Stage 309 · 31 December 2026 UTC
 
 Checked Childhood removal and the completed SGLP replay in #411. Updated #396 and #406. Recorded the specialist #409 review separately. All await review. [Stage, heads and next checks](../../stages/309-childhood-and-recovery-20261231.json) · [Evidence and logs](../../evidence/309-childhood-and-recovery-20261231.json).
+
+## Stage 310 · 31 December 2026 UTC
+
+Recorded two separate main-based Childhood review publications. Both remain open pending eligible review. Their attributed claims are preserved and no original finding was closed. [Stage](../../stages/310-childhood-review-pr412-413-20261231.json) · [Evidence](../../evidence/310-childhood-review-pr412-413-20261231.json).

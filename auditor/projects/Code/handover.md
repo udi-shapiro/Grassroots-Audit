@@ -410,3 +410,7 @@ Read [the revised pins](https://github.com/udi-shapiro/Grassroots-Audit/pull/365
 ## Stage 309 · 31 December 2026 UTC
 
 Processed 8253655851 through 8257359105. #406 updates reader, lexer and idle cases. #411 records completed tagged SGLP 219/235. Collect load diagnostics, compatible printer diffs and first-day traces. Request and clarification 8258236765 reviewed. Partial response 8258508196 and #411. Obtain public 8–9 mapping and an offline removal / reconnect trace. Independent suites and wider Lean coverage pending. Audit T14 follow-up 8258536784 identifies a forthcoming plain-language revision with unchanged contracts. Retain the contract check and await the next pin for replaced formal sections. [Stage, heads and next checks](../../stages/309-childhood-and-recovery-20261231.json) · [Evidence and logs](../../evidence/309-childhood-and-recovery-20261231.json).
+
+## Stage 310 · 31 December 2026 UTC
+
+PR412/413 public GLP review confirms generated Childhood assets but not source fidelity or runtime execution. The wrapper's green conclusion does not establish a passing replay. [Stage](../../stages/310-childhood-review-pr412-413-20261231.json) · [Evidence](../../evidence/310-childhood-review-pr412-413-20261231.json).

@@ -112,3 +112,7 @@ Preserved the new PR368 comment 8251593511, PR404 TGLP request, and PR405 IGLP r
 ## Stage 309 · 31 December 2026 UTC
 
 Processed 8253655851 through 8257359105. #406 updates reader, lexer and idle cases. #411 records completed tagged SGLP 219/235. Collect load diagnostics, compatible printer diffs and first-day traces. [Stage, heads and next checks](../../stages/309-childhood-and-recovery-20261231.json) · [Evidence and logs](../../evidence/309-childhood-and-recovery-20261231.json).
+
+## Stage 310 · 31 December 2026 UTC
+
+Public GLP at e63 and b23 contains Childhood generated IDs 8 and 9; Children.txt and cascade manifest point to older copied source pins. Workflow c445 returns success after recording failures. [Stage](../../stages/310-childhood-review-pr412-413-20261231.json) · [Evidence](../../evidence/310-childhood-review-pr412-413-20261231.json).
