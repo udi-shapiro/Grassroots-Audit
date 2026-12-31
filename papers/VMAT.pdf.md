@@ -261,3 +261,27 @@ The exact root paths `test.sh` and `app_test.sh` were not present at this public
 [Review](.review-files/2026-12-31-ivmat-365-response-8248023838/review.md) · [response 8248023838](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8248023838)
 
 Next action is to update the ten-failure disposition, execute the pinned public GLP checks on a Dart-capable host, retain logs and obtain a permitted public IVMAT/formal correspondence package if published.
+
+
+## IVMAT PR365 follow-up · project response 8253507071 · 31 December 2026
+
+**Response preserved.** The new response supplies IVMAT revision `3d5c12334a3b0dc5ca563a26339db4bad41415c3`, Lean `ff8eb09fcbfabe837586d524accac26ba92110da`, and public GLP branch commit `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4`. It reports changes to conflict handling, proposer stopping, retract, no-guard voters, request persistence and liveness. It identifies six contracts that still fail the proposer assumption and says a weaker assumption remains pending. It also qualifies 57-act coverage, because act 27 is absent under the default judgment policy, and reports a 10,873-check run with 10,857 passes and 16 CSSN waits.
+
+**Independent public-source verification.** The public GLP merge commit `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4` is pinned. Earlier public GLP source observations for multiway merge, delayed-message fairness, sender-bearing wires, receiver-directed delivery, request numbering and the judgment-policy switch remain recorded. The new IVMAT paper, Calculus and Lean claims remain outside the authorized public boundary. No Dart, GLP runtime, app, step, random, contract or Lean command ran in this audit.
+
+### Finding disposition
+
+- **Propose binding equivalence remains open at public correspondence scope.** The paper and Lean revisions are attributed.
+- **Fair merge, delivery, cold-call and late-no remain partial.** Public implementation evidence is preserved, while runtime and paper/formal correspondence remain open.
+- **Liveness remains open.** The response identifies six contracts violating the proposer assumption used by the proof and a weaker assumption awaiting proof.
+- **The 57-act coverage claim is qualified.** Act 27 is absent under the default judgment policy, so this does not close general act coverage.
+- **Phrase-ordering is withdrawn only at attributed analysis scope.** No new independent executable result was supplied.
+- **The ten-contract compilation disposition remains open.** The classifications need a public reproducible update.
+
+**Paper verdict: open at authorized public-source scope.** The exact IVMAT manuscript and formal correspondence remain unavailable in the authorized source boundary.
+
+**Code and runs verdict: partial.** The public GLP commit is pinned, and project run totals remain attributed. No existing finding is independently closed by this response.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8253507071/review.md) · [response 8253507071](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8253507071)
+
+Next action is to update the ten-failure disposition, obtain a permitted paper/formal package and execute the pinned public GLP checks with retained logs on a Dart-capable host.
