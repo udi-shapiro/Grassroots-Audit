@@ -1739,3 +1739,14 @@ I inspected public GLP merge `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4`, includi
 [Stage](stages/313-pr365-ivmat-response-8259317943-20261231.json) · [Evidence](evidence/313-pr365-ivmat-response-8259317943-20261231.json)
 
 Next action is to obtain a readable IVMAT revision and public code/test pins for the new rule, inspect retained Veil settings and trace, and run focused proposer/liveness/planted-fault checks in an eligible environment. Formal Lean claims remain attributed unless a public pinned artifact is supplied.
+
+
+## Stage 314 · CSSN PR375 follow-up response 8260261617 · 31 December 2026 UTC
+
+Processed PR375 comment [8260261617](https://github.com/udi-shapiro/grassroots-audit/pull/375#issuecomment-8260261617), which supplies claimed SGLP `e5430fdad65db424ac5caa3025465fc0c4acb171` and Children `681a923d4f3e8b68b570b6f201411020aa1375c0` revisions. The response says the prose box was reread against Children and clarifies consent, Child add, inherited clauses and retired-child sentences. It acknowledges that no theorem or program compares the prose box to Logic pragmas and that public `Children.txt` still names `0e081a4` pending a correction.
+
+I inspected public GLP `Children.txt` at main blob `3bb239922b9665c0e4b7a70966fa95fe769d39db` and compiler pin `502ef907bd67c9bae885465c119632e20fe96d48`, blob `7ecb8acbfef0201237fbf2ca5d8c50f4c8e603f7`. Both identify source `0e081a4`. No public replacement commit was supplied. The cited SGLP and Calculus revisions were outside the authorized public GLP boundary. No Dart, GLP scene, Lean or device command ran. CSSN-375-P1, L1 and G1 remain open. No original finding was independently closed and no new finding was opened. Published [PR417](https://github.com/udi-shapiro/Grassroots-Audit/pull/417) at `4b65d883a5d9c76601cfcabfe2d59070ca1ce35`, pending eligible review.
+
+[Stage](stages/314-pr375-cssn-response-8260261617-20261231.json) · [Evidence](evidence/314-pr375-cssn-response-8260261617-20261231.json)
+
+Next action is a public pinned replacement Children artifact and readable paper revision, followed by retained scene/compiler logs.
