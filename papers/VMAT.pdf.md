@@ -160,3 +160,20 @@ No independent numbered fault is established in this pass. The current compilati
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+
+## Revision 24 response · IVMAT PR365 comment 8231302340 · 30 December 2026
+
+The project supplied a replacement response for Audit T14. It keeps the IVMAT manuscript at `96d8479866e382fea4cf69fafed0fec904566ec7` and adds pins for the Calculus (`568615b4ad0d224be47e68ca2c63593b654215d9`), maGLP (`2a42eb3`), Lean-Grassroots (`8ab0bd2bb0af0b3241dd26387890d024542ae1ac`), GLP contracts (`28c4c18450c2760ab16dc9b42c836ba48c3b486e`) and public GLP code (`94c8fa299f5cc17d5c1d356fb84246320797aced`). The attributed Lean run reports `sh scripts/check.sh` exit 0 with 231 statements and output blob `27dc6f5b5dff14ee9ec546ba754ed6a52caf4b6f` (SHA-256 `594dd4cab448a50819db9d69bcee78922235ccc1047e9b0b2e9e7870eef79432`). These are project claims.
+
+### Paper verdict
+
+The paper remains open at the audit scope. The exact IVMAT manuscript and formal correspondence are not in the public GLP papers branch used for this audit. The dated project and Lean statements are preserved as attributed evidence. No paper finding is independently closed by this response.
+
+### Code and runs verdict
+
+The public GLP implementation was inspected at the supplied pins. `steps.sh` and `cvgi_steps.py` describe per-step checks against the printed contract and Section 8, while `test.sh`, `app_test.sh` and `pragmas_test.sh` provide the claimed procedure. A public GLP comparison from `7e3139642c445bcf2bd27fdc5b28887342da6ac7` to `94c8fa299f5cc17d5c1d356fb84246320797aced` is one commit and changes only `auction.term`, `stays.term` and `websites.term`, one line each. The archived `digital-contracts-28c4c1845.txt` has 104 contract rows, with 94 compiling and 10 classified as non-compiling or unavailable, matching the response's arithmetic.
+
+No Dart, GLP, step-checker, full-suite, contract-sweep or Lean command ran in this audit run. The zero-fault totals, 21 runs and 4,634 steps for the eleven test contracts, 32 runs and 54,536 steps for Digital Children, the five planted faults, the 57 committed acts, the 16/1,595 historical correction and the repeat runs for the three changed terms therefore remain attributed evidence. The reported Section 8 “Own acts” sentence still awaits Udi.
+
+No existing finding is independently closed. The next action is to execute the pinned public checks on a Dart-capable host, inspect the Lean output at the supplied pin if available, and reconcile the compiler correspondence and remaining app coverage.
