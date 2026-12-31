@@ -1,0 +1,80 @@
+{
+  "stage": 300,
+  "run_id": "run-20261231-pr363-8249348140",
+  "event_id": "96be5272-04f7-11f2-9d0d-9530e337791e",
+  "received_at_utc": "2026-12-31T08:53:02Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "audit_pr": 363,
+  "audit_pr_head": "37afa041f22582bfa0164517d8635155d6164f3c",
+  "comment_id": 8249348140,
+  "project": "Calculus and Digital Realisation",
+  "response_author": "EShapiro2",
+  "source_boundary": {
+    "repository": "EShapiro2/GLP",
+    "refs": [
+      "380b931c4a95e585f248d8bd2375f2878524a365",
+      "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+      "1f26d664e",
+      "75b8934929bb6afcd4e365fa290bcc087b7d6f41"
+    ]
+  },
+  "project_claims": {
+    "calculus": "b0fd3ecf6096831bc8432c64c924acfd95200dbf",
+    "lean": "2421986fe1d8b34bd329d34e53cc6052a9cdac8a",
+    "glp_digital": "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+    "digital_paper": "deferred by project"
+  },
+  "public_inspection": [
+    {
+      "path": "calculus/digital/Digital-Organisation/logic-pragmas.txt",
+      "ref": "380b931c4a95e585f248d8bd2375f2878524a365",
+      "sha": "02fa5b352431e2266cfa632c51ffa6b7b26ab9a7",
+      "finding": "Vote, Join and Leave include person preconditions"
+    },
+    {
+      "path": "calculus/digital/Services/logic-pragmas.txt",
+      "ref": "380b931c4a95e585f248d8bd2375f2878524a365",
+      "sha": "58eefeb8e9722227c22a0821d6a5f88d50f3e707",
+      "finding": "service is computable"
+    },
+    {
+      "path": "calculus/digital/Directory/logic-pragmas.txt",
+      "ref": "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+      "sha": "06303d5a48a3efef7bb02b045ebe6d5f59bdbd2d",
+      "finding": "service gate, shown/unshown listing, expiry check"
+    },
+    {
+      "path": "programs/tests/vglp/cvgi/rendezvous.term",
+      "ref": "1f26d664e",
+      "sha": "6b2a4702bc33c46722c8b7ee52571557df879f56",
+      "finding": "ward/guardian/link/registration/address predicates present"
+    },
+    {
+      "path": "programs/tests/vglp/cvgi/encounters.term",
+      "ref": "1f26d664e",
+      "sha": "3be83dfe126823499b7bb725b0934476ca4c4ed7",
+      "finding": "encounter fixture present"
+    },
+    {
+      "path": "programs/vglp/cva/platform/test.sh",
+      "ref": "1f26d664e",
+      "sha": "a778b7e224bdb062b30dcda40bd4f95498604c67",
+      "finding": "suite documents derived and ward scenarios"
+    },
+    {
+      "path": "programs/vglp/cva/platform/goal.glp.txt",
+      "ref": "75b8934929bb6afcd4e365fa290bcc087b7d6f41",
+      "sha": "134ea4be2f6444273b174810b7a67c556413b83d",
+      "finding": "multiway merge and agent goal source present"
+    }
+  ],
+  "unavailable_or_not_executed": [
+    "Calculus manuscript and Lean repository are outside authorized public GLP source boundary",
+    "tools/persons.py and tools/persons.txt were not found at cited public paths",
+    "Dart, checker, compiler, link.py, shell suite and generated-output execution unavailable"
+  ],
+  "disposition": "No finding independently closed. Public source-text intent is partially corroborated. Preserve all identifiers and dated contributions. Next action is pinned public GLP execution on a Dart-capable host, with logs and paper comparison.",
+  "publication_pr": 402,
+  "publication_head": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+  "commands_run": []
+}
