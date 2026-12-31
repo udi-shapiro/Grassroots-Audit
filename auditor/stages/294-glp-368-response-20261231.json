@@ -1,0 +1,54 @@
+{
+  "stage": 294,
+  "project": "GLP, IGLP and TGLP",
+  "date": "2026-12-31",
+  "event": {
+    "delivery_id": "b1098838-04eb-11f2-8d0b-88c95cd4ef28",
+    "action": "created",
+    "event_type": "issue_comment",
+    "pull_request": 368,
+    "comment_id": 8247608903,
+    "actor": "udi-shapiro",
+    "author": "eshapiro2",
+    "pr_head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe"
+  },
+  "source_boundary": "Public EShapiro2/GLP repository and papers branch only",
+  "source_pins": {
+    "audit_pr368": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+    "glp_code": "2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa",
+    "body_kernels": "37dd0e60a30f187b3098a9c50e144535bc16374d",
+    "self_glp": "5b6ea30cafeae9c6c39f5e9cf673afc9acf11bd1",
+    "text_test": "674c520964a8c839cef0adae10c944b1e4b1fba0",
+    "kernel_test": "edfcacfe186b35f8d819805030a2936159549041",
+    "papers_branch": "05ee948922907de456ac7c4114ebfc4967a97f16"
+  },
+  "response": {
+    "dart_claim": "3107 passed and two failed, attributed",
+    "focused_claim": "five kernel tests passed after restoring cascade tree, attributed",
+    "lean_claim": "GitHub run at e9917695 passed, attributed",
+    "reported_failures": [
+      "encounters_nearby_test.dart",
+      "agent_compiled_start_test.dart"
+    ]
+  },
+  "independent_observations": [
+    "termOfText parses w($text). and can accept suffix punctuation/comments, so the one-ground-term-to-end-of-input condition is not established by source inspection.",
+    "term_text and string_to_term share termOfText.",
+    "Existing focused kernel tests lack the reported extra-closing-punctuation/comment cases."
+  ],
+  "executed_checks": [],
+  "verdict": {
+    "finding_31": "attributed closure only, independently unverified at authorized source scope",
+    "text_reader": "new open defect",
+    "guard_runtime": "open",
+    "code_runs": "partial",
+    "existing_finding_independently_closed": false
+  },
+  "publication": {
+    "pr": 398,
+    "branch": "audit-stage294-pr368-glp-20261231",
+    "base": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "head": "25849347474d87b10f320d0a92afb1ff9baf17d1"
+  },
+  "next_action": "Correct termOfText to require a single ground term through end of input, add focused tests, refresh generated platforms, and rerun focused failures and full public suite on a Dart-capable host."
+}
