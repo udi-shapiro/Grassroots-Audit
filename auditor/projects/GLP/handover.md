@@ -101,3 +101,10 @@ Public cGLP excludes the original cyclic match. The published conversion guard a
 PR #368 comment 8232375980 replaces the earlier GLP paper, Lean and code pins. The paper claim at `9b2cef0daeeea40783b2bd2299d5772dc5a69bfd` and Lean claim at `e9917695fa2f6cbc705b8cbb8264d8f7c9592277` were not read under this run's public GLP-and-papers source boundary. Public GLP code `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa` was read. `body_kernels.dart` contains the shared `termOfText` parser behind `_string_to_term/2`, and `programs/self.glp` declares `term_text(String?)`. The current public papers branch `05ee948922907de456ac7c4114ebfc4967a97f16` and GLP-Spec blob `ed1ece74bbf5810bd9dd0c2efd7e67a650ca92ac` were recorded, but the binary PDF was not independently read in this run.
 
 No Dart or Lean command ran. The reported test totals and Lean build remain project-attributed. GLP-Spec Finding 1 and its IGLP/TGLP correspondence remain open. Next action is to obtain a readable public paper revision and matching public build, then run A44 and guard checks on a Dart-capable host. [Evidence](../evidence/289-glp-368-response-20261230.json).
+
+
+## Stage 303 — 2026-12-31 response preservation
+
+Preserved the new PR368 comment 8251593511, PR404 TGLP request, and PR405 IGLP request in publication PR406. Public GLP code pin is `22078e11758d7b666fe07faa4d9bfc180506b1ac`; public papers branch pin is `3712849c7b9a3113aac5fef288c27e30ff0fd42e`. The external workflow run 52925034924 succeeded, but no local Dart or Lean execution was performed. Private paper and Lean claims remain unverified. Keep GLP-Spec #31, IGLP #32/#33 and the TGLP extension of GLP-Spec Finding 1 open.
+
+[Evidence 303](../evidence/303-glp-tglp-iglp-20261231.json) · [PR406](https://github.com/udi-shapiro/Grassroots-Audit/pull/406)
