@@ -1,0 +1,55 @@
+{
+  "stage": 292,
+  "date": "2026-12-31",
+  "title": "IVMAT PR365 response 8247452860",
+  "project": "IVMAT",
+  "event": {
+    "delivery_id": "950be9a6-04ea-11f2-9c50-e8c5058324ff",
+    "pr": 365,
+    "comment_id": 8247452860,
+    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c"
+  },
+  "publication": {
+    "pr": 396,
+    "branch": "audit-stage291-pr365-ivmat-20261230",
+    "head": "3315b815b94e985452f32635dc5d5e51bc484bfb",
+    "previous_head": "b9d6d4417ba195fdc6105736dbf09176de23a3d2",
+    "base": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "status": "open pending review",
+    "changed_files": [
+      "papers/VMAT.pdf.md",
+      "papers/.review-files/2026-12-31-ivmat-365-response-8247452860/review.md"
+    ]
+  },
+  "disposition": {
+    "paper": "open at authorized public-source scope",
+    "code_runs": "partial, public source inspected, project executions attributed",
+    "findings": "no finding independently closed"
+  },
+  "source_pins": {
+    "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+    "pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "ivmat_claim": "b88a99559897d45481699c02a84b77078865c596",
+    "calculus_claim": "568615b4ad0d224be47e68ca2c63593b654215d9",
+    "lean_claim": "70dd980913cbef11711c8636b441d919744537e3",
+    "glp_app": "e2b710fc523fa69eb6940651193234cd5132e4cb",
+    "glp_correction": "260752d5ffab7ade0cd472a8d08b571a4d05d145",
+    "glp_sender_correction": "b012d0c99d85e995024f22e2c6cfed9a0df0bce7",
+    "glp_previous": "94c8fa299f5cc17d5c1d356fb84246320797aced",
+    "glp_papers_vmat_blob": "f8a04f011a33d6de6ae13124aeafe10711ec75d3",
+    "audit_run_archive": "79926538e41dd5f6744d6e51d6178e5ebe23ddb6",
+    "audit_suite_archive": "8cde1e6bbd66a3da15af2bdf72bd9fa6549625a6"
+  },
+  "executed_checks": [],
+  "source_inspection": [
+    "Compared public GLP 94c8fa299 to e2b710fc5 and 260752d5",
+    "Inspected the persistent multiway merge, delayed-message fairness test, receiver-directed network delivery, sender-bearing wires, request-numbered refusal paths, late-no test and CVGI step checker",
+    "Observed current public papers-branch VMAT blob f8a04f011a33d6de6ae13124aeafe10711ec75d3"
+  ],
+  "project_claims": {
+    "paper": "The response reports the seven points closed, with liveness conditional on fair service.",
+    "runs": "13 application checks, 21 test-contract runs totaling 4614 steps, 32 Digital Children runs totaling 58533 steps, 104-contract compilation summary and 10889-test full-suite result with 10495 passed and 394 failed.",
+    "lean": "The response reports a 234-statement Lean output with matching SHA-256."
+  },
+  "next_action": "Run pinned public GLP checks on a Dart-capable host and obtain a permitted public paper/correspondence package if published. Preserve the seven-point dated response and separate project claims from executed checks."
+}
