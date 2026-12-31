@@ -1671,3 +1671,6 @@ Review #402 at 76511edec6398f35ea505fd43257de93bc2d63a7 and #401. Retest Agora k
 Processed PR368 comment 8251593511, PR404 at head `e0e66ccfcd80bfafac25465e688f19c3a5616a7b`, and PR405 at head `d5261a00c185b2aa368d2d245e07d5de05f675d1`. PR404 and PR405 are request-only submissions that change only `papers/.requests/`; their dated project answers are preserved in the affected reports through main-based PR406. Public GLP code was inspected at `22078e11758d7b666fe07faa4d9bfc180506b1ac`; observed Actions run 52925034924 at `b416040466f7db7fb0455dd3c0f0c31bc1a43db2` completed all five jobs. No local Dart or Lean execution occurred. Paper and Lean claims remain attributed. GLP-Spec Finding 1/#31 and IGLP #32/#33 remain open. TGLP adds no new numbered finding.
 
 [Stage](stages/303-glp-tglp-iglp-20261231.json) · [Evidence](evidence/303-glp-tglp-iglp-20261231.json) · [PR406](https://github.com/udi-shapiro/Grassroots-Audit/pull/406)
+
+
+Publication note for Stage 303: PR406 is open at `99b8c2eb741707439ae581ea63733978f465f82b`. Its expected-head merge was rejected because no eligible independent review is recorded. The next action is an eligible review followed by an expected-head merge. No reply loop or source-app notification was created.
