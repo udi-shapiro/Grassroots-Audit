@@ -1,0 +1,66 @@
+{
+  "stage": 306,
+  "date": "2026-12-31",
+  "title": "PR368 supplemental response and public runtime verification",
+  "summary": "Processed PR368 comment 8253258530, preserved its attributed response, independently inspected public GLP at the pinned commit and observed the requested Actions run. Updated the existing main-based PR406 and recorded one substantive PR368 response.",
+  "trigger_events": [
+    {
+      "delivery_id": "0d53f252-0511-11f2-86cd-292b063c346a",
+      "pr": 368,
+      "comment_id": 8253258530,
+      "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe"
+    },
+    {
+      "delivery_id": "10b93604-0512-11f2-9b8e-d213a9e67f7e",
+      "pr": 406,
+      "head_sha": "e78032aff28550ccbddcdcaa2300c73af4fce8cf",
+      "own_publication": true
+    }
+  ],
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr368_head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+    "glp_public_code": "22078e11758d7b666fe07faa4d9bfc180506b1ac",
+    "glp_public_papers": "e6a9065067db4835afa44816f40bfbb848c4bbc6",
+    "workflow_run": 52949026243,
+    "workflow_jobs": [
+      163933723739,
+      163933724010,
+      163933724076,
+      163933724078,
+      163933724080,
+      163933724133,
+      163933724175
+    ],
+    "publication_pr": 406,
+    "publication_head": "e78032aff28550ccbddcdcaa2300c73af4fce8cf"
+  },
+  "public_inspection": [
+    "runner.dart wait/wait_until use ceil at pinned source",
+    "lexer.dart block-comment loop exits at EOF without rejecting an unterminated /*",
+    "body_kernels.dart routes text through parseWholeTerm",
+    "time guard and string-to-term tests are present"
+  ],
+  "external_execution": {
+    "run": 52949026243,
+    "job_163933724133": "checkout 22078e117, Dart 3.13.7, +758, PASSED",
+    "other_jobs": "Observed successful final markers and reported pass totals. Targeted tests overlap runtime shards."
+  },
+  "claims_vs_execution": {
+    "project_claims": "PR368 comment 8253258530 attributes paper/Lean conclusions and reports CI results.",
+    "audit_execution": "No local Dart or Lean execution. External Actions logs only."
+  },
+  "disposition": [
+    "Finding 1 and #31 remain open.",
+    "Unterminated block-comment lexer remains open.",
+    "Repeated-reader matching remains open.",
+    "when_idle two-waiter semantics remain open.",
+    "No existing finding independently closed."
+  ],
+  "publication": {
+    "pr": 406,
+    "head_sha": "e78032aff28550ccbddcdcaa2300c73af4fce8cf",
+    "status": "open pending eligible review"
+  },
+  "next_action": "Obtain eligible review, then expected-head merge if approved. Add focused public tests/fixes for unterminated block comments, repeated-reader matching and when_idle semantics, and rerun with retained logs."
+}

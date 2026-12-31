@@ -1,0 +1,106 @@
+{
+  "stage": 306,
+  "recorded_at": "2026-12-31T12:05:00Z",
+  "trigger_events": [
+    {
+      "delivery_id": "0d53f252-0511-11f2-86cd-292b063c346a",
+      "pr": 368,
+      "comment_id": 8253258530,
+      "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe"
+    },
+    {
+      "delivery_id": "10b93604-0512-11f2-9b8e-d213a9e67f7e",
+      "pr": 406,
+      "head_sha": "e78032aff28550ccbddcdcaa2300c73af4fce8cf",
+      "own_publication": true
+    }
+  ],
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr368_head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+    "glp_public_code": "22078e11758d7b666fe07faa4d9bfc180506b1ac",
+    "glp_public_papers": "e6a9065067db4835afa44816f40bfbb848c4bbc6",
+    "workflow_run": 52949026243,
+    "workflow_jobs": [
+      163933723739,
+      163933724010,
+      163933724076,
+      163933724078,
+      163933724080,
+      163933724133,
+      163933724175
+    ],
+    "publication_pr": 406,
+    "publication_head": "e78032aff28550ccbddcdcaa2300c73af4fce8cf"
+  },
+  "observations": [
+    "runner.dart wait/wait_until use ceil at pinned source",
+    "lexer.dart block-comment loop exits at EOF without rejecting an unterminated /*",
+    "body_kernels.dart routes text through parseWholeTerm",
+    "time guard and string-to-term tests are present"
+  ],
+  "workflow": {
+    "run": 52949026243,
+    "jobs": [
+      {
+        "id": 163933723739,
+        "status": "success",
+        "result": "7 reader, 12 timer, 11 combined tests, Section A 399/0"
+      },
+      {
+        "id": 163933724010,
+        "status": "success",
+        "result": "1207 passed"
+      },
+      {
+        "id": 163933724076,
+        "status": "success",
+        "result": "816 passed"
+      },
+      {
+        "id": 163933724078,
+        "status": "success",
+        "result": "750 passed"
+      },
+      {
+        "id": 163933724080,
+        "status": "success",
+        "result": "1601 passed"
+      },
+      {
+        "id": 163933724133,
+        "status": "success",
+        "result": "checkout pinned commit, 758 passed, PASSED"
+      },
+      {
+        "id": 163933724175,
+        "status": "success",
+        "result": "835 passed"
+      }
+    ],
+    "qualification": "Observed public GitHub Actions evidence, not local execution. Targeted tests overlap shards."
+  },
+  "limitations": [
+    "Dart and Lean unavailable locally",
+    "Private GLP-ICLP-2026 and Lean-Grassroots repositories not accessed",
+    "No proof of paper or formal claims from attributed commits alone"
+  ],
+  "disposition": [
+    "Finding 1 and #31 remain open.",
+    "Unterminated block-comment lexer remains open.",
+    "Repeated-reader matching remains open.",
+    "when_idle two-waiter semantics remain open.",
+    "No existing finding independently closed."
+  ],
+  "publication": {
+    "pr": 406,
+    "head_sha": "e78032aff28550ccbddcdcaa2300c73af4fce8cf",
+    "url": "https://github.com/udi-shapiro/grassroots-audit/pull/406",
+    "status": "open_pending_review"
+  },
+  "comment": {
+    "pr": 368,
+    "id": 8253428495,
+    "url": "https://github.com/udi-shapiro/grassroots-audit/pull/368#issuecomment-8253428495"
+  }
+}

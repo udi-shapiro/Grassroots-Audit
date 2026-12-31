@@ -1691,3 +1691,14 @@ The [iPhone log](https://github.com/EShapiro2/GLP/actions/runs/52949489035/job/1
 PR408 corrected the iPhone result. Check the residual #234 browser heading and #233 replay attribution on revision. Merge PR407 at 47723a8585e779ed83716b4bae700b73d311a96f only after eligible review. Retain the PR402 and PR406 review queue. Recheck browser installation and UI behaviour on a successful run. Obtain matching public paper, printed contracts and Lean inputs. Resolve the Table 1 program reference and mixed request denominator. Keep general compiler correspondence open. All six original core responses are present. Continue the recorded core queue after application work.
 
 [Stage 305](../auditor/stages/305-cssn-408-20261231.json) · [Evidence](../auditor/evidence/305-cssn-408-20261231.json)
+
+
+## Stage 306 · PR368 supplemental response · 31 December 2026 UTC
+
+Processed PR368 comment [8253258530](https://github.com/udi-shapiro/grassroots-audit/pull/368#issuecomment-8253258530) at head `a5a4757feb2e1870caf1b394fa4d447e7a711efe`. The dated project response is preserved in [PR406](https://github.com/udi-shapiro/grassroots-audit/pull/406), updated to `e78032aff28550ccbddcdcaa2300c73af4fce8cf`. Public GLP code `22078e11758d7b666fe07faa4d9bfc180506b1ac` and run [52949026243](https://github.com/EShapiro2/GLP/actions/runs/52949026243) corroborate fractional waits and the reported whole-term tests. Job 163933724133 checked out the pinned commit and ended `+758`, `PASSED`.
+
+The unterminated block-comment lexer path remains open. Repeated-reader matching and `when_idle` semantics remain open. Finding 1 and #31 remain open pending paper/Lean verification and focused public fixes. Comment [8253428495](https://github.com/udi-shapiro/grassroots-audit/pull/368#issuecomment-8253428495) records the disposition. No local Dart or Lean execution was claimed. The PR406 synchronize event [10b93604-0512-11f2-9b8e-d213a9e67f7e](https://github.com/udi-shapiro/grassroots-audit/pull/406) was recorded as self-generated without a reply loop.
+
+[Stage](stages/306-glp-368-response-8253258530-20261231.json) · [Evidence](evidence/306-glp-368-response-8253258530-20261231.json)
+
+Next action is eligible review for PR406, then expected-head merge if approved. Keep the three runtime questions and paper/Lean claims open, and run focused public checks when a Dart-capable environment is available.

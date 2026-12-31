@@ -36,3 +36,14 @@ Next action is review and merge PR406 by expected head, then retain the paper/Le
 
 
 Merge note: PR406 was checked at expected head `99b8c2eb741707439ae581ea63733978f465f82b`; the merge gate rejected it because no eligible independent review is recorded. Obtain that review before retrying. The lease is released and no source-app reply was sent.
+
+
+## Stage 306 · PR368 response 8253258530
+
+The new attributed response is preserved in the three affected reports through [PR406](https://github.com/udi-shapiro/grassroots-audit/pull/406), now at `e78032aff28550ccbddcdcaa2300c73af4fce8cf`. Public GLP is pinned to `22078e11758d7b666fe07faa4d9bfc180506b1ac` and the public papers branch to `e6a9065067db4835afa44816f40bfbb848c4bbc6`.
+
+The public source confirms the fractional wait rounding and whole-term parser path. Actions run [52949026243](https://github.com/EShapiro2/GLP/actions/runs/52949026243) was observed with seven successful jobs, including job 163933724133 checking out the exact pinned commit, Dart 3.13.7, `+758` and `PASSED`. These are external workflow results, not local execution.
+
+The lexer still accepts an unterminated block comment at EOF. Repeated-reader matching and the `when_idle` two-waiter semantics remain open. Finding 1 and #31 remain open. Paper and Lean claims remain attributed because those repositories are outside the authorized public boundary. The audit reply is [comment 8253428495](https://github.com/udi-shapiro/grassroots-audit/pull/368#issuecomment-8253428495).
+
+Next action is eligible review of PR406 followed by expected-head merge if approved, then focused public fixes and retained Dart logs for the three open runtime questions.
