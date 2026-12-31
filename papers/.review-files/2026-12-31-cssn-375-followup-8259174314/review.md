@@ -53,9 +53,3 @@ Recommended repair: either regenerate the box from the exact Children 681a923...
 ## Addendum for comment 8259318238
 
 I checked the superseding SGLP commit d78d1a0249fa5243e5dec3b221b553376bd2af43. Its only substantive paper change after 1341565 is the Section 3.6 sentence making the Corollary-Cascade liveness assumption explicit; docs/not-yet-true.md is updated to name IVMAT 0a7a5b5 (or its successor), and the implementation paragraph now says “under one assumption on the conditions of the acts”. The contract box, Logic pragmas, proofs, Children source, Lean snapshot and GLP provenance discussed above are unchanged. I therefore retain CSSN-375-P1, L1 and G1 unchanged. The new assumption is an explicit dependency, not an independently verified result here; IVMAT is outside this CSSN/Childhood remit and its cited proof/code remain attributed and open.
-
-## Superseding paper commit addendum
-
-After the submitted 1341565 revision, PR375 comment 8259318238 supplied SGLP d78d1a0249fa5243e5dec3b221b553376bd2af43. The reported change is limited to the Section 3.6 sentence making the Corollary-Cascade liveness assumption explicit, with docs/not-yet-true.md updated accordingly. The contract box, Logic pragmas, Children source, Lean snapshot and GLP provenance are unchanged.
-
-I inspected this as a source-level follow-up. It does not repair the three recorded follow-up findings: CSSN-375-P1 (contract-box fidelity), CSSN-375-L1 (formal alignment) and CSSN-375-G1 (GLP source-version mismatch) remain open. The IVMAT proof/code for the newly explicit assumption is outside this review's authorized public GLP source boundary and remains attributed rather than independently verified. No original finding is closed.
