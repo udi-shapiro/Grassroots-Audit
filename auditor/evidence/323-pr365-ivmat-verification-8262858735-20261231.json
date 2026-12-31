@@ -1,0 +1,64 @@
+{
+  "stage": 323,
+  "date": "2026-12-31",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "source_repository": "EShapiro2/GLP",
+  "trigger": {
+    "delivery_id": "f8588918-054b-11f2-88bc-75fcec338dab",
+    "event_type": "issue_comment",
+    "action": "created",
+    "pr": 365,
+    "comment_id": 8262858735,
+    "actor": "udi-shapiro",
+    "author": "eshapiro2"
+  },
+  "source_pins": {
+    "audit_pr365_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "publication_pr423_previous_head": "ccf7b3c0e2aec74b37dcb081e9a3bcd676dd85d4",
+    "publication_pr423_current_head": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
+    "public_glp_run": 52996719888,
+    "public_glp_18216": "18216a6e5655f02d69628bf246996de5d92a1ade",
+    "public_glp_6c60": "6c60a751a5e049153734cfb757c09349b91c0a43",
+    "public_test_blob_18216": "68406aaa6eadffdb89efae2a4b61d57b47fbe465",
+    "public_test_blob_6c60": "0d37fb252cbfa24ce6b44adf92c44d09e75f9a77",
+    "public_pragmas_blob": "c09441a069adb40e03e076ae6cfec8f19ffb68d6",
+    "public_missing_fixture": "programs/cssn/Warded-Groups.txt"
+  },
+  "source_access": "Private IVMAT, Lean and Calculus repositories named in the comment were not accessed. Public GLP source and workflow logs were inspected.",
+  "disposition": {
+    "paper": "Udi-authored verification closes R1-R4 for the paper and retains R5 open.",
+    "formal": "The new ask-before-proposal protocol remains without Lean proof. Protocol Rest is distinct from the Lean Rests lemma.",
+    "veil": "The reported liveness fault remains undiagnosed without model, trace and settings.",
+    "public_ci": "Observed logs show 7/7 sphere tests and partial vGLP results 1633/1638 and 1634/1639. Both logs end FAILED despite green job conclusions.",
+    "isolated_failure": "Both public pins lack programs/cssn/Warded-Groups.txt, while test/run_all_tests.sh passes that path to pragmas.sh --from. This explains the diagnostic failure and does not establish an ordering defect.",
+    "warnings": "The response attributes four newly flagged act IDs if lists are complete. The all-literal scan remains unpinned."
+  },
+  "execution": {
+    "auditor_executed_checks": [],
+    "source_inspection": [
+      "Fetched test/run_all_tests.sh at both pins and pragmas.sh",
+      "Confirmed Warded-Groups fixture returns 404 at both pins",
+      "Read workflow job logs 164092545827 and 164092545344"
+    ],
+    "project_attributed_only": [
+      "Private R1-R4 comparison",
+      "Lean source-level checks",
+      "Veil diagnosis",
+      "warning count"
+    ],
+    "claim_status": "Observed public logs are recorded separately and no auditor test execution is claimed."
+  },
+  "outcome": "Updated pending PR423 with Stage 323. R1-R4 remain attributed paper closure, R5 remains open, and all original IVMAT findings stay open or partial.",
+  "publication": {
+    "pr": 423,
+    "head": "0216fed0f4c93bafdac137ae86c9dd15f4273b80",
+    "path": "papers/VMAT.pdf.md"
+  },
+  "next_work": [
+    "Review updated PR423 at exact head.",
+    "Require permitted public paper artifact for R1-R4.",
+    "Retain Veil model, trace and settings.",
+    "Fix or explain missing Warded-Groups fixture and four older-compiler failures.",
+    "Obtain Lean proof of new ask-before-proposal protocol."
+  ]
+}
