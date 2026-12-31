@@ -1842,3 +1842,14 @@ Processed the Udi-authored correction [8262889618](https://github.com/udi-shapir
 The updated [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) head is `b627f8e51de59aeca2b5ab51d14e0d0daa7fb094`. [Stage](stages/324-pr423-attribution-8262889618-20261231.json) · [Evidence](evidence/324-pr423-attribution-8262889618-20261231.json)
 
 Next action is review PR423 at its exact head while retaining the source separation, R5, Veil and all older numbered findings.
+
+
+## Stage 325 · PR365 checker verification 8263032534 and PR423 update · 31 December 2026 UTC
+
+Processed the Udi-authored checker verification [8263032534](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8263032534). It reports 225 old-protocol trials reproduced and identifies a liveness-checker omission. At public GLP pin `9aed10e7c08ca3b04951eca72a27e86ecc5368fc`, the final free-act loop in `cvgi_run.py` excludes an act whenever any participant is stopped. A constructed Tell state shows that this skips a free act whose stopped participant is not a voter. Removing the extra filter restored 15 skipped Tell checks in 90 off/stop trials with byte-identical traces. Public source inspection confirmed the cited condition. This is recorded under existing liveness work and does not create a duplicate finding.
+
+The response attributes Python 3.12.14 reproduction of 27 input lines, 180 ordinary passes, 42/45 planted-fault detections, a Coins counter diagnostic, 7/7 simulated-phone checks and a newer Lean comparison. These were not executed by the auditor in this run. R5 remains open, the Veil failure remains undiagnosed and the proposed Rest (2) proof remains a proposal.
+
+The report is appended to [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423), now at `7c27a7bc1bdb031ac2c62f56c516171b8e1c5615`. [Stage](stages/325-pr365-checker-8263032534-20261231.json) · [Evidence](evidence/325-pr365-checker-8263032534-20261231.json)
+
+Next action is review PR423 at its new exact head, retain the Python and public-source pins, correct checker and counter diagnostics in project source and obtain new-rule Lean and Veil evidence.
