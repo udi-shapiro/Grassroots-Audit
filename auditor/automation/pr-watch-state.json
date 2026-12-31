@@ -1,19 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T17:17:17.000Z",
-  "active_run": {
-    "event_id": "64ef8238-053e-11f2-99e1-7b2fd6a6f235",
-    "delivery_id": "64ef8238-053e-11f2-99e1-7b2fd6a6f235",
-    "event_type": "pull_request",
-    "action": "opened",
-    "pr_number": 419,
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
-    "started_at": "2026-12-31T17:20:05Z",
-    "purpose": "record PR419 CSSN correction review"
-  },
+  "updated_at": "2026-12-31T17:20:30.000Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -48,7 +37,7 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 417,
+  "publication_pr": 419,
   "publication_merge_sha": null,
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
@@ -12336,6 +12325,21 @@
       "own_comment_ids": [
         8260671122
       ]
+    },
+    {
+      "number": 419,
+      "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "updated_at": "2026-12-31T17:19:52Z",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_cursor": null,
+      "latest_comment_updated_at": null,
+      "observed_at": "2026-12-31T17:20:05Z",
+      "evidence": "auditor/evidence/316-cssn-419-20261231.json",
+      "own_publication": true,
+      "notes": "Audit publication opened for PR417 correction review. Pending eligible independent review."
     }
   ],
   "source_observed_after_tests": {
@@ -53888,6 +53892,46 @@
       "own_merge": false,
       "outcome": "Own report correction verified. No duplicate publication or reply.",
       "evidence": "auditor/evidence/315-cssn-418-20261231.json"
+    },
+    {
+      "event_id": "64ef8238-053e-11f2-99e1-7b2fd6a6f235",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "64ef8238-053e-11f2-99e1-7b2fd6a6f235",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": 419,
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T17:20:30.000Z",
+      "stage": 316,
+      "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T17:19:52Z",
+        "observed_at": "2026-12-31T17:20:05Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Recorded the new CSSN correction review publication. It corrects the earlier full-schemas statement and opens CSSN-375-G2. No finding closed and no duplicate reply.",
+      "evidence": "auditor/evidence/316-cssn-419-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -56775,17 +56819,24 @@
       "head_sha": "9f1f0144bbb06492ad995600c9028320df51f40c",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 0,
-      "comment_ids": [],
-      "comment_versions": [],
+      "comments": 1,
+      "comment_ids": [
+        8260765862
+      ],
+      "comment_versions": [
+        {
+          "id": 8260765862,
+          "updated_at": "2026-12-31T17:20:19Z"
+        }
+      ],
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_comment_updated_at": null,
-      "latest_item_at": "2026-12-31T17:15:49Z",
-      "observed_at": "2026-12-31T17:17:17.000Z"
+      "latest_comment_updated_at": "2026-12-31T17:20:19Z",
+      "latest_item_at": "2026-12-31T17:20:19Z",
+      "observed_at": "2026-12-31T17:20:30Z"
     },
     "418": {
       "head_sha": "a14cfa11f011eedb7fe7bdabe44a648288b4bf03",
@@ -56809,27 +56860,42 @@
       "latest_comment_updated_at": "2026-12-31T17:16:04Z",
       "latest_item_at": "2026-12-31T17:16:04Z",
       "observed_at": "2026-12-31T17:17:17.000Z"
+    },
+    "419": {
+      "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_item_at": "2026-12-31T17:19:52Z",
+      "observed_at": "2026-12-31T17:20:05Z"
     }
   },
-  "publication_head": "9f1f0144bbb06492ad995600c9028320df51f40c",
-  "latest_publication_pr": 417,
-  "latest_publication_head": "9f1f0144bbb06492ad995600c9028320df51f40c",
-  "evidence_latest": "auditor/evidence/315-cssn-418-20261231.json",
-  "next_work": "Check the PR418 correction and exact current Make ward guardian schema against the Children:6 restriction. Review PR417 at 9f1f0144bbb06492ad995600c9028320df51f40c before expected-head merge. Obtain matched public text, generated term, scene and app checks. Keep P1 partial, L1/G1 open. Continue the existing PR416 and core verification queues (six answers present).",
+  "publication_head": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+  "latest_publication_pr": 419,
+  "latest_publication_head": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+  "evidence_latest": "auditor/evidence/316-cssn-419-20261231.json",
+  "next_work": "Review PR419 at cf5c202ca9ef3f892c808a245210ee46cdc41f16 before expected-head merge. Require an eligible independent review, retain CSSN-375-G2 unless a public explanation or regeneration resolves the discrepancy, and obtain retained scene/compiler checks. Keep CSSN-375-P1 partial and CSSN-375-L1/G1 open.",
   "last_run_release": {
-    "event_id": "e513775a-053c-11f2-833c-60f362960d73",
-    "released_at": "2026-12-31T17:17:17.000Z",
-    "outcome": "The public expanded contract retains Make ward guardian. The local schema restricts it as Make child guardian. Neither name appears in the expanded schemas or generated term. Only the app and compiler snapshots name 0e081a4 among the two pairs in dispute. PR417 corrected. PR418 awaits correction. No finding closed."
+    "event_id": "64ef8238-053e-11f2-99e1-7b2fd6a6f235",
+    "released_at": "2026-12-31T17:20:30.000Z",
+    "outcome": "Recorded PR419 as an open audit publication. Public source inspection confirms the contract/prose versus generated artifact discrepancy and opens CSSN-375-G2. No finding closed."
   },
-  "latest_stage": 315,
-  "pending_publication_pr": 417,
-  "pending_publication_head": "9f1f0144bbb06492ad995600c9028320df51f40c",
+  "latest_stage": 316,
+  "pending_publication_pr": 419,
+  "pending_publication_head": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
-    "pr": 417,
-    "head_sha": "9f1f0144bbb06492ad995600c9028320df51f40c",
+    "pr": 419,
+    "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
     "reason": "No eligible independent review recorded",
-    "required_next_action": "Review current head before expected-head merge"
+    "required_next_action": "Review current PR419 head before expected-head merge"
   },
   "status_table_regenerated": {
     "script": "bin/status.py",
@@ -56921,6 +56987,13 @@
       "status": "open_pending_review",
       "updated_at": "2026-12-31T17:17:17.000Z",
       "evidence": "auditor/evidence/315-cssn-418-20261231.json"
+    },
+    {
+      "pr": 419,
+      "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+      "status": "open_pending_review",
+      "updated_at": "2026-12-31T17:20:30.000Z",
+      "evidence": "auditor/evidence/316-cssn-419-20261231.json"
     }
   ]
 }
