@@ -1,0 +1,53 @@
+{
+  "stage": 293,
+  "project": "IVMAT",
+  "event": {
+    "delivery_id": "6680cb5a-04eb-11f2-9c30-0ee6ae5f00ec",
+    "action": "created",
+    "pull_request": 365,
+    "comment_id": 8247568603,
+    "actor": "udi-shapiro",
+    "author": "eshapiro2",
+    "pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c"
+  },
+  "date": "2026-12-31",
+  "source_boundary": "Public EShapiro2/GLP repository and papers branch only",
+  "source_pins": {
+    "glp_public": "e2b710fc523fa69eb6940651193234cd5132e4cb",
+    "steps": "7ef016ffab62fc6bb170f3ce4b05b141155a4c06",
+    "gcsas": "464da159719b9e79927ad5a328b494827aed11bd",
+    "syntax": "d2b814a7736d31c189e934c15785cf642f34ed43",
+    "correction": "260752d5ffab7ade0cd472a8d08b571a4d05d145",
+    "generated_tree_claim": "a389c7b6f21db102782e999367366b7a38f98c52",
+    "archive_claim": "79926538",
+    "suite_claim": "8cde1e6"
+  },
+  "response_summary": {
+    "coverage": "All 57 acts are reported across two judgment policies. 27 random and village/scene runs cover 54 of 57 numbered Digital Children acts, with five rare-act runs supplying entries for 27, 47 and 53.",
+    "mapping": "1,336 distinct archived rule/index pairs matched to rule names, accounting for implied undertaking/header placement.",
+    "implications": 6179,
+    "steps": 58533,
+    "sweep": "104 rows, 94 zero and 10 nonzero exits",
+    "suite": "10,495 passed and 394 failed, as attributed analysis"
+  },
+  "independent_observations": [
+    "Public steps.sh explicitly changes judges_end for children_acts and exports JUDGES=1 before cvgi_steps.py.",
+    "Public gcsas.py contains the 103-contract generation/check procedure.",
+    "Public syntax.py contains the syntax diagnostics."
+  ],
+  "executed_checks": [],
+  "verdict": {
+    "paper": "open_at_authorized_public_source_scope",
+    "code_runs": "partial",
+    "phrase_order": "withdrawn_at_attributed_analysis_source_generation_scope_execution_pending",
+    "existing_finding_independently_closed": false
+  },
+  "publication": {
+    "pr": 396,
+    "branch": "audit-stage291-pr365-ivmat-20261230",
+    "prior_head": "3315b815b94e985452f32635dc5d5e51bc484bfb",
+    "review_commit": "9199b5b80c3d18e00a9eaa0097b4df9cbe34e4e0",
+    "report_commit": "e95eeae48b38406df5b05eb3200b3a8f1c02e495"
+  },
+  "next_action": "Execute the pinned public GLP checks on a Dart-capable host, retain logs, and obtain a permitted public IVMAT/formal correspondence package if published."
+}
