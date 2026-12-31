@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T16:09:00.561Z",
-  "active_run": {
-    "event_id": "7ed04b7c-0531-11f2-892e-0b8540ac7e43",
-    "delivery_ids": [
-      "7ed04b7c-0531-11f2-892e-0b8540ac7e43"
-    ],
-    "started_at": "2026-12-31T16:09:00.561Z",
-    "expires_at": "2026-12-31T16:39:00.561Z",
-    "actor": "gpt-auditor",
-    "purpose": "Reconcile substantive PR411 review comment already represented by PR412"
-  },
+  "updated_at": "2026-12-31T16:11:10.467Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -11725,26 +11716,29 @@
       "head_sha": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2026-12-31T15:40:49Z",
+      "updated_at": "2026-12-31T15:47:33Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
-        "head_sha": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
-        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
-        "state": "open",
-        "comments": 0,
-        "comment_ids": [],
-        "comment_versions": [],
+        "comments": 1,
         "reviews": 0,
         "review_threads": 0,
+        "comment_ids": [
+          8258643112
+        ],
+        "comment_versions": [
+          {
+            "id": 8258643112,
+            "updated_at": "2026-12-31T15:47:33Z"
+          }
+        ],
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": null,
-        "latest_item_at": "2026-12-31T15:40:49Z",
-        "observed_at": "2026-12-31T15:44:10.823Z"
+        "latest_comment_updated_at": "2026-12-31T15:47:33Z",
+        "latest_item_at": "2026-12-31T15:47:33Z"
       },
-      "comment_cursor": null,
+      "comment_cursor": 8258643112,
       "review_cursor": null,
       "delivery_ids": [
         "8e120090-0530-11f2-92bc-dc837de05722"
@@ -11767,7 +11761,7 @@
           "cssn_tag": "c08f3ede7c29741339d18922d1cda1bd31832175"
         }
       },
-      "notes": "Main-based Childhood and suite publication. Opened event matched own head. Review pending.",
+      "notes": "Main-based Childhood and suite publication. Opened event matched own head. Review pending. Review comment 8258643112 is preserved by PR412; no duplicate reply.",
       "evidence": "auditor/evidence/309-childhood-and-recovery-20261231.json",
       "comments": 0,
       "comment_ids": [],
@@ -51487,6 +51481,51 @@
         "observed_at": "2026-12-31T15:58:57.576Z"
       },
       "evidence": "auditor/evidence/310-childhood-review-pr412-413-20261231.json"
+    },
+    {
+      "event_id": "7ed04b7c-0531-11f2-892e-0b8540ac7e43",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "eshapiro2",
+        "comment_id": 8258643112,
+        "delivery_id": "7ed04b7c-0531-11f2-892e-0b8540ac7e43",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "411",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "received_at_utc": "2026-12-31T16:08:00Z",
+      "processed_at": "2026-12-31T16:11:10.467Z",
+      "stage": 310,
+      "head_sha": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
+      "comment_id": 8258643112,
+      "discussion_version": {
+        "comments": 1,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [
+          8258643112
+        ],
+        "comment_versions": [
+          {
+            "id": 8258643112,
+            "updated_at": "2026-12-31T15:47:33Z"
+          }
+        ],
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-31T15:47:33Z",
+        "latest_item_at": "2026-12-31T15:47:33Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "The review is already preserved in PR412 at the same reviewed head. Recorded without a duplicate reply.",
+      "evidence": "auditor/evidence/310-childhood-review-pr412-413-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -51524,7 +51563,7 @@
     "glp_runtime": "6ce651adf4acf81edf1955b7ef9439afe6fdf69",
     "workflow": "c445167cb78e177b0c39fbfab5a49a50073a33c9",
     "cssn_tag": "c08f3ede7c29741339d18922d1cda1bd31832175",
-    "observed_at": "2026-12-31T16:05:11.216Z",
+    "observed_at": "2026-12-31T16:11:10.467Z",
     "publication_pr": 411,
     "publication_head": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
     "review_prs": [
@@ -51534,7 +51573,8 @@
       {
         "number": 413
       }
-    ]
+    ],
+    "pr411_head": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71"
   },
   "discussion_versions": {
     "27": {
@@ -54287,9 +54327,9 @@
   "evidence_latest": "auditor/evidence/310-childhood-review-pr412-413-20261231.json",
   "next_work": "Obtain eligible reviews for PR411, PR412 and PR413. Preserve the separate Childhood review histories. Request the exact 8–9 source-to-generated map, committed consent probe and offline/reconnect trace. Reproduce the tagged CSSN first-day run with compatible platform and printer. Keep formal and private-paper claims attributed. No original finding was closed.",
   "last_run_release": {
-    "event_id": "50d4d596-052f-11f2-8d91-e54cc4650a67",
-    "released_at": "2026-12-31T16:05:11.216Z",
-    "outcome": "PR410 comment 8258236765 matched the recorded discussion version. No reply or publication action; lease released."
+    "event_id": "7ed04b7c-0531-11f2-892e-0b8540ac7e43",
+    "released_at": "2026-12-31T16:11:10.467Z",
+    "outcome": "PR411 comment 8258643112 is preserved by PR412 at the same head. No duplicate reply; lease released."
   },
   "latest_stage": 310,
   "pending_publication_pr": 411,
