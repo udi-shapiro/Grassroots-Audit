@@ -1,0 +1,54 @@
+{
+  "stage": 298,
+  "project": "GLP / GLP-ICLP implementation",
+  "processed_pr": 368,
+  "processed_comment_id": 8247493202,
+  "processed_events": [
+    "ddb1a2b8-04ea-11f2-9633-fa0aed63bfac",
+    "4b11e926-04f0-11f2-92fd-c15ddee493ee",
+    "2dc156c8-04ef-11f2-8c5c-48452bf0eb7a"
+  ],
+  "processed_at": "2026-12-31T08:06:00Z",
+  "source_boundary": "public EShapiro2/GLP and its papers branch only",
+  "source_pins": {
+    "audit_pr368_head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+    "glp_public_code": "2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa",
+    "runner_blob": "3c7ce7e77517261cab11affb96bf66993b08fa8e",
+    "body_kernels_blob": "37dd0e60a30f187b3098a9c50e144535bc16374",
+    "glp_public_papers_branch": "05ee948922907de456ac7c4114ebfc4967a97f16",
+    "glp_spec_blob": "ed1ece74bbf5810bd9dd0c2efd7e67a650ca92ac",
+    "audit_pr398_head_before": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+    "audit_pr401_head": "d01514fba872711613dcf7c732894b30020e02e2"
+  },
+  "project_response": "The dated response claims Finding 1 closed for the GLP paper, leaves TGLP and implementation papers unverified, identifies a positive fractional-delay bug in wait, gives a partial Lean assessment, and reports a successful GitHub Lean run. It also reports a 73-signature comparison and no local Dart/Lean execution.",
+  "independent_inspection": {
+    "term_reader": "Stage294 already inspected termOfText and its wrapper defect at the same public pin.",
+    "wait_guard": "runner.dart at the public pin uses duration.toInt() for positive wait and timestamp.ceil() for wait_until. A positive fractional relative wait can therefore arm at the current integer clock.",
+    "tests": "The requested time_guards_test.dart path was not present at this exact public commit, so no focused fractional-delay test was inspected.",
+    "paper": "The GLP papers branch pin was inspected as recorded. The exact GLP-ICLP manuscript cited in the response is not available in the authorized public boundary.",
+    "executed_checks": []
+  },
+  "findings": {
+    "31": "The response preserves the attributed paper-level closure for GLP only. TGLP and implementation-paper verification remain open.",
+    "new-time-guard": "Open source finding. wait(Duration) truncates positive fractional durations with toInt(), while wait_until uses ceil(). Add a controlled-clock test for wait(0.5) and positive fractional delays, then rerun.",
+    "guard-runtime": "Remains open. Reported failures and missing request_cands groundness guard were not rerun by the audit."
+  },
+  "publication": {
+    "pr": 398,
+    "branch": "audit-stage294-pr368-glp-20261231",
+    "head_before": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+    "files_to_add": [
+      "papers/.review-files/2026-12-31-glp-368-response-8247493202/review.md",
+      "papers/GLP-Spec.pdf.md"
+    ],
+    "status": "open_pending_review"
+  },
+  "pr401": {
+    "head": "d01514fba872711613dcf7c732894b30020e02e2",
+    "state": "open",
+    "mergeable": true,
+    "reviews": 0,
+    "disposition": "Independent Childhood publication inspected and left open pending review. Do not merge without review."
+  },
+  "outcome": "Preserve response 8247493202 in the GLP-Spec report and update PR398. Record PR401 as an open publication pending review. The duplicate PR399 opening event was already recorded at the same head and was skipped."
+}
