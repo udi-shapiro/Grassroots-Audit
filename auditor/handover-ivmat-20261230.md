@@ -25,3 +25,12 @@ PR365 comment 8231681558 reports a correspondence re-review at live head `9a82f9
 Publication PR391 is open from a main-based branch at head `05d14557f61beb5897d7ad6daa9481557f6c478e`; its diff contains only the VMAT report update and review note. [Evidence](evidence/287-ivmat-365-rereview-20261230.json) · [Stage](stages/287-ivmat-365-rereview-20261230.json) · [PR391](https://github.com/udi-shapiro/Grassroots-Audit/pull/391)
 
 Next action is a public-source-compatible answer or reproduction for the four correspondence concerns, followed by execution of the pinned GLP checks on a Dart-capable host.
+
+
+## Stage 292 · 31 December 2026
+
+Processed PR365 comment 8247452860 at head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The response reports closure of seven paper points and new project run totals. Under the authorized public-source boundary, the exact IVMAT paper and Lean correspondence remain unavailable, so the paper verdict stays open. Public GLP source at `e2b710fc5` and correction comparison `94c8fa299`→`260752d5` were inspected. The persistent multiway merge, delayed-message fairness test, receiver-directed delivery, sender-bearing wires, request-numbered refusal paths, late-no test and updated step checker are present. No Dart, GLP, app, step, contract, full-suite or Lean command ran. Code and runs remain partial, and no existing finding was independently closed.
+
+Publication PR396 was updated on its existing main-based branch to include the new report section and review note. Its current publication head is `3315b815b94e985452f32635dc5d5e51bc484bfb`, open pending review. [Stage](stages/292-ivmat-365-response-20261231.json) · [Evidence](evidence/292-ivmat-365-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
+
+Next action is to run the pinned public GLP checks on a Dart-capable host and obtain a permitted public paper/correspondence package if one is published.
