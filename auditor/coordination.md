@@ -1674,3 +1674,10 @@ Processed PR368 comment 8251593511, PR404 at head `e0e66ccfcd80bfafac25465e688f1
 
 
 Publication note for Stage 303: PR406 is open at `99b8c2eb741707439ae581ea63733978f465f82b`. Its expected-head merge was rejected because no eligible independent review is recorded. The next action is an eligible review followed by an expected-head merge. No reply loop or source-app notification was created.
+
+
+## Stage 304 — 2026-12-31 — CSSN and Childhood response preservation
+
+Processed PR375 comment 8251954421 at merged head `454e2ee2f75bb2b5d66f7b763de2f57c3294c767`. The response preserves Childhood Finding #5/#353 and CSSN T25. Public GLP sources at `24306d5e68e72865c6ee30fa68dfec720a46abe3` and browser commit `8ce82c15af030e2c00511c0bf909347741d88e42` were inspected. Public browser workflow runs 52949489006 and 52949489035 succeeded. Private paper, Children, Lean and submitted command outputs remain unverified. Publication PR407 is open at `6836587c461a0c358f350038c12387d3de76307f`; no local command or source-app reply was made.
+
+[Stage](stages/304-cssn-375-response-20261231.json) · [Evidence](evidence/304-cssn-375-response-20261231.json) · [PR407](https://github.com/udi-shapiro/Grassroots-Audit/pull/407)
