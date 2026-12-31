@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T15:57:28.982Z",
-  "active_run": {
-    "event_id": "dc369c4a-0530-11f2-9709-4bf99c383650",
-    "delivery_ids": [
-      "dc369c4a-0530-11f2-9709-4bf99c383650"
-    ],
-    "started_at": "2026-12-31T15:57:28.982Z",
-    "expires_at": "2026-12-31T16:27:28.982Z",
-    "actor": "gpt-auditor",
-    "purpose": "Reconcile PR410 prior comment and observed follow-up 8258723257"
-  },
+  "updated_at": "2026-12-31T15:58:57.576Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -11639,21 +11630,18 @@
     },
     {
       "number": 410,
-      "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
-      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2026-12-31T15:43:00Z",
+      "updated_at": "2026-12-31T15:51:07Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
-        "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
-        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 3,
+        "comments": 4,
         "comment_ids": [
           8258236765,
           8258508196,
-          8258536784
+          8258536784,
+          8258723257
         ],
         "comment_versions": [
           {
@@ -11667,6 +11655,10 @@
           {
             "id": 8258536784,
             "updated_at": "2026-12-31T15:43:00Z"
+          },
+          {
+            "id": 8258723257,
+            "updated_at": "2026-12-31T15:51:07Z"
           }
         ],
         "reviews": 0,
@@ -11674,15 +11666,16 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-31T15:43:00Z",
-        "latest_item_at": "2026-12-31T15:43:00Z",
-        "observed_at": "2026-12-31T15:44:10.823Z"
+        "latest_comment_updated_at": "2026-12-31T15:51:07Z",
+        "latest_item_at": "2026-12-31T15:51:07Z",
+        "observed_at": "2026-12-31T15:58:57.576Z"
       },
-      "comment_cursor": 8258536784,
+      "comment_cursor": 8258723257,
       "review_cursor": null,
       "delivery_ids": [
         "335c5318-052f-11f2-8676-e7f50b6e8484",
-        "b072ffd6-0530-11f2-8648-5bdca26ab007"
+        "b072ffd6-0530-11f2-8648-5bdca26ab007",
+        "dc369c4a-0530-11f2-9709-4bf99c383650"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -11704,16 +11697,17 @@
           "cssn_tag": "c08f3ede7c29741339d18922d1cda1bd31832175"
         }
       },
-      "notes": "Request and clarification 8258236765 reviewed. Partial response 8258508196 and #411. Obtain public 8–9 mapping and an offline removal / reconnect trace. Independent suites and wider Lean coverage pending. Audit T14 follow-up 8258536784 identifies a forthcoming plain-language revision with unchanged contracts. Retain the contract check and await the next pin for replaced formal sections.",
+      "notes": "Request and clarification 8258236765 reviewed. Partial response 8258508196 and #411. Obtain public 8–9 mapping and an offline removal / reconnect trace. Independent suites and wider Lean coverage pending. Audit T14 follow-up 8258536784 identifies a forthcoming plain-language revision with unchanged contracts. Retain the contract check and await the next pin for replaced formal sections. Observed 8258723257 while reconciling the supplied duplicate; its scoped review is recorded in PR413.",
       "evidence": "auditor/evidence/309-childhood-and-recovery-20261231.json",
-      "comments": 3,
+      "comments": 4,
       "comment_ids": [
         8258236765,
         8258508196,
-        8258536784
+        8258536784,
+        8258723257
       ],
-      "latest_comment_updated_at": "2026-12-31T15:43:00Z",
-      "observed_at": "2026-12-31T15:44:10.823Z"
+      "latest_comment_updated_at": "2026-12-31T15:51:07Z",
+      "observed_at": "2026-12-31T15:58:57.576Z"
     },
     {
       "number": 411,
@@ -51204,6 +51198,108 @@
         "observed_at": "2026-12-31T15:54:39.740Z"
       },
       "evidence": "auditor/evidence/310-childhood-review-pr412-413-20261231.json"
+    },
+    {
+      "event_id": "dc369c4a-0530-11f2-9709-4bf99c383650",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 410,
+      "comment_id": 8258536784,
+      "processed_at": "2026-12-31T15:58:57.576Z",
+      "stage": 310,
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Comment 8258536784 was already recorded at the same head and comment version. Skipped without reply.",
+      "discussion_version": {
+        "state": "open",
+        "comments": 4,
+        "comment_ids": [
+          8258236765,
+          8258508196,
+          8258536784,
+          8258723257
+        ],
+        "comment_versions": [
+          {
+            "id": 8258236765,
+            "updated_at": "2026-12-31T15:31:56Z"
+          },
+          {
+            "id": 8258508196,
+            "updated_at": "2026-12-31T15:41:47Z"
+          },
+          {
+            "id": 8258536784,
+            "updated_at": "2026-12-31T15:43:00Z"
+          },
+          {
+            "id": 8258723257,
+            "updated_at": "2026-12-31T15:51:07Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-31T15:51:07Z",
+        "latest_item_at": "2026-12-31T15:51:07Z",
+        "observed_at": "2026-12-31T15:58:57.576Z"
+      },
+      "evidence": "auditor/evidence/310-childhood-review-pr412-413-20261231.json"
+    },
+    {
+      "event_id": "observed-issue-comment-410-8258723257",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 410,
+      "comment_id": 8258723257,
+      "processed_at": "2026-12-31T15:58:57.576Z",
+      "stage": 310,
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Observed new follow-up while reconciling the supplied event. Its scoped review is preserved in PR413; no additional reply was needed.",
+      "discussion_version": {
+        "state": "open",
+        "comments": 4,
+        "comment_ids": [
+          8258236765,
+          8258508196,
+          8258536784,
+          8258723257
+        ],
+        "comment_versions": [
+          {
+            "id": 8258236765,
+            "updated_at": "2026-12-31T15:31:56Z"
+          },
+          {
+            "id": 8258508196,
+            "updated_at": "2026-12-31T15:41:47Z"
+          },
+          {
+            "id": 8258536784,
+            "updated_at": "2026-12-31T15:43:00Z"
+          },
+          {
+            "id": 8258723257,
+            "updated_at": "2026-12-31T15:51:07Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-31T15:51:07Z",
+        "latest_item_at": "2026-12-31T15:51:07Z",
+        "observed_at": "2026-12-31T15:58:57.576Z"
+      },
+      "evidence": "auditor/evidence/310-childhood-review-pr412-413-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -51241,7 +51337,7 @@
     "glp_runtime": "6ce651adf4acf81edf1955b7ef9439afe6fdf69",
     "workflow": "c445167cb78e177b0c39fbfab5a49a50073a33c9",
     "cssn_tag": "c08f3ede7c29741339d18922d1cda1bd31832175",
-    "observed_at": "2026-12-31T15:54:39.740Z",
+    "observed_at": "2026-12-31T15:58:57.576Z",
     "publication_pr": 411,
     "publication_head": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
     "review_prs": [
@@ -53904,14 +54000,13 @@
       "observed_at": "2026-12-31T15:44:10.823Z"
     },
     "410": {
-      "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
-      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 3,
+      "comments": 4,
       "comment_ids": [
         8258236765,
         8258508196,
-        8258536784
+        8258536784,
+        8258723257
       ],
       "comment_versions": [
         {
@@ -53925,6 +54020,10 @@
         {
           "id": 8258536784,
           "updated_at": "2026-12-31T15:43:00Z"
+        },
+        {
+          "id": 8258723257,
+          "updated_at": "2026-12-31T15:51:07Z"
         }
       ],
       "reviews": 0,
@@ -53932,9 +54031,9 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-31T15:43:00Z",
-      "latest_item_at": "2026-12-31T15:43:00Z",
-      "observed_at": "2026-12-31T15:44:10.823Z"
+      "latest_comment_updated_at": "2026-12-31T15:51:07Z",
+      "latest_item_at": "2026-12-31T15:51:07Z",
+      "observed_at": "2026-12-31T15:58:57.576Z"
     },
     "411": {
       "head_sha": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
@@ -54001,9 +54100,9 @@
   "evidence_latest": "auditor/evidence/310-childhood-review-pr412-413-20261231.json",
   "next_work": "Obtain eligible reviews for PR411, PR412 and PR413. Preserve the separate Childhood review histories. Request the exact 8–9 source-to-generated map, committed consent probe and offline/reconnect trace. Reproduce the tagged CSSN first-day run with compatible platform and printer. Keep formal and private-paper claims attributed. No original finding was closed.",
   "last_run_release": {
-    "event_id": "6fe8fae6-0531-11f2-9f5b-09677e50c8c4",
-    "released_at": "2026-12-31T15:54:39.740Z",
-    "outcome": "Reviewed PR412 and PR413 against public GLP pins. Added scoped verdicts to both discussions. No original finding closed. Lease released."
+    "event_id": "dc369c4a-0530-11f2-9709-4bf99c383650",
+    "released_at": "2026-12-31T15:58:57.576Z",
+    "outcome": "Supplied PR410 comment 8258536784 matched the recorded version. Observed 8258723257 is covered by PR413. No reply loop; lease released."
   },
   "latest_stage": 310,
   "pending_publication_pr": 411,
