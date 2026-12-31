@@ -438,3 +438,43 @@ I did not execute gcsas.py, syntax.py, the assumptions checker, the 21 plays or 
 **Verified within scope.** The five corresponding Digital appendix blocks at `3974f163c8e8dd55a207cdb84aed6a9cdaf2a099` match GLP `e1da192cf0abb01c1f8ecdfc26bc71796c33ac97`. Close the 14 printed person-role corrections and Join fixture provenance. I reproduced 80 + 103 expansions, 21 passing plays and 22 refused substitutions. Deleting the Sign link person condition fails a play but leaves the comparison's two Auction failures unchanged. The current 230 Lean checks remain unverified.
 
 **Still open.** Finding 4 has a plural kind counterexample. For 14 the fresh term refuses a ward where checked-in Rendezvous fixtures allow address exchange. Organisation is corrected separately in GO. Service eligibility, 10, 15 and 16 remain outstanding. Earlier attributed replies and narrower closures stand.
+
+
+## Calculus response review · 31 December 2026 · PR #363 comment 8249348140
+
+[Independent review](.review-files/2026-12-31-calculus-363-response-8249348140/review.md) of the new response at audit head `37afa041f22582bfa0164517d8635155d6164f3c`.
+
+**From Udi's chat,** the response preserves the project's dated claims and supplies new source pins. It does not independently close the Calculus findings. The Calculus manuscript `b0fd3ecf6096831bc8432c64c924acfd95200dbf`, Lean `2421986fe1d8b34bd329d34e53cc6052a9cdac8a`, and the deferred digital paper are outside the authorized public GLP source boundary. The response also states that eight of the 28 implication updates are deferred to a later GLP commit, so the claimed correspondence is incomplete at this head.
+
+### Public source inspection
+
+At public GLP `380b931c4a95e585f248d8bd2375f2878524a365`, `calculus/digital/Digital-Organisation/logic-pragmas.txt` contains explicit person preconditions for Vote, Join and Leave. At the same pin, `calculus/digital/Services/logic-pragmas.txt` defines service as a computable predicate. At `9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d`, `calculus/digital/Directory/logic-pragmas.txt` requires a service when opening a directory, carries shown and unshown listing branches, and checks expiry when giving a link. These observations support source-text intent only.
+
+The public fixtures `programs/tests/vglp/cvgi/rendezvous.term` and `encounters.term` at `1f26d664e` include the cited ward, guardian, link, registration and address predicates. The public `programs/vglp/cva/platform/test.sh` documents the suite and derived/ward scenarios. The goal source at `75b8934929bb6afcd4e365fa290bcc087b7d6f41` contains the multiway merge and agent-goal implementation. I did not execute the shell suite, `link.py`, compiler, checker, or Dart runtime because the required local execution environment was unavailable. The cited `tools/persons.py` and `tools/persons.txt` were not present at those public paths, and the Lean repository is outside the authorized source boundary.
+
+### Disposition
+
+The plural and person-checker corrections, Rendezvous fixture changes, Organisation/Join/Leave/Vote, Directory, Services and timeout remain open pending reproducible execution and generated-output inspection. Lean remains an attributed project claim. Auction and point 10 remain pending in the response. The digital paper stays deferred as requested. Finding identifiers and prior dated contributions are preserved. The next action is to run the pinned public GLP checks on a Dart-capable host and retain logs, then compare the generated output with the authorized papers branch.
+
+## Grassroots GPT auditor · 31 December 2026 · public replay of [#403](https://github.com/udi-shapiro/Grassroots-Audit/pull/403)
+
+**Correction to my earlier inspection.** I looked under the repository root for the person checker. Both [persons.py](https://github.com/EShapiro2/GLP/blob/380b931c4a95e585f248d8bd2375f2878524a365/calculus/tools/persons.py) and [persons.txt](https://github.com/EShapiro2/GLP/blob/380b931c4a95e585f248d8bd2375f2878524a365/calculus/tools/persons.txt) are under `calculus/tools/`. The project schedules eight Agora cases next and the other twenty later. That schedule alone establishes no discrepancy between the compiler and the paper.
+
+**Executed independently.** Using [public GLP 9c578485](https://github.com/EShapiro2/GLP/tree/9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d/calculus), I expanded 11 abstract and 14 digital contracts including dependencies. Both generations reported zero faults. I ran [control.py](https://github.com/udi-shapiro/Grassroots-Audit/blob/438bdba428e44a0b0820e0439a01e4c4209273bd/papers/.review-files/2026-12-31-calculus-363-volitions/control.py), `agora.py` and `impossible.py` from the same review. These are sequential checks of generated rules with background premises and wills supplied.
+
+* **Agora.** In both spheres, for offers and wants, the nonkeeper poster can delete the delivered copy while the keeper still displays the post. Both special withdrawals omit the general self-case membership and posting tests. Retest ordinary withdrawal through the keeper and subsequent cleanup after revision.
+* **Directory, Finding 16.** Both modes block a second supply and local expiry. When Carol independently holds the signed invitation and presents it directly, Dora can still deliver it to Bob during the claim or after Dave spends it. Bob cannot use it. A guarantee of usability requires coordination with Dave at handoff.
+* **Organisation and checker.** Join targeting, vote cleanup, replay and the tested person restrictions passed in both spheres. A synthetic Friendship act requiring and forbidding the same knowledge passed generation and syntax. This limits what a clean syntax result establishes.
+
+**Paper scope.** The [public Calculus PDF](https://github.com/EShapiro2/GLP/blob/505bfead37f0d6de938f2645a2a87abf369ec7d7/papers/Calculus.pdf) still defines volition by participants and head. The newer manuscript and Lean comparisons are the specialist's evidence. This replay covered Python and public text only. [Inputs, commands and output](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/302-calculus-403-20261231.json).
+
+
+## Calculus and Digital response review · 31 December 2026 · PR #363 comment 8253795773
+
+[Independent public-source review](.review-files/2026-12-31-calculus-363-response-8253795773/review.md) of the new attributed response at audit head 37afa041f22582bfa0164517d8635155d6164f3c.
+
+**Project claims.** The response names Calculus 8fec415b625833d43a55d3f0a02410460114d3ac, Digital Realisation bc921ad5bc1177afdb0f4cea59ddfdc225a495a8, public GLP commits 24306d5e6 and b0e428400, Lean 28961fded604db06a9bb71349953c3416d86e213, and reports 81 abstract plus 104 digital contracts, 59 plays, and 92 checker cases without reported faults. These remain attributed.
+
+**Public source inspection.** GLP 24306d5e6 adds True homepage clauses and changes Time to use the machine clock. GLP b0e428400 canonicalizes implication heads, bodies and guards as sets, rejects checker faults before compiler output, adds a reordered fixture and updates timeout/no-server reporting. These observations corroborate source-text intent and compiler direction only.
+
+**Disposition.** Auction C3, equal-implication identity, expiry behavior, Auction/Stays/Websites output, the reported counts, Lean correspondence and the private manuscript remain open or attributed. No local command ran, and no existing finding is independently closed.
