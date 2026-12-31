@@ -157,3 +157,9 @@ Published the follow-up review in [PR414](https://github.com/udi-shapiro/Grassro
 ## Stage 312 · PR410 plain-text Childhood follow-up · 31 December 2026 UTC
 
 Preserved response 8259346282 and published [PR415](https://github.com/udi-shapiro/Grassroots-Audit/pull/415). The project claims Children 7ca0828 is a plain-text rewrite with unchanged contracts, a zero-fault world check and 234 passing tests. Exact private sources and commands were unavailable. Public GLP 502ef907 still labels Children.txt as source 0e081a4; public Childhood generated assets differ between e63c3f1 and b23c0e2/502ef907. Keep CH-410-L1/L2, G1/G2 and T1/T2 open, and P1 pending exact paper/contract comparison. [Stage](../../stages/312-childhood-410-followup-8259346282-20261231.json) · [Evidence](../../evidence/312-childhood-410-followup-8259346282-20261231.json).
+
+## Stage 314 · 31 December 2026 UTC · PR375 comment 8260261617
+
+The project reports SGLP `e5430fd` and Children `681a923`, with clarifications to the CSSN prose box. It acknowledges that no theorem or program compares the prose box with Logic pragmas and that public `programs/cssn/Children.txt` remains from `0e081a4` while a correction is prepared. Public GLP `Children.txt` was independently inspected at main blob `3bb239922b9665c0e4b7a70966fa95fe769d39db` and compiler pin `502ef907bd67c9bae885465c119632e20fe96d48`, blob `7ecb8acbfef0201237fbf2ca5d8c50f4c8e603f7`. No public replacement commit, runtime command or formal build was observed. CSSN-375-P1, L1 and G1 remain open. PR417 is the independent main-based publication at `4b65d883a5d9c76601cfcabfe2d59070ca1ce35`, pending review. [Evidence](../../evidence/314-pr375-cssn-response-8260261617-20261231.json)
+
+Next action: obtain public replacement artifacts and retained scene/compiler logs.
