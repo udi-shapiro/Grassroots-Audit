@@ -10,7 +10,7 @@ Audit head: `fcb0370195c255e2d14d5b7094c0e5523119b08b`
 
 Source pins: Children `707ebce569b93cdab1366a683572f31c0a13dd1a`, Calculus `568615b4ad0d224be47e68ca2c63593b654215d9`, Lean `70dd980913cbef11711c8636b441d919744537e3`, GLP `28c4c18450c2760ab16dc9b42c836ba48c3b486e`.
 
-**Conclusion.** The revised Childhood manuscript and Clause 2 are acceptable at paper level; C1–C3 are closed only at that level. C4, #230, G1, P1, R1–R3, #347/#348 and person status were not independently checked in PR399. Lean formalises Children and Child Browsing only, with no Childhood formalisation at the cited tree. The exact GLP tree contains base Children material but no Childhood contract or generated Childhood program. Full independent review: [2026-12-31 report](.review-files/2026-12-31-childhood-399/review.md).
+**Conclusion.** The revised Childhood manuscript and Clause 2 are acceptable at paper level; C1–C3 are closed only at that level. C4, #230, G1, P1, R1–R3, #347/#348 and person status were not independently checked in PR399. Lean formalises Children and Child Browsing only, with no Childhood formalisation at the cited tree. The exact GLP tree contains base Children material but no Childhood contract or generated Childhood program. Full independent review: [2026-12-31 report](.review-files/2026-12-31-childhood-399/review.md). [follow-up to response 8249367712](.review-files/2026-12-31-childhood-399/followup-8249367712.md).
 
 ## Childhood · verification of PR 354, 30 December 2026
 
