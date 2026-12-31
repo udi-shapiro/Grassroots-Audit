@@ -1617,3 +1617,14 @@ Correction to stages 295–296. Both PR 375 comments are reviews from Udi’s ch
 Review #400, #394 and #396. Compare the four class acts and seven added tests when public artifacts appear. Dart voter, scene and step replay pending. Retain the Stage 294 text reader checks.
 
 [Stage](stages/297-childhood-399-20261231.json) · [Evidence and checks](evidence/297-childhood-399-20261231.json)
+
+
+## Stage 298 · GLP PR368 response 8247493202 and PR401 review · 31 December 2026 UTC
+
+Processed PR368 comment [8247493202](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8247493202). The response attributes closure of GLP paper Finding 1 only. TGLP and implementation papers remain open. Public GLP runner commit `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa` independently shows relative `wait` using `duration.toInt()`, while `wait_until` uses `ceil()`. Positive fractional relative waits truncate, so a new time-guard finding remains open. The prior `termOfText` wrapper issue remains open. The reported guard/runtime failures were not rerun and no audit command ran.
+
+PR401 reviews merged PR399. The Childhood manuscript and Clause 2 are accepted at paper level, while Childhood formalisation and exact GLP implementation remain unverified. PR401 is open pending review. PR398 contains the Stage298 review/report update at head `c225fa54093a77eb721af7f65eaa63cf08140e21`, pending review. Duplicate PR399 opening was skipped at its recorded head. Self-generated PR398 synchronize events `990e572c-04f0-11f2-8cfb-7c3ef6a9b71d` and `a6a7686a-04f0-11f2-8170-38f93d81970f` were reconciled without a reply loop.
+
+[Stage](stages/298-glp-368-response-20261231.json) · [Evidence](evidence/298-glp-368-response-20261231.json) · [GLP handover](handover-glp-20261231.md)
+
+Next action is to correct positive fractional wait rounding, require `termOfText` to consume one ground term through end of input, add focused tests and rerun the guard/runtime and public suites on a Dart-capable host.
