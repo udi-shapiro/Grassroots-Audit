@@ -1,0 +1,43 @@
+{
+  "stage": 319,
+  "date": "2026-12-31",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "source_repository": "EShapiro2/GLP",
+  "trigger": {
+    "event_id": "8656094c-053e-11f2-8aaa-9c878d555149",
+    "delivery_id": "8656094c-053e-11f2-8aaa-9c878d555149",
+    "pr": 375,
+    "comment_id": 8260776629,
+    "actor": "EShapiro2",
+    "author": "eshapiro2"
+  },
+  "source_pins": {
+    "pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "private_sglp_revision": "a02ee4ca54e72712bea8369a737cf3e1be83a01b",
+    "public_glp_correction": "5c182138c7cc60198c61dc0a1dc8894430659559"
+  },
+  "response_summary": "The response claims a02ee4c is the revised SGLP main, names the omitted CSSN acts in Section 3.1, leaves L1 open, corrects G1, attributes 19 scene plays and 15 reruns, and says seven prose sentences remain for a later commit.",
+  "source_access": "Private SGLP was not inspected. Public GLP claims remain attributed unless independently checked.",
+  "disposition": "Preserve this dated project response. It is superseded by response 8260873823 at SGLP 78fc92e and by the Udi-authored follow-up publication PR421. No additional publication was created for the superseded response.",
+  "findings": {
+    "P1": "project claims corrected box omissions",
+    "G1": "project claims public source correction",
+    "L1": "open",
+    "G2": "later PR421 publication resolves/explains, pending allowed-source reconciliation",
+    "T1_T2": "attributed/open"
+  },
+  "checks": {
+    "executed": [],
+    "project_claims": [
+      "Calculated implication generation and scene/rerun results remain attributed"
+    ],
+    "source_inspection": [
+      "Comment body and later superseding response read"
+    ]
+  },
+  "next_work": [
+    "Retain both dated responses in history",
+    "Review PR421 at exact head",
+    "Keep L1 and T1/T2 open and reconcile G2 against allowed public sources"
+  ]
+}
