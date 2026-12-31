@@ -109,3 +109,10 @@ Next action: obtain readable public pins and retained Veil settings/trace, then 
 Udi's verdict requires revision before IVMAT sign-off. The abstract liveness sentence must be narrowed to free acts that stay ready and willed, with the exchange premise and reset notation made consistent. The completeness proof needs explicit proposer cleanup of stale consents. The 8/21 orphan enumeration, Veil results, 15/27 reproduced sets, 100 ordinary cases, 23/25 planted faults and 34,903-trial enumeration remain project-attributed claims only. The verdict also qualifies Lean theorem labels because the named pin predates Ask/Consent. Public GLP inspection was limited to the pins recorded in [Stage 321](../../stages/321-pr365-ivmat-verdict-8261648865-20261231.json), with no runtime or formal execution.
 
 The report publication is [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) at `27428118b2cf4d31bf77ad311aa8cf222f1f6cf7`. Keep all original IVMAT findings open or partial. Next action is to review the publication, obtain retained Veil settings and trace, and rerun focused checks on an eligible host.
+
+
+## Stage 322 · 31 December 2026 UTC · PR365 comment 8261825145
+
+The attributed response labels the paper corrections R1–R4 and confirms R5 remains open because Lean has not proved the new ask-before-proposal rules. The Veil fault remains unresolved. Public run 52996719888 was inspected through jobs 164092545827 and 164092545344. Their vGLP sections are partial with 5 failures at 1,638 and 1,639 checks. These are project-run logs, not auditor-executed checks. The response was appended to [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423), now at `ccf7b3c0e2aec74b37dcb081e9a3bcd676dd85d4`.
+
+Keep all original IVMAT findings open or partial. Next action is to review PR423, obtain a permitted public revision artifact, retain the Veil trace/settings, resolve the five public failures and obtain new-rule Lean proof.
