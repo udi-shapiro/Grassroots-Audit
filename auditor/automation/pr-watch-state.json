@@ -1,22 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T19:14:00Z",
-  "active_run": {
-    "event_id": "21ee553a-054e-11f2-82dc-da5ada21e907",
-    "delivery_ids": [
-      "21ee553a-054e-11f2-82dc-da5ada21e907"
-    ],
-    "event_type": "pull_request",
-    "action": "synchronize",
-    "pr_number": 423,
-    "comment_ids": [],
-    "actor_login": "udi-shapiro",
-    "author_login": "eshapiro2",
-    "head_sha": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
-    "started_at": "2026-12-31T19:14:30Z",
-    "purpose": "record own PR423 synchronization after Stage326 publication"
-  },
+  "updated_at": "2026-12-31T19:15:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12466,15 +12452,15 @@
     },
     {
       "number": 423,
-      "head_sha": "7c27a7bc1bdb031ac2c62f56c516171b8e1c5615",
+      "head_sha": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2026-12-31T19:06:38Z",
+      "updated_at": "2026-12-31T19:15:00Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "7c27a7bc1bdb031ac2c62f56c516171b8e1c5615",
+        "head_sha": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
         "comments": 1,
@@ -12494,22 +12480,24 @@
         "inline_versions": [],
         "latest_comment_updated_at": "2026-12-31T18:58:32Z",
         "latest_item_at": "2026-12-31T19:06:38Z",
-        "observed_at": "2026-12-31T19:16:00Z"
+        "observed_at": "2026-12-31T19:15:00Z"
       },
       "delivery_ids": [
         "d54c5a8c-0544-11f2-85d9-fdf3eb4bb052",
         "16dbd12a-0546-11f2-89e5-e2a763e671dc",
         "979d051c-054c-11f2-9be1-0e4d355a68db",
-        "4e5c371e-054d-11f2-8fa9-cc2cf35ed74e"
+        "4e5c371e-054d-11f2-8fa9-cc2cf35ed74e",
+        "21ee553a-054e-11f2-82dc-da5ada21e907"
       ],
       "own_publication": true,
       "own_merge": false,
-      "notes": "Own publication updated through Stage 323. Open pending review.",
+      "notes": "Own publication updated through Stage 326. Open pending review. Synchronization logged without reply loop.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
-        "pr_head": "27428118b2cf4d31bf77ad311aa8cf222f1f6cf7"
+        "pr_head": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
+        "publication_head": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0"
       },
-      "evidence": "auditor/evidence/321-pr365-ivmat-verdict-8261648865-20261231.json"
+      "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json"
     }
   ],
   "source_observed_after_tests": {
@@ -56465,6 +56453,31 @@
       "own_merge": false,
       "outcome": "Independent verdict confirms checker omission and paper/Lean mismatch. No original finding closed. PR423 updated without a reply loop.",
       "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json"
+    },
+    {
+      "event_id": "21ee553a-054e-11f2-82dc-da5ada21e907",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": null,
+        "delivery_id": "21ee553a-054e-11f2-82dc-da5ada21e907",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "423",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T19:15:00Z",
+      "stage": 326,
+      "head_sha": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
+      "comment_id": null,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own PR423 synchronization after Stage326 publication. Skipped reply and no-change comment.",
+      "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -59501,9 +59514,9 @@
   "evidence_latest": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json",
   "next_work": "Review PR423 at b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0. Retain the checker omission under existing liveness work, keep R5 and Veil open, and obtain new-rule Lean and Veil evidence.",
   "last_run_release": {
-    "event_id": "f9fae656-054d-11f2-821c-d5831b36e63d",
-    "released_at": "2026-12-31T19:14:00Z",
-    "outcome": "Recorded PR365 independent verdict 8263160993 and updated PR423 at Stage 326. Lease released."
+    "event_id": "21ee553a-054e-11f2-82dc-da5ada21e907",
+    "released_at": "2026-12-31T19:15:00Z",
+    "outcome": "Logged own PR423 synchronization at Stage 326 head. No reply loop. Lease released."
   },
   "latest_stage": 326,
   "pending_publication_pr": 423,
