@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T07:40:58.437Z",
-  "active_run": {
-    "run_id": "run-20261231-pr375-8247503600",
-    "started_at": "2026-12-31T07:45:00Z",
-    "event_ids": [
-      "f13d5408-04ea-11f2-9dc8-6932e80478fa",
-      "21cdf0aa-04eb-11f2-98f0-1d5099a8d920"
-    ],
-    "scope": "process PR375 comment 8247503600 and PR396 synchronize"
-  },
+  "updated_at": "2026-12-31T07:55:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9641,14 +9633,14 @@
       "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
       "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
       "state": "closed",
-      "updated_at": "2026-12-30T19:23:20Z",
+      "updated_at": "2026-12-31T07:30:19Z",
       "merged_at": "2026-12-30T15:19:18Z",
       "merge_commit_sha": "33fbd7cc4f203ec59487f095480b63812289a019",
       "discussion_version": {
         "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
         "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
         "state": "closed",
-        "comments": 15,
+        "comments": 17,
         "comment_ids": [
           8225631398,
           8225691430,
@@ -9664,7 +9656,9 @@
           8231561291,
           8232057335,
           8232621017,
-          8232791280
+          8232791280,
+          8247503600,
+          8247655848
         ],
         "comment_versions": [
           {
@@ -9721,23 +9715,31 @@
           },
           {
             "id": 8232621017,
-            "updated_at": "2026-12-30T19:45:37Z"
+            "updated_at": "2026-12-30T20:12:16Z"
           },
           {
             "id": 8232791280,
-            "updated_at": "2026-12-30T19:59:00Z"
+            "updated_at": "2026-12-30T19:52:26Z"
+          },
+          {
+            "id": 8247503600,
+            "updated_at": "2026-12-31T07:22:30Z"
+          },
+          {
+            "id": 8247655848,
+            "updated_at": "2026-12-31T07:30:19Z"
           }
         ],
-        "review_threads": 0,
         "reviews": 0,
         "review_ids": [],
         "review_versions": [],
+        "review_threads": 0,
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T19:59:00Z",
-        "latest_item_at": "2026-12-30T19:59:00Z",
-        "observed_at": "2026-12-30T20:00:00Z"
+        "latest_comment_updated_at": "2026-12-31T07:30:19Z",
+        "latest_item_at": "2026-12-31T07:30:19Z",
+        "observed_at": "2026-12-31T07:55:00Z"
       },
-      "comment_cursor": 8232791280,
+      "comment_cursor": 8247655848,
       "review_cursor": null,
       "delivery_ids": [
         "64247100-0463-11f2-9470-957d31b4f3e6",
@@ -9797,9 +9799,9 @@
           "publication": "93f84ee453ba3ed7cae7e9946075827e825fbcf9"
         }
       },
-      "notes": "Processed CSSN response 8232621017, published Stage 290 in PR394, and posted auditor verdict 8232791280.",
-      "evidence": "auditor/evidence/290-cssn-375-response-20261230.json",
-      "comments": 15,
+      "notes": "Processed CSSN responses 8247503600 and 8247655848. Project claims local closures for the specific #232 instantiation and revised #233 replay are preserved as attributed execution. No audit command ran.",
+      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json",
+      "comments": 17,
       "comment_ids": [
         8225631398,
         8225691430,
@@ -9815,9 +9817,11 @@
         8231561291,
         8232057335,
         8232621017,
-        8232791280
+        8232791280,
+        8247503600,
+        8247655848
       ],
-      "latest_comment_updated_at": "2026-12-30T19:59:00Z"
+      "latest_comment_updated_at": "2026-12-31T07:30:19Z"
     },
     {
       "number": 376,
@@ -10667,16 +10671,16 @@
     },
     {
       "number": 396,
-      "head_sha": "e95eeae48b38406df5b05eb3200b3a8f1c02e495",
+      "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
-      "updated_at": "2026-12-31T07:34:08.030Z",
+      "updated_at": "2026-12-31T07:49:34Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
-      "notes": "Stage293 publication update for PR365 response 8247568603; self-generated synchronize events reconciled at current publication head; open pending review.",
+      "notes": "Stage296 publication update for PR365 response 8247655848; self-generated synchronize events reconciled at current publication head; open pending review.",
       "discussion_version": {
-        "head_sha": "e95eeae48b38406df5b05eb3200b3a8f1c02e495",
+        "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
         "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
         "state": "open",
         "comments": 0,
@@ -10687,24 +10691,27 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T20:00:49Z",
-        "observed_at": "2026-12-31T07:34:08.030Z"
+        "latest_item_at": "2026-12-31T07:49:34Z",
+        "observed_at": "2026-12-31T07:55:00Z"
       },
       "delivery_ids": [
         "b6740970-048b-11f2-8ce3-51a1ef4a2fe3",
         "2df21000-04eb-11f2-8ad4-6bbe258fffe2",
         "375518d0-04ec-11f2-87e6-93622f6c9878",
-        "45c3edec-04ec-11f2-82a0-70397a727d2f"
+        "45c3edec-04ec-11f2-82a0-70397a727d2f",
+        "21cdf0aa-04eb-11f2-98f0-1d5099a8d920",
+        "4bc49de8-04ee-11f2-8656-26eb8a461b44",
+        "6819781a-04ee-11f2-8918-a085695ed83d"
       ],
       "own_publication": true,
       "own_merge": false,
       "source_pins": {
         "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
-        "pr_head": "b9d6d4417ba195fdc6105736dbf09176de23a3d2",
-        "publication_head": "e95eeae48b38406df5b05eb3200b3a8f1c02e495",
+        "pr_head": "3bcd74287f874c304548cf49b26f67be02fe5182",
+        "publication_head": "3bcd74287f874c304548cf49b26f67be02fe5182",
         "previous_publication_head": "3315b815b94e985452f32635dc5d5e51bc484bfb"
       },
-      "evidence": "auditor/evidence/293-ivmat-365-response-20261231.json"
+      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json"
     },
     {
       "number": 395,
@@ -45881,6 +45888,91 @@
       "outcome": "Reconciled self-generated PR398 opening event at recorded publication head. No reply or additional publication action.",
       "evidence": "auditor/evidence/294-glp-368-response-20261231.json",
       "delivery_id": "3b753250-04ed-11f2-9d2d-19b3e7938b26"
+    },
+    {
+      "processed_at": "2026-12-31T07:55:00Z",
+      "event_id": "f13d5408-04ea-11f2-9dc8-6932e80478fa",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 375,
+      "comment_id": 8247503600,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "stage": 295,
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Processed and preserved the dated response. Project claims specific #232 and #233 closures, but no audit command ran.",
+      "evidence": "auditor/evidence/295-cssn-375-response-20261231.json",
+      "delivery_id": "f13d5408-04ea-11f2-9dc8-6932e80478fa"
+    },
+    {
+      "processed_at": "2026-12-31T07:55:00Z",
+      "event_id": "connector-observed-8247655848",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 375,
+      "comment_id": 8247655848,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "stage": 296,
+      "own_publication": false,
+      "own_merge": false,
+      "observed_via": "github_fetch_pr_comments after supplied event",
+      "outcome": "Processed newer discussion reply. Preserved project-claimed #232/#233 closures as attributed execution; no audit command ran.",
+      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json"
+    },
+    {
+      "processed_at": "2026-12-31T07:55:00Z",
+      "event_id": "21cdf0aa-04eb-11f2-98f0-1d5099a8d920",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 396,
+      "comment_id": null,
+      "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
+      "stage": 296,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated PR396 synchronize event at the publication head. No reply or additional publication action.",
+      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "delivery_id": "21cdf0aa-04eb-11f2-98f0-1d5099a8d920"
+    },
+    {
+      "processed_at": "2026-12-31T07:55:00Z",
+      "event_id": "4bc49de8-04ee-11f2-8656-26eb8a461b44",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 396,
+      "comment_id": null,
+      "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
+      "stage": 296,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated PR396 synchronize event after Stage295/296 publication updates. No reply or additional publication action.",
+      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "delivery_id": "4bc49de8-04ee-11f2-8656-26eb8a461b44"
+    },
+    {
+      "processed_at": "2026-12-31T07:55:00Z",
+      "event_id": "6819781a-04ee-11f2-8918-a085695ed83d",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 396,
+      "comment_id": null,
+      "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
+      "stage": 296,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Reconciled self-generated PR396 synchronize event after Stage296 publication update. No reply or additional publication action.",
+      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "delivery_id": "6819781a-04ee-11f2-8918-a085695ed83d"
     }
   ],
   "source_observed_after_event": {
@@ -48234,15 +48326,15 @@
   "publication_head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
   "latest_publication_pr": 398,
   "latest_publication_head": "25849347474d87b10f320d0a92afb1ff9baf17d1",
-  "evidence_latest": "auditor/evidence/294-glp-368-response-20261231.json",
-  "next_work": "Review PR398. Correct termOfText to require one ground term through end of input, add focused tests, refresh generated platforms and rerun the focused failures and full public suite on a Dart-capable host.",
+  "evidence_latest": "auditor/evidence/296-cssn-375-response-20261231.json",
+  "next_work": "Review PR396. The project claims specific closures for CSSN #232 and #233, but no audit commands ran. Rerun the public voter, scene and step checks on a Dart-capable host, retain exact logs and source pins, and keep general compiler/model correspondence and #234 open.",
   "last_run_release": {
-    "event_id": "3b753250-04ed-11f2-9d2d-19b3e7938b26",
-    "released_at": "2026-12-31T07:40:58.437Z",
-    "stage": 294,
-    "outcome": "Processed PR368 response 8247608903, published PR398 with the new text-reader defect, reconciled self-generated PR398 opening event, and released the lease."
+    "event_id": "f13d5408-04ea-11f2-9dc8-6932e80478fa",
+    "released_at": "2026-12-31T07:55:00Z",
+    "stage": 296,
+    "outcome": "Processed PR375 responses 8247503600 and 8247655848, updated PR396, reconciled self-generated PR396 synchronizations, and released the lease."
   },
-  "latest_stage": 294,
+  "latest_stage": 296,
   "pending_publication_pr": 398,
   "pending_publication_head": "25849347474d87b10f320d0a92afb1ff9baf17d1",
   "pending_publication_status": "open_pending_review"
