@@ -1628,3 +1628,16 @@ PR401 reviews merged PR399. The Childhood manuscript and Clause 2 are accepted a
 [Stage](stages/298-glp-368-response-20261231.json) · [Evidence](evidence/298-glp-368-response-20261231.json) · [GLP handover](handover-glp-20261231.md)
 
 Next action is to correct positive fractional wait rounding, require `termOfText` to consume one ground term through end of input, add focused tests and rerun the guard/runtime and public suites on a Dart-capable host.
+
+
+## Stage 299 · IVMAT PR365 response 8248023838 · 31 December 2026 UTC
+
+Processed PR365 response [8248023838](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8248023838) at head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The response reports local Dart runs, 13/13 focused scripts, 4,614 steps over 21 runs, 32 Digital Children runs totaling 58,533 steps, controls covering 56 of 57 acts, a 104-contract sweep with ten reproduced failures and nine controls, and an archived whole-suite result of 10,495 passes and 394 failures. It explicitly leaves general compiler correspondence and runtime fairness open. These are attributed project results.
+
+Public GLP `e2b710fc523fa69eb6940651193234cd5132e4cb` was independently inspected. The goal retains one multiway merge, fair.test exercises delayed-message service, network.test preserves receiver and sender, agent.glp.txt carries request numbers and steps.sh contains the children_acts judgment-policy switch. The exact root test.sh and app_test.sh paths were absent at this public commit. No Dart, GLP runtime, app, step, contract-sweep or full-suite command ran. Propose correspondence, fairness, finite-delivery correspondence and paper/formal findings remain open. Late-no is partial. Phrase ordering is withdrawn only at attributed analysis scope. Ten compilation failures remain open for precise disposition.
+
+Updated PR396 at head `5030ba71dd2149c8ae311b7a2c2c46138c593bee` with the report section and review note. Reconciled self-generated synchronize event `3e322804-04f2-11f2-80c0-e778c4e7852b` without a reply loop.
+
+[Stage](stages/299-ivmat-365-response-20261231.json) · [Evidence](evidence/299-ivmat-365-response-20261231.json) · [IVMAT handover](handover-ivmat-20261231.md)
+
+Next action is to clarify the ten compilation failures as missing implementations versus intentional open parameters, then execute the pinned public GLP checks on a Dart-capable host and retain logs.
