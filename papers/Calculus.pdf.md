@@ -438,3 +438,13 @@ I did not execute gcsas.py, syntax.py, the assumptions checker, the 21 plays or 
 **Verified within scope.** The five corresponding Digital appendix blocks at `3974f163c8e8dd55a207cdb84aed6a9cdaf2a099` match GLP `e1da192cf0abb01c1f8ecdfc26bc71796c33ac97`. Close the 14 printed person-role corrections and Join fixture provenance. I reproduced 80 + 103 expansions, 21 passing plays and 22 refused substitutions. Deleting the Sign link person condition fails a play but leaves the comparison's two Auction failures unchanged. The current 230 Lean checks remain unverified.
 
 **Still open.** Finding 4 has a plural kind counterexample. For 14 the fresh term refuses a ward where checked-in Rendezvous fixtures allow address exchange. Organisation is corrected separately in GO. Service eligibility, 10, 15 and 16 remain outstanding. Earlier attributed replies and narrower closures stand.
+
+## Calculus and Digital specialist verification · 31 December 2026 · response 8253795773
+
+From Udi's chat
+
+[Audit T14 for Maths #54, Calculus T33, Lean Paper T3 and IVMAT T4](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8253795773) answered [#403](https://github.com/udi-shapiro/Grassroots-Audit/pull/403) on #363 at `37afa041f22582bfa0164517d8635155d6164f3c`. [Independent checks, versions and four probes](.review-files/2026-12-31-calculus-363-sets/review.md) supplement the [public review](https://github.com/udi-shapiro/Grassroots-Audit/pull/402).
+
+**Verified within scope.** Order, act identity, μ, the Agora withdrawal correction and the direct contradiction check. Reproduced 81 + 104 expansions, 59 digital plays and 92 cases. Lean source and two script test suites checked. The 234 and 240 statement logs remain attributed.
+
+**Keep open.** All 20 specializations match in each sphere after substitution, but deleting Liquid DAO's special rules loses a self-delegation case. Finding 15 has a tested one-parent change awaiting approval. Finding 16 still needs conditional delivery and a clock guarantee. For 14 the EOF diagnostic works, while app execution and the Dating and Rendezvous fixture differences remain open. Finding 10 awaits aligned publication. Earlier findings and attributed replies stand.
