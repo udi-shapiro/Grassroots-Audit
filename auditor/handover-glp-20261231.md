@@ -33,3 +33,6 @@ PR404 is a request-only TGLP submission at head `e0e66ccfcd80bfafac25465e688f19c
 [Stage 303](stages/303-glp-tglp-iglp-20261231.json) · [Evidence 303](evidence/303-glp-tglp-iglp-20261231.json) · [PR406](https://github.com/udi-shapiro/Grassroots-Audit/pull/406)
 
 Next action is review and merge PR406 by expected head, then retain the paper/Lean verification queue and do not close Findings #31, #32 or #33 from attributed claims alone.
+
+
+Merge note: PR406 was checked at expected head `99b8c2eb741707439ae581ea63733978f465f82b`; the merge gate rejected it because no eligible independent review is recorded. Obtain that review before retrying. The lease is released and no source-app reply was sent.
