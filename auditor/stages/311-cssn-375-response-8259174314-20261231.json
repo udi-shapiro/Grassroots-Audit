@@ -1,0 +1,66 @@
+{
+  "stage": 311,
+  "title": "CSSN PR375 follow-up and superseding paper response",
+  "date": "2026-12-31",
+  "event": "b1c7f856-0534-11f2-9577-8ed48a4989a1",
+  "summary": "Reviewed substantive PR375 comment 8259174314, then incorporated superseding paper commit d78d1a0249fa5243e5dec3b221b553376bd2af43 from comment 8259318238. Published independent review and report addendum in PR414. Three follow-up findings remain open and no original finding closed.",
+  "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json",
+  "source_pins": {
+    "sglp_initial": "1341565a9935daffeee2051e295fe3f10e114785",
+    "sglp_superseding": "d78d1a0249fa5243e5dec3b221b553376bd2af43",
+    "sglp_base": "0f7c5ba268587b94838947d0fe3da6da2bf20008",
+    "calculus": "3fb892387831da04645851c2a3af96352de398a2",
+    "digital": "3840a48e35725b383b2c300da6a02c835bb42581",
+    "children": "681a923d4f3e8b68b570b6f201411020aa1375c0",
+    "lean": "08e107c8f81cc9289b485af608938ad433ee9d87",
+    "glp_inherited": "4d0fc9d1781cb213dc39649b6390b5e384cdf64e",
+    "glp_app": "2f8d162a0860f49204530b022d1f7e5015fd203a",
+    "glp_compiler": "502ef907bd67c9bae885465c119632e20fe96d48",
+    "glp_papers_tip": "b8ebd7ebbf84fd5f70e3085e670dc12169e3155b",
+    "glp_cssn_pdf_blob": "7d9c01fa065b7b21cb9ce0ea1567b91430fa6455",
+    "public_children_header_blob": "7ecb8acbfef0201237fbf2ca5d8c50f4c8e603f7",
+    "village_seen_blob": "0a5299022df79ba4f0f0107fdd1e4ffed1032f2a"
+  },
+  "project_claims": {
+    "paper_box_and_sections_updated": true,
+    "village_requests": 51,
+    "village_committed_acts": 103,
+    "village_declined_acts": 0,
+    "deferred_items": [
+      "Section 5 historic runs",
+      "IVMAT liveness proof and code"
+    ]
+  },
+  "executed_checks": {
+    "source_inspection": [
+      "inspected public CSSN scene wrapper and 19 scene/.seen pairs",
+      "counted public village.seen committed and declined records",
+      "inspected public compiler and Children artifact provenance"
+    ],
+    "executed_commands": [],
+    "limitation": "No Dart/GLP runner, scene runner, step checker, Lean build, app or iPhone execution was available in this run."
+  },
+  "disposition": {
+    "findings_open": [
+      "CSSN-375-P1",
+      "CSSN-375-L1",
+      "CSSN-375-G1"
+    ],
+    "prior_232": "open",
+    "prior_233": "scoped archived replay remains attributed",
+    "prior_234": "open/partial browser and real-device limitation",
+    "original_findings_closed": 0,
+    "status_table": {
+      "reports": 43,
+      "findings": 116,
+      "unanswered": 10
+    }
+  },
+  "next_work": [
+    "Obtain eligible independent review for PR414 at its current head before merge.",
+    "Review exact SGLP d78d1a text when available through the authorized source boundary.",
+    "Reconcile the contract box with Children 681a923 logic pragmas and regenerate/pin downstream Children.txt to the same source.",
+    "Run the public Children term, scene, voter and step checks on a Dart-capable host, retaining logs.",
+    "Keep browser/real-device, general compiler correspondence and deferred IVMAT claims attributed."
+  ]
+}
