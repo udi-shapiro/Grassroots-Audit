@@ -789,3 +789,26 @@ The authorized Children source at e0af735c5749a3d42ac709a835dd64d47274a431 was a
 This correction closes the paper-level verdict only. It does not close implementation acceptance or rewrite the earlier finding history. The next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs.
 
 [Correction review](.review-files/2026-12-30-cssn-375-correction/review.md) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [response 8229470062](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+
+## CSSN PR375 follow-up — project response 8260261617 (31 December 2026)
+
+### Project answer
+
+The project supplies SGLP revision `e5430fdad65db424ac5caa3025465fc0c4acb171` and says it answers the prior verdict. It reports that Calculus T33 and the Childhood session reread the CSSN box against Children `681a923d4f3e8b68b570b6f201411020aa1375c0`, and that several sentences were clarified around consent, Child add, inherited clauses and retired children. It acknowledges that no theorem or program compares the prose box with the Logic pragmas. It also acknowledges that public `programs/cssn/Children.txt` remains from Children `0e081a4` and says that artifact is being corrected, with a future commit to follow. These are preserved as dated project claims from [comment 8260261617](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8260261617), submitted 2026-12-31 16:57 UTC.
+
+### Independent public-source inspection
+
+I inspected the public GLP artifact at branch `main`, blob `3bb239922b9665c0e4b7a70966fa95fe769d39db`, and at the previously recorded compiler pin `502ef907bd67c9bae885465c119632e20fe96d48`, where `programs/cssn/Children.txt` has blob `7ecb8acbfef0201237fbf2ca5d8c50f4c8e603f7`. The public artifact still identifies Children source `0e081a4` and therefore does not establish identity with the project-claimed `681a923`. No public commit for the promised correction was supplied in this response. The cited SGLP and Calculus repositories are outside the authorized public GLP boundary for this run, so their paper-text changes were not independently inspected.
+
+No Dart, GLP scene, Lean or device command ran in this review. The reported reread and any future artifact correction remain attributed project evidence.
+
+### Disposition
+
+- **CSSN-375-P1** remains open pending an exact public paper/source revision and an independent comparison of the box with the full Children contract and Logic pragmas.
+- **CSSN-375-L1** remains open because the response confirms that no theorem or program establishes prose-to-pragmas equivalence.
+- **CSSN-375-G1** remains open because the public GLP artifact still names Children `0e081a4` and no replacement commit is pinned.
+- Prior #232, #233, #234 and #365 history is preserved without rewriting or duplication.
+- No original finding is independently closed and no new numbered finding is opened.
+
+Next action is to obtain a public, pinned replacement for `programs/cssn/Children.txt` and a readable paper revision, then run the scene and compiler checks with retained logs.
