@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T09:10:00Z",
-  "active_run": {
-    "run_id": "run-20261231-pr402-self-event",
-    "event_id": "3adc0048-04f8-11f2-9750-2a054c1a1c77",
-    "pr_number": 402,
-    "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
-    "started_at": "2026-12-31T09:10:00Z",
-    "lease_expires_at": "2026-12-31T09:25:00Z"
-  },
+  "updated_at": "2026-12-31T09:12:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10990,6 +10983,38 @@
       "delivery_ids": [
         "4b11e926-04f0-11f2-92fd-c15ddee493ee"
       ]
+    },
+    {
+      "number": 402,
+      "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+      "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "state": "open",
+      "updated_at": "2026-12-31T09:12:00Z",
+      "merged_at": null,
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+        "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T09:12:00Z",
+        "latest_item_at": "2026-12-31T09:12:00Z"
+      },
+      "delivery_ids": [
+        "3adc0048-04f8-11f2-9750-2a054c1a1c77"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "notes": "Self-generated publication event reconciled. Await eligible review.",
+      "evidence": "auditor/evidence/300-calculus-363-response-20261231.json"
     }
   ],
   "source_observed_after_tests": {
@@ -47054,6 +47079,36 @@
       },
       "outcome": "Processed and preserved the new Calculus response. Public GLP source-text intent was partly corroborated, but no finding was independently closed. Publication PR402 opened for review.",
       "evidence": "auditor/evidence/300-calculus-363-response-20261231.json"
+    },
+    {
+      "event_id": "3adc0048-04f8-11f2-9750-2a054c1a1c77",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 402,
+      "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+      "processed_at": "2026-12-31T09:12:00Z",
+      "stage": 300,
+      "own_publication": true,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+        "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T09:12:00Z",
+        "latest_item_at": "2026-12-31T09:12:00Z"
+      },
+      "outcome": "Reconciled the self-generated PR402 publication event at its recorded head. No reply or additional publication action.",
+      "evidence": "auditor/evidence/300-calculus-363-response-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -49483,6 +49538,21 @@
       "inline_versions": [],
       "latest_item_at": "2026-12-31T08:00:49Z",
       "observed_at": "2026-12-31T08:07:00Z"
+    },
+    "402": {
+      "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+      "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "observed_at": "2026-12-31T09:12:00Z",
+      "latest_item_at": "2026-12-31T09:12:00Z"
     }
   },
   "publication_head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
@@ -49491,10 +49561,10 @@
   "evidence_latest": "auditor/evidence/300-calculus-363-response-20261231.json",
   "next_work": "Review and merge PR402 only after eligible review. Run pinned public GLP checker/compiler/suite on a Dart-capable host when available, retain logs and compare generated output with the papers branch. Keep Lean and manuscript claims attributed and await the digital paper commit.",
   "last_run_release": {
-    "event_id": "96be5272-04f7-11f2-9d0d-9530e337791e",
-    "released_at": "2026-12-31T09:05:00Z",
+    "event_id": "3adc0048-04f8-11f2-9750-2a054c1a1c77",
+    "released_at": "2026-12-31T09:12:00Z",
     "stage": 300,
-    "outcome": "Processed PR363 Calculus response, opened PR402 and released the lease."
+    "outcome": "Reconciled self-generated PR402 opened event and released the lease."
   },
   "latest_stage": 300,
   "pending_publication_pr": 402,
