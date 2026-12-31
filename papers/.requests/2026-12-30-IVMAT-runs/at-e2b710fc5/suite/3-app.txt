@@ -1,0 +1,34 @@
+======================================
+   GLP Unified Test Suite v1.0        
+======================================
+Sections (PARTIAL, GLP_SECTIONS="QF NET"): QF NET
+
+=== Section Q: Dart unit tests (whole tree) ===
+  (raw output and json reports in /home/user/wt/so/test/../tmp/suite-HEAD-10594: q_dart.txt, q_dart.json, q_flutter.txt, q_flutter.json)
+
+  PASS: Q asset step writes pingapp.glpw
+  PASS: Q asset step writes currency.glpw
+  PASS: Q asset step writes denominated.glpw
+  PASS: Q asset step writes dated.glpw
+  PASS: Q asset step writes gsg.glpw
+  PASS: Q asset step writes gsn.glpw
+  (the bundled GLP assets are generated)
+  PASS: All 341 Dart tests passed
+
+=== Section NET: networking's own tests (GNA) ===
+
+  (raw output and json reports in /home/user/wt/so/test/../tmp/suite-HEAD-10594: net_flutter, net_glue, net_core, net_directory, each .txt and .json)
+  FAIL: networking/test/grassroots_network_underlay_sessions_test.dart: a dial to a peer at a non-public recorded address sends no hole punch before the handshake: punching is GLP's alone, through punchUdp
+  FAIL: networking/test/transport/hole_punch_service_test.dart: HolePunchService punch can be cancelled via dispose
+  FAIL: networking/test/transport/hole_punch_service_test.dart: HolePunchService punch completes after duration
+  FAIL: networking/test/transport/hole_punch_service_test.dart: HolePunchService punch sends packets to target address
+  networking: 725 passed (flutter test; output in /home/user/wt/so/test/../tmp/suite-HEAD-10594/net_flutter.txt)
+  networking/glue: 31 passed (flutter test; output in /home/user/wt/so/test/../tmp/suite-HEAD-10594/net_glue.txt)
+  networking/core: 316 passed (dart test; output in /home/user/wt/so/test/../tmp/suite-HEAD-10594/net_core.txt)
+  servers/directory: 23 passed (flutter test; output in /home/user/wt/so/test/../tmp/suite-HEAD-10594/net_directory.txt)
+
+======================================
+PARTIAL Total: 1446 | Passed: 1442 | Failed: 4 | Sections: QF NET
+======================================
+SOME TESTS FAILED
+exit 1

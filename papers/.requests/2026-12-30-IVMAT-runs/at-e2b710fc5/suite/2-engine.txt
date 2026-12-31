@@ -1,0 +1,128 @@
+======================================
+   GLP Unified Test Suite v1.0        
+======================================
+Sections (PARTIAL, GLP_SECTIONS="QD OR LOAD"): QD OR LOAD
+
+=== Section Q: Dart unit tests (whole tree) ===
+  (raw output and json reports in /home/user/wt/u3/test/../tmp/suite-HEAD-10081: q_dart.txt, q_dart.json, q_flutter.txt, q_flutter.json)
+
+  PASS: All 3080 Dart tests passed
+
+=== Section OR: Udi's rules kept, and the text check's tests ===
+
+  PASS: OR: no commit removes or rewords a line of Udi's rules without his approval
+  PASS: OR: check.py --test, every wrong text fails and every right text passes
+  PASS: OR: no contract has more failures of the text check than contracts-known.tsv gives it
+
+=== Section LOAD: every program directory loads ===
+
+  PASS: LOAD programs/apps/dgc loads
+  PASS: LOAD programs/apps/gai loads
+  PASS: LOAD programs/apps/gb loads
+  PASS: LOAD programs/apps/gc loads
+  PASS: LOAD programs/apps/gff loads
+  PASS: LOAD programs/apps/gkk loads
+  PASS: LOAD programs/apps/gsg loads
+  PASS: LOAD programs/apps/gsn loads
+  PASS: LOAD programs/apps/gsnp loads
+  PASS: LOAD programs/cssn loads
+  PASS: LOAD programs/currencies/bonds/dated loads
+  PASS: LOAD programs/currencies/bonds loads
+  PASS: LOAD programs/currencies/coins/currency loads
+  PASS: LOAD programs/currencies/coins loads
+  PASS: LOAD programs/currencies/secure loads
+  PASS: LOAD programs/currencies/sovereign/denominated loads
+  PASS: LOAD programs/currencies/sovereign loads
+  PASS: LOAD programs/examples/rendezvous loads
+  PASS: LOAD programs/federation loads
+  PASS: LOAD programs/gsc loads
+  PASS: LOAD programs/gsc/wards loads
+  PASS: LOAD programs/lib/numbers loads
+  PASS: LOAD programs/lib/tree loads
+  PASS: LOAD programs/p99/arithmetic loads
+  PASS: LOAD programs/p99/btrees loads
+  PASS: LOAD programs/p99/codes loads
+  PASS: LOAD programs/p99/graphs loads
+  PASS: LOAD programs/p99/lists loads
+  PASS: LOAD programs/p99/misc loads
+  PASS: LOAD programs/p99/mtrees loads
+  PASS: LOAD programs/phones/harness loads
+  PASS: LOAD programs/sglp/examples/coins loads
+  PASS: LOAD programs/sglp/examples loads
+  PASS: LOAD programs/sglp/examples/social_graph loads
+  PASS: LOAD programs/sglp/tests/busy loads
+  PASS: LOAD programs/sglp/tests/census loads
+  PASS: LOAD programs/sglp/tests/clock loads
+  PASS: LOAD programs/sglp/tests/delivery loads
+  PASS: LOAD programs/sglp/tests/law loads
+  PASS: LOAD programs/sglp/tests/numbers loads
+  PASS: LOAD programs/sglp/tests/outside loads
+  PASS: LOAD programs/sglp/tests/panel loads
+  PASS: LOAD programs/sglp/tests/reader loads
+  PASS: LOAD programs/sglp/tests/receipt loads
+  PASS: LOAD programs/sglp/tests/screen loads
+  PASS: LOAD programs/sglp/tests/seeds loads
+  PASS: LOAD programs/sglp/tests/steps loads
+  PASS: LOAD programs/sglp/tests/withdrawn loads
+  PASS: LOAD programs/sglp/transform loads
+  PASS: LOAD programs/social/graph/budget loads
+  PASS: LOAD programs/social/graph/core loads
+  PASS: LOAD programs/social/graph/endapp loads
+  PASS: LOAD programs/social/graph/pingapp loads
+  PASS: LOAD programs/social/graph loads
+  PASS: LOAD programs/social/graph/ui loads
+  PASS: LOAD programs/social/spm/cva loads
+  PASS: LOAD programs/social/spm loads
+  PASS: LOAD programs/vglp/cva/backed loads
+  PASS: LOAD programs/vglp/cva/bonds loads
+  PASS: LOAD programs/vglp/cva/childsafe loads
+  PASS: LOAD programs/vglp/cva/coins loads
+  PASS: LOAD programs/vglp/cva/compiler loads
+  PASS: LOAD programs/vglp/cva/consts loads
+  PASS: LOAD programs/vglp/cva/counter loads
+  PASS: LOAD programs/vglp/cva/currency loads
+  PASS: LOAD programs/vglp/cva/cvalues loads
+  PASS: LOAD programs/vglp/cva/days loads
+  PASS: LOAD programs/vglp/cva/feeds loads
+  PASS: LOAD programs/vglp/cva/friends loads
+  PASS: LOAD programs/vglp/cva/gnudge loads
+  PASS: LOAD programs/vglp/cva/groups loads
+  PASS: LOAD programs/vglp/cva/holds loads
+  PASS: LOAD programs/vglp/cva/introduce loads
+  PASS: LOAD programs/vglp/cva/intros loads
+  PASS: LOAD programs/vglp/cva/leaves loads
+  PASS: LOAD programs/vglp/cva/linear loads
+  PASS: LOAD programs/vglp/cva/link loads
+  PASS: LOAD programs/vglp/cva/liquid_cooperative loads
+  PASS: LOAD programs/vglp/cva/merges loads
+  PASS: LOAD programs/vglp/cva/minors loads
+  PASS: LOAD programs/vglp/cva/nudge loads
+  PASS: LOAD programs/vglp/cva/numbers loads
+  PASS: LOAD programs/vglp/cva/opens loads
+  PASS: LOAD programs/vglp/cva/organisation loads
+  PASS: LOAD programs/vglp/cva/parts loads
+  PASS: LOAD programs/vglp/cva/pokes loads
+  PASS: LOAD programs/vglp/cva/published loads
+  PASS: LOAD programs/vglp/cva/readings loads
+  PASS: LOAD programs/vglp/cva/roles loads
+  PASS: LOAD programs/vglp/cva/secure_friendship loads
+  PASS: LOAD programs/vglp/cva/single_person_company loads
+  PASS: LOAD programs/vglp/cva/social_graph loads
+  PASS: LOAD programs/vglp/cva/social_network loads
+  PASS: LOAD programs/vglp/cva/wardclose loads
+  PASS: LOAD programs/vglp/cva/wards loads
+  PASS: LOAD programs/vglp/cva/waves loads
+  PASS: LOAD programs/vglp/cva/wild loads
+  PASS: LOAD P91, a knight's tour of 25 squares
+  PASS: LOAD P92, the graceful numbers of a path of three
+  PASS: LOAD P97, a sudoku
+  PASS: LOAD P81, the two paths of a triangle
+  PASS: LOAD P83, the three spanning trees of a triangle
+  PASS: LOAD P84, the lightest spanning tree
+  PASS: LOAD P60, the four height-balanced trees of four nodes
+
+======================================
+PARTIAL Total: 3187 | Passed: 3187 | Failed: 0 | Sections: QD OR LOAD
+======================================
+PARTIAL: ALL TESTS OF THESE SECTIONS PASSED (not the full suite)
+exit 0

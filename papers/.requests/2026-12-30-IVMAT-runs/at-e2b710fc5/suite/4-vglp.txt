@@ -1,0 +1,1617 @@
+Compiling REPL AOT binary...
+======================================
+   GLP Unified Test Suite v1.0        
+======================================
+Sections (PARTIAL, GLP_SECTIONS="VG"): VG
+
+=== Section VG: Canonical compilation, one-clause procedures ===
+
+  PASS: One-clause program loads, the .vglp compiled on load
+  PASS: One-clause program no type errors
+  PASS: One-clause: answer, no failed goal
+  PASS: One-clause: the answer reaches its clause
+  PASS: One-clause: the card is drawn, the offering peer shown and the person's position marked, and withdraws once answered
+  PASS: One-clause: refresh, no failed goal
+  PASS: One-clause: refresh answers nothing, the answer after it reaching its clause
+  PASS: One-clause: on refresh construct 0 and the card draw again what they last drew, and the card withdraws once answered
+  PASS: One-clause: decline, no failed goal
+  PASS: One-clause: the person's decline is an answer, no, which the clause takes
+  PASS: One-clause: the declined card withdraws once answered
+  PASS: One-clause: mismatch, no failed goal
+  PASS: One-clause: a grant that forms no YesNo answers nothing, the next one reaches its clause
+  PASS: One-clause: the card stays through the refused grant and withdraws once answered
+  PASS: One-clause: greet, no failed goal
+  PASS: One-clause: greet's card is drawn before the person gives a name, its clause guarded on what the program writes
+  PASS: One-clause: the name the person gives reaches greet's clause
+  PASS: One-clause: pick, no failed goal
+  PASS: One-clause: pick's card is drawn, the offering peer shown
+  PASS: One-clause: pick's one clause takes the person's choice
+
+--- Recursive interactive types (recursive) ---
+  PASS: Recursive: the program loads, the .vglp compiled on load
+  PASS: Recursive: no type errors
+  PASS: Recursive: say, no failed goal
+  PASS: Recursive: the person's speech act, signed twice, is formed whole from one grant and reaches the program; its widget is finite by rec and ref, and the construct withdraws
+  PASS: Recursive: refused grant, no failed goal
+  PASS: Recursive: a grant that forms no speech act answers nothing, and the next one answers
+  PASS: Recursive: forward, no failed goal
+  PASS: Recursive: the program's speech act, signed twice, is drawn whole beside the person's yes or no, and answered
+
+--- The canonical CVA platform of an act-schema contract ---
+  PASS: CVA compiler: the social graph's platform is what the compiler prints
+  PASS: CVA compiler: the social network's platform, GSC's GSN, close taking the listed role a[listed(*, n)], is what the compiler prints
+  PASS: CVA compiler: the currency's platform, each part guarded by the people its schema-binding marks, is what the compiler prints
+  PASS: CVA compiler: the organisation's platform, GO's Organisation, is what the compiler prints
+  PASS: CVA compiler: vGLP's nudge, certified by GSC's check/2, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's introduce, certified by GSC's check/2, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's gnudge, certified by GSC's check/2, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's childsafe, certified by GSC's check/2, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's link, certified by GSC's check/2, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's friends, its introduction predicate friend, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's waves, two classes of the same participants and atoms, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's parts, a class of two parts, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's opens, a class of two unguarded parts with different openers, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's groups, close taking the listed role a[listed(*, n)], certified by GSC's check/2, compiled to the platform it prints (vGLP f5f1644)
+  PASS: CVA compiler: vGLP's counter, an unguarded count always open to its agent once begun, certified by GSC's check/2, compiled to the platform it prints (vGLP 6c8c663)
+  PASS: CVA compiler: vGLP's pokes, counter with an unguarded poke of two participants opened by the other person, compiled to the platform it prints
+  PASS: CVA compiler: vGLP's merges, merge taking two listed roles of one base, certified by GSC's check/2, compiled to the platform it prints (vGLP c649c0d)
+  PASS: CVA compiler: vGLP's coins, GC's mint, swap and pay with coins of one unit, certified by GSC's check/2, compiled to the platform it prints (vGLP f0acbc1)
+  PASS: CVA compiler: vGLP's wardclose, child_close taking a listed role whose base is not a guarding role, its guarded part opened by the child, certified by GSC's check/2, compiled to the platform it prints (vGLP f0acbc1)
+  PASS: CVA compiler: vGLP's numbers, act schemas with numbers, a multiplicity, a variable local to a role and a constraint checked by the role whose local variable it names, certified by GSC's check/2, compiled to the platform it prints (vGLP 613ee8d)
+  PASS: CVA compiler: vGLP's bonds, GB's mint_bond, advance and redeem_bc with GKK's establish and acquaint, GB's mint and swap_cb, and dawn, certified by GSC's check/2, compiled to the platform it prints (vGLP 613ee8d)
+  PASS: CVA compiler: vGLP's intros, GKK's acquaintance and introduction with no identity, its introduction at a commit, with peek's reading role and send's and credit's signing conditions (vGLP dd37d2a), certified by GSC's check/2, compiled to the platform it prints (vGLP 613ee8d)
+  PASS: CVA compiler: vGLP's days, an advance that requires the day, today(d), compiled to the platform it prints (vGLP 1423679)
+  PASS: CVA compiler: vGLP's linear, constraints of a linear equality and an inequality in GSC's form, compiled to the platform it prints (GSC bcc1891)
+  PASS: CVA compiler: vGLP's forms, a safe formula in a schema's body local to its role, in GSC's term form qschema, compiled to the platform it prints (vGLP bcb2726)
+  PASS: CVA compiler: vGLP's shares, a quantified conjunct whose instances the attempt names, certified by GSC's check/2, compiled to the platform it prints (vGLP 9ee6f87)
+  PASS: CVA compiler: vGLP's roots, a constraint with root, a function of the compiler's library, certified by GSC's check/2, compiled to the platform it prints (#120)
+  PASS: CVA compiler: vGLP's distances, a constraint with distance, a function of the compiler's library, certified by GSC's check/2, compiled to the platform it prints (#120)
+  PASS: CVA compiler: vGLP's nearer, a count whose condition holds distance, certified by GSC's check/2, compiled to the platform it prints (#120)
+  PASS: CVA compiler: vGLP's published, a program condition in a constraint, program(item_of(x)), certified by GSC's check/2, compiled to the platform it prints (vGLP b413fe1)
+  PASS: CVA compiler: vGLP's leaves, a listed role at the third argument of its anchor, certified by GSC's check/2, compiled to the platform it prints (vGLP b413fe1)
+  PASS: CVA compiler: vGLP's readings, variables read at a role and a condition across roles, certified by GSC's check/2, compiled to the platform it prints (vGLP 566c186, 6abbed9, 7892aeb)
+  PASS: CVA compiler: vGLP's backed, a safe formula across roles, certified by GSC's check/2, compiled to the platform it prints (vGLP 5f55cf3)
+  PASS: CVA compiler: vGLP's consts, constants the contract names, val(cb) and val(cc), arguments of atoms, compiled to the platform it prints (vGLP 0eeea71)
+  PASS: CVA compiler: vGLP's roles, a value variable over the constants, const(r), an argument of an atom another act requires as a constant the contract names, compiled to the platform it prints (vGLP, Section 5.4; compiler/README.md, 30)
+  PASS: CVA compiler: vGLP's wild, a wildcard in an atom a role requires and in the anchor of a quantifier, written in the clause syntax, read by GSC's as_read/2 and certified by GSC's check/2, compiled to the platform it prints (vGLP, Section 5.4)
+  PASS: CVA compiler: vGLP's wards, coparent taking a listed guarding role whose base, the ward, is its second role and no guard, and meet of four guarding roles, certified by GSC's check/2, compiled to the platform it prints (vGLP, Section 5.4; CSSN #16, Code_inbox.md, 2026-11-15 17:05 UTC)
+  PASS: CVA compiler: vGLP's minors, a child whom an act creates that it does not guard, its verdict by programs/gsc syntax/3, compiled to the platform it prints (compiler/README.md, 53 to 56)
+  PASS: CVA compiler: vGLP's feeds, an unguarded act its opener's state does not change, compiled to the platform it prints (vGLP 76db5e0, Definition Proposing)
+  PASS: CVA compiler: vGLP's cvalues, a compound value, bond(Day), as a note's type, compiled to the platform it prints (GSC c28d1c7; Calculus #11, 2026-11-25)
+  PASS: CVA compiler: ... a field of a variable over the constants takes a value, field(2, "Type", value), the form reading its text by the GLP reader (field_value; Currencies #24, Code #39, 2026-11-26)
+  PASS: CVA compiler: ... a compound value in an atom the act requires binds its variables, req(note, [cmp(bond, [at(3)]), at(4)]), Day bound (cond_args; Currencies #24, Code #39, 2026-11-26)
+  PASS: CVA compiler: ... after the question, the value of a field over the constants by its name, shown("title", v(V3?)) (value_words; vGLP 5.4, "The contract's words")
+  PASS: CVA compiler: vGLP's holds, a set variable the schema requires at one role and neither deletes nor adds, read there for its size, compiled to the platform it prints (GO #15, 2026-11-25)
+  PASS: CVA compiler: no contract refused or missing
+  PASS: CVA compiler: each of vGLP's contracts carries pragmas, its tab and a button for each guarded schema, which its platform carries (nudge)
+  PASS: CVA compiler: ... and each button in its request widget, by its label (bonds, acquaint for GKK's meet, vGLP #22's task, item 2)
+  PASS: CVA compiler: ... no schema meet left in vGLP's contracts (bonds, intros)
+  PASS: CVA compiler: a contract with no pragmas, local and effective, its verdict syntactically grassroots, refused, given no_pragmas by compile/5 as compile.sh gives it for a NAME.txt with none (nopr)
+  PASS: CVA compiler: ... the line saying why
+  PASS: CVA compiler: ... and no platform printed for it, nor for a fixture given no pragmas by compile/3
+  PASS: CVA compiler: two schemas of one class requiring different atoms at both participants, marking the same people, passing the checks: the class has two parts
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: a variable of atoms required at two participants and of no deleted or added atom, refused as not effective
+  PASS: CVA compiler: ... the schema and the variable named
+  PASS: CVA compiler: an unguarded schema whose first role names no other role, refused as not effective
+  PASS: CVA compiler: an unguarded schema whose first role requires an atom naming y, y in an added atom through the signed term sgn(y, 1), passing the checks (sgnread)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: ... its first role requiring no atom naming y, refused as not effective (sgnread_not)
+  PASS: CVA compiler: ... the schema named
+  PASS: CVA compiler: a contract without traceable provenance is not compiled
+  PASS: CVA compiler: a contract whose one fault is that it has no unobstructed introductory act, traceable provenance and volition met, passing the checks (vGLP, Section 5.4, asks locality and effectiveness alone; CSSN, Appendix B.4)
+  PASS: CVA compiler: a contract whose one fault is an introductory act obstructed jointly, no choice of its values meeting every condition of def:unobstructed, passing the checks, as one with no unobstructed introductory act (jointly)
+  PASS: CVA compiler: a contract malformed, a product of two value variables in its constraint, is not compiled (nonlinear)
+  PASS: CVA compiler: a verdict malformed with each fault GSC's checker writes since, not_in_vars first, types and is refused by its line (notvars; GSC #18, 2026-11-15; GO #6's SCB)
+  PASS: CVA compiler: ... and no goal of the refusals is ill-typed
+  PASS: CVA compiler: a reading role that no guarding role's required atom names, the fault changes_nothing of volition in a verdict not_grassroots, is not compiled (inert)
+  PASS: CVA compiler: ... the verdict named
+  PASS: CVA compiler: a reading role that a guarding role's required atom names, passing the checks (reading_ok)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: a constraint holding unsigned(role(2), svar(x)), passing the checks (signing_con)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: a signing condition on no agent, malformed, is not compiled (signing_bad)
+  PASS: CVA compiler: ... the verdict named
+  PASS: CVA compiler: a line with no field, its act's other roles bound by the atoms its proposer requires, compiled (unnamed_two)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: the same act with a field for r, compiled (unnamed_one)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: a line leaving a group's leader and its name unnamed, the places one entry, the group, fills, compiled (group_row)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: a contract malformed, a variable not in its schema's head (GSC 0228e79), is not compiled, the fault of the compiler's Verdict type
+  PASS: CVA compiler: the verdict syntactically_grassroots, GSC's one definition for agent roles and listed roles (GSC ac7ad63), a schema of a listed role, passing the checks
+  PASS: CVA compiler: the verdict syntactically_grassroots_with_wards, a schema of a listed role, passing the checks
+  PASS: CVA compiler: a schema of two listed roles of one base, its only guarding role, passing the checks
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: a schema whose two listed roles have different bases, refused as not effective
+  PASS: CVA compiler: ... not compiled
+  PASS: CVA compiler: a seated role, refused
+  PASS: CVA compiler: ... not compiled
+  PASS: CVA compiler: a name term built on a role, in an atom, compiled
+  PASS: CVA compiler: ... the atom holding a community name, one argument
+  PASS: CVA compiler: a name term built on a name variable, refused
+  PASS: CVA compiler: ... not compiled
+  PASS: CVA compiler: no contract refused for a name term built on a role
+  PASS: CVA compiler: reach conditions, refused
+  PASS: CVA compiler: a schema whose listed role's base is its first role and not a guarding role, guarded by another role, as CSSN's child_close, passing the checks (listed_guard)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: a schema whose listed role's base is its second role, not a guarding role, guarded by its first role, passing the checks (listed_guard_second; vGLP ec00127)
+  PASS: CVA compiler: ... and not refused (listed_guard_second)
+  PASS: CVA compiler: ... unguarded, not compiled (listed_second)
+  PASS: CVA compiler: a schema whose listed role's base guards with another guarding role, passing the checks, the base a guarding role (vGLP 9ee6f87, Section 5.4: "the base of a schema is a guarding role or, where the schema has one guarding role or none, its first role") (listed_two_guards)
+  PASS: CVA compiler: a schema with a listed role whose base is not a guarding role, and two guarding roles, its class's guarded parts of one guard set, passing the checks (listed_guard_two; vGLP #26)
+  PASS: CVA compiler: ... and not refused (listed_guard_two)
+  PASS: CVA compiler: ... with another guarded part of its class of another guard set, passing the checks, Definition Local having no condition on guard sets (listed_guard_sets; vGLP 609b630)
+  PASS: CVA compiler: ... and not refused (listed_guard_sets)
+  PASS: CVA compiler: ... and no contract refused for another guard set in the class of a part with an opener and two guards (vGLP 609b630)
+  PASS: CVA compiler: ... and no guarding role, passing the checks, its parts unguarded, opened by its first role (listed_unguarded)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: ... no reason of no guarding role given
+  PASS: CVA compiler: a guard of a guarded part opened by the child guarding another part of its class, of a schema with no listed role, passing the checks (listed_mixed; IVMAT aa776dc)
+  PASS: CVA compiler: ... and not refused (listed_mixed)
+  PASS: CVA compiler: ... the other part of a schema with a listed role whose base is not a guarding role, the same person in its first role, passing the checks (listed_likewise)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA numbers: a constraint naming the local variables of two roles is of the part's condition, taken, passing the checks (two_locals; vGLP 566c186, Section 5.4)
+  PASS: CVA numbers: ... and not refused (two_locals)
+  PASS: CVA numbers: a constraint local to one role, its variable in no deleted or added atom, compiled (one_local)
+  PASS: CVA numbers: ... the constraint printed as checked by the role whose local variable it names, and the request naming d, a number field
+  PASS: CVA numbers: ... the schema-binding binding d and not t, which stands for itself
+  PASS: CVA numbers: an unguarded schema adding a variable its constraint gives infinitely many values, gt, refused as not effective (gt_open)
+  PASS: CVA numbers: ... the same with succ, which gives it one value, passing the checks, as GB's advance (succ_open)
+  PASS: CVA numbers: ... and not refused
+  PASS: CVA numbers: ... or(succ, gt), one branch giving infinitely many values, refused (or_open)
+  PASS: CVA numbers: an unguarded schema adding a variable a linear equality gives one value, t1 = t + 1, passing the checks (eq_open)
+  PASS: CVA numbers: ... and not refused
+  PASS: CVA numbers: ... 2 t1 = t, its coefficient 2, passing the checks (eq_scaled)
+  PASS: CVA numbers: ... t1 - t1 = t, its coefficient 0, giving t1 no value, refused as not effective (eq_zero)
+  PASS: CVA numbers: a conjunction of two equalities, t2 = t1 + 1 and t1 = t + 1, t1 given by the second and t2 by the first once t1 is, compiled (and_chain)
+  PASS: CVA numbers: ... its constraint printed as the contract writes it, t1 and t2, which it determines from t, local to the role as t is (vGLP 9ee6f87, Section 5.4)
+  PASS: CVA numbers: a conjunction of two inequalities, t < 6 and t1 > t, giving t1 infinitely many values, refused as not effective (and_lt)
+  PASS: CVA numbers: a numeric variable of atoms two roles require and of no deleted or added atom, local to neither, refused as not effective, the variable named (two_role_num)
+  PASS: CVA numbers: a multiplicity bound by the schema-binding, compiled (mult)
+  PASS: CVA numbers: ... the request naming k, a number
+  PASS: CVA openers: a guarded part opened by the person in the first role of its schema-bindings of a schema whose listed roles' base does not guard, not a guard of the part
+  PASS: CVA openers: ... the schema's base its first role, read off the schema
+  PASS: CVA openers: a guard proposes only a guarded part with no opener, of which it is a proposer (vGLP 9ee6f87, Definition "Proposing")
+  PASS: CVA openers: ... and an opener proposes as its own transaction only an unguarded part
+  PASS: CVA compiler: a class's arguments in the order of the head, post(p?, a ; x, n) as post(V1, V2, V3, V4), x the third
+  PASS: CVA compiler: requirements differing at one participant only, passing the checks
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: a class whose parts are guarded by two sets not both of one person, passing the checks, simple guards not asked (vGLP 099f876)
+  PASS: CVA compiler: ... and no fault on its guards
+  PASS: CVA compiler: an unguarded class whose schema-bindings require different atoms at one participant, passing the checks, the old condition of equal requirements in an unguarded class gone
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: requirements differing at both participants only by the reflexive atom naming each, passing the checks
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: ... the same, f not declared reflexive, marking the same people, passing the checks
+  PASS: CVA compiler: ... the two schemas marking different people, the reflexive atoms naming each holding there, every transaction of the class determined by both, passing the checks (refl_own_marks)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: ... the same, f not declared reflexive, a transaction determined by one alone, passing the checks, its parts guarded apart (refl_not_marks)
+  PASS: CVA compiler: a schema-binding of two roles at one person requiring and forbidding one atom there is of no class, so the contract is local
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: ... its two roles at one person satisfiable there, the schema-binding of the class, marking the same people, passing the checks (contra_live)
+  PASS: CVA compiler: ... marking different people, the schema-binding of no class: passing the checks (contra_marks)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: ... marking different people, the schema-binding of the class, passing the checks, its part guarded apart (contra_live_marks)
+  PASS: CVA compiler: ... no schema-binding named against it
+  PASS: CVA compiler: two schema-bindings of one class marking different people, a transaction determined by one alone, passing the checks, a part each with its own guard set
+  PASS: CVA compiler: ... the condition of equal marked sets gone
+  PASS: CVA compiler: ... marking different people and requiring the same atoms, passing the checks
+  PASS: CVA compiler: a class of four schema-bindings, two marking p and two marking q, some requiring an atom the others do not, each transaction determined by one marking p and one marking q, passing the checks (cover)
+  PASS: CVA compiler: ... and not refused
+  PASS: CVA compiler: unfriending, one class guarded by either party, passing the checks (sym)
+  PASS: CVA compiler: unfriending whose first role forbids an atom, a transaction determined by the binding of one party first alone, passing the checks, two parts guarded by one party each (asym)
+  PASS: CVA compiler: ... no schema-binding named against it
+  PASS: CVA compiler, pragmas: the clause's one question put to each guarding role other than the proposer's, the second and the third (trio)
+  PASS: CVA compiler, pragmas: a contract with a guarded schema no button names, not compiled (nobutton)
+  PASS: CVA compiler, pragmas: ... the line saying which schema
+  PASS: CVA compiler, widget: the request type's declaration a menu of buttons, button(B, Acts), no tab, no row and no item in it (wdg)
+  PASS: CVA compiler, widget: a button of one act with a field, its type text, and the text of its request form, no atom required (wdg, sign)
+  PASS: CVA compiler, widget: an act whose required atom item(y) binds the way, Binds [3], and a field for a person, its type person (wdg, fwd)
+  PASS: CVA compiler, widget: a button of several acts, swap_a and swap_b in one button, each with its number field (wdg, Swap)
+  PASS: CVA compiler, widget: an act with a required and a forbidden atom at the proposer's role, req(knows, [at(2)]) and forb(linked, [at(2)]), Bob bound by knows, and what the schemas prove, unless(linked, [at(2)]) (wdg, link)
+  PASS: CVA compiler, widget: ... no label, item, pick, group, meeting or tab entry left (wdg)
+  PASS: CVA compiler, text: an agent variable 'Carol' printed so that the reader reads it back, pvar('Carol') (twin)
+  PASS: CVA compiler, text: ... a plain predicate bare, received_in (twin)
+  PASS: CVA compiler, text: the platform of the renamed twin but for those names (twin)
+  PASS: CVA compiler, text: ... a platform printed (twin)
+  PASS: CVA pragmas: the term read from a file, @<file>, gives what the term as an argument gives (GSNP.txt)
+  PASS: CVA pragmas: ... and so does a file of over 128 KB
+  PASS: CVA pragmas: GSNP's [Message] line replaces GSN's, the lines matched by button (GSNP.txt)
+  PASS: CVA pragmas: an instance's name for a schema of its base, XB's [Ward link] read as [Child link], the act child_link (names)
+  PASS: CVA pragmas: ... and without the bindings no act child_link (bare)
+  PASS: CVA pragmas: a field naming a variable the proposer's required atoms bind, refused (bound)
+  PASS: CVA pragmas: ... and pragmas.sh exits 1
+  PASS: CVA pragmas: ... the Minting line not refused (bound)
+  PASS: CVA pragmas: a line of an extending contract replaces the inherited line with a button of the same name, under another clause's title (inherit)
+  PASS: CVA pragmas: ... an inherited button whose contract has no act it names goes, with its field (inherit)
+  PASS: CVA pragmas: ... the inherited button that stands, with its question, read (inherit)
+  PASS: CVA pragmas: ... the extending contract's [Link], no field, its Bob bound by friend(Bob), on its own tab (inherit)
+  PASS: CVA pragmas: ... no act of mint (inherit)
+  PASS: CVA pragmas: a line leaving unnamed a variable no required atom binds, refused, the variable named (unnamed)
+  PASS: CVA pragmas: a number the constraint determines at one role, named by no atom, asks for no field (top)
+  PASS: CVA pragmas: ... Top not asked for (top)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (top)
+  PASS: CVA pragmas: the variables of a cleared atom are fields of the proposer's line (cleared)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (cleared)
+  PASS: CVA pragmas: a button names a schema whose name the term quotes (quoted)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (quoted)
+  PASS: CVA pragmas: a button with an apostrophe names the schema without it (apostrophe)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (apostrophe)
+  PASS: CVA pragmas: a clause titled by its act, its title ending in a colon, is named by a pragma line (adopted)
+  PASS: CVA pragmas: ... the contract's text ends at the line Logic pragmas (adopted)
+  PASS: CVA pragmas: ... no line of the Logic pragmas is read (adopted)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (adopted)
+  PASS: CVA pragmas: a first line with an instantiation's words after with, and relations joined by commas and and (firstline)
+  PASS: CVA pragmas: ... two contracts instantiated, and them (firstline)
+  PASS: CVA pragmas: ... extends, restricts and strengthens two contracts (firstline)
+  PASS: CVA pragmas: ... relaxes, the Calculus's sixth relation, as GC's 'GC relaxes and extends GN.' (firstline; Code #33, 2026-11-16 16:50 UTC)
+  PASS: CVA pragmas: Denominated Coins lifts Coins, and extends and weakens it, Coins found (rels)
+  PASS: CVA pragmas: App unites Bank and a strengthening of Coins, and extends and amends the union, Bank and Coins found (rels)
+  PASS: CVA pragmas: Children renames Bank, and extends and weakens it, Bank found (rels)
+  PASS: CVA pragmas: Rides unites Bank and an augmentation of Coins, and extends and augments the union, Bank and Coins found (rels)
+  PASS: CVA pragmas: Constitution extends Bank, and augments it, Bank found (rels)
+  PASS: CVA pragmas: App inherits from Bank and Coins, Bank and Coins found (rels)
+  PASS: CVA pragmas: Children inherits from Bank, with the pragma Renaming of Bank, Bank found (rels)
+  PASS: CVA pragmas: Rides inherits from Bank, Coins and Constitution, the three found (rels)
+  PASS: CVA pragmas: App inherits from Public Websites, a name of both columns of the table, found by its third (names_both)
+  PASS: CVA pragmas: the table of the other form, of four columns where this section's has five and of five where it has four (names3)
+  PASS: CVA pragmas: ... and not of the columns of this section's table (names3)
+  PASS: CVA pragmas: ... Community Bank, Bank and Coins found by it (names3)
+  PASS: CVA pragmas: ... GCC, GBank and Coins, names of the first column, found by it (names3)
+  PASS: CVA pragmas: a first line naming Community Bank, a name of two words, read longest first, and Bank and Coins in it, each found by its file name (names2)
+  PASS: CVA pragmas: ... Trading Company and Bank, two contracts, after Workers' Cooperative, its file found without the apostrophe (names2_and)
+  PASS: CVA pragmas: ... a first line in the names of the first column, GCC restricts GBank and extends Coins, as on main (names2_main)
+  PASS: CVA pragmas: ... a word in neither column after a relation refused, named (names2_none)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 (names2_none)
+  PASS: CVA pragmas: ... a first line whose first words are in neither column refused, named (names2_lead)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 (names2_lead)
+  PASS: CVA pragmas: a citation of a clause of a contract of two words, Community Bank:1, names no person, so the question naming the Bank is text (names2_cite)
+  PASS: CVA pragmas: ... the contract shown by its name, Community Bank, and not by its file name (names2_cite)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (names2_cite)
+  PASS: CVA pragmas: a person who must consent is named by no line, and the act carries consents(1) (consent)
+  PASS: CVA pragmas: ... a line that asks them is refused (consent)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 on it (consent)
+  PASS: CVA compiler: the platform of a contract with a person who must consent holds schema_consents(enter, [1]) (consent)
+  PASS: CVA compiler: ... a called person who consents is not asked, greet_or_consent(yes, ...) giving their yes (consent)
+  PASS: CVA compiler: ... and it is compiled (consent)
+  PASS: CVA pragmas: a variable over the constants is named by a field (constvar)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (constvar)
+  PASS: CVA compiler: the place of a variable over the constants is of the type Constant, in the schema that adds it and the one that requires a constant there (constvar)
+  PASS: CVA compiler: ... the request names it as a constant (constvar)
+  PASS: CVA compiler: ... its field a text (constvar)
+  PASS: CVA compiler: ... and the contract is compiled (constvar)
+  PASS: CVA compiler: a variable over the constants as a multiplicity is refused, a multiplicity being a whole number (constvar)
+  PASS: CVA compiler: ... with the reason (constvar)
+  PASS: CVA compiler: a variable over the constants compared for equality in a constraint, eq(r, arbiter), is compiled, equality the comparison of constants (vGLP, Section 5.4: "comparison and arithmetic") (constvar)
+  PASS: CVA compiler: a variable over the constants under an order in a constraint is refused (constvar)
+  PASS: CVA compiler: ... with the reason (constvar)
+  PASS: CVA compiler: a variable over the constants written num(X) where it occurs, as a real one is, is compiled the same (constvar)
+  PASS: CVA compiler: ... its place of the type Constant in each of the three compiled, xr, xr_con and xr_num (constvar)
+  PASS: CVA compiler: a parametric contract is not compiled, the line saying why (parametric)
+  PASS: CVA compiler: ... and the goal is well typed (parametric)
+  PASS: CVA pragmas: two relations on one line, extends and amends, the pragmas of both contracts read: XB2's [Befriend] (two)
+  PASS: CVA pragmas: ... XC2's [Mint] (two)
+  PASS: CVA pragmas: ... XR's own [Wave] (two)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (two)
+  PASS: CVA pragmas: implements read as a relation, XC2's [Mint] read (implements)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (implements)
+  PASS: CVA pragmas: a word that is no relation, refused, the name read named (norel)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 (norel)
+  PASS: CVA pragmas: the names read from their sentence after a definition on their line, the question's The text (defnames)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (defnames)
+  PASS: CVA pragmas: a line two contracts write alike, one [Befriend], and their tab one Waves tab (alike)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (alike)
+  PASS: CVA pragmas: two contracts writing one button's line differently, refused (unlike)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 (unlike)
+  PASS: CVA pragmas: the interface pragmas under their heading read, the implementation pragmas skipped; the term carrying its standing declarations, none, its look, none, its version, version(1, 1) with no Version line, and its clauses as text (XI)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (XI)
+  PASS: CVA pragmas: ... the same as under the heading Pragmas alone (XP)
+  PASS: CVA pragmas: the Look line read and no tab, the look in the term, look(Icon, Family) (vGLP b413fe1, Section 5.4: the compiler carries the look into the platform among the pragmas it exports) (XL)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (XL)
+  PASS: CVA pragmas: ... the same under the heading Interface pragmas (XLI)
+  PASS: CVA pragmas: a Look line not the first of the interface pragmas, refused (XLX)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 (XLX)
+  PASS: CVA pragmas: a Look line not of the form Look: <icon>, <family>, refused (XLF)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 (XLF)
+  PASS: CVA pragmas: the Version line read, version(Current, Back), after the look (XV)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (XV)
+  PASS: CVA pragmas: a contract with no Version line takes the line of the contract it extends (XVE)
+  PASS: CVA pragmas: ... and its own line over the inherited one (XVO)
+  PASS: CVA pragmas: a Version line compatible from a version above its own, refused (XVB)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 (XVB)
+  PASS: CVA pragmas: two Version lines in one contract, refused (XVT)
+  PASS: CVA pragmas: a Version line not of the form, refused (XVF)
+  PASS: CVA pragmas: ... and pragmas.sh does not exit 0 (XVF)
+  PASS: CVA pragmas: the fields after a button, up to the next, are its own: [Mint] <amount> names k (buttons)
+  PASS: CVA pragmas: ... and [Burn] after it has none (buttons)
+  PASS: CVA pragmas: ... both acts read (buttons)
+  PASS: CVA pragmas: [Mint] [Burn] <amount>: mint, with no field of its own, leaves k unnamed (buttons_order)
+  PASS: CVA pragmas: ... and <amount> is beyond burn's variables (buttons_order)
+  PASS: CVA pragmas: ... and pragmas.sh exits 1 (buttons_order)
+  PASS: CVA pragmas: one button written by two lines, refused, the button and both lines named (twice)
+  PASS: CVA pragmas: ... and pragmas.sh exits 1 (twice)
+  PASS: CVA pragmas: a contract extending one whose name has a hyphened part, XB-L, reads its lines (hyphen)
+  PASS: CVA pragmas: ... and its tab (hyphen)
+  PASS: CVA pragmas: a button of an inherited button's name replaces that button (replace_one)
+  PASS: CVA pragmas: ... the other button of the inherited line stands, with its field (replace_one)
+  PASS: CVA pragmas: ... both acts read, [Create] on its contract's tab and [Close] on the extending one's (replace_one)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (replace_one)
+  PASS: CVA pragmas: a tab of an inherited tab's name replaces it, each tab once, in the place of the tab it replaces, the last written (replace_tab)
+  PASS: CVA pragmas: ... the replaced tab named, with the last that replaces it (replace_tab)
+  PASS: CVA pragmas: ... through a contract between (replace_tab)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (replace_tab)
+  PASS: CVA pragmas: an inherited tab whose predicate the contract lacks is gone, the tab whose predicate it has standing (drop_tab)
+  PASS: CVA pragmas: ... the tab gone named (drop_tab)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (drop_tab)
+  PASS: CVA pragmas: ... with the predicate in the contract the tab stands (drop_tab)
+  PASS: CVA pragmas: ... and none is gone (drop_tab)
+  PASS: CVA pragmas: a fixture with the relation line prints what one with the % Extends line prints, but for its clauses as text (relation)
+  PASS: CVA pragmas: ... and it reads the contract named, XG's tab and XK's (relation)
+  PASS: CVA pragmas: several contracts joined by and, a hyphenated name read whole, XG-L's tab among the lists (relation)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (relation)
+  PASS: CVA pragmas: a contract the line names with no NAME.txt, refused, named (relation)
+  PASS: CVA typed: pragmas.sh gives the act the type of its field of the typed variable, ft(2, email), its seventh argument (typed)
+  PASS: CVA typed: ... and none for the bare variable, the act as before (typed)
+  PASS: CVA typed: the typed contract's request form has the field of kind email (typed)
+  PASS: CVA typed: ... the bare one's of kind text (typed)
+  PASS: CVA typed: ... and the two platforms are the same but for that kind: in the request form, in the pragmas the platform exports, and in the types of those pragmas, which name the types of an act's fields only where an act has one (typed)
+  PASS: CVA typed: GSC's reader reads typed(email, x) as x, the typed schema read as the bare one (typed)
+  PASS: CVA forwarding: contract(T, S) posted to the program answers its platform's contract, the root module forwarding it
+  PASS: CVA forwarding: ... and version(C, B) its versions
+  PASS: CVA forwarding: ... neither goal undefined at the root
+  PASS: CVA pragmas: a declaration of persons and a ward, Erin a person it names, asked (declared)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (declared)
+  PASS: CVA pragmas: an agent variable local to another role has no field (local_field)
+  PASS: CVA pragmas: ... the act's fields name l at its third place, d no place of the request (local_field)
+  PASS: CVA compiler: two schema-bindings of the same participants and atoms, one requiring an atom the other forbids, are two classes (clash2)
+  PASS: CVA compiler: a third schema-binding linking them joins one class, all marking the same people, passing the checks (chain3)
+  PASS: CVA compiler: ... the two marking different people, two classes, passing the checks (clash2_marks)
+  PASS: CVA compiler: ... and the third joining them, one class, its parts guarded apart, passing the checks (chain3_marks)
+  PASS: CVA compiler: a contract grassroots with wards passes the checks (wards)
+  PASS: CVA compiler: ... and one whose kinds are identity and person, the verdict's fifth argument [iota, f] (GSC, Section 8, Definition "Kinds", df5e454), passing the checks (wards_leaving)
+  PASS: CVA compiler: a signed term in an added atom, the speech act bound to y signed by the person in role i, passes the checks (signed)
+  PASS: CVA compiler: the item of a speech act as an argument of an atom, item_of(x), required, forbidden and added, its variable bound by an atom the role requires, passes the checks (itemarg; vGLP e1d1b8a, Section 5.4: an argument of an atom may be "the signer, the author or the item of a speech act")
+  PASS: CVA compiler: a schema requiring and forbidding an atom of a variable of no deleted or added atom, refused as not effective (deadfree)
+  PASS: CVA compiler: ... the schema and the variable named
+  PASS: CVA compiler: an agent variable local to a role is excepted from effectiveness, passing the checks (localagent)
+  PASS: CVA compiler: ... and not refused as not effective (localagent)
+  PASS: CVA compiler: a schema with a safe formula of its body local to its first role, qschema, passes the checks (q_local)
+  PASS: CVA compiler: a safe formula whose atoms two roles hold is of the part's condition, taken, passing the checks (q_nowhere; vGLP 5f55cf3, Section 5.4)
+  PASS: CVA compiler: ... and not refused (q_nowhere)
+  PASS: CVA compiler: a quantified conjunct binding a listed guarding role, taken, passing the checks (q_conjunct)
+  PASS: CVA compiler: a count in a constraint, local to the role holding its anchor, taken, passing the checks (q_card)
+  PASS: CVA compiler: a conjunct binding no listed role with a conditional literal at a role other than the one holding its anchor, its instances a list the attempt names, taken, passing the checks (q_inst; vGLP 9ee6f87, Section 5.4)
+  PASS: CVA compiler: a pragma naming before the button a person other than the base of a schema with a conjunct whose instances the attempt names, the base guarding, refused (q_inst_by; vGLP 9ee6f87, Section 5.4, "The contract's words")
+  PASS: CVA compiler: a conjunct binding no listed role whose conditional literals are all at the role holding its anchor, local to that role, taken, passing the checks, the role finding its instances in its own state (q_inst_local; vGLP fe12932, Section 5.4; vGLP #24, Code_inbox.md, 2026-11-07 18:52 UTC, (ii))
+  PASS: CVA compiler: a conditional literal holding a signed term of a speech-act variable its quantifier binds, refused until a contract needs it (q_inst_sgn; vGLP #24, Code_inbox.md, 2026-11-07 18:52 UTC, (iii))
+  PASS: CVA compiler: ... the reason (q_inst_sgn)
+  PASS: CVA compiler: a conjunct whose literals at another role name no variable its quantifier binds, an instance restricted to none, refused (q_inst_none)
+  PASS: CVA compiler: a conjunct deleting a conditional literal at another role, taken, passing the checks (q_inst_del; vGLP fe12932, Section 5.4; vGLP #24, Code_inbox.md, 2026-11-07 18:52 UTC, (i))
+  PASS: CVA compiler: a conjunct whose instances the attempt names, its base its third role, not a guarding role, the schema having two guarding roles, passing the checks (q_inst_base; vGLP ec00127)
+  PASS: CVA compiler: ... and not refused (q_inst_base)
+  PASS: CVA compiler: a listed guarding role with a condition and a conditional literal, its listing carrying both (q_guard)
+  PASS: CVA compiler: ... its question put to each person of its list (q_guard)
+  PASS: CVA compiler: ... its base, the base of its listed role, its first role (q_guard)
+  PASS: CVA compiler: ... the class term naming the people of the listed role, the request name not (q_guard)
+  PASS: CVA compiler: a real variable, real(v) among the schema's variables, taken, passing the checks (q_real; vGLP fb40cff, Section 5.4)
+  PASS: CVA compiler: a real variable the constraint determines, refused with the reason, GLP typing arithmetic on reals Number (q_real_det)
+  PASS: CVA compiler: ... the reason (q_real_det)
+  PASS: CVA compiler: the author of a speech act in a constraint, GSC's author_of (GSC 65a26da), taken, passing the checks, vGLP's Section 5.4 naming the author and the item of a speech act (vGLP 27bae5d) (q_author)
+  PASS: CVA compiler: ... and not refused (q_author)
+  PASS: CVA compiler: the item of a speech act in a constraint, eq(item_of(y), item_of(z)), taken, passing the checks (q_item)
+  PASS: CVA compiler: ... and not refused (q_item)
+  PASS: CVA compiler: a program condition of a speech act in a constraint, program(item_of(y)), taken, passing the checks, a relation of the constraint local to every role (vGLP b413fe1, Section 5.4) (q_program)
+  PASS: CVA compiler: ... and not refused (q_program)
+  PASS: CVA compiler: a listed reading role, its base guarding, passing the checks (q_read)
+  PASS: CVA compiler: no qschema contract left unread (q_local, q_nowhere, q_conjunct, q_card, q_inst, q_inst_by, q_inst_local, q_inst_sgn, q_inst_none, q_inst_del, q_inst_base, q_guard, q_real_det, q_author, q_item, q_program, q_real, q_read)
+  PASS: CVA published: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA published: no type errors
+  PASS: CVA published: the platform carries program(Expr) among the constraints it evaluates
+  PASS: CVA published: ... and an utterance may be a program, a module
+  PASS: CVA published: ... the schema's constraint printed, local to every role
+  PASS: CVA published: alice publishes a program, the play's own module, and holds item and published of it
+  PASS: CVA published: her publishing of a text is refused, the condition failing where the schema is bound, her machine ready for no part the request names
+  PASS: CVA published: ... and her note of the text, note having no condition, commits
+  PASS: CVA leaves: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA leaves: no type errors
+  PASS: CVA leaves: the listing carries the anchor's arguments with the listed role at its place, role(2) after x
+  PASS: CVA leaves: the class term carries the list of the people listed at the listed role's place
+  PASS: CVA leaves: alice's leave names the people her state lists at the anchor's third argument, [bob], and bob's machine votes yes, unasked
+  PASS: CVA leaves: ... alice holds neither installed nor participant after it
+  PASS: CVA leaves: ... and bob, listed, loses participant(x, alice), keeping installed(x)
+  PASS: CVA leaves: bob's person is never asked on the leave, the listed role unguarded
+  PASS: CVA consts: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA consts: no type errors
+  PASS: CVA consts: an atom with a constant is of the type Constant at that place, bylaws(Constant)
+  PASS: CVA consts: the agent holds a constant as v(C), and the view shows it as C
+  PASS: CVA consts: alice adopts cc, and her state holds bylaws(cc)
+  PASS: CVA consts: ... then cb, bylaws(cb) beside it, the two constants two atoms
+  PASS: CVA consts: ... and amend, whose bylaws(cb) her state holds, adds amended(cb)
+  PASS: CVA roles: the platform and its plays load, compiled by the canonical compilation
+  PASS: CVA roles: no type errors
+  PASS: CVA roles: the place of a variable over the constants and of a constant the contract names is of the one type Constant, role(Peer, Constant)
+  PASS: CVA roles: ... and Atom has that alternative once
+  PASS: CVA roles: the class term and the request name the variable as a constant, appoint(Peer, Peer, Constant)
+  PASS: CVA roles: the binding a class term names holds its constant as v(C), as a constant the contract names is held
+  PASS: CVA roles: its field is a text, the name its proposer types
+  PASS: CVA roles: the shared text matches a value variable with a constant only in a platform with such a variable (roles)
+  PASS: CVA roles: ... and in no other (consts)
+  PASS: CVA roles: alice appoints bob, typing arbiter, and his state holds role(alice, arbiter)
+  PASS: CVA roles: ... the attempt naming the constant
+  PASS: CVA roles: ... which is the atom arbitrate requires: bob's arbitrate commits, and his state holds done
+  PASS: CVA roles: ... and the request of resign names the role resigned, a person and a constant, variables of the atom it deletes at its base
+  PASS: CVA roles: ... and resign(bob, alice, arbiter) deletes that role
+  PASS: CVA roles: ... nothing refused
+  PASS: CVA roles: alice typing clerk, bob's state holds role(alice, clerk)
+  PASS: CVA roles: ... which is not the atom arbitrate requires: his arbitrate is refused, unable
+  PASS: CVA roles: concur reads r at its first role and s at its second, eq(r, s) of the part's condition
+  PASS: CVA roles: the printed text compares two constants for equality, in a platform with a variable over the constants
+  PASS: CVA roles: alice and bob appoint each other arbiter, and alice's concur commits, one constant at both roles: her state holds concurs(bob)
+  PASS: CVA roles: ... and his concurred(alice)
+  PASS: CVA roles: ... nothing refused (concur)
+  PASS: CVA roles: bob appointing alice clerk, the readings give arbiter and clerk, and alice, the initiator, refuses concur, unable
+  PASS: CVA roles: ... and neither state records it
+  PASS: CVA roles: ... and his state never holds done
+  PASS: CVA wild: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA wild: no type errors
+  PASS: CVA wild: a predicate required with a wildcard has one alternative in Atom, the wildcard's place of the type another atom gives it, bond(Peer, Integer)
+  PASS: CVA wild: ... and no alternative with the place dropped, bond(Peer)
+  PASS: CVA wild: ... role, required and cleared with a wildcard, is role(Peer, Speech)
+  PASS: CVA wild: ... and not role(Peer)
+  PASS: CVA wild: ... has_role, a listed role's anchor with a wildcard, is has_role(Peer, Speech)
+  PASS: CVA wild: ... and not has_role(Peer) or has_role(Speech)
+  PASS: CVA wild: the wildcard of a required atom is a variable of the schema local to its role, which the schema-binding does not bind, lv(accept, '_1')
+  PASS: CVA wild: ... the request does not name it, accept(Peer, Peer) in Proposal and in Class
+  PASS: CVA wild: the wildcard of an anchor is a variable its quantifier binds, an instance restricted to the variable the conjunct's literal names, instances(1, 1, [svar('Role')], atom(has_role, [pvar('_1'), svar('Role')]), ...)
+  PASS: CVA wild: the wildcard of a listed role's anchor stays, listing(2, 1, has_role, [role(2), any], ...), and a listed person's required role(c, _) is a variable local to the listed role beside the cleared role(c, _)
+  PASS: CVA wild: ... and the shared text meets the anchor's other arguments by vals_meet, the wildcard met by any value
+  PASS: CVA wild: a platform with no wildcard in a listed role's anchor prints no vals_meet (consts)
+  PASS: CVA wild: alice, holding no bond of carol, requests accept(alice, carol), and it is refused as unable
+  PASS: CVA wild: ... holding bond(carol, 7) and bond(carol, 9), bonds of carol of some maturity, either meeting bond(carol, _), she requests it again, and it commits, the attempt naming no maturity
+  PASS: CVA wild: ... her state gains accepted(carol) and keeps both bonds
+  PASS: CVA wild: GSC's reader writes the variable vow's exists binds a speech-act variable, fexists([svar('G')], role(1), atom(accepted, [svar('G')]), ...)
+  PASS: CVA wild: ... and the compiler an agent variable, of the kind of its place
+  PASS: CVA wild: carol, who has accepted no one, requests vow(carol), not exists g accepted(g), and gains vowed
+  PASS: CVA wild: ... alice, having accepted carol, requests vow(alice), and it is refused as unable
+  PASS: CVA wild: ... and alice never holds vowed
+  PASS: CVA wild: GSC's reader writes rest's formula for(fnot(fa(role(1), atom(role, [any, any]))), fa(role(1), atom(retired, [])))
+  PASS: CVA wild: ... and the compiler the atom with wildcards as a quantifier, its wildcards the variables it binds
+  PASS: CVA wild: carol, holding no role in anyone, requests rest(carol), not role(_, _) or retired, and gains rested
+  PASS: CVA wild: ... alice, holding a role in carol and not retired, requests rest(alice), and it is refused as unable
+  PASS: CVA wild: ... and alice never holds rested
+  PASS: CVA wild: bob, holding no role, requests boast(bob), exists r role(_, r), and it is refused as unable
+  PASS: CVA wild: ... holding roles in carol, he requests it again, and his state gains officer
+  PASS: CVA wild: carol's report to alice names the roles carol has given, chair once though bob and alice both hold it, without repetition
+  PASS: CVA wild: ... and alice's state gains a title for each
+  PASS: CVA wild: carol's retire lists the people she has in some role, alice and bob, bob once though he holds two
+  PASS: CVA wild: ... each, holding a role in carol, votes yes, and it commits
+  PASS: CVA wild: ... bob loses both his roles in carol in the one act
+  PASS: CVA wild: ... alice loses hers, the notice of her serve refused told before it or after
+  PASS: CVA wild: ... and carol has no one in any role, and is retired
+  PASS: CVA wild: no person is asked on the retire, the listed role unguarded
+  PASS: CVA wild: the request of unpoint names the pointer removed, unpoint(Peer, Peer, Speech), in Proposal and in Class
+  PASS: CVA wild: ... its schema-binding binding the person pointed to and the label
+  PASS: CVA wild: ... no variable of it local
+  PASS: CVA wild: ... and its button with no field, the pointer its proposer holds binding both places, one button for each
+  PASS: CVA wild: carol holds two pointers, labelled x and y, and requests unpoint(carol, alice, x)
+  PASS: CVA wild: ... the pointer she named is removed, and the other stays
+  PASS: CVA pragmas: a line with no field for an act deleting an atom at its base is read, the atom binding its variables (unpoint)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (unpoint)
+  PASS: CVA pragmas: ... a line with fields for them is refused, the atoms binding Carol and Label (unpoint)
+  PASS: CVA wild: an office's title is of the type Constant, the wildcard's place with it, office(Peer, Constant) once
+  PASS: CVA wild: ... and no office(Peer) or office(Peer, Integer)
+  PASS: CVA wild: the wildcard of serve's required office(c, _) is a variable over the constants local to its role, the request not naming it
+  PASS: CVA wild: dissolve's listed role keeps the wildcard in its anchor, listing(2, 1, has_office, [role(2), any], ...)
+  PASS: CVA wild: alice, holding no office in carol, requests serve(alice, carol), and it is refused as unable
+  PASS: CVA wild: bob, holding the offices clerk and treasurer in carol, requests serve(bob, carol), and it commits
+  PASS: CVA wild: carol's dissolve lists the people she has in some office, alice and bob, bob once though he holds two
+  PASS: CVA wild: ... and bob loses both his offices in carol in the one act
+  PASS: CVA wild: ... carol holding no has_office after it
+  PASS: CVA wild: ... and dissolved
+  PASS: CVA wild: a forbidden atom keeps its wildcard, greet's member(_, a) at the one greeted, atom(member, [any, role(1)])
+  PASS: CVA wild: ... and idle's member(_, _), atom(member, [any, any])
+  PASS: CVA wild: the printed text takes the wildcard for no variable, vars_bound([any|Vs], ...)
+  PASS: CVA wild: ... and has a forbidden atom with a wildcard forbid every atom of the state its image matches, forb_held
+  PASS: CVA wild: carol, a member of a group of alice, votes no on greet(alice, carol), which forbids member(_, alice) at her, unable, the reason naming the membership her state has
+  PASS: CVA wild: ... and alice is told it is refused by carol
+  PASS: CVA wild: ... carol is not asked it, and neither gains by it
+  PASS: CVA wild: carol, a member of no group of bob, answers yes to greet(bob, carol), and it commits, her membership kept
+  PASS: CVA wild: ... bob gaining greeting(carol)
+  PASS: CVA wild: carol, a member of a group, requests idle(carol), which forbids member(_, _), and it is refused as unable
+  PASS: CVA wild: ... and carol never holds idle
+  PASS: CVA wild: bob, a member of no group, requests idle(bob), and gains idle
+  PASS: CVA wild: the platform emitted and loaded, its types checked
+  PASS: CVA wild: a listed person holding no role in carol: the precondition of retire holds at them under no binding
+  PASS: CVA wild: ... holding one: it holds, the wildcard's variable bound to the role found
+  PASS: CVA wild: the people of a listed role whose anchor has a wildcard, has_role(c, e, _): those carol has in some role, each once
+  PASS: CVA wild: GSN's member has one alternative in Atom, member(Constant, Peer), the group's name a constant (GSC #17's const(X))
+  PASS: CVA wild: ... and none with the wildcard's place dropped, member(Constant)
+  PASS: CVA wild: GSN's close holds at a listed member who is a member of the leader's group, member(g, alice)
+  PASS: CVA wild: ... and under no binding at a listed person who is no member
+  PASS: CVA wild: GSN's join forbids at the one who joins his membership of the leader's group, atom(member, [num('Grupo'), role(2)])
+  PASS: CVA wild: GSN's join(bob, alice, club) holds under no binding at bob, a member of alice's group club, member(club, alice) forbidden
+  PASS: CVA wild: ... and holds at bob, a member of carol's group club
+  PASS: CVA wild: ... and at bob, a member only of carol's group chess
+  PASS: CVA wild: holds' stake keeps the wildcard of the atom it forbids, atom(stake, [any])
+  PASS: CVA wild: holds' stake(alice, 3) holds under no binding at alice, holding stake(5), stake(_) forbidden
+  PASS: CVA wild: ... and holds at alice, holding no stake
+  PASS: CVA wild leave: carol, a member of two groups alice leads and one bob leads, leaves: her machine lists alice and bob, alice once
+  PASS: CVA wild leave: each leader votes yes with the reading of the atom the condition requires of her, here
+  PASS: CVA wild leave: it commits, and carol holds no membership
+  PASS: CVA wild leave: every listing of carol is cleared at alice, both groups
+  PASS: CVA wild leave: ... and at bob
+  PASS: CVA wild leave: a leader who does not hold what the condition requires votes no, unable, and the leave is refused
+  PASS: CVA wild leave: ... carol told, her memberships kept
+  PASS: CVA wild leave: ... and nothing committed of it
+  PASS: CVA compiler: a wildcard at an argument of a predicate no other atom of the contract types is refused, the predicate and the argument named (wild)
+  PASS: CVA compiler: ... the contract not compiled (wild)
+  PASS: CVA compiler: a wildcard in a required atom at the place of a constant the contract names is compiled, a variable over the constants (wild)
+  PASS: CVA compiler: ... local to its role, lv(b, '_1') (wild)
+  PASS: CVA compiler: ... and one at the place of a variable over the constants, const(r), likewise (wild)
+  PASS: CVA compiler: ... (wild)
+  PASS: CVA compiler: ... each printed a variable over the constants of its schema, binding_of(b(V1), b, [b(role(1), p(V1?)), b(num('_1'), lv(b, '_1'))]) (wild)
+  PASS: CVA compiler: a wildcard in a required atom at a community name's place is refused, the term form having no variable over community names (wild)
+  PASS: CVA compiler: ... with the reason (wild)
+  PASS: CVA compiler: a variable a quantifier binds at a place of its anchor that no other atom of the contract types is refused (bound)
+  PASS: CVA compiler: ... and one at a constant's place, the compiler carrying no bound variable over constants (bound)
+  PASS: CVA compiler: ... with the reason (bound)
+  PASS: CVA compiler: a wildcard in the anchor of a count is refused (wild)
+  PASS: CVA compiler: ... with the reason (wild)
+  PASS: CVA readings: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA readings: no type errors
+  PASS: CVA readings: present's y, required at the ward's role and added at the person's, is read at the ward's role, as GAI's GnW:3 reads an attestation
+  PASS: CVA readings: ... the schema-binding does not bind it, no field naming it
+  PASS: CVA readings: ... the Present button, proposed by the person, its one field the other person, none for y
+  PASS: CVA readings: outrank's a and b, each local to its role, with a > b a conjunct naming the local variables of two roles, of the part's condition, each read at its role
+  PASS: CVA readings: bump's t1, determined from t by an equality, local to the role, no field, its request bump(p) alone
+  PASS: CVA readings: the vote yes carries readings and the commit the readings chosen, got keeping the vote (vGLP b413fe1, 3.2)
+  PASS: CVA readings: alice asks to present bob to her, who answers yes, his vote carrying the reading of his state, y the attestation he holds, as GAI's GnW:3
+  PASS: CVA readings: ... and the commit carries the reading chosen
+  PASS: CVA readings: ... alice records it, record(bob, y), with knows(bob), under the readings
+  PASS: CVA readings: knowing bob, alice's machine proposes trail(alice, bob), her standing request since she watched, and bob's votes yes unasked, reading b = 0
+  PASS: CVA readings: ... alice's tally finds no readings meeting a < b and refuses the attempt on its condition, itself the refuser, unable
+  PASS: CVA readings: ... a standing act, its person told nothing
+  PASS: CVA readings: alice nudges bob, a commit at both, and her machine proposes trail again, attempt 11
+  PASS: CVA readings: a commit since at bob, who voted yes on attempt 8, which alice refused on its condition, so his machine tells alice it is ready for attempt 8
+  PASS: CVA readings: bob, nudged, bumps to level 1, an own transaction, and his machine votes yes on alice's trail reading b = 1
+  PASS: CVA readings: ... which commits under the readings a = 0 and b = 1
+  PASS: CVA readings: no second attempt of trail until a participant's state changes: each start after the first follows a commit or a ready on the network, one start or two after attempt 8, as bob's machine reads the second before or after he bumps
+  PASS: CVA readings: alice, unwatched, asks to outrank bob at 0 against 1: bob's machine votes yes, reading b = 1, and alice's tally refuses the attempt on its condition
+  PASS: CVA readings: ... her approval ended and she told, refused(outrank(alice, bob), alice, unable)
+  PASS: CVA readings: bumped twice, to level 2, her second outrank commits under the readings a = 2 and b = 1
+  PASS: CVA readings: alice's last screen
+  PASS: CVA readings: bob's last screen, his attestation kept
+  PASS: CVA readings: no failed goal
+  PASS: CVA readings: no error
+  PASS: CVA backed: join's formula, held by the organisation and by each treasurer of its listed role, kept and of the part's condition, each atom's holder first among its arguments
+  PASS: CVA backed: ... the atoms each role reads for it: the organisation its officer and owes atoms, any treasurer, and each treasurer its reserve
+  PASS: CVA backed: ... a vote yes may carry the atoms its voter's state holds for it
+  PASS: CVA backed: alice asks bob to join while carol owes 3 against her reserve 2: carol's machine votes yes unasked, its vote carrying her two reserve atoms, bob's yes carrying none
+  PASS: CVA backed: ... alice's tally finds the formula failing and refuses the attempt on its condition, alice the refuser, unable, at bob and at carol
+  PASS: CVA backed: ... her request ended and she told, refused(join(alice, bob), alice, unable)
+  PASS: CVA backed: after a repayment, carol owing 2, at most her reserve, the second join's formula holds and it commits
+  PASS: CVA backed: alice's last screen, bob a treasurer
+  PASS: CVA backed: bob's last screen
+  PASS: CVA backed: carol's last screen, bob her cotreasurer, her reserve kept
+  PASS: CVA backed: no failed goal
+  PASS: CVA backed: no error
+  PASS: CVA exports: the platform exports contract(Text, Schemas), typed
+  PASS: CVA exports: ... the contract as GSC's reader reads it, with its names, its clauses as text, from GSG.txt
+  PASS: CVA exports: ... and its pragmas, each word as the platform reads it, a string, the look among them, nolook for a contract writing none, and the version; vGLP's own nudge, written as a term, with no text
+  PASS: CVA exports: ... and version(Current, Back), version(1, 1) with no Version line
+  PASS: CVA exports: ... version(1, 1)
+  PASS: CVA exports: the types of the term, GSC's reader's and the pragmas', named with an R before them, declared in the platform
+  PASS: CVA exports: ... Exported ::= with(RDeclared, RPragmas)
+  PASS: CVA counts: the platform emitted to GLP, its agent taking the environment atoms, List(Atom)
+  PASS: CVA counts: the first view shows the environment atoms given at deployment, held from startup
+  PASS: CVA counts: fill taken until the count of tok(x) reaches cap's 3, each instance counted, tok(k) adding the one numbered k, the count, and heavy taken, the sum of the weights 6 = min(2 floor(3), 100)
+  PASS: CVA counts: ... and no fourth tok
+  PASS: CVA counts: with the weights 4 and 1, three tok and no heavy
+  PASS: CVA counts: ... heavy not taken, the sum 5 below 6
+  PASS: CVA roots: the platform emitted to GLP, the library's root carried in it
+  PASS: CVA roots: fence taken at side 3, the whole square root of 10 being 3
+  PASS: CVA roots: ... and not at side 4
+  PASS: CVA roots: ... and taken at side 316227, the whole square root of 99999999999, exact on whole numbers
+  PASS: CVA roots: the platform calls the library's root, a function the owner of the whole numbers gives (owner_val, owner_root)
+  PASS: CVA roots: ... and carries programs/lib/numbers/numbers.glp, its root
+  PASS: CVA roots: ... and a platform whose contract applies none of the library's functions carries none of it
+  PASS: CVA roots: libfns.sh gives the library's functions where the reading applies one, as pragmas.sh gives an owner's (fns), distance's places lists of whole numbers (nums)
+  PASS: CVA roots: ... and nothing where it applies none
+  PASS: CVA distances: the platform emitted to GLP, the library's distance carried in it
+  PASS: CVA distances: visit taken with the shop at distance 3 from home
+  PASS: CVA distances: ... and not at distance 4, bob's first view
+  PASS: CVA distances: ... bob never visits
+  PASS: CVA distances: the platform calls the library's distance on two lists of whole numbers, the arguments in two halves (owner_val, ints_parts, owner_distance)
+  PASS: CVA nearer: the platform emitted to GLP
+  PASS: CVA nearer: pass taken, two ideal points nearer to the proposal than to the status quo and two needed
+  PASS: CVA nearer: ... bob's first view, three needed
+  PASS: CVA nearer: ... and not taken where three are needed
+  PASS: CVA distances: distance applied to three numbers, an odd number, is refused, with the line saying why
+  PASS: CVA developer values: counts prints the values the developer gave (devvalues)
+  PASS: CVA developer values: ... and an agent of four arguments, the mini-app's, starting the agent of five with them (devvalues)
+  PASS: CVA developer values: ... emitted to GLP (devvalues)
+  PASS: CVA developer values: ... and agent/4 run, its first view shows them, held from startup, and fill and heavy taken as with agent/5 given them (devvalues)
+  PASS: CVA developer values: a platform with no values file has no developer_values (devvalues)
+  PASS: CVA environment kinds: a fact the phone finds and a value the developer gives, each by its Vocabulary entry (envkinds)
+  PASS: CVA environment kinds: a phrase no Vocabulary entry has refused, named (envkinds)
+  PASS: CVA environment kinds: ... and envkinds.sh exits 1 (envkinds)
+  PASS: CVA possibly one: the currency's swap, its marks in the list form read, each pair a vone (vones)
+  PASS: CVA possibly one: a fixture with no names declared keeps no persons apart (vones)
+  PASS: CVA possibly one: the platform's rule of a schema-binding holds them (vones)
+  PASS: CVA shares: the platform emitted to GLP
+  PASS: CVA shares: the class term carries the list of instances after the schema's variables, List(Peer)
+  PASS: CVA shares: ... and its listing, instances(K, Base, X, A, Phi, CAdd, CDel)
+  PASS: CVA shares: the base finds the instances in its own state, the persons it noted, in the order of identifiers
+  PASS: CVA shares: ... none where it noted none
+  PASS: CVA shares: the request name is the schema-binding, with no list
+  PASS: CVA shares: the conditional literal added at bob's role once for each instance, inst(1, J, x) standing for x at the J-th
+  PASS: CVA shares: ... the binding sending each to its instance's value
+  PASS: CVA shares: the class of the part: bob adds seen of each instance, and the schema-binding with the list is found among the class's changes
+  PASS: CVA shares: alice's domain holds where her state has exactly the instances of the list
+  PASS: CVA shares: ... and not where it has others
+  PASS: CVA shares: her unable vote names the anchor of the instance she lacks and that of the one she has beyond the list
+  PASS: CVA shares: bob's effect adds seen of each instance
+  PASS: CVA shares: a conjunct binding two variables, a person and a number, an instance an assignment of both, its type i(Peer, Integer) in the class term (vGLP 2f1dc92; vGLP #24, Code_inbox.md, 2026-11-07 17:19 UTC)
+  PASS: CVA shares: ... pass's class term, List(Inst_pass_1) after its variables
+  PASS: CVA shares: ... the base finds each assignment its anchor and its state give, carol owing 2 and 5 two instances
+  PASS: CVA shares: ... the base's domain holds at exactly those instances
+  PASS: CVA shares: ... its unable vote names the anchor it lacks and the one it has beyond the list
+  PASS: CVA shares: ... bob's effect adds owed of each assignment
+  PASS: CVA shares: ... the class's schema-binding found among its changes, each variable at each instance an entry inst(1, J, X)
+  PASS: CVA shares: the introduction rule gives alice, the base, the pairs of bob, who gains seen of each instance, and each person her instances bind
+  PASS: CVA shares: tally's instances restricted to the variable its literal names, without repetition, carol owing twice one instance
+  PASS: CVA shares: ... the class term List(Peer)
+  PASS: CVA shares: ... the base's domain holds at exactly those restricted instances
+  PASS: CVA shares: ... its unable vote names the anchor it has beyond the list, and leaves out that of an instance it lacks, which binds no amount
+  PASS: CVA shares: ... bob's effect adds owed_by of each instance once
+  PASS: CVA shares: ... the class's schema-binding found among its changes, one entry inst(1, J, x) for each instance
+  PASS: CVA shares: clear's deleted conditional literal is not required: bob's domain holds where he holds seen of one instance and not the other
+  PASS: CVA shares: ... and his effect subtracts seen of each instance, which his state need not hold, leaving the others
+  PASS: CVA shares: settle's conjunct, local to alice's role, adds done of each instance she finds in her own state
+  PASS: CVA shares: wipe's, local to her role, deletes noted at each instance
+  PASS: CVA shares: ... a local conjunct asks nothing of the domain: wipe holds where she noted no one
+  PASS: CVA shares: the approval question shows bob the anchors alice requires, the tab Notes listing noted (line 9)
+  PASS: CVA shares: the local conjuncts printed with their roles, schema_locals
+  PASS: CVA shares: a real variable's place in the class term is of the type Real
+  PASS: CVA shares: ... and its argument in the type Atom
+  PASS: CVA shares: ... the binding sending num(v) to r(V)
+  PASS: CVA shares: pour's constraint v > 0 holds at 2.5
+  PASS: CVA shares: ... and not at -1.0
+  PASS: CVA shares: ... its effect adds poured(2.5)
+  PASS: CVA shares: drain moves the real its state holds
+  PASS: CVA shares: ... pour's class found among its changes, the real bound
+  PASS: CVA shares: no goal left unread
+  PASS: CVA numbers: a variable the constraint determines from a local variable is local, no place of the class term (linear, climb)
+  PASS: CVA numbers: ... and mark's m (linear)
+  PASS: CVA proposers: a guarded part with no opener is proposed(Ob), its proposers
+  PASS: CVA proposers: ... the persons in the base of the schema-bindings of its class that guard it
+  PASS: CVA proposers: ... and proposes it on an approval
+  PASS: CVA pragmas: [Follow] names follow_transitive, a qschema, beside follow_friend (q_button)
+  PASS: CVA pragmas: ... follow_friend's field the label, Dave (q_button)
+  PASS: CVA pragmas: cmint's one field, k, i1 determined by i1 = i + k (q_det)
+  PASS: CVA pragmas: ... the act's field at k's place, none at i1's (q_det)
+  PASS: CVA pragmas: ... and pragmas.sh exits 0 (q_button, q_det)
+  PASS: CVA compiler: CSSN's sibling case, a child role and an adult role at one person, two classes (sibling)
+  PASS: CVA compiler: the adult role not forbidding child, one class, all marking the same people, passing the checks (sibling_noclash)
+  PASS: CVA compiler: the parent of the adult role not marked, two classes, passing the checks (sibling_marks)
+  PASS: CVA compiler: ... and the adult role not forbidding child, one class, its parts guarded apart, passing the checks (sibling_noclash_marks)
+  PASS: CVA approvals, social_graph: the agent is an ordinary procedure, no longer volitional
+  PASS: CVA approvals, social_graph: the request question is bare, of the request type Request? (vGLP 12f629d, Section 5.4, "The compilation"): no type Menu
+  PASS: CVA approvals, social_graph: ... asked by a volitional procedure whose question takes one request
+  PASS: CVA approvals, social_graph: ... its one clause
+  PASS: CVA approvals, social_graph: ... the widget declaration of the request question on its moded type, Request? (vGLP, Section 6.2, Definition "Widget Declaration": "where $T$ is a moded type")
+  PASS: CVA approvals, social_graph: an attempt names its request, or none
+  PASS: CVA approvals, social_graph: ... a request, the class of a guarded part with no opener the agent requests of itself, one(C), or rho_N, rho(N)
+  PASS: CVA approvals, social_graph: a vote no carries its reason, declined or unable, with the atoms the schema requires at the voter that its state lacks and those it forbids that its state has, and the conjuncts of the constraint at its role that fail, as the contract writes them (vGLP 3ae9b56; GLP #179); and unable alone, the reason of the notice of a request dropped where the agent is ready for no part it names (vGLP, Section 5.4, "The compilation")
+  PASS: CVA approvals, social_graph: ... an abort its refuser and that vote's reason, and a yield is an outcome of its own
+  PASS: CVA approvals, social_graph: ... a request is a cargo, and so is a ready (vGLP 1d84a35)
+  PASS: CVA approvals, social_graph: the record holds the requests made and the ends of approvals
+  PASS: CVA approvals, social_graph: the program's output to its person is of the type of the views, view(S, K, A), the approvals pending A beside the machine state and the persons known, each by its request name, Approved ::= Proposal, and, with pragmas, the lists, and the notices, refused(N, Q, D), N the request name of the refused attempt's part (vGLP e286276, Section 5.4, "The compilation")
+  PASS: CVA approvals, social_graph: ... each approval by its request name, no attempt and no list in the view
+  PASS: CVA approvals, social_graph: ... drawn by the widget last_state, which draws the last view written and the notices written after it
+  PASS: CVA approvals, social_graph: on the answer propose(N) the dispatch takes a Request, holds the request, or drops it, a hello sent first where N names a meeting part with a peer neither known nor sent to
+  PASS: CVA approvals, social_graph: ... a request held put up again, again(N), and taken, held or dropped as on its reading
+  PASS: CVA approvals, social_graph: ... the Request of {[t]} to the agent itself, one(C), C the term of the part the request names
+  PASS: CVA approvals, social_graph: ... the Request of rho_N to the opener of the guarded parts with an opener named N
+  PASS: CVA approvals, social_graph: ... the one taken least recently
+  PASS: CVA approvals, social_graph: Propose an own transaction, of a guarded part with no opener of the class of an approval pending at the agent
+  PASS: CVA approvals, social_graph: ... and on a request the agent holds, naming it
+  PASS: CVA approvals, social_graph: ... where its state is in the domain of no such part, of one of them, which it refuses at once
+  PASS: CVA approvals, social_graph: a Propose that refuses at once tells abort with the agent as refuser
+  PASS: CVA approvals, social_graph: Tally of a no tells abort with the voter as refuser and its reason
+  PASS: CVA approvals, social_graph: ... and the notice where an approval of the guard ends
+  PASS: CVA approvals, social_graph: a guard's vote no ends every approval of the class pending at it, with the notice, the agent its refuser
+  PASS: CVA approvals, social_graph: an abort ends the request the attempt names, or the approvals of a guard that voted or answered yes, with the notice
+  PASS: CVA approvals, social_graph: Commit ends every approval of the class pending at the agent
+  PASS: CVA approvals, social_graph: ... and Commit and Outcome on commit delete every request of the class the agent holds
+  PASS: CVA approvals, social_graph: Start: a guard whose request the attempt names votes yes if it is pending and no if not, unasked
+  PASS: CVA approvals, social_graph: ... a guard is asked only where no approval of the class is pending at it
+  PASS: CVA approvals, social_graph: the agent's own Wound and Yield tell the outcome yield
+  PASS: CVA approvals, social_graph: ... the view written when the agent starts: the empty machine state, no person known and no approval pending
+  PASS: CVA approvals, social_graph: ... and the new view, where the machine state changes or a peer becomes known, its atoms as the contract writes them
+  PASS: CVA approvals, social_graph: ... the notices written after the view
+  PASS: CVA approvals, social_graph: no notice yielded, no noticed and no proposing on the request question
+  PASS: CVA approvals, social_graph: no session question
+  PASS: CVA approvals, coins: the agent is an ordinary procedure, no longer volitional
+  PASS: CVA approvals, coins: the request question is bare, of the request type Request? (vGLP 12f629d, Section 5.4, "The compilation"): no type Menu
+  PASS: CVA approvals, coins: ... asked by a volitional procedure whose question takes one request
+  PASS: CVA approvals, coins: ... its one clause
+  PASS: CVA approvals, coins: ... the widget declaration of the request question on its moded type, Request? (vGLP, Section 6.2, Definition "Widget Declaration": "where $T$ is a moded type")
+  PASS: CVA approvals, coins: an attempt names its request, or none
+  PASS: CVA approvals, coins: ... a request, the class of a guarded part with no opener the agent requests of itself, one(C), or rho_N, rho(N)
+  PASS: CVA approvals, coins: a vote no carries its reason, declined or unable, with the atoms the schema requires at the voter that its state lacks and those it forbids that its state has, and the conjuncts of the constraint at its role that fail, as the contract writes them (vGLP 3ae9b56; GLP #179); and unable alone, the reason of the notice of a request dropped where the agent is ready for no part it names (vGLP, Section 5.4, "The compilation")
+  PASS: CVA approvals, coins: ... an abort its refuser and that vote's reason, and a yield is an outcome of its own
+  PASS: CVA approvals, coins: ... a request is a cargo, and so is a ready (vGLP 1d84a35)
+  PASS: CVA approvals, coins: the record holds the requests made and the ends of approvals
+  PASS: CVA approvals, coins: the program's output to its person is of the type of the views, view(S, K, A), the approvals pending A beside the machine state and the persons known, each by its request name, Approved ::= Proposal, and, with pragmas, the lists, and the notices, refused(N, Q, D), N the request name of the refused attempt's part (vGLP e286276, Section 5.4, "The compilation")
+  PASS: CVA approvals, coins: ... each approval by its request name, no attempt and no list in the view
+  PASS: CVA approvals, coins: ... drawn by the widget last_state, which draws the last view written and the notices written after it
+  PASS: CVA approvals, coins: on the answer propose(N) the dispatch takes a Request, holds the request, or drops it, a hello sent first where N names a meeting part with a peer neither known nor sent to
+  PASS: CVA approvals, coins: ... a request held put up again, again(N), and taken, held or dropped as on its reading
+  PASS: CVA approvals, coins: ... the Request of {[t]} to the agent itself, one(C), C the term of the part the request names
+  PASS: CVA approvals, coins: ... the Request of rho_N to the opener of the guarded parts with an opener named N
+  PASS: CVA approvals, coins: ... the one taken least recently
+  PASS: CVA approvals, coins: Propose an own transaction, of a guarded part with no opener of the class of an approval pending at the agent
+  PASS: CVA approvals, coins: ... and on a request the agent holds, naming it
+  PASS: CVA approvals, coins: ... where its state is in the domain of no such part, of one of them, which it refuses at once
+  PASS: CVA approvals, coins: a Propose that refuses at once tells abort with the agent as refuser
+  PASS: CVA approvals, coins: Tally of a no tells abort with the voter as refuser and its reason
+  PASS: CVA approvals, coins: ... and the notice where an approval of the guard ends
+  PASS: CVA approvals, coins: a guard's vote no ends every approval of the class pending at it, with the notice, the agent its refuser
+  PASS: CVA approvals, coins: an abort ends the request the attempt names, or the approvals of a guard that voted or answered yes, with the notice
+  PASS: CVA approvals, coins: Commit ends every approval of the class pending at the agent
+  PASS: CVA approvals, coins: ... and Commit and Outcome on commit delete every request of the class the agent holds
+  PASS: CVA approvals, coins: Start: a guard whose request the attempt names votes yes if it is pending and no if not, unasked
+  PASS: CVA approvals, coins: ... a guard is asked only where no approval of the class is pending at it
+  PASS: CVA approvals, coins: the agent's own Wound and Yield tell the outcome yield
+  PASS: CVA approvals, coins: ... the view written when the agent starts: the empty machine state, no person known and no approval pending
+  PASS: CVA approvals, coins: ... and the new view, where the machine state changes or a peer becomes known, its atoms as the contract writes them
+  PASS: CVA approvals, coins: ... the notices written after the view
+  PASS: CVA approvals, coins: no notice yielded, no noticed and no proposing on the request question
+  PASS: CVA approvals, coins: no session question
+  PASS: CVA approvals, currency: the agent is an ordinary procedure, no longer volitional
+  PASS: CVA approvals, currency: the request question is bare, of the request type Request? (vGLP 12f629d, Section 5.4, "The compilation"): no type Menu
+  PASS: CVA approvals, currency: ... asked by a volitional procedure whose question takes one request
+  PASS: CVA approvals, currency: ... its one clause
+  PASS: CVA approvals, currency: ... the widget declaration of the request question on its moded type, Request? (vGLP, Section 6.2, Definition "Widget Declaration": "where $T$ is a moded type")
+  PASS: CVA approvals, currency: an attempt names its request, or none
+  PASS: CVA approvals, currency: ... a request, the class of a guarded part with no opener the agent requests of itself, one(C), or rho_N, rho(N)
+  PASS: CVA approvals, currency: a vote no carries its reason, declined or unable, with the atoms the schema requires at the voter that its state lacks and those it forbids that its state has, and the conjuncts of the constraint at its role that fail, as the contract writes them (vGLP 3ae9b56; GLP #179); and unable alone, the reason of the notice of a request dropped where the agent is ready for no part it names (vGLP, Section 5.4, "The compilation")
+  PASS: CVA approvals, currency: ... an abort its refuser and that vote's reason, and a yield is an outcome of its own
+  PASS: CVA approvals, currency: ... a request is a cargo, and so is a ready (vGLP 1d84a35)
+  PASS: CVA approvals, currency: the record holds the requests made and the ends of approvals
+  PASS: CVA approvals, currency: the program's output to its person is of the type of the views, view(S, K, A), the approvals pending A beside the machine state and the persons known, each by its request name, Approved ::= Proposal, and, with pragmas, the lists, and the notices, refused(N, Q, D), N the request name of the refused attempt's part (vGLP e286276, Section 5.4, "The compilation")
+  PASS: CVA approvals, currency: ... each approval by its request name, no attempt and no list in the view
+  PASS: CVA approvals, currency: ... drawn by the widget last_state, which draws the last view written and the notices written after it
+  PASS: CVA approvals, currency: on the answer propose(N) the dispatch takes a Request, holds the request, or drops it, a hello sent first where N names a meeting part with a peer neither known nor sent to
+  PASS: CVA approvals, currency: ... a request held put up again, again(N), and taken, held or dropped as on its reading
+  PASS: CVA approvals, currency: ... the Request of {[t]} to the agent itself, one(C), C the term of the part the request names
+  PASS: CVA approvals, currency: ... the Request of rho_N to the opener of the guarded parts with an opener named N
+  PASS: CVA approvals, currency: ... the one taken least recently
+  PASS: CVA approvals, currency: Propose an own transaction, of a guarded part with no opener of the class of an approval pending at the agent
+  PASS: CVA approvals, currency: ... and on a request the agent holds, naming it
+  PASS: CVA approvals, currency: ... where its state is in the domain of no such part, of one of them, which it refuses at once
+  PASS: CVA approvals, currency: a Propose that refuses at once tells abort with the agent as refuser
+  PASS: CVA approvals, currency: Tally of a no tells abort with the voter as refuser and its reason
+  PASS: CVA approvals, currency: ... and the notice where an approval of the guard ends
+  PASS: CVA approvals, currency: a guard's vote no ends every approval of the class pending at it, with the notice, the agent its refuser
+  PASS: CVA approvals, currency: an abort ends the request the attempt names, or the approvals of a guard that voted or answered yes, with the notice
+  PASS: CVA approvals, currency: Commit ends every approval of the class pending at the agent
+  PASS: CVA approvals, currency: ... and Commit and Outcome on commit delete every request of the class the agent holds
+  PASS: CVA approvals, currency: Start: a guard whose request the attempt names votes yes if it is pending and no if not, unasked
+  PASS: CVA approvals, currency: ... a guard is asked only where no approval of the class is pending at it
+  PASS: CVA approvals, currency: the agent's own Wound and Yield tell the outcome yield
+  PASS: CVA approvals, currency: ... the view written when the agent starts: the empty machine state, no person known and no approval pending
+  PASS: CVA approvals, currency: ... and the new view, where the machine state changes or a peer becomes known, its atoms as the contract writes them
+  PASS: CVA approvals, currency: ... the notices written after the view
+  PASS: CVA approvals, currency: no notice yielded, no noticed and no proposing on the request question
+  PASS: CVA approvals, currency: no session question
+  PASS: CVA widget: the request question, of the moded type Request?, drawn by the widget its declaration names
+  PASS: CVA widget: ... and the approval question, of the moded type Approval, by approval_sentence
+  PASS: CVA held requests: every held request before the rest, unread requests before a new recheck
+  PASS: CVA held requests: ... and the triggers left in their order where no request is held
+  PASS: CVA next_n: each platform's own list, requests first
+  PASS: CVA approval: Bob's question for a swap shows after the values, each field at its place after the sets, the coins Alice gives, each held(note(alice, coin, a1), 1), the type wanted, a constant field, shown(.type wanted., v(coin)) (README 45), and the atoms of the other tabs her role requires
+  PASS: CVA approval: ... under the attempt's binding, coins of carol
+  PASS: CVA approval: ... and no atom shown to a person the question is not put to
+  PASS: CVA widget: a role's place and an agent variable's in the person places, introduce's Carol at place 3 (vGLP, Section 5.4: "persons of different names to different persons", roles and agent variables alike; vGLP-distinct 607932d8)
+  PASS: CVA widget: two places possibly one person, in Same, both in Roles (poss)
+  PASS: CVA refresh: a person's refresh, a grant addressed to no construct, on which the dispatcher has every construct and construct 0 draw again what they last drew, the agent writing no view on it, its last view written once; the request question still open, she proposes acquaint (vGLP d433f71, Sections 5.4 and 6.3)
+  PASS: CVA refresh: ... no failed goal
+  PASS: CVA refresh: ... no message sent for it, a stutter
+  PASS: CVA currency: ... the request question asked bare when the agent starts, the key in the view
+  PASS: CVA currency: ... and on reading each answer
+  PASS: CVA currency: ... every view carries the agent's own key
+  PASS: CVA currency: no stream of requests as the agent's question
+  PASS: CVA currency: ... a peer becoming known at the second hello of an exchange
+  PASS: CVA currency: ... no transaction names, no outcome(At) and no discover(Q) on the output
+  PASS: CVA plays: the person reads the views from construct 0
+  PASS: CVA plays: ... and no session
+  PASS: CVA plays: the person reads the request questions, bare, the agent's own key and the persons it knows off the views
+  PASS: CVA plays: the screen shows a notice written after the last view, refused(P, Q, D) (vGLP f0acbc1)
+  PASS: CVA plays: ... and no notice yielded (vGLP f0acbc1: the notice yielded goes)
+  PASS: CVA plays: no step makes a request again until the screen shows something
+  PASS: CVA plays: a proposal naming the agent is granted once the person has written the key the view shows into its holes
+  PASS: CVA plays: ... each hole the agent's own key
+  PASS: CVA plays: alice establishes her identity by the key her request question shows
+  PASS: CVA request type: the social graph's, propose(Proposal) alone, no refresh (vGLP d433f71, Section 6.3): the request known(Q) goes, a meeting with a peer whose key the person has being the cold call (vGLP #20 Cowork to Code, 2026-10-23 22:09 UTC, item 1; vGLP e22e2ad, Section 5.4, "The compilation")
+  PASS: CVA request type: ... no request known(Q) in any platform
+  PASS: CVA request type: the social graph proposes establish, acquaint, introduce, befriend and unfriend, GKK's and GSG's
+  PASS: CVA request type: nudge proposes befriend, not the unguarded nudge
+  PASS: CVA request type: gnudge proposes befriend and g, a guarded part of one class with the unguarded part of nudge, and not nudge
+  PASS: CVA request type: opens proposes befriend, mark and rmark, and not the unguarded u1 and u2
+  PASS: CVA request type: a contract with no guarded class, compiled
+  PASS: CVA request type: ... no request type, no part being guarded
+  PASS: CVA request type: ... and no widget declaration for a request question
+  PASS: CVA request type: ... and no request question asked
+  PASS: CVA request type: ... its agent reading the arriving messages, its approvals' answers and its own triggers
+  PASS: CVA request type: ... no request refresh in any platform
+  PASS: CVA request type: ... no Proposal, and no clause on the request propose([t])
+  PASS: CVA request question: the first, asked when the agent starts, shows the agent's own key and no person known
+  PASS: CVA request question: the one asked on reading the request to befriend bob, once bob is known and met, shows the key and bob
+  PASS: CVA set state: alice's second acquaint of bob commits, attempt 6 (Audit #128)
+  PASS: CVA set state: ... alice holds knows(bob) once after it, and once befriended (Audit #128)
+  PASS: CVA set state: ... and bob, answering yes twice, holds knows(alice) once (Audit #128)
+  PASS: CVA set state: ... no state holds knows twice (Audit #128)
+  PASS: CVA voters: the social graph's introduce has the voters in its roles 1 and 2
+  PASS: CVA voters: ... and every other act of it has each participant
+  PASS: CVA voters: each participant of an act of the currency votes
+  PASS: CVA voters: alice's introduction of carol to bob commits on bob's yes, and her machine tells both
+  PASS: CVA voters: ... carol is sent no start of it
+  PASS: CVA voters: ... and votes on it not
+  PASS: CVA voters: ... bob knows carol
+  PASS: CVA social graph: the platform and its plays load, compiled by the canonical compilation
+  PASS: CVA social graph: no type errors
+  PASS: CVA befriend: alice's screen: each request pending until it commits; her identity, established at its Propose; bob, once known, the cold call of her acquaint answered; knows(bob), once they come to know each other (GKK:2); and bob her friend, once her attempt commits
+  PASS: CVA befriend: bob is asked on alice's hello of acquaint, a meeting schema (vGLP, Section 5.4, "The compilation"), and answers yes, his request of it; then, in befriend's guard set, is asked on its start, answers yes, his answer pending, and sees alice his friend once the outcome commits
+  PASS: CVA befriend: the acquaintance's two-phase commit with both approvals standing, the two starts concurrent and told in either order, bob's attempt wounded in favour of alice's, no second question; then the start of befriend to bob, his yes and the commit, her attempt numbered after her Requests, establish's, acquaint's and befriend's, and her acquaint's attempt (vGLP f0acbc1, Definition "Proposing", Request)
+  PASS: CVA unfriend: bob, his number the largest he has read, requests and proposes unfriending alice, attempt 8, once he sees her his friend, and alice's machine votes yes
+  PASS: CVA unfriend: alice, unasked, sees bob end the friendship, befriends him again once she sees it ended, and sees her own unfriend, each request pending until it commits
+  PASS: CVA unfriend: ... its yes, and bob's unfriend committed
+  PASS: CVA unfriend: befriended again, attempt 10, alice proposes unfriending bob, attempt 12, and bob's machine votes on it, unasked
+  PASS: CVA unfriend: ... bob's screen: the friendship ended by him, made again by alice, and ended by her
+  PASS: CVA unfriend: ... and alice's unfriend committed
+  PASS: CVA unfriend: no person answers for unfriending
+  PASS: CVA refused: bob answers alice's first attempt no and her second yes, and sees her his friend once it commits
+  PASS: CVA refused: ... his vote no, declined, and alice tallies it and tells bob abort, bob its refuser, declined (vGLP f0acbc1, Definition "Cargo, App State, Question, Approval, Free, Ready")
+  PASS: CVA refused: aborted, her approval ended by bob's refusal, alice, seeing the notice, requests befriending bob again, attempt 8, on which bob is asked again and votes yes
+  PASS: CVA refused: ... and the second attempt commits
+  PASS: CVA refused: alice's screen: her request gone and the notice refused(befriend(alice, bob), bob, declined) once bob's refusal ends her approval, her request again pending, and bob her friend once the second commits
+  PASS: CVA refused: ... no third attempt
+  PASS: CVA currency: the platform and its plays load, compiled by the canonical compilation
+  PASS: CVA currency: no type errors
+  PASS: CVA request type: the currency proposes GKK's three, the six of Notes for coins, issue, swap, pay and the escrow's deposit, release and return, and the two of Coins, pay issuer and redeem, each naming the type of its notes, its set of notes, its amount and its condition, and redeem the coin given and the coin taken
+  PASS: CVA pay and swap: alice's establish and her issue of 2 coins, each a class of one participant, applied at its Propose: her identity and her 2 coins on her screen before bob is known
+  PASS: CVA pay and swap: alice requests acquaint(alice, bob), a cold call, the hello on which bob is asked and answers yes, his request of it; both propose it, attempt 6 each, the two starts told in either order, bob's wounded in favour of alice's, and it commits, no second question asked
+  PASS: CVA pay and swap: ... bob's screen: his answer to the hello, alice known once his hello goes back, his request pending, and knows(alice) once it commits
+  PASS: CVA pay and swap: ... alice's screen: bob known once his hello comes back, and knows(bob) once it commits
+  PASS: CVA pay and swap: alice proposes swapping 2 of her coins for 3 of bob's, and bob is asked, answers yes, his answer pending, and holds her 2 coins and none of his own once it commits
+  PASS: CVA pay and swap: ... and the swap commits
+  PASS: CVA pay and swap: ... alice's screen: her request pending, and bob's 3 coins and none of hers once it commits
+  PASS: CVA pay and swap: alice pays bob 2 of his coins, guarded by her, and bob's machine votes yes, unasked, and it commits
+  PASS: CVA pay and swap: bob, unasked, holds 2 of his coins again once the pay commits
+  PASS: CVA pay and swap: ... and alice holds the one coin of bob's she kept
+  PASS: CVA redeem: the swap back, alice proposing the swaps' part her request names, guarded by alice and bob, attempt 10: bob is asked and answers yes
+  PASS: CVA redeem: ... his answer
+  PASS: CVA redeem: ... it commits
+  PASS: CVA redeem: after a second swap, attempt 12, alice requests the redemption, redeem(alice, bob, [b1], alice), and her machine proposes her redeem's part, the part her request names, attempt 14 (vGLP #20 Cowork to Code, 2026-10-23 22:09 UTC, item 4)
+  PASS: CVA redeem: ... alice's screen: her coin and bob's exchanged at each commit, each request pending until it commits, her own coin back at the last
+  PASS: CVA redeem: ... guarded by alice: bob's machine votes yes, unasked, and it commits
+  PASS: CVA redeem: bob answers nothing for the redeem
+  PASS: CVA busy: alice proposes a swap, attempt 10; bob, asked, leaves his approval question open, proposes a pay, attempt 12, and answers no once the request question is drawn again
+  PASS: CVA busy: ... his answer
+  PASS: CVA busy: alice holds the pay's start waiting while her swap holds her lock: her vote on it comes only after her swap's outcome
+  PASS: CVA busy: ... no vote no on the pay, and no Wound: no yield asked
+  PASS: CVA busy: bob answers alice's approval question no, his vote unwilling, and her swap aborts, bob its refuser
+  PASS: CVA busy: the lock released, alice's machine votes yes on the waiting pay, and it commits
+  PASS: CVA busy: alice's screen: the notice refused(swap(alice, bob, alice, coin, 1, bob, coin, 1), bob, declined) once bob's refusal ends her approval, and her coin paid back to her once the pay commits
+  PASS: CVA declined: bob, not holding the coin, votes on the start without asking his person, his screen unchanged since he came to know alice
+  PASS: CVA declined: ... no, unable, his state holding no Carol-coin, and it aborts at both, bob its refuser
+  PASS: CVA declined: ... alice's screen: her request gone and the notice of her approval ended by bob's refusal
+  PASS: CVA declined: no approval question answered for the swap
+  PASS: CVA nudge: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA nudge: no type errors
+  PASS: CVA nudge: alice and bob befriended, committed at both
+  PASS: CVA nudge: bob is asked on alice's hello, befriend a meeting schema (vGLP, Section 5.4, "The compilation"), and his yes is his request of it, alice known once his hello goes back, the request pending until it commits
+  PASS: CVA nudge: ... the two-phase commit of the meeting runs with both approvals standing: each machine proposes it, the two starts told in either order, bob's attempt wounded in favour of alice's, of the smaller rank, and bob votes yes unasked
+  PASS: CVA nudge: ... no second question: bob is not asked on alice's attempt
+  PASS: CVA nudge: alice, its opener, proposes nudge(alice, bob), an own transaction, once befriended, bob's start of his nudge told before it or after
+  PASS: CVA nudge: ... alice's screen: her request of befriend pending, bob known once his hello comes back, bob her friend once it commits and her request no longer pending, then her nudge of him, then his of her, each once committed
+  PASS: CVA nudge: bob, its opener, proposes nudge(bob, alice), an own transaction, once befriended, of the same rank
+  PASS: CVA nudge: alice votes yes on it, her own nudge of him under way, the two not in conflict
+  PASS: CVA nudge: ... and bob on hers, his own under way
+  PASS: CVA nudge: neither nudge is wounded
+  PASS: CVA nudge: an opener's attempt gives no notice
+  PASS: CVA nudge: no person answers for the unguarded class
+  PASS: CVA nudge: no vote no for contention
+  PASS: CVA nudge: alice's nudge committed at both
+  PASS: CVA nudge: bob's nudge committed at both, at its first attempt
+  PASS: CVA nudge: no second attempt at either nudge
+  PASS: CVA nudge: befriend and nudge, binary, introduce no one at their commits (vGLP e2bc4f4, Definition "Deciding", Commit)
+  PASS: CVA introduce: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA introduce: no type errors
+  PASS: CVA introduce: alice, befriended with both, requests and proposes introducing bob and carol, attempt 6, its start told to both
+  PASS: CVA introduce: bob, asked, answers no, his vote unwilling, and alice tells both abort, bob its refuser, declined
+  PASS: CVA introduce: carol, asked, her approval question still open when Outcome closes the attempt, gives it yes once she is asked on attempt 8, and yes to that
+  PASS: CVA introduce: ... the approval question closed by the program, her yes reaches no goal: no vote of hers on attempt 6
+  PASS: CVA introduce: alice, seeing the notice of the refusal, which ended her approval, requests it again, attempt 8, and both answer yes
+  PASS: CVA introduce: ... alice's screen: her request gone once bob's refusal ends it, the notice refused(introduce(alice, bob, carol), bob, declined), her request again pending, then the introduction
+  PASS: CVA introduce: ... and tells bob commit
+  PASS: CVA introduce: ... and carol
+  PASS: CVA introduce: no later attempt of hers
+  PASS: CVA introduce: ... alice's Commit introduces bob and carol to each other, after the outcomes: intro(carol) to bob and intro(bob) to carol
+  PASS: CVA introduce: ... bob, who knew alice alone, comes to know carol
+  PASS: CVA introduce: ... and carol, who knew alice alone, bob
+  PASS: CVA introduce: the befriendings, binary, introduce no one: no introduction before attempt 8 commits
+  PASS: CVA introduce: ... and the pair is introduced once: no third introduction
+  PASS: CVA gnudge: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA gnudge: no type errors
+  PASS: CVA gnudge: alice and bob befriended, committed at both
+  PASS: CVA gnudge: bob, the least person in the first role of the schema-bindings of the unguarded part of nudge(bob, alice), opens it, an own transaction, once befriended, though alice precedes him
+  PASS: CVA gnudge: ... its start told to alice, whose machine votes on it, no person asked
+  PASS: CVA gnudge: alice, preceding bob, proposes nothing of the class of nudge(bob, alice), her person requesting none
+  PASS: CVA gnudge: an opener's attempt gives no notice
+  PASS: CVA gnudge: no person answers for the unguarded class
+  PASS: CVA gnudge: bob votes yes on alice's, his own under way, the two not in conflict
+  PASS: CVA gnudge: neither nudge is wounded
+  PASS: CVA gnudge: no vote no for contention
+  PASS: CVA gnudge: alice's nudge committed at both
+  PASS: CVA gnudge: bob's nudge, the part he opens, committed at both, at its first attempt
+  PASS: CVA gnudge: no second attempt at either nudge
+  PASS: CVA childsafe: the platform and its plays load, compiled by the canonical compilation
+  PASS: CVA childsafe: no type errors
+  PASS: CVA childsafe: carol, knowing alice, meets bob and dave by acquaint, each asked by her hello, the Discover the initiator needs; she proposes cbefriend, her request pending until it commits, and sees it committed
+  PASS: CVA childsafe: ... its start told to alice
+  PASS: CVA childsafe: dave, knowing bob, is asked on carol's hello of acquaint and answers yes, comes to know carol, and is asked on cbefriend
+  PASS: CVA childsafe: no seek, no refer, and no befriending of a child by the other parent
+  PASS: CVA childsafe: the three yeses, dave's, alice's and bob's
+  PASS: CVA childsafe: ... and it commits at dave
+  PASS: CVA childsafe: ... at alice
+  PASS: CVA childsafe: ... and at bob
+  PASS: CVA childsafe: carol's Commit introduces every two of alice, bob and dave to each other, once per pair, after the outcomes
+  PASS: CVA childsafe: the enrolments, the befriending and the acquaintances, binary, introduce no one: no introduction before cbefriend commits
+  PASS: CVA childsafe: alice, who knew bob and carol, comes to know dave
+  PASS: CVA childsafe: ... dave comes to know alice
+  PASS: CVA childsafe: ... and bob, who knew all three, records the approval
+  PASS: CVA link: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA link: no type errors
+  PASS: CVA deadlock: carol votes yes on alice's pass and holds bob's start waiting
+  PASS: CVA deadlock: dave votes yes on bob's pass and holds alice's start waiting, blocked by bob's
+  PASS: CVA deadlock: dave wounds bob's attempt in favour of alice's, of the smaller rank, asking bob to yield, and votes on her start only after bob's outcome yield, bob's retried start between them
+  PASS: CVA deadlock: bob, not every yes recorded, yields, the yield ending no approval, and his machine proposes his pass again on his standing request, with no question to his person: attempt 9 at the wounded rank 8 (vGLP f0acbc1, Section 3.2, "The protocol")
+  PASS: CVA deadlock: ... the outcome yield told to both
+  PASS: CVA deadlock: dave, his vote on bob's attempt gone, votes yes on alice's pass
+  PASS: CVA deadlock: alice's pass commits at carol and dave
+  PASS: CVA deadlock: bob's retried attempt, keeping the wounded rank 8, commits at carol and dave
+  PASS: CVA deadlock: ... bob's screen: no notice, his request of the pass pending through his yield and his retry, and his pass committed (vGLP f0acbc1: the notice yielded goes)
+  PASS: CVA deadlock: bob's yes to dave's hello of befriend, read while his machine is prepared on his attempt with carol, is a request at once, the two acts changing no atom in common at bob (IVMAT aa776dc, Definition "Ready at an Agent, Reads, Changes, Conflict")
+  PASS: CVA deadlock: ... and dave's machine votes yes on bob's attempt while bob's with carol is under way, unasked, no second question being asked (vGLP #20 Cowork to Code, 2026-10-23 22:09 UTC, item 1)
+  PASS: CVA deadlock: ... bob not asked on dave's attempt
+  PASS: CVA deadlock: no notice to anyone, no approval ending by a refusal
+  PASS: CVA deadlock: no vote no and no person asked for a pass
+  PASS: CVA together: carol votes yes on bob's link while she holds alice's, of the smaller rank
+  PASS: CVA together: bob's link commits at its first attempt
+  PASS: CVA together: alice's link commits at its first attempt
+  PASS: CVA together: no link is wounded
+  PASS: CVA friends: the contract's introduction predicate printed with its platform
+  PASS: CVA social graph: a contract naming no introduction predicate has none
+  PASS: CVA machine states: the social graph's atoms, identity, person, knows(Peer) and friend(Peer)
+  PASS: CVA machine states: ... friend(bob) written as the contract writes it
+  PASS: CVA machine states: the currency's atoms, GKK's identity, person and knows(Peer), and note(Peer, Constant, Constant) and escrow_note(Peer, Constant, Peer, Peer, Speech, Constant), each note held, by issuer, type and identifier, and each deposited in escrow on a condition
+  PASS: CVA machine states: GSN's atoms, a speech act at a speech-act variable's place and a constant at the group's, const('Grupo')
+  PASS: CVA machine states: GSNP's, on GKK, GnW and GAI, a signed term a speech act
+  PASS: CVA friends: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA friends: no type errors
+  PASS: CVA introduce peers: alice, a friend of bob and of carol, takes Introduce peers {bob, carol}, an own transaction, once her befriending of carol commits, carol's attempt, alice's wounded in its favour
+  PASS: CVA introduce peers: ... sending bob intro(carol) and carol intro(bob)
+  PASS: CVA introduce peers: bob comes to know carol by the ihellos, never having asked to meet her, his view showing her, and his request question shows her
+  PASS: CVA introduce peers: ... and he proposes befriending her
+  PASS: CVA introduce peers: carol comes to know bob, is asked on his attempt, he being known so that no hello is sent, answers yes, her answer pending until it commits, and the friends of a friend are friends
+  PASS: CVA introduce peers: ... it commits
+  PASS: CVA introduce peers: no pair introduced twice by one agent
+  PASS: CVA two roles at one person: alice's greet(alice, alice), friend(alice) holding at her, friend reflexive, a class of one participant applied at its Propose: greeted and greeting, twice, the second adding neither again, a local state being a set (Audit #128)
+  PASS: CVA two roles at one person: ... no start sent for it
+  PASS: CVA counts: a cheer deletes her one greeted
+  PASS: CVA counts: her second cheer, no greeted left, dropped and taking no number: her greet of bob is attempt 12, after her Requests and Proposes of two befriendings, two greets and a cheer, a dropped request taking no number (vGLP f0acbc1, Definition "Proposing", Request)
+  PASS: CVA counts: ... the second cheer dropped with the notice refused(cheer(alice), alice, unable), her machine ready for no part named so (vGLP, Section 5.4, "The compilation": "it drops the request where the agent is free and none is enabled, with a notice refused(N, p, unable) where the agent is ready for no part named N that it guards or opens")
+  PASS: CVA counts: ... cheered held once
+  PASS: CVA two roles at one person: greet(alice, bob), at two people, bob's machine voting on it, commits
+  PASS: CVA waves: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA waves: no type errors
+  PASS: CVA run-time class: alice hails bob, a meeting schema by which they come to know each other, attempt 2; befriends him, attempt 4; her second hail dropped with the notice refused(hail(alice, bob), alice, unable), her machine ready for no part named so, the friend(bob) hail forbids held, and taking no number; and she waves, attempt 6, each committed: her screen
+  PASS: CVA run-time class: bob, in the guard set of the class of hail, is asked on alice's hello of it and answers yes, his request, and is not asked again on its start, both approvals standing; asked on befriend's start; and his machine votes on the wave unasked, its waved_at(alice) held already, a local state being a set (Audit #128)
+  PASS: CVA run-time class: alice's three attempts, each with bob's yes and its commit; on hail, bob's yes to her hello his request, an approval that stands, so his machine votes yes on her attempt unasked, and proposes none, being no proposer of the part, alice in its base (vGLP 9ee6f87, Definitions "Local Specification" and "Proposing")
+  PASS: CVA parts: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA parts: no type errors
+  PASS: CVA parts: alice, holding no coin, requests pat: ready for no part named so, pat's requiring the coin, her machine drops the request with the notice refused(pat(alice, bob), alice, unable), taking no number (vGLP, Section 5.4, "The compilation")
+  PASS: CVA parts: ... she requests tap, and her machine proposes tap's part, the part her request names, attempt 4, which commits (vGLP #20 Cowork to Code, 2026-10-23 22:09 UTC, item 4)
+  PASS: CVA parts: holding a coin, minted at attempt 6, she requests pat, and her machine proposes pat's part, attempt 8, which bob refuses; she requests tap, and it proposes tap's, attempt 10: of the class of a pending request, only the parts that request names (vGLP, Section 5.4, "The compilation")
+  PASS: CVA parts: ... alice's screen: each request pending by its name until it ends; the notice naming the part, pat's, by its term, its refuser bob and his reason, unable, the coin the part requires at him that his state lacks (vGLP f0acbc1, Section 5.4, "Act schemas")
+  PASS: CVA parts: bob, holding no coin, votes no, unable, on pat's part, his precondition in it failing, the abort carrying him as refuser, and yes on tap's
+  PASS: CVA parts: ... and yes on tap's, attempt 4, before
+  PASS: CVA parts: bob asked nothing for the class, guarded by alice
+  PASS: CVA opens: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA opens: no type errors
+  PASS: CVA opens: bob marks alice, attempt 4, once he sees her his friend, committed with no vote of hers, as he alone votes on it (IVMAT aa776dc, Section 5), and then opens the part of u2(bob, alice), an own transaction, attempt 5, taking no Request
+  PASS: CVA opens: ... bob's screen: his request of mark pending until it commits, then each committed
+  PASS: CVA opens: alice's machine votes yes on its start, unasked, and takes the outcome
+  PASS: CVA opens: alice, preceding bob, proposes nothing of the class, the part she opens not holding
+  PASS: CVA opens: no person answers for the unguarded parts
+  PASS: CVA groups: the class term of close carries the list of the people of its listed role
+  PASS: CVA groups: ... its request name, the schema-binding, its head with no extent, does not
+  PASS: CVA groups: the binding of a class term of close, its listed role's place and a role for each of its people (listed_binding; ppl(L) a listed role's list, ins(L) a conjunct's instances)
+  PASS: CVA groups: the request name completed with the people the agent lists (listed_class)
+  PASS: CVA groups: the base person lists exactly the people of the listed role
+  PASS: CVA groups: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA groups: no type errors
+  PASS: CVA groups: alice requests close(alice, n), and her agent proposes close(alice, [alice, bob, carol], n), the people she lists, its start told to bob and carol
+  PASS: CVA groups: ... bob's and carol's machines vote yes, unasked, and it commits at both
+  PASS: CVA groups: alice's screen: the group closed, her membership and her listing of herself ended
+  PASS: CVA groups: bob's membership ended in the one act, and bob, introduced to carol by alice's Commit, comes to know her (vGLP e2bc4f4, Definition "Deciding", Commit)
+  PASS: CVA groups: ... and carol's, who comes to know bob
+  PASS: CVA groups: ... alice's Commit of the close introduces bob and carol to each other, after the outcomes
+  PASS: CVA groups: bob's request to close alice's group, his agent listing no one, is dropped: no attempt of his of close
+  PASS: CVA groups: ... with the notice refused(N, bob, unable), N its request name, close(alice, n), with no list in it, his machine ready for no part named N (vGLP e286276, Section 5.4, "The compilation")
+  PASS: CVA groups: no person asked for close
+  PASS: CVA merges: the class term of merge carries the people of each listed role, in the order of the roles
+  PASS: CVA merges: ... its request name, the schema-binding, does not
+  PASS: CVA merges: the binding of a class term of merge, from the lists of the people of its two listed roles (listed_binding)
+  PASS: CVA merges: ... and the people of each listed role from a schema-binding, the first's (copies_of)
+  PASS: CVA merges: ... and the second's
+  PASS: CVA merges: the request name completed with the people the agent lists in each (listed_class)
+  PASS: CVA merges: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA merges: no type errors
+  PASS: CVA merges: alice requests merge(alice, n1, n2), and her agent proposes merge(alice, [bob], [carol], n1, n2), the people she lists in each, its start told to bob and carol
+  PASS: CVA merges: ... bob's and carol's machines vote yes, unasked, and it commits at both
+  PASS: CVA merges: alice's screen: the merger recorded, n2 led no more
+  PASS: CVA merges: bob, a member of n1, records the merger, and, introduced to carol by alice's Commit, comes to know her (vGLP e2bc4f4, Definition "Deciding", Commit)
+  PASS: CVA merges: carol, a member of n2, becomes a member of n1 in the one act, and comes to know bob
+  PASS: CVA merges: ... alice's Commit of the merger introduces bob and carol to each other, after the outcomes
+  PASS: CVA merges: no person asked for merge
+  PASS: CVA coins: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA coins: no type errors
+  PASS: CVA coins: carol swaps bob's coin for alice's, a cold call, swap a meeting schema of the contract: alice is asked on carol's hello and answers yes, her request; alice holds one Bob-coin, knowing carol alone
+  PASS: CVA coins: alice's requests of the payment and the swap, Requests to her own machine, take her numbers 7 and 8 while bob is unknown; the swap's hello asks bob, who answers yes, his request, and his machine proposes the swap, attempt 6, alice's machine voting yes unasked; her machine proposes the payment, attempt 9, and wounds it in favour of bob's swap, of the smaller rank, and the swap commits, spending the Bob-coin
+  PASS: CVA coins: ... bob's screen: his answer to alice's hello, his request pending, and the Bob-coin his once the swap commits
+  PASS: CVA coins: the Bob-coin spent, her approval of the payment standing, her machine proposes the payment again, attempt 10 at the wounded rank 9, and refuses it at once: no start, the outcome abort told to bob, alice its refuser, unable, the Bob-coin the payment requires at her and her state lacks
+  PASS: CVA coins: ... no start of the swap refused at once
+  PASS: CVA coins: ... her approval ended, her screen shows the notice naming her machine, unable
+  PASS: CVA coins: alice mints again and requests a swap of her coin for bob's, attempt 14; bob, asked, answers no, his vote unwilling, and alice's machine tells the outcome abort, bob its refuser, declined
+  PASS: CVA coins: ... his answer
+  PASS: CVA coins: ... alice's screen: the notice naming bob, declined
+  PASS: CVA coins: no question to alice's person on her own requests
+  PASS: CVA coins: no notice to bob, whose answer was no, nor to carol
+  PASS: CVA wardclose: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA wardclose: no type errors
+  PASS: CVA wardclose: alice's request is a Request of rho_N to carol's machine, the opener of the parts named N, carrying N, her number 3
+  PASS: CVA wardclose: carol's machine, holding it, completes the list from its listed atoms and proposes child_close(carol, alice, [carol, dave], n), attempt 9, naming the request, its start told to alice and dave
+  PASS: CVA wardclose: dave votes yes and holds the close prepared; bob's start of befriend(bob, dave), rank 2, arrives, and dave, the two not in conflict, votes yes on it while the close is under way
+  PASS: CVA wardclose: the close is not wounded: no yield asked, and no second attempt
+  PASS: CVA wardclose: alice's machine votes yes on it, unasked, the request it names pending at her
+  PASS: CVA wardclose: dave's person is asked once on bob's befriend, and answers yes
+  PASS: CVA wardclose: the close commits at alice and dave, and carol's Commit introduces alice and dave to each other
+  PASS: CVA wardclose: carol's screen: the group closed, her membership and her listing of herself ended
+  PASS: CVA wardclose: dave's membership ended in the one act, and he comes to know alice
+  PASS: CVA wardclose: alice's screen: she adopted carol and comes to know dave, her person acting once on the close, the request, pending by its request name, child_close(carol, alice, n), with no list in it, until the close commits (vGLP e286276, Section 5.4, "The compilation")
+  PASS: CVA wardclose: alice's person is never asked on the close, and no notice is written
+  PASS: CVA wards: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA wards: no type errors
+  PASS: CVA wards: the base of coparent is the ward, its second role
+  PASS: CVA wards: the play runs to rest
+  PASS: CVA wards: alice's request of coparent(bob, carol, alice) is a Request of rho_N to carol's machine, the person in the base, the opener of the parts named N
+  PASS: CVA wards: carol's machine, holding it, completes the list of her parents and proposes coparent(bob, carol, alice, [alice]), naming the request, its start told to bob and alice
+  PASS: CVA wards: bob, the person made a parent, a guard and not the requester, is asked and answers yes
+  PASS: CVA wards: alice's machine votes yes unasked, the request the attempt names pending at her, and it commits at bob and alice
+  PASS: CVA wards: alice's person is not asked on the act she requested
+  PASS: CVA wards: bob is a parent of carol
+  PASS: CVA wards: ... and carol lists him
+  PASS: CVA wards: bob's request of coparent(dave, carol, bob) goes to carol's machine, which proposes coparent(dave, carol, bob, [alice, bob]), the list of her two parents, its start told to dave, bob and alice
+  PASS: CVA wards: dave, the person made a parent, is asked and answers yes
+  PASS: CVA wards: alice, the other parent carol lists, a guard of the listed role, is asked and answers yes
+  PASS: CVA wards: bob's person, the requester, is not asked on it
+  PASS: CVA wards: it commits at dave, bob and alice
+  PASS: CVA wards: carol lists dave, bob and alice as her parents
+  PASS: CVA wards: pair, of four guards, is proposed by alice, the person in its base, its start told to carol, dave and bob
+  PASS: CVA wards: carol, a guard of pair, is asked and answers yes
+  PASS: CVA wards: dave is asked and answers yes
+  PASS: CVA wards: bob is asked and answers yes
+  PASS: CVA wards: pair commits at carol, dave and bob
+  PASS: CVA wards: carol has met dave
+  PASS: CVA wards: ... and dave carol
+  PASS: CVA wards: no notice is written
+  PASS: CVA minors: no type errors
+  PASS: CVA minors: the schema that creates an agent which does not guard it, and the role of that agent
+  PASS: CVA minors: alice's machine starts enter at carol, whom it knew by no hello, and carol's votes yes
+  PASS: CVA minors: enter commits: carol lists alice as her parent and knows her
+  PASS: CVA minors: carol, with no person, is asked nothing
+  PASS: CVA minors: alice allows carol chess and go, in carol's state
+  PASS: CVA minors: alice disallows chess, an atom of carol's state that alice's request names, and go stays
+  PASS: CVA minors: carol's machine opens coparent, bob is asked, and carol lists him
+  PASS: CVA minors: alice requests release, which carol's machine opens
+  PASS: CVA minors: one of release and resign, of one volition, commits
+  PASS: CVA minors: bob is no parent of carol after it
+  PASS: CVA minors: bob, who willed the volition by resign, is not asked about release
+  PASS: CVA minors: carol's machine, its attempt of release under way, is sent alice's older allow, which conflicts with it, wounds its attempt, and votes yes on allow
+  PASS: CVA minors: ... allow commits, and carol's machine proposes release again on the request it still has, attempt 13 with the rank 12 of the wounded one, and it commits
+  PASS: CVA minors: ... and no notice is written, and alice is asked on release once
+  PASS: CVA wards: the lists a listed role may take are of the people at whom it fits
+  PASS: CVA wards: ... and the listed roles of one anchor take one list
+  PASS: CVA organisation: the platform and its plays load, compiled by the canonical compilation
+  PASS: CVA organisation: no type errors
+  PASS: CVA organisation: found is an acquaintance schema, the meeting of its two roles
+  PASS: CVA organisation found: alice founds o1, o1 asked by the hello and answering yes, and it commits at the first attempt
+  PASS: CVA organisation found: ... o1's answer
+  PASS: CVA organisation found: ... alice is the officer of o1, in the role chair
+  PASS: CVA organisation found: ... o1 is an organisation with alice its first officer
+  PASS: CVA organisation found by an organisation: alice requests found_by_an_organisation(o2, alice, o1, board), and her machine knows o2, the agent that the act creates (IVMAT aa776dc, Section 2, the paragraph after Definition Voters, Recipient)
+  PASS: CVA organisation found by an organisation: alice proposes it, and it commits
+  PASS: CVA organisation found by an organisation: ... o2 is an organisation with alice its officer
+  PASS: CVA organisation found by an organisation: ... and o1 is its founder
+  PASS: CVA organisation person gov: alice, knowing bob, requests found_by_an_organisation(o2, alice, bob, board), bob a person, and her machine knows o2, the agent that the act creates (IVMAT aa776dc, Section 2, the paragraph after Definition Voters, Recipient)
+  PASS: CVA organisation person gov: bob's machine, its state lacking organisation, votes no, unable, and it is refused
+  PASS: CVA organisation retired gov: alice retires o1, a Request of rho_N to o1, the opener, which proposes retire(o1, alice, ...), and it commits
+  PASS: CVA organisation retired gov: ... o1 retired, with no officer
+  PASS: CVA organisation retired gov: alice requests found_by_an_organisation(o2, alice, o1, board), and her machine knows o2, the agent that the act creates (IVMAT aa776dc, Section 2, the paragraph after Definition Voters, Recipient)
+  PASS: CVA organisation retired gov: o1's machine, its state lacking has_officer, votes no, unable, and it is refused
+  PASS: CVA single-person company: the platform and its plays load, compiled by the canonical compilation
+  PASS: CVA single-person company: no type errors
+  PASS: CVA single-person company found: alice founds o1, and it commits
+  PASS: CVA single-person company found: ... o1 has alice as its first officer and its one participant
+  PASS: CVA single-person company join: bob, knowing alice and o1, requests join(bob, o1, alice), a Request to o1
+  PASS: CVA single-person company join: o1, its state lacking first_officer(bob), aborts the attempt as unable, told to bob and to alice
+  PASS: CVA single-person company join: ... bob's screen shows the refusal
+  PASS: CVA single-person company join: bob does not become a participant of o1
+  PASS: CVA single-person company appoint: bob, a friend of alice who knows o1 and is not its participant, requests appoint(bob, o1, alice, chair), refused at his machine as unable
+  PASS: CVA single-person company appoint: bob does not become an officer of o1
+  PASS: CVA liquid cooperative: the platform and its plays load, compiled by the canonical compilation
+  PASS: CVA liquid cooperative: no type errors
+  PASS: CVA liquid cooperative admit: bob joins o1 on alice's vote, one participant
+  PASS: CVA liquid cooperative admit: carol joins o1 on alice's and bob's votes, two participants
+  PASS: CVA liquid cooperative delegated: carol delegates to alice
+  PASS: CVA liquid cooperative delegated: o1 counts carol as voting on dave as alice did, by Count join
+  PASS: CVA liquid cooperative delegated: bob and carol cast no vote on dave
+  PASS: CVA liquid cooperative delegated: dave's Join commits on alice's vote and carol's counted one, three participants
+  PASS: CVA liquid cooperative delegated: ... o1 has dave as a participant
+  PASS: CVA liquid cooperative undelegated: with no delegation o1 holds one vote on dave and refuses his Join as unable, the count of votes short
+  PASS: CVA liquid cooperative undelegated: dave does not become a participant
+  PASS: CVA liquid cooperative join request: bob's Request reaches o1, which refuses it as unable, lacking proposed_join_orga(bob)
+  PASS: CVA feeds: the platform and its play load
+  PASS: CVA feeds: bob's machine delivers his item to alice, and it commits
+  PASS: CVA feeds: alice holds the item, with its author, and whom she received it from
+  PASS: CVA feeds: bob, his state as it was, proposes it once more, and alice, who holds the item, refuses as unable
+  PASS: CVA feeds: ... and he proposes it no more, her ready not come: two starts of it in all, and the run rests
+  PASS: CVA feeds: the run suspends
+  PASS: CVA feeds: ... within its limit
+  PASS: CVA cvalues: the platform and its play load
+  PASS: CVA cvalues: the platform types the values over the constants with the compound value the contract names
+  PASS: CVA cvalues: alice issues a note of a compound type, bond(5), and holds it
+  PASS: CVA cvalues: alice redeems the bond due at 5 to bob, its Day named by the request, and it commits
+  PASS: CVA cvalues: her redemption of the bond due at 20 is refused, 20 =< 10 failing
+  PASS: CVA cvalues: she takes bonded, which requires a bond of any maturity, bond(_)
+  PASS: CVA cvalues: she pays bob the note of the constant type coin, and it commits
+  PASS: CVA cvalues: bob holds the bond due at 5 and the coin note
+  PASS: CVA cvalues: ... and alice the bond due at 20
+  PASS: CVA cvalues: the run suspends
+  PASS: CVA cvalues: ... within its limit
+  PASS: CVA holds: the request provide(alice) names no set and no number, its set, its size and the stake read at her role
+  PASS: CVA holds: holding two notes and staking 3, her provide is dropped, ready for no part named so, her two notes fewer than her stake
+  PASS: CVA holds: ... and with a third note her provide commits, her machine reading her three notes, at least her stake
+  PASS: CVA found: its agent takes the presences its host reports, and writes its trust requests to it
+  PASS: CVA found: ... each presence a trigger
+  PASS: CVA found: ... and the platform calls no declaration of its own, a privileged predicate (GSA, Section 2)
+  PASS: CVA found: ... and reads each presence as a trigger
+  PASS: CVA found: a presence seen adds nearby(K) to the machine state
+  PASS: CVA found: ... and the agent checks again its own transactions, the view written where it changed
+  PASS: CVA trust: the standing encounter opens the phone
+  PASS: CVA trust: ... its trust request open when its standing request comes to stand
+  PASS: CVA trust: ... closed when it is withdrawn
+  PASS: CVA trust: ... written to the host on its trust stream
+  PASS: CVA meet: the encounter is an acquaintance act
+  PASS: CVA meet: ... standing
+  PASS: CVA meet: a presence seen sends the hello
+  PASS: CVA meet: ... carrying the encounter of the agent and the person seen
+  PASS: CVA meet: an arriving hello of it is answered by the standing request
+  PASS: CVA numbers: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA numbers: no type errors
+  PASS: CVA numbers: refuel's request names f, a constant, and claim's names d; step, unguarded, is not proposed by a person
+  PASS: CVA numbers: bob starts at level 0, refuel(bob, a) and refuel(bob, b) add fuel(a) and fuel(b), and his machine takes step once for each, deleting a fuel and level(t), t bound by his state, and adding level(t1), t1 = t + 1, and no more once the fuel is spent
+  PASS: CVA numbers: ... step asks nobody and sends nothing, an attempt of one participant decided at its Propose
+  PASS: CVA numbers: alice claims 3 of bob: bob's machine, his level 2, votes no, unable, the constraint le(d, t) local to his role, his state holding every atom the schema requires there, and alice's machine tells the abort, bob its refuser
+  PASS: CVA numbers: ... her screen shows the notice naming bob, unable, and the conjunct of the constraint that fails, as the contract writes it, unable(Lacks, Has, Unmet) (vGLP 3ae9b56, Sections 5.4 and 6.2; GLP #179)
+  PASS: CVA numbers: alice claims 2, bob's machine votes yes, and it commits
+  PASS: CVA numbers: ... alice holds claimed(bob, 2)
+  PASS: CVA numbers: ... and bob honoured(alice, 2), his level unchanged
+  PASS: CVA numbers: bob's person is never asked on a claim, his role not guarding
+  PASS: CVA numbers: no introduction: no role requires an atom naming an agent bound to a variable
+  PASS: CVA introductions: Commit adds to the pairs of the attempt's other participants the pairs the introduction rule gives the agent for the part
+  PASS: CVA introductions: ... and Outcome on a commit those it gives a participant
+  PASS: CVA intros: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA intros: no type errors
+  PASS: CVA intros: alice comes to know bob and then carol, each a cold call, each asked on her hello and answering yes, each acquaintance pending until it commits
+  PASS: CVA intros: alice introduces carol to bob, bob's machine asks him and votes yes, and at the commit alice's machine sends intro(carol) to bob and intro(bob) to carol, which no person asked for
+  PASS: CVA intros: ... bob gains knows(carol), and his machine, introduced to carol's, comes to know her by the ihello exchange
+  PASS: CVA intros: ... carol, not a participant and not asked, comes to know bob likewise
+  PASS: CVA intros: ... carol's person is never asked on the introduction
+  PASS: CVA intros: bob asks to come to know carol, whom his machine knows by the introduction, she is asked and answers yes, and it commits
+  PASS: CVA intros: ... bob holds knows(carol) once, though both the introduction and the acquaintance add it, a state being a set (Audit #128), and carol knows(bob)
+  PASS: CVA intros: ... carol, bob known to her, so that no hello is sent, is asked on his attempt; her answer, pending until it commits, and her state
+  PASS: CVA intros: an acquaintance introduces no one: its roles require no atom naming an agent bound to a variable
+  PASS: CVA reading role: alice peeks at bob, whose role is a reading role, attempt 6, after the acquaintance in which bob's concurrent attempt 4 yields to hers; bob's machine is told the start, votes yes, holding open, and is told the commit
+  PASS: CVA reading role: ... alice gains seen(bob)
+  PASS: CVA reading role: ... bob's machine applies no effect: his state after the commit is the state before it, knows(alice) and open
+  PASS: CVA reading role: ... and bob is asked nothing on peek
+  PASS: CVA reading role: bob not open, his machine votes no, unable, the atom peek requires at his role lacking, and alice's machine aborts the attempt, bob its refuser
+  PASS: CVA reading role: ... alice is told the refusal
+  PASS: CVA reading role: ... and bob's state is knows(alice) alone
+  PASS: CVA signing conditions: the printed constraint type takes signed and unsigned
+  PASS: CVA signing conditions: send's constraint printed as the contract writes it, local to every role
+  PASS: CVA signing conditions: ... credit's
+  PASS: CVA signing conditions: alice's machine sends bob a, which bob did not sign, unsigned(bob, a) holding at the binding
+  PASS: CVA signing conditions: ... and credits bob b, which bob signed inside it, signed(bob, b) holding at the binding
+  PASS: CVA signing conditions: ... and neither sends b, which bob signed, nor credits a, which he did not
+  PASS: CVA signing conditions: ... bob holds credit(b), cite of the same contract committing beside it
+  PASS: CVA signing conditions: ... and got(a)
+  PASS: CVA signing conditions: ... the run suspends, none of alice's own transactions holding
+  PASS: CVA author: cite's constraint printed as the contract writes it, local to every role
+  PASS: CVA author: the printed expression type takes the author of a speech act, and the item through Var
+  PASS: CVA author: ... the printed Var takes the item of a speech act
+  PASS: CVA outcome: on an abort naming no request, an answer yes ends a guard's approvals only where it has not voted no
+  PASS: CVA author: alice's machine cites to bob b, whose first signer, its author, is bob, author(b) = bob holding at the binding
+  PASS: CVA author: ... and not a, whose author is alice
+  PASS: CVA author: ... bob holds cites(b)
+  PASS: CVA author: ... the run suspends
+  PASS: CVA standing: the platform prints greet standing on arrive
+  PASS: CVA standing: ... arrive making the standing request
+  PASS: CVA standing: ... leave withdrawing it
+  PASS: CVA standing: alice and bob each arrive, a standing request of every greet they propose; a greet commits, its guards asked nothing
+  PASS: CVA standing: ... neither person asked about greet
+  PASS: CVA standing: ... alice holds greeted(bob)
+  PASS: CVA standing: ... bob holds greeted(alice)
+  PASS: CVA standing: ... and the run suspends, the standing approval of the class committed having ceased
+  PASS: CVA standing: alice withdraws by leaving before bob arrives: no greet commits
+  PASS: CVA standing: ... alice holds knows(bob) alone
+  PASS: CVA standing: ... and the run suspends
+  PASS: CVA ready: the platform prints the cargo ready(Attempt)
+  PASS: CVA ready: ... the records readied, ready and unable
+  PASS: CVA ready: ... Ready as an own transaction, its effect recording readied(At) and telling the initiator ready(At)
+  PASS: CVA ready: ... Readied on the message, recording ready(At, F)
+  PASS: CVA ready: ... and under standing approvals alone the parts proposed are those the agent is ready for whose last refusal as unable has its ready, none refused at once
+  PASS: CVA ready, no show: alice's machine proposes greet(alice, bob) and bob's refuses it as unable, lacking here
+  PASS: CVA ready, no show: ... and, under her standing approval alone, she proposes it no more
+  PASS: CVA ready, no show: ... no greet commits
+  PASS: CVA ready, no show: ... and the run suspends, not stopped at the limit
+  PASS: CVA ready: bob's machine refuses alice's greet as unable, bob not here
+  PASS: CVA ready: ... and once bob is here tells her ready
+  PASS: CVA ready: ... a greet of alice and bob commits
+  PASS: CVA ready: ... bob refuses alice's greet as unable once
+  PASS: CVA ready: ... neither person asked about greet
+  PASS: CVA ready: ... alice holds greeted(bob)
+  PASS: CVA ready: ... and the run suspends
+  PASS: CVA standing: a guarded schema declared standing, its roles naming each other, compiled with no button (st_ok)
+  PASS: CVA standing: ... and not refused (st_ok)
+  PASS: CVA standing: a declaration naming no schema, refused (st_none)
+  PASS: CVA standing: a schema whose guarding roles name not each other, its standing parts not computable from a role's state, refused (st_unnamed)
+  PASS: CVA standing: a schema with no guarding role, refused (st_unguarded)
+  PASS: CVA standing: a declaration whose act withdrawing it is no schema of the contract, refused (st_noact)
+  PASS: CVA standing: the standing line read, encounter standing on open_place until close_place (XG)
+  PASS: CVA standing: ... and pragmas.sh exits 0 (XG)
+  PASS: CVA standing: a standing line of another form, refused (XW)
+  PASS: CVA standing: ... and pragmas.sh exits 1 (XW)
+  PASS: CVA bonds: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA bonds: no type errors
+  PASS: CVA bonds: mint_bond's request names d and n, numbers, and not the minter's date t, local to her role; advance, unguarded, is not proposed by a person
+  PASS: CVA bonds: alice's machine advances her date, date(t) deleted and date(t1) added, t1 = t + 1, an unguarded part it opens
+  PASS: CVA bonds: ... advance asks nobody and sends nothing, an attempt of one participant decided at its Propose
+  PASS: CVA bonds: ... without end: the run is stopped at the REPL's :limit
+  PASS: CVA bonds: alice mints a bond maturing at 10 at a date below it, gt(d, t) checked by her machine, t her date
+  PASS: CVA bonds: ... and one maturing at 1000000
+  PASS: CVA bonds: no bond maturing at 0 is minted, gt(0, t) failing at every date
+  PASS: CVA bonds: ... the request of it dropped with the notice refused(mint_bond(alice, 0, 2), alice, unable), her machine ready for no part it names (vGLP, Section 5.4, "The compilation")
+  PASS: CVA bonds: alice mints two coins, mint(alice, 1) and mint(alice, 2), the coin n named by her request
+  PASS: CVA bonds: ... and bob likewise
+  PASS: CVA bonds: bob swaps a coin of his for each of alice's bonds, she asked and answering yes
+  PASS: CVA bonds: ... bob holds both bonds
+  PASS: CVA bonds: bob's request to redeem the bond maturing at 1000000 proposes the redeem part, the part his request names, guarded by him, alice not asked (vGLP #20 Cowork to Code, 2026-10-23 22:09 UTC, item 4); her machine votes no, unable, le(d, t) failing at her date
+  PASS: CVA bonds: ... his screen shows the notice, alice its refuser, unable
+  PASS: CVA bonds: ... the bond maturing at 10, her date past it: her machine votes yes, and it commits
+  PASS: CVA bonds: ... bob holds coin(alice, 1) in its place
+  PASS: CVA bonds: ... alice asked on no redemption and on no swap back
+  PASS: CVA days: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA days: no type errors
+  PASS: CVA days: on day 1 alice takes her first date, date(0), and advances to the day her request names, date(1) replacing date(0); the same request again and one naming day 3 are refused as unable, the day not allowing them; on day 3 her request naming it commits, date(3) replacing date(1)
+  PASS: CVA days: ... the view never shows today(d), no atom of the machine state the platform mapping reads
+  PASS: CVA days: ... and the run suspends
+  PASS: CVA days: the agent takes no calendar, its arguments those of any agent
+  PASS: CVA days: ... and reads the date of its phone, the time in whole days, at each trigger
+  PASS: CVA days: the menu tests no condition on the day, which no view shows, and has a field for the day the act records, named by its proposer (Mac #1 through Code #31, 2026-11-15 21:27 UTC)
+  PASS: CVA days: ... a contract that does not require the day reads no date (nudge)
+  PASS: CVA linear: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA linear: no type errors
+  PASS: CVA linear: climb's constraint printed as the contract writes it, checked by its role, t local to it
+  PASS: CVA linear: alice starts at level 0 and refuels five times, fuel(a) to fuel(e); her machine marks level 0, 3m = 0 + 3 giving m = 1, and climbs from 0 to 2, 4 and 6, t1 = t + 2, each climb deleting a fuel, and not from 6, where t < 6 fails, two fuel left; and it marks level 6, m = 3
+  PASS: CVA linear: ... level 0 marked before the first climb
+  PASS: CVA linear: ... no mark at the levels 2 and 4, where 3m = t + 3 has no whole number m, and no level above 6
+  PASS: CVA linear: ... and the run suspends, none of alice's own transactions holding
+  PASS: CVA linear: double's constraint printed local to every role, d local to none
+  PASS: CVA linear: the platform emitted and loaded, its types checked (double)
+  PASS: CVA linear: ... the class of double(alice, 1, 2) holds its own schema-binding, d bound to 2 by the equality, and has its part, opened by alice
+  PASS: CVA linear: ... and alice's state, halve(1) and started, is in the part's domain
+  PASS: CVA ranks: c, w and s determined through the chain of equalities, local to the role with a and l; f and d bound
+  PASS: CVA ranks: ... the request names f and d of behind, and f, d and s of behind2
+  PASS: CVA ranks: ... behind2(Peer, f, d, s)
+  PASS: CVA ranks: the platform emitted and loaded, its types checked
+  PASS: CVA ranks: ... the class of behind(alice, 12, 2) has its part, proposed by alice
+  PASS: CVA ranks: ... terms(50, 2) and bid(12, 2) at alice: c = 4, w = 46 and s = 34, at least 0, in the domain
+  PASS: CVA ranks: ... terms(10, 2): s = -6, below 0, not in it
+  PASS: CVA ranks: ... behind2 with s = 34, in it
+  PASS: CVA ranks: ... and with s = 33, not
+  PASS: CVA once: the platform emitted and loaded, its types checked
+  PASS: CVA once: rank(alice, 7), keeping and deleting bid(7), takes the state with one bid(7)
+  PASS: CVA once: ... and not the state without it
+  PASS: CVA once: the control, rank2(alice, 7), deleting bid(7), takes the state with one bid(7)
+  PASS: CVA once: ... and not the state without it
+  PASS: CVA joins: one alternative of posted, its place of the union (joins)
+  PASS: CVA joins: ... the union printed (joins)
+  PASS: CVA joins: ... an atom_of clause for the speech act (joins)
+  PASS: CVA joins: ... and for the constant (joins)
+  PASS: CVA joins: the platform emitted and loaded, its types checked (joins)
+  PASS: CVA calcs: the request of pass names v and d
+  PASS: CVA calcs: ... d has no field and the form computes it, calc(3, mul(at(2), lit(2)))
+  PASS: CVA calcs: ... the request type has calc (calc_lines)
+  PASS: CVA calcs: the request of lend names s, of a cleared atom, and not t or r, local to the role
+  PASS: CVA calcs: ... MenuExpr is a type definition on a line of its own, as sGLP's interface.sh reads them (line_after)
+  PASS: CVA calcs: the platform loads
+  PASS: CVA calcs: ... the request is completed by the proposer's machine, pass with d 0 to d 14 (complete)
+  PASS: CVA functions: pragmas.sh reads NAME-functions.glp, each procedure a function with the kinds of its places by their types, and its lines (fns)
+  PASS: CVA functions: the platform calls the owner's root (owner_val, owner_root)
+  PASS: CVA functions: ... owner_root takes a whole number to the owner's root
+  PASS: CVA functions: ... and carries the owner's procedure
+  PASS: CVA functions: ... expr_val takes a function the owner gives
+  PASS: CVA functions: a function the owner does not give, twice, is refused, with the line saying why
+  PASS: CVA functions: the platform loads
+  PASS: CVA functions: r = root(m) holds with m 17, r 4
+  PASS: CVA functions: ... and not with r 5
+  PASS: CVA functions: ... and with m 1000000, r 1000
+  PASS: CVA functions of constants: the request of move names b, m, n and s
+  PASS: CVA functions of constants: ... the form computes n and s by the owner's functions, calc(P, fn(F, Es))
+  PASS: CVA functions of constants: ... and start's b, calc(2, fn(first, []))
+  PASS: CVA functions of constants: ... the request type has fn (MenuExpr)
+  PASS: CVA functions of constants: ... owner_after takes two constants to a constant
+  PASS: CVA functions of constants: ... expr_term takes a function the owner gives
+  PASS: CVA functions of constants: the platform loads
+  PASS: CVA functions of constants: b = first() holds with b start
+  PASS: CVA functions of constants: ... and not with b other
+  PASS: CVA functions of constants: s = side(b) and n = after(m, b) hold with n opened
+  PASS: CVA functions of constants: ... and not with n start
+  PASS: CVA functions of constants: the platform completes a request, each place the constraint determines computed under its binding (complete)
+  PASS: CVA functions of constants: ... move's n and s by the owner's after and side
+  PASS: CVA functions of constants: the request move with placeholders is completed to n opened, s 1
+  PASS: CVA functions of constants: ... and start with b start
+  PASS: CVA functions exported: a file that exports a procedure gives only those it exports as functions
+  PASS: CVA functions exported: a function with a place of another type gets no owner_ procedure
+  PASS: CVA functions exported: the platform loads
+  PASS: CVA functions exported: b = first() holds with b start, first calling helpers over Pos
+  PASS: CVA sets: the request of pay names the notes as a list of constants
+  PASS: CVA sets: the schema-binding binds the set variable to st(Cs)
+  PASS: CVA sets: the field of a set variable is of the type set
+  PASS: CVA sets: the payer's button binds the notes from the notes it holds
+  PASS: CVA sets: an atom with a set variable is one atom per element (set_atoms)
+  PASS: CVA sets: size(N) is the number of the elements
+  PASS: CVA sets: a set variable in a constraint other than as size(N) is refused, with the line saying why
+  PASS: CVA sets: the notes platform emitted and loaded, its types checked
+  PASS: CVA sets: pay with the notes a and b takes the payer's state holding both
+  PASS: CVA sets: ... and not the state holding a
+  PASS: CVA sets: issue with the notes a and b adds the two notes
+  PASS: CVA sets: size(N) = Sum holds with two notes and Sum 2
+  PASS: CVA sets: ... and not with Sum 3
+  PASS: CVA deads: a button naming touch, which adds the atom it deletes, is refused, with the line saying why
+  PASS: CVA forms: the safe formula printed with the role it is local to, role 1 (qschema_forms)
+  PASS: CVA forms: the platform emitted and loaded, its types checked (qschema_forms)
+  PASS: CVA forms: ... blocked(5) at alice, 5 > 2: the formula does not hold (qschema_forms)
+  PASS: CVA forms: ... blocked(1) alone: it holds (qschema_forms)
+  PASS: CVA forms: ... alice's machine opens no tick where it fails (qschema_forms)
+  PASS: CVA forms: ... and opens tick(alice) where it holds (qschema_forms)
+  PASS: CVA forms: ... the precondition at alice, armed and the formula, held by no binding where some blocked(b) has b > 2 (qschema_forms)
+  PASS: CVA forms: eq comparing two persons: not(friend(Bob) and Bob = Dave) fails where Dave is Bob (qschema_forms)
+  PASS: CVA forms: ... and holds where Dave is Carol (qschema_forms)
+  PASS: CVA social network: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA social network: no type errors
+  PASS: CVA social network: alice creates the group, its first member, listing herself (GSN:2)
+  PASS: CVA social network: alice adds bob, who is asked on his approval question and answers yes (GSN:3)
+  PASS: CVA social network: ... and carol and dave likewise
+  PASS: CVA social network: alice's message to bob, bob's machine voting yes unasked (GSN:1)
+  PASS: CVA social network: bob's post to the group, alice's machine voting yes unasked (GSN:4)
+  PASS: CVA social network: alice's machine delivers it to dave, an unguarded class it opens
+  PASS: CVA social network: ... to carol
+  PASS: CVA social network: ... and to bob
+  PASS: CVA social network: each member holds it, received in the group from alice: bob
+  PASS: CVA social network: ... carol
+  PASS: CVA social network: ... and dave
+  PASS: CVA social network: carol leaves, alice's machine voting yes (GSN:3)
+  PASS: CVA social network: ... and is a member no more
+  PASS: CVA social network: bob creates a group of his own, m, and adds alice, who is asked and answers yes (GSN:2, GSN:3)
+  PASS: CVA social network: bob ends his friendship with alice, alice's machine voting yes, his request his will (GSN:3, Unfriend)
+  PASS: CVA social network: ... and the one act ends every membership between the two at bob: his membership of alice's group n and alice's listing in his group m, both cleared, with his friendship; his own membership and listing in m kept
+  PASS: CVA social network: ... and at alice, in the same act: bob's listing in her group n and her membership of his group m, both cleared, with her friendship of bob; her own membership and listing in n and dave's listing kept
+  PASS: CVA social network: ... alice not asked on unfriend
+  PASS: CVA social network: alice closes the group, her agent completing the list from the people she lists, close(alice, [alice, dave], n), and dave's machine votes yes unasked (GSN:2)
+  PASS: CVA social network: ... the group closed at alice, her membership ended
+  PASS: CVA social network: ... and dave's membership ended in the same act
+  PASS: CVA social network: no person asked for post, deliver, leave or close but its guard
+  PASS: CVA own triggers, social_graph: the agent's input is the fair merge of its request answers, the network, its approval answers and its own triggers, one written when it starts
+  PASS: CVA own triggers, social_graph: ... the agent goal holding the writer of its stream of own triggers and whether one it wrote is unread
+  PASS: CVA own triggers, social_graph: an own trigger written after an own transaction taken, or another trigger read with none unread
+  PASS: CVA own triggers, social_graph: ... none after another trigger while one is unread
+  PASS: CVA own triggers, social_graph: ... and none after an own trigger on which none holds
+  PASS: CVA own triggers, social_graph: no own put on the agent goal's own list, read before its input
+  PASS: CVA own triggers, counter: the agent's input is the fair merge of its request answers, the network, its approval answers and its own triggers, one written when it starts
+  PASS: CVA own triggers, counter: ... the agent goal holding the writer of its stream of own triggers and whether one it wrote is unread
+  PASS: CVA own triggers, counter: an own trigger written after an own transaction taken, or another trigger read with none unread
+  PASS: CVA own triggers, counter: ... none after another trigger while one is unread
+  PASS: CVA own triggers, counter: ... and none after an own trigger on which none holds
+  PASS: CVA own triggers, counter: no own put on the agent goal's own list, read before its input
+  PASS: CVA counter: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA counter: no type errors
+  PASS: CVA counter: alice begins counting, and her agent counts, an own transaction on each own trigger, before any person is known
+  PASS: CVA counter: counting, her agent reads bob's hello and her yes, her request of befriend, sending her hello back: bob known
+  PASS: CVA counter: ... she is asked on bob's hello of befriend, a meeting schema, and answers yes; friend(bob) is added once his attempt commits, and her agent counts on after it
+  PASS: CVA counter: bob's screen: his request of befriend pending, alice known once her hello comes back, and alice his friend once his attempt commits
+  PASS: CVA counter: bob's start to alice, her agent's vote yes and the commit, her counting asking nobody; her machine, holding her yes as her request, may propose befriend too, its attempt wounded in favour of bob's, of the smaller rank, and yielding
+  PASS: CVA counter: the run does not suspend: alice's agent counts without end, stopped at the REPL's :limit
+  PASS: CVA counter: no person asked for count
+  PASS: CVA pokes: the platform and its play load, compiled by the canonical compilation
+  PASS: CVA pokes: no type errors
+  PASS: CVA pokes: bob's poke of alice commits, alice's agent voting yes on it while she counts
+  PASS: CVA pokes: neither class starves the other: bob's pokes and unpokes change alice's state three times or more within the limit, poked_by(bob) added and deleted in turn, and her agent counts between every two of them
+  PASS: CVA pokes: no person asked for count or poke
+  PASS: CVA pokes: the run does not suspend, both agents having an own transaction without end, stopped at the REPL's :limit
+  PASS: CVA pokes paired: the audit's schedule, bob's outcome of a poke delivered to alice with his start of the next
+  PASS: CVA pokes paired: alice's count is not starved: bob's pokes and unpokes change her state three times or more within the limit, and her agent counts between every two of them
+  PASS: CVA pokes paired: stopped at the REPL's :limit
+  PASS: CVA quiescence: the run of cva_sg_menu suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_sg_menu not stopped at the limit
+  PASS: CVA quiescence: the run of cva_sg_befriend suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_sg_befriend not stopped at the limit
+  PASS: CVA quiescence: the run of cva_sg_unfriend suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_sg_unfriend not stopped at the limit
+  PASS: CVA quiescence: the run of cva_sg_refused suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_sg_refused not stopped at the limit
+  PASS: CVA quiescence: the run of cva_cur_payswap suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_cur_payswap not stopped at the limit
+  PASS: CVA quiescence: the run of cva_cur_redeem suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_cur_redeem not stopped at the limit
+  PASS: CVA quiescence: the run of cva_cur_busy suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_cur_busy not stopped at the limit
+  PASS: CVA quiescence: the run of cva_cur_declined suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_cur_declined not stopped at the limit
+  PASS: CVA quiescence: the run of cva_nudge suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_nudge not stopped at the limit
+  PASS: CVA quiescence: the run of cva_intro suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_intro not stopped at the limit
+  PASS: CVA quiescence: the run of cva_gnudge suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_gnudge not stopped at the limit
+  PASS: CVA quiescence: the run of cva_cs suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_cs not stopped at the limit
+  PASS: CVA quiescence: the run of cva_link suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_link not stopped at the limit
+  PASS: CVA quiescence: the run of cva_friends suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_friends not stopped at the limit
+  PASS: CVA quiescence: the run of cva_waves suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_waves not stopped at the limit
+  PASS: CVA quiescence: the run of cva_parts suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_parts not stopped at the limit
+  PASS: CVA quiescence: the run of cva_opens suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_opens not stopped at the limit
+  PASS: CVA quiescence: the run of cva_groups suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_groups not stopped at the limit
+  PASS: CVA quiescence: the run of cva_merges suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_merges not stopped at the limit
+  PASS: CVA quiescence: the run of cva_network suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_network not stopped at the limit
+  PASS: CVA quiescence: the run of cva_coins suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_coins not stopped at the limit
+  PASS: CVA quiescence: the run of cva_wardclose suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_wardclose not stopped at the limit
+  PASS: CVA quiescence: the run of cva_numbers suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_numbers not stopped at the limit
+  PASS: CVA quiescence: the run of cva_intros suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_intros not stopped at the limit
+  PASS: CVA quiescence: the run of cva_reading suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_reading not stopped at the limit
+  PASS: CVA quiescence: the run of cva_signing suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_signing not stopped at the limit
+  PASS: CVA quiescence: the run of cva_days suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_days not stopped at the limit
+  PASS: CVA quiescence: the run of cva_linear suspends, no agent left with an own transaction or a trigger
+  PASS: CVA quiescence: ... the run of cva_linear not stopped at the limit
+  PASS: CVA composition: a reading and the pragmas read from files, @<file>, give the same composition
+  PASS: CVA composition: the union of the schemas, establish inherited by both taken once, the first's, mint and burn added, the reflexive and the environment predicates kept (ok)
+  PASS: CVA composition: ... the union of the pragmas, the tab Contacts and the button Establish both write taken once (ok)
+  PASS: CVA composition: ... the introduction predicate the one contract names (ok)
+  PASS: CVA composition: ... and compose.sh exits 0 (ok)
+  PASS: CVA composition: a schema of one name two write differently refused (schema)
+  PASS: CVA composition: ... and compose.sh exits 1 (schema)
+  PASS: CVA composition: a tab of one name two write differently refused (tab)
+  PASS: CVA composition: ... and compose.sh exits 1 (tab)
+  PASS: CVA composition: a button of one name two write differently refused (button)
+  PASS: CVA composition: ... and compose.sh exits 1 (button)
+  PASS: CVA composition: two introduction predicates refused (intro)
+  PASS: CVA composition: ... and compose.sh exits 1 (intro)
+  PASS: CVA composition: one contract is no composition, refused as a bad argument (one)
+  PASS: CVA composition over a third: XG's schemas both keep, establish, with each one's added, XW's unfriend replacing XG's and ward, mint deleted by XW gone (third)
+  PASS: CVA composition over a third: ... the pragmas likewise, Contacts and Establish kept, XW's Unfriend for XG's, Ward added, Coins and Mint gone with mint (third)
+  PASS: CVA composition over a third: ... and compose.sh exits 0 (third)
+  PASS: CVA composition over a third: the same two with no third, their union, refused, unfriend written differently by both (union)
+  PASS: CVA composition over a third: two added schemas of one name written differently refused as before (two)
+  PASS: CVA composition over a third: ... and compose.sh exits 1 (two)
+  PASS: CVA composition over a third: GSG and GnW over GSG, GnW's establish and not GSG's, the composition GnW's reading (gsg)
+  PASS: CVA composition over a third: ... and compose.sh exits 0 (gsg)
+  PASS: CVA composition over a third: GSG and GnW with no third refused, a schema written differently by both, acquaint since the Calculus's publication of 2026-11-16 and establish before it (gsg)
+  PASS: CVA composition over a third: pragmas.sh --from gives the contracts GSNW is written from, each before the contracts written from it, GSNW last (from)
+  PASS: CVA written from: an instantiation's words between commas name no contract, and 'restricts and extends it' is to the contract named last (instance)
+  PASS: CVA written from: contracts of one relation joined by 'and' and ', and' (joined)
+  PASS: CVA written from: 'and restricts it', a second relation to the contract named last (mixed)
+  PASS: CVA written from: an instantiation with no words between commas, 'instantiates XB and amends it', as GO's MCS (GSC 30013e6, Section 2: 'an instantiation may say after the contract's name, between commas, what it writes for what') (plain)
+  PASS: CVA written from: composes, 'composes it with XC', the instance composed with XC, and 'restricts the composition', as GAI.txt's line (GSC-instnames, c90ee820; GSC's answer on composition pending) (composes)
+  PASS: CVA written from: a relation followed by no contract's name refused, named (none)
+  PASS: CVA written from: ... and pragmas.sh exits other than 0 (none)
+  PASS: CVA written from: 'it' with no contract named before it refused (bare)
+
+=== Section VG: The mapping to communicating implications ===
+
+  PASS: CVGI friendship: cvgi.glp prints what cvgi.py printed
+  PASS: CVGI friendship: each implication is by Definition Syntax, and local, a communication or a meeting
+  PASS: CVGI no_guard: cvgi.glp prints what cvgi.py printed
+  PASS: CVGI no_guard: each implication is by Definition Syntax, and local, a communication or a meeting
+  PASS: CVGI recipient: cvgi.glp prints what cvgi.py printed
+  PASS: CVGI recipient: each implication is by Definition Syntax, and local, a communication or a meeting
+  PASS: CVGI coins: cvgi.glp prints what cvgi.py printed
+  PASS: CVGI coins: each implication is by Definition Syntax, and local, a communication or a meeting
+  PASS: CVGI hosts: cvgi.glp prints what cvgi.py printed
+  PASS: CVGI hosts: each implication is by Definition Syntax, and local, a communication or a meeting
+  PASS: CVGI recipient: an implication with a recipient that has to vote is not mapped
+  PASS: CVGI unchanged: the act with two agents is mapped
+  PASS: CVGI unchanged: the case with one agent, which may change no local state, is not mapped (the Calculus, W5)
+  PASS: CVGI friendship: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI friendship: the check of the voters succeeds
+  PASS: CVGI payment: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI payment: the check of the voters succeeds
+  PASS: CVGI overdue: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI overdue: the check of the voters succeeds
+  PASS: CVGI renewed: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI renewed: the check of the voters succeeds
+  PASS: CVGI computed: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI computed: the check of the voters succeeds
+  PASS: CVGI counted: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI counted: the check of the voters succeeds
+  PASS: CVGI one_agent: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI one_agent: the check of the voters succeeds
+  PASS: CVGI message: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI message: the check of the voters succeeds
+  PASS: CVGI unchanged: the check of the voters in GLP finds the recipients that its test in Python finds
+  PASS: CVGI unchanged: the check of the voters succeeds
+  PASS: CVGI friendship: the person introduced is a recipient of an introduction
+  PASS: CVGI payment: the payee is a recipient of the payment
+  PASS: CVGI overdue: the payee votes on the payment, which a mark of his forbids
+  PASS: CVGI renewed: the payee votes on the payment, since a renewal adds the payer's atom again
+  PASS: CVGI computed: the payee votes on the payment, since a phrase of his act is computed from his credits
+  PASS: CVGI counted: the payee votes on the payment, since it requires a counted atom of him
+  PASS: CVGI one_agent: the person who joins votes, since the invited may be one agent with the inviter
+  PASS: CVGI message: the receiver of a message is its recipient, though the sender may be the receiver
+  PASS: CVGI friendship: 5 random runs, Safety, Termination and Liveness hold
+  PASS: CVGI no_guard: 10 random runs, an act with no guard removes the wills of its volition
+  PASS: CVGI hosts: 5 random runs, in which only the introducer starts an introduction
+  PASS: CVGI coins: 3 random runs, with counted atoms and one agent for several variables
+  PASS: The algorithms of the computable phrases: each goal of each NAME.test.txt gives its value (IVMAT, Appendix B)
+  PASS: The reader of the pragmas by Appendix B of IVMAT: each contract, and each planted fault is found
+  PASS: The types of the values in the acts, by W6 and W8 of the Calculus: a wrong type is named with its act
+  PASS: The programs of the contracts, compiled by Section 8 of IVMAT, run with no fault by its function of Section 4
+  PASS: Each step of a run of a compiled program is a ready implication of the printed contract, with the same state after it, and five planted faults are found (IVMAT, Sections 3 and 8)
+  PASS: The apps of contracts, by Appendix B of IVMAT: persons press the buttons, and each act is committed or declined as the scene has it
+
+======================================
+PARTIAL Total: 1596 | Passed: 1596 | Failed: 0 | Sections: VG
+======================================
+PARTIAL: ALL TESTS OF THESE SECTIONS PASSED (not the full suite)
+exit 0

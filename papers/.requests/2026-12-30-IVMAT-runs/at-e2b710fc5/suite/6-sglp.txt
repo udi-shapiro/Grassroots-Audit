@@ -1,0 +1,133 @@
+======================================
+   GLP Unified Test Suite v1.0        
+======================================
+Sections (PARTIAL, GLP_SECTIONS="SGLP"): SGLP
+
+=== Section SGLP: sGLP in GLP ===
+
+  PASS: All 115 sGLP checks passed
+  PASS: sglp outside: transform.sh --source --check, profiles.glp as printed
+  PASS: sglp outside: transform.sh --source --check, population.glp as printed
+  PASS: sglp outside: transform.sh --source --check exits 0
+  PASS: sglp outside: the program loads
+  PASS: sglp outside: the person answers each poll, logged with the monitor's clock
+  PASS: sglp outside: the program reads the five answers
+  PASS: simulation/Bonds/2026-12-01/persons_10: profiles.glp as printed
+  PASS: simulation/Bonds/2026-12-01/persons_10: population.glp as printed
+  PASS: simulation/Bonds/2026-12-01/persons_10: seed 1's first day as recorded
+  PASS: simulation/Bonds/2026-12-01/persons_10: record.sh --check exits 0
+  PASS: simulation/Bonds/2026-12-01/persons_3: profiles.glp as printed
+  PASS: simulation/Bonds/2026-12-01/persons_3: population.glp as printed
+  PASS: simulation/Bonds/2026-12-01/persons_3: seed 1's first day as recorded
+  PASS: simulation/Bonds/2026-12-01/persons_3: record.sh --check exits 0
+  PASS: simulation/Bonds/2026-12-01/persons_6: profiles.glp as printed
+  PASS: simulation/Bonds/2026-12-01/persons_6: population.glp as printed
+  PASS: simulation/Bonds/2026-12-01/persons_6: seed 1's first day as recorded
+  PASS: simulation/Bonds/2026-12-01/persons_6: record.sh --check exits 0
+  FAIL: simulation/CSSN/2026-10-25/permissive_choosy: profiles.glp as printed (expected: ^profiles.glp: as printed$)
+  FAIL: simulation/CSSN/2026-10-25/permissive_choosy: population.glp as printed (expected: ^population.glp: as printed$)
+  FAIL: simulation/CSSN/2026-10-25/permissive_choosy: seed 1's first day as recorded (expected: ^1.log: first day as recorded)
+  FAIL: simulation/CSSN/2026-10-25/permissive_choosy: record.sh --check exits 0 (expected: ^exit 0$)
+  FAIL: simulation/CSSN/2026-10-25/permissive_keen: profiles.glp as printed (expected: ^profiles.glp: as printed$)
+  FAIL: simulation/CSSN/2026-10-25/permissive_keen: population.glp as printed (expected: ^population.glp: as printed$)
+  FAIL: simulation/CSSN/2026-10-25/permissive_keen: seed 1's first day as recorded (expected: ^1.log: first day as recorded)
+  FAIL: simulation/CSSN/2026-10-25/permissive_keen: record.sh --check exits 0 (expected: ^exit 0$)
+  FAIL: simulation/CSSN/2026-10-25/strict_choosy: profiles.glp as printed (expected: ^profiles.glp: as printed$)
+  FAIL: simulation/CSSN/2026-10-25/strict_choosy: population.glp as printed (expected: ^population.glp: as printed$)
+  FAIL: simulation/CSSN/2026-10-25/strict_choosy: seed 1's first day as recorded (expected: ^1.log: first day as recorded)
+  FAIL: simulation/CSSN/2026-10-25/strict_choosy: record.sh --check exits 0 (expected: ^exit 0$)
+  FAIL: simulation/CSSN/2026-10-25/strict_keen: profiles.glp as printed (expected: ^profiles.glp: as printed$)
+  FAIL: simulation/CSSN/2026-10-25/strict_keen: population.glp as printed (expected: ^population.glp: as printed$)
+  FAIL: simulation/CSSN/2026-10-25/strict_keen: seed 1's first day as recorded (expected: ^1.log: first day as recorded)
+  FAIL: simulation/CSSN/2026-10-25/strict_keen: record.sh --check exits 0 (expected: ^exit 0$)
+  PASS: simulation/Coins/2026-11-30/persons_10: profiles.glp as printed
+  PASS: simulation/Coins/2026-11-30/persons_10: population.glp as printed
+  PASS: simulation/Coins/2026-11-30/persons_10: seed 1's first day as recorded
+  PASS: simulation/Coins/2026-11-30/persons_10: record.sh --check exits 0
+  PASS: simulation/Coins/2026-11-30/persons_3: profiles.glp as printed
+  PASS: simulation/Coins/2026-11-30/persons_3: population.glp as printed
+  PASS: simulation/Coins/2026-11-30/persons_3: seed 1's first day as recorded
+  PASS: simulation/Coins/2026-11-30/persons_3: record.sh --check exits 0
+  PASS: simulation/Coins/2026-11-30/persons_6: profiles.glp as printed
+  PASS: simulation/Coins/2026-11-30/persons_6: population.glp as printed
+  PASS: simulation/Coins/2026-11-30/persons_6: seed 1's first day as recorded
+  PASS: simulation/Coins/2026-11-30/persons_6: record.sh --check exits 0
+  PASS: simulation/DCoins/2026-11-30/persons_10: profiles.glp as printed
+  PASS: simulation/DCoins/2026-11-30/persons_10: population.glp as printed
+  PASS: simulation/DCoins/2026-11-30/persons_10: seed 1's first 10 minutes as recorded
+  PASS: simulation/DCoins/2026-11-30/persons_10: record.sh --check exits 0
+  PASS: simulation/DCoins/2026-11-30/persons_3: profiles.glp as printed
+  PASS: simulation/DCoins/2026-11-30/persons_3: population.glp as printed
+  PASS: simulation/DCoins/2026-11-30/persons_3: seed 1's first day as recorded
+  PASS: simulation/DCoins/2026-11-30/persons_3: record.sh --check exits 0
+  PASS: simulation/DCoins/2026-11-30/persons_6: profiles.glp as printed
+  PASS: simulation/DCoins/2026-11-30/persons_6: population.glp as printed
+  PASS: simulation/DCoins/2026-11-30/persons_6: seed 1's first 15 minutes as recorded
+  PASS: simulation/DCoins/2026-11-30/persons_6: record.sh --check exits 0
+  PASS: simulation/GDO-LB/2026-11-14/t100_d3_e500: profiles.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t100_d3_e500: population.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t100_d3_e500: seed 1's first 12 hours as recorded
+  PASS: simulation/GDO-LB/2026-11-14/t100_d3_e500: record.sh --check exits 0
+  PASS: simulation/GDO-LB/2026-11-14/t100_d8_e2000_near8: profiles.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t100_d8_e2000_near8: population.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t100_d8_e2000_near8: seed 1's first 12 hours as recorded
+  PASS: simulation/GDO-LB/2026-11-14/t100_d8_e2000_near8: record.sh --check exits 0
+  PASS: simulation/GDO-LB/2026-11-14/t100_d8_e500: profiles.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t100_d8_e500: population.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t100_d8_e500: seed 1's first 12 hours as recorded
+  PASS: simulation/GDO-LB/2026-11-14/t100_d8_e500: record.sh --check exits 0
+  PASS: simulation/GDO-LB/2026-11-14/t40_d3_e200: profiles.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d3_e200: population.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d3_e200: seed 1's first day as recorded
+  PASS: simulation/GDO-LB/2026-11-14/t40_d3_e200: record.sh --check exits 0
+  PASS: simulation/GDO-LB/2026-11-14/t40_d3_e2000: profiles.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d3_e2000: population.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d3_e2000: seed 1's first day as recorded
+  PASS: simulation/GDO-LB/2026-11-14/t40_d3_e2000: record.sh --check exits 0
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e200: profiles.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e200: population.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e200: seed 1's first day as recorded
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e200: record.sh --check exits 0
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e2000: profiles.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e2000: population.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e2000: seed 1's first day as recorded
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e2000: record.sh --check exits 0
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e2000_near8: profiles.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e2000_near8: population.glp as printed
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e2000_near8: seed 1's first day as recorded
+  PASS: simulation/GDO-LB/2026-11-14/t40_d8_e2000_near8: record.sh --check exits 0
+  PASS: simulation/GDO/2026-11-14/nearest4_l1: profiles.glp as printed
+  PASS: simulation/GDO/2026-11-14/nearest4_l1: population.glp as printed
+  PASS: simulation/GDO/2026-11-14/nearest4_l1: seed 1's first day as recorded
+  PASS: simulation/GDO/2026-11-14/nearest4_l1: record.sh --check exits 0
+  PASS: simulation/GDO/2026-11-14/random6_l1: profiles.glp as printed
+  PASS: simulation/GDO/2026-11-14/random6_l1: population.glp as printed
+  PASS: simulation/GDO/2026-11-14/random6_l1: seed 1's first day as recorded
+  PASS: simulation/GDO/2026-11-14/random6_l1: record.sh --check exits 0
+  PASS: simulation/GDO/2026-11-14/villages4_l2: profiles.glp as printed
+  PASS: simulation/GDO/2026-11-14/villages4_l2: population.glp as printed
+  PASS: simulation/GDO/2026-11-14/villages4_l2: seed 1's first day as recorded
+  PASS: simulation/GDO/2026-11-14/villages4_l2: record.sh --check exits 0
+  PASS: simulation/GSG/2026-11-14/scripted12: profiles.glp as printed
+  PASS: simulation/GSG/2026-11-14/scripted12: population.glp as printed
+  PASS: simulation/GSG/2026-11-14/scripted12: seed 1's first day as recorded
+  PASS: simulation/GSG/2026-11-14/scripted12: record.sh --check exits 0
+  PASS: simulation/GSG/2026-11-14/scripted6: profiles.glp as printed
+  PASS: simulation/GSG/2026-11-14/scripted6: population.glp as printed
+  PASS: simulation/GSG/2026-11-14/scripted6: seed 1's first day as recorded
+  PASS: simulation/GSG/2026-11-14/scripted6: seed 7's first day as recorded
+  PASS: simulation/GSG/2026-11-14/scripted6: record.sh --check exits 0
+  PASS: simulation/GSG/2026-11-14/village1: profiles.glp as printed
+  PASS: simulation/GSG/2026-11-14/village1: population.glp as printed
+  PASS: simulation/GSG/2026-11-14/village1: seed 1's first day as recorded
+  PASS: simulation/GSG/2026-11-14/village1: record.sh --check exits 0
+  PASS: simulation/GSG/2026-11-14/village3: profiles.glp as printed
+  PASS: simulation/GSG/2026-11-14/village3: population.glp as printed
+  PASS: simulation/GSG/2026-11-14/village3: seed 1's first 4 hours as recorded
+  PASS: simulation/GSG/2026-11-14/village3: record.sh --check exits 0
+
+======================================
+PARTIAL Total: 234 | Passed: 218 | Failed: 16 | Sections: SGLP
+======================================
+SOME TESTS FAILED
+exit 1
