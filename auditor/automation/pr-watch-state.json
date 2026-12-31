@@ -1,22 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T18:14:30Z",
-  "active_run": {
-    "event_id": "11e5b87c-0544-11f2-95d1-c513808297a8",
-    "delivery_ids": [
-      "11e5b87c-0544-11f2-95d1-c513808297a8"
-    ],
-    "event_type": "maintenance",
-    "action": "repair",
-    "pr_number": 423,
-    "comment_ids": [],
-    "actor_login": "udi-shapiro",
-    "author_login": "eshapiro2",
-    "head_sha": "27428118b2cf4d31bf77ad311aa8cf222f1f6cf7",
-    "started_at": "2026-12-31T18:16:00Z",
-    "purpose": "correct pending publication status metadata"
-  },
+  "updated_at": "2026-12-31T18:16:20Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -58493,9 +58479,9 @@
   "evidence_latest": "auditor/evidence/321-pr365-ivmat-verdict-8261648865-20261231.json",
   "next_work": "Review PR423 at 27428118b2cf4d31bf77ad311aa8cf222f1f6cf7. Require narrowed abstract, consistent unchanged notation, explicit stale-consent cleanup, retained Veil artifacts and the 105-input manifest. Keep original IVMAT findings open or partial.",
   "last_run_release": {
-    "event_id": "d54c5a8c-0544-11f2-85d9-fdf3eb4bb052",
-    "released_at": "2026-12-31T18:14:30Z",
-    "outcome": "Recorded own PR423 opening at exact head with no reply loop and released the lease."
+    "event_id": "11e5b87c-0544-11f2-95d1-c513808297a8",
+    "released_at": "2026-12-31T18:16:20Z",
+    "outcome": "Corrected status metadata because PR423 is pending review and has not changed main. Lease released."
   },
   "latest_stage": 321,
   "pending_publication_pr": 423,
@@ -58623,14 +58609,13 @@
     }
   ],
   "status": {
-    "at": "2026-12-31T18:12:00Z",
+    "at": "2026-12-31T18:16:20Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
-    "changed": true,
+    "changed": false,
     "compared": [
       "main",
-      365,
       423
     ]
   }
