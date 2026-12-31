@@ -238,12 +238,3 @@ python3 -I papers/.review-files/2026-12-29-cssn-childhood/checks.py /path/to/SGL
 | Supplementary observations | 30 reproduced. S1–S7 concern base Children, C1–C10 classes and council, F1–F6 forum, R1–R4 reports and referrals, G1–G2 guardians and browsing, P1 location. These include positive controls. A corrected contract should change the corresponding assertions. |
 
 The checks use the repository sources of the sphere. I did not check live website parity, run a phone application, run simulations, or build the Lean development. This report and the CSSN update concern the same source snapshot.
-
-
-### Project response — 2026-12-31 (PR #375 comment 8251954421)
-
-EShapiro2 supplied a new dated response for Childhood Finding #5 (tracked in this report as [#353](https://github.com/udi-shapiro/Grassroots-Audit/issues/353)) and the CSSN T25 review. The response pins SGLP revision `0f7c5ba268587b94838947d0fe3da6da2bf20008`, Children `bf6abfdf14037b9868b9343cae581008a4c5918a`, public GLP `24306d5e68e72865c6ee30fa68dfec720a46abe3`, and Lean-Grassroots `6cbe9ce93460b37231fedae6ae2e24d4245ee6da`. It states that no transaction, lemma, proposition or proof changed, describes the Child Browsing prose changes, and reports 24 ownership checks and 161 review tests with zero failures.
-
-The contribution is preserved with the original finding identifier. The cited SGLP, Children and Lean repositories are outside this run's authorized public source boundary. Public GLP source inspection at `24306d5e68e72865c6ee30fa68dfec720a46abe3` found the generated Children contract and CSSN platform files. The public browser source at `8ce82c15af030e2c00511c0bf909347741d88e42` documents Android and iPhone test paths. Public Actions runs 52949489006 and 52949489035 completed successfully at that browser commit. These are source inspections and observed external workflows. They do not independently verify the private paper, contracts, Lean build, or the submitted 24/161 command outputs.
-
-**Disposition.** Finding #353 remains open for independent verification of the revised paper-level claim and the contract/Lean correspondence. The CSSN paper update and its implementation acceptance remain partial under the prior open findings. No local command was run in this audit. Evidence: [auditor/evidence/304-cssn-375-response-20261231.json](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/304-cssn-375-response-20261231.json).
