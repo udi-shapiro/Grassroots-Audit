@@ -1766,3 +1766,12 @@ Processed PR419 opened at head `cf5c202ca9ef3f892c808a245210ee46cdc41f16`. The n
 The linked PR417 discussion added comment [8260765862](https://github.com/udi-shapiro/Grassroots-Audit/pull/417#issuecomment-8260765862), which points to PR419 and preserves the corrected disposition. [Stage](stages/316-cssn-419-20261231.json) · [Evidence](evidence/316-cssn-419-20261231.json)
 
 Next action is to review PR419 at its exact head before any merge, retain G2 unless a public explanation or regeneration resolves the discrepancy, and obtain retained scene/compiler checks.
+
+
+## Stage 317 · CSSN PR375 response 8260873823 · 31 December 2026 UTC
+
+Preserved the new attributed project response. It identifies private SGLP revision `78fc92e579b849cd05efe9e262d00424a520928` as replacing `a02ee4ca54e72712bea8369a737cf3e1be83a01b`, with explanatory revisions and no claimed contract changes. The private source was not accessed. Public GLP correction `5c182138c7cc60198c61dc0a1dc8894430659559` was independently inspected. Its `Children.txt` points to `681a923` and `Children.term` includes `Make ward guardian`, supporting G1 at public source scope. G2 is narrowed to the documented mini-app versus Childhood Sphere artifact boundary and remains open. P1 remains partial/open. L1, T1 and T2 remain open. No runtime, scene, browser, device or Lean execution ran.
+
+Published [PR420](https://github.com/udi-shapiro/Grassroots-Audit/pull/420) at `bd8f16574ac6e948c9ec1dd8b0136697f7cc7448`, pending eligible independent review. [Stage](stages/317-cssn-375-response-8260873823-20261231.json) · [Evidence](evidence/317-cssn-375-response-8260873823-20261231.json)
+
+Next action is to review PR420 at its exact head, obtain a readable exact paper revision or authorized public copy, and document an explicit generation-boundary rule or aligned regeneration for G2.
