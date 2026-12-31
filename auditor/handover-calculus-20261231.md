@@ -18,3 +18,8 @@ Merged independently reviewed #403 at 91a8bba78d521c0f3d267f3cf3a7c6d159392e86. 
 [Specialist review](https://github.com/udi-shapiro/Grassroots-Audit/pull/403) at `438bdba428e44a0b0820e0439a01e4c4209273bd` follows [#363](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8249795848). GLP `9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d` yielded 11 abstract and 14 digital expansions. Python replay only. Paper and Lean comparisons beyond the public PDF remain attributed. Status regenerated at 43/116/10.
 
 Review #402 at 76511edec6398f35ea505fd43257de93bc2d63a7 and #401. Retest Agora keeper withdrawal and cleanup, Directory direct use before handoff and contradictory bodies after revision. Keep 10 and 15 pending. All six core answers present. Continue application and recorded core queues. [Stage](stages/302-calculus-403-20261231.json) · [Evidence](evidence/302-calculus-403-20261231.json)
+
+
+## Stage 308 · 31 December 2026
+
+PR363 comment 8253795773 adds a dated response naming Calculus 8fec415b, Digital Realisation bc921ad5, public GLP 24306d5e6 and b0e428400, Lean 28961fd, and project-reported counts of 81 abstract plus 104 digital contracts, 59 plays and 92 checker cases. Public GLP source inspection corroborated the Homepages and Time edits at 24306d5e6 and the set-based implication key, checker-fault rejection, reordered fixture and timeout/no-server changes at b0e428400. These are source observations only. Auction C3, equal-implication identity, expiry behavior, output, correspondence and reported counts remain open or attributed. PR402 now carries the preserved response at head 62e970dd19f8285acf10a39537a713e829db1f94 and awaits eligible review.

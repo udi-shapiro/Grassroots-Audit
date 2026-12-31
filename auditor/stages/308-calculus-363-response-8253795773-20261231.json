@@ -1,0 +1,42 @@
+{
+  "stage": 308,
+  "date": "2026-12-31",
+  "title": "Calculus and Digital PR363 supplemental response",
+  "summary": "Processed PR363 comment 8253795773, preserved the attributed response and updated existing main-based PR402. Public GLP commits 24306d5e6 and b0e428400 were independently inspected. Private manuscript and Lean claims remain attributed, and no existing finding was independently closed.",
+  "trigger_events": [
+    "77ecf566-0514-11f2-8838-22bfaae71128",
+    "22812dbc-0515-11f2-8764-b4231d16e6cf"
+  ],
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr363_head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "glp_24306": "24306d5e68e72865c6ee30fa68dfec720a46abe3",
+    "glp_b0e428": "b0e428400af9ce2b0be17a25259c031e0de08e6f",
+    "calculus_claim": "8fec415b625833d43a55d3f0a02410460114d3ac",
+    "digital_claim": "bc921ad5bc1177afdb0f4cea59ddfdc225a495a8",
+    "lean_claim": "28961fded604db06a9bb71349953c3416d86e213",
+    "publication_pr": 402,
+    "publication_head": "62e970dd19f8285acf10a39537a713e829db1f94"
+  },
+  "public_observations": [
+    "GLP 24306d5e6 adds True homepage clauses and changes Time to use the machine clock.",
+    "GLP b0e428400 canonicalizes implication heads, bodies and guards as sets, rejects checker faults before compiler output, adds a reordered fixture and updates timeout/no-server reporting."
+  ],
+  "claims_vs_execution": {
+    "project_claims": "Comment 8253795773 reports 81 abstract and 104 digital contracts, 59 plays, and 92 tests.py cases with no reported faults, plus paper and Lean revisions.",
+    "audit_execution": "No local Dart, GLP, compiler, checker, tests.py or Lean command ran."
+  },
+  "disposition": [
+    "Auction C3 remains open because the response says its first line awaits approval.",
+    "Equal-implication identity remains open at correspondence scope.",
+    "Expiry behavior and Auction/Stays/Websites output remain attributed and unexecuted.",
+    "Reported counts and paper/Lean correspondence remain attributed.",
+    "No existing finding independently closed."
+  ],
+  "publication": {
+    "pr": 402,
+    "head_sha": "62e970dd19f8285acf10a39537a713e829db1f94",
+    "status": "open_pending_review"
+  },
+  "next_action": "Obtain eligible review for PR402, then expected-head merge if approved. Execute pinned public GLP checks on a Dart-capable host and compare generated output with the authorized papers branch."
+}
