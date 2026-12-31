@@ -1,0 +1,44 @@
+{
+  "stage": 294,
+  "project": "GLP, IGLP and TGLP",
+  "date": "2026-12-31",
+  "event": {
+    "delivery_id": "b1098838-04eb-11f2-8d0b-88c95cd4ef28",
+    "action": "created",
+    "event_type": "issue_comment",
+    "pull_request": 368,
+    "comment_id": 8247608903,
+    "actor": "udi-shapiro",
+    "author": "eshapiro2",
+    "pr_head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe"
+  },
+  "source_boundary": "Authorized public EShapiro2/GLP repository and its papers branch. The GLP-ICLP and Lean-Grassroots repositories cited by the response were retained as attributed claims and not used as independent source.",
+  "source_pins": {
+    "audit_pr368_head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+    "glp_public_code": "2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa",
+    "body_kernels_blob": "37dd0e60a30f187b3098a9c50e144535bc16374d",
+    "self_glp_blob": "5b6ea30cafeae9c6c39f5e9cf673afc9acf11bd1",
+    "text_test_blob": "674c520964a8c839cef0adae10c944b1e4b1fba0",
+    "kernel_test_blob": "edfcacfe186b35f8d819805030a2936159549041",
+    "public_papers_branch_observed": "05ee948922907de456ac7c4114ebfc4967a97f16"
+  },
+  "independent_source_inspection": [
+    "termOfText constructs Parser(Lexer('w($text).').tokenize()) and accepts exactly one empty-guard/body clause with head w/1. This wrapper means suffix punctuation and comments can be absorbed by the parser, so the claimed one-term-to-end-of-input condition is not established by source inspection.",
+    "programs/self.glp declares read_text/2 with term_text(S?) before string_to_term/2, but the guard and kernel both call the same termOfText implementation.",
+    "The existing string_to_term kernel test covers variables, malformed fragments, multiple clauses, empty text and non-string numbers, but does not include the reported extra-closing-punctuation/comment cases."
+  ],
+  "attributed_project_execution": [
+    "The response reports Dart 3.11.0 execution of glp_runtime at 2d77fdc with 3,107 passing and two failing tests, and five focused kernel tests passing after restoring the cascade tree.",
+    "The response reports failures in encounters_nearby_test.dart and agent_compiled_start_test.dart, both involving repeated readers without a groundness guard in request_cands/6.",
+    "The response reports A44 typed-fixture probes and a successful GitHub Lean run at e9917695. These are attributed to the project response."
+  ],
+  "executed_checks": [],
+  "verdict": {
+    "original_finding_31": "closed only at the attributed revised-paper/typed-text scope, not independently verified within the authorized source boundary",
+    "new_text_reader_issue": "open and requires correction plus focused tests",
+    "guard_runtime_review": "open",
+    "code_runs": "partial",
+    "no_existing_finding_independently_closed": true,
+    "next_action": "Fix termOfText to require a single ground term through end of input, add the reported punctuation/comment cases to the public tests, refresh generated platforms and rerun the focused failures and full public suite on a Dart-capable host."
+  }
+}
