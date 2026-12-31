@@ -1,0 +1,86 @@
+{
+  "stage": 321,
+  "date": "2026-12-31",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "source_repository": "EShapiro2/GLP",
+  "trigger": {
+    "delivery_id": "11e5b87c-0544-11f2-95d1-c513808297a8",
+    "event_type": "issue_comment",
+    "action": "created",
+    "pr": 365,
+    "comment_id": 8261648865,
+    "actor": "udi-shapiro",
+    "author": "eshapiro2"
+  },
+  "source_pins": {
+    "audit_pr365_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "prior_publication_pr416_head": "bdeedcafd1a87211aa70a5af8591f5793b6c5425",
+    "public_glp_agent": "fa5df4f01cf6057ef771c3e650c67bfeb3623342",
+    "public_glp_spheres": "24306d5e6",
+    "public_glp_prior_merge": "d0dcacd8c5c4ef6827afe4308ad66569e0d055b4",
+    "private_ivmat_named_in_comment": "d4b5239c4f5cfb96553682812f5afe957898d58c",
+    "private_lean_named_in_comment": "fe799a0",
+    "private_calculus_named_in_comment": "8fec415b"
+  },
+  "source_access": "Only the public EShapiro2/GLP source and the audit-repository records were used. Private IVMAT, Lean and Calculus repositories were not accessed.",
+  "findings": [
+    "The abstract liveness claim requires narrowing to every free act that stays ready and willed is eventually taken, subject to the exchange premise and consistent reset semantics.",
+    "The binary versus unary unchanged notation must be reconciled.",
+    "The completeness argument requires explicit proposer cleanup of stale consents. The 8/21 orphan enumeration remains a project-attributed revision requirement and was not independently reproduced.",
+    "Veil settings, initial state, trace, fairness and stop settings must be retained. The Lean pin targets older rules and lacks the new Ask/Consent correspondence.",
+    "Existing proposer-binding, liveness/fairness, paper/formal correspondence, compilation and qualified-act-coverage findings remain open or partial."
+  ],
+  "public_inspection": {
+    "files": [
+      {
+        "path": "programs/vglp/cva/platform/agent.glp.txt",
+        "ref": "fa5df4f01cf6057ef771c3e650c67bfeb3623342",
+        "blob": "2bdf5add3a27893ef37516e9f944573cd8d7dc96"
+      },
+      {
+        "path": "programs/vglp/cva/platform/pragmas.glp.txt",
+        "ref": "fa5df4f01cf6057ef771c3e650c67bfeb3623342",
+        "blob": "1b6d84abc45e7c24d6cf84a830c2fd3f07035fb9"
+      },
+      {
+        "path": "programs/vglp/cva/platform/app.glp.txt",
+        "ref": "fa5df4f01cf6057ef771c3e650c67bfeb3623342",
+        "blob": "eeba06b828b192b2b7d6c3d2b607aa700078e090"
+      },
+      {
+        "path": "calculus/SPHERES.txt",
+        "ref": "24306d5e6",
+        "blob": "68c77abf8972611afce6addc9d9456c2af3c5275"
+      }
+    ],
+    "result": "Source inspection did not verify a new-rule app, Veil, Lean or phone run."
+  },
+  "execution": {
+    "auditor_executed_checks": [],
+    "project_attributed_only": [
+      "15/27 sets reproduced",
+      "100 ordinary zero-failure cases",
+      "23/25 planted-fault detections",
+      "34,903 new-rule enumeration trials"
+    ],
+    "unavailable_or_blocked": [
+      "Dart/Flutter",
+      "SDK download 403",
+      "Lean/Lake",
+      "offline dependencies"
+    ],
+    "claim_status": "Project-attributed results were preserved separately and not claimed as auditor execution."
+  },
+  "outcome": "Revision required before sign-off. No original finding was closed and no duplicate finding was opened. Publication PR423 records the verdict.",
+  "publication": {
+    "pr": 423,
+    "head": "27428118b2cf4d31bf77ad311aa8cf222f1f6cf7",
+    "path": "papers/VMAT.pdf.md"
+  },
+  "next_work": [
+    "Review PR423 at its exact head before merge.",
+    "Require narrowed abstract and consistent reset notation.",
+    "Obtain retained Veil artifacts and the 105-input manifest.",
+    "Independently execute eligible focused checks before closure."
+  ]
+}
