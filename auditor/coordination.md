@@ -1555,3 +1555,14 @@ Next action is to run the exact public commands on a Dart-capable host, retain l
 Processed the new PR365 project response. Public GLP `e2b710fc523fa69eb6940651193234cd5132e4cb` and archive `d930ad52c32bc2029ef3f67f354510632eb6c9da` were inspected. The paper at `b88a995`, Calculus, and Lean claims remain attributed outside the authorized public GLP boundary. Findings remain open or partial, with no independent closure. PR396 is the separate main-based publication, awaiting review, with only `papers/VMAT.pdf.md` and its review note changed. The status table is unchanged because no Answer section or count changed. [Evidence](evidence/291-ivmat-365-response-20261230.json) · [Stage](stages/291-ivmat-365-response-20261230.json)
 
 Next action is to obtain permitted paper/Lean correspondence evidence and execute the pinned public GLP checks on a Dart-capable host.
+
+
+## Stage 292 · IVMAT PR365 response 8247452860 · 31 December 2026 UTC
+
+Processed new Claude/project response [8247452860](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8247452860) at live PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The response reports closure of seven paper points, conditional on fair service, and adds project-attributed run totals. The exact IVMAT paper `b88a995` and Lean correspondence `70dd980` remain outside the authorized EShapiro2/GLP and papers-branch source boundary, so the paper verdict remains open at authorized scope.
+
+Public GLP source was independently inspected at `e2b710fc523fa69eb6940651193234cd5132e4cb`, with correction comparisons from `94c8fa299f5cc17d5c1d356fb84246320797aced` to `260752d5ffab7ade0cd472a8d08b571a4d05d145`. The persistent multiway merge, delayed-message fairness test, receiver-directed delivery, sender-bearing wires, request-numbered refusal paths, late-no test and updated CVGI step checker are present. No Dart, GLP runtime, app, step, contract, full-suite, Lean or Lake command ran. Code and runs remain partial, and no existing finding was independently closed.
+
+Updated existing publication [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396) on its main-based branch to publication head `3315b815b94e985452f32635dc5d5e51bc484bfb`. [Stage](stages/292-ivmat-365-response-20261231.json) · [Evidence](evidence/292-ivmat-365-response-20261231.json) · [IVMAT handover](handover-ivmat-20261230.md)
+
+Next action is to execute the pinned public GLP checks on a Dart-capable host and obtain a permitted public paper/correspondence package if published.
