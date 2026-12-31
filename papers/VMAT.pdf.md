@@ -250,3 +250,21 @@ Next action is to execute the pinned public GLP checks on a Dart-capable host, r
 No existing finding is independently closed by this response. The next action is to run the public GLP voter, scene and step checks on a Dart-capable host, retain logs and exact source pins, and obtain a permitted public correspondence package for #232 if one is published.
 
 [Review](.review-files/2026-12-31-ivmat-365-response-8247503600/review.md) · [response 8247503600](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8247503600)
+
+
+## IVMAT PR365 follow-up · project response 8247655848 · 31 December 2026
+
+**Response preserved.** The new dated response claims six local checks passed with Python 3.9.6 and a Dart 3.11.0 AOT REPL. It reports 24 printed contracts with zero faults, a byte-identical seven-line regenerated term, 153 W7 and contract checks with zero failures, 19/19 scene records matched, a successful GLP voter run with zero recipient lines, and 19 step runs totaling 12,461 steps with 763 checked implications and zero faults. These are attributed project executions. The response states that the clean-clone wrapper was not run and that Lean was inspected without a local build.
+
+**Independent public-source disposition.** Public GLP pins remain the authorized source. The cited Children and Lean repositories are outside the authorized public EShapiro2/GLP source boundary. No audit command ran in this pass, so the local results are preserved separately from audit-executed checks.
+
+### Finding disposition
+
+- **Finding 232.** The specific voter/non-guard-opener objection is recorded as a project-claimed closure at this instantiation. The general executable compiler/model correspondence remains open.
+- **Finding 233.** The revised village replay is recorded as a project-claimed closure. The response reports 19/19 matches, but the audit did not rerun the scene or step commands.
+- **Finding 234 remains open.** The historical figure, phone UI, October simulations and browser behavior were not reproduced.
+- **Paper and general correspondence remain open at authorized public-source scope.**
+
+No existing finding is independently verified closed by this response. The next action is a Dart-capable audit rerun of the public voter, scene and step commands when the required host is available, with exact logs and source pins.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8247655848/review.md) · [response 8247655848](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8247655848)
