@@ -16,3 +16,10 @@ Processed PR #399 comments [8249367712](https://github.com/udi-shapiro/Grassroot
 At public GLP `28c4c18450c2760ab16dc9b42c836ba48c3b486e`, likely Childhood contract, abstract fixture, digital fixture and app paths were absent. This is consistent with the response's explicit exclusion of the Childhood app from its scope. It does not independently verify implementation or formalisation. Paper-level acceptance and the open execution, formalisation and app boundaries remain unchanged.
 
 The existing [PR #401](https://github.com/udi-shapiro/Grassroots-Audit/pull/401) now contains the follow-up at head `21f8f653d2baa6e16bef46254f4d939418010d1a`. The three PR401 synchronize events were self-generated publication reconciliations. Review and merge #401 only after eligible review. [Stage](stages/301-cssn-399-response-20261231.json) · [Evidence](evidence/301-cssn-399-response-20261231.json)
+
+
+## Stage 304 — PR375 response 8251954421
+
+The new response pins SGLP `0f7c5ba268587b94838947d0fe3da6da2bf20008`, Children `bf6abfdf14037b9868b9343cae581008a4c5918a`, Lean `6cbe9ce93460b37231fedae6ae2e24d4245ee6da`, and public GLP `24306d5e68e72865c6ee30fa68dfec720a46abe3`. Public GLP contract and browser source were inspected, and browser workflows 52949489006 and 52949489035 succeeded. Private paper, Children and Lean claims plus 24/161 command outputs remain unverified. Finding #353 and CSSN implementation boundaries remain open. Publication PR407 is open pending eligible review.
+
+[Stage](stages/304-cssn-375-response-20261231.json) · [Evidence](evidence/304-cssn-375-response-20261231.json) · [PR407](https://github.com/udi-shapiro/Grassroots-Audit/pull/407)
