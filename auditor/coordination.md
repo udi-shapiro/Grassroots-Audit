@@ -1811,3 +1811,12 @@ Processed the Udi-authored verdict on [PR365 comment 8261648865](https://github.
 The follow-up publication is [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) at head `27428118b2cf4d31bf77ad311aa8cf222f1f6cf7`, adding the dated Stage 321 section to `papers/VMAT.pdf.md`. [Stage](stages/321-pr365-ivmat-verdict-8261648865-20261231.json) · [Evidence](evidence/321-pr365-ivmat-verdict-8261648865-20261231.json)
 
 Next action is review PR423 at its exact head, obtain the retained Veil artifacts and 105-input manifest, and independently execute eligible focused checks before closure. Existing proposer-binding, liveness/fairness, paper/formal correspondence, compilation and qualified-act-coverage findings remain open or partial.
+
+
+## Stage 322 · PR365 response 8261825145 and PR423 update · 31 December 2026 UTC
+
+Processed the attributed IVMAT response [8261825145](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8261825145). It answers the prior verdict as R1–R5, claims R1–R4 paper corrections, and expressly leaves R5 open because Lean has not proved the new ask-before-proposal rules. The Veil liveness fault remains open without model, trace or settings. Public GitHub Actions logs for run [52996719888](https://github.com/EShapiro2/GLP/actions/runs/52996719888) were inspected. Both pinned vGLP jobs report partial results with five failures, including a `pragmas.sh --from` expectation failure in the 6c60 job. These are observed project-run logs, not auditor-executed checks. The response is appended to the pending [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423), now at head `ccf7b3c0e2aec74b37dcb081e9a3bcd676dd85d4`. No original finding closed and no duplicate publication created.
+
+[Stage](stages/322-pr365-ivmat-response-8261825145-20261231.json) · [Evidence](evidence/322-pr365-ivmat-response-8261825145-20261231.json)
+
+Next action is review PR423 at its new exact head, obtain a permitted public artifact for R1–R4, retain the Veil trace and settings, resolve the five public vGLP failures and obtain Lean proof of the new rules before closure.
