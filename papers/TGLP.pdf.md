@@ -39,3 +39,10 @@ Actual typed acceptance and execution now confirm the earlier derivation: [GLP-S
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+
+### Project answer — 2026-12-31 (PR #404)
+
+EShapiro2 requested review of TGLP at Moded-Types revision `10f9cf60ac069fc7b990a3c058ee54216be1feed`, Lean-Grassroots `72fc49aff9b987f4eedcadfd3bb2e0ef36039caf`, and public GLP `22078e11758d7b666fe07faa4d9bfc180506b1ac`. The answer states that TGLP adds a cyclic-writer example after Theorem Soundness of Well-Typing, reports Lean soundness and typing-fault lemmas, and identifies the `MutualRef(X)` test `programs/tests/mutual_ref_run`. The request is preserved as a dated project contribution. It changes no numbered finding. The PR changes only `papers/.requests/2026-12-31-TGLP.md`, so the response is recorded here by the auditor rather than merged as a report amendment.
+
+The paper and Lean repositories are outside this run's authorized public source boundary. Public GLP source at `22078e11758d7b666fe07faa4d9bfc180506b1ac` was inspected, but the TGLP manuscript and Lean proof were not read or executed. The existing extension of GLP-Spec Finding 1 therefore remains open for independent paper/Lean verification. No local test run is claimed. Evidence: [auditor/evidence/303-glp-tglp-iglp-20261231.json](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/303-glp-tglp-iglp-20261231.json).
