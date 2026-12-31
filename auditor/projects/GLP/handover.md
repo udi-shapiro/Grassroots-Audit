@@ -108,3 +108,7 @@ No Dart or Lean command ran. The reported test totals and Lean build remain proj
 Preserved the new PR368 comment 8251593511, PR404 TGLP request, and PR405 IGLP request in publication PR406. Public GLP code pin is `22078e11758d7b666fe07faa4d9bfc180506b1ac`; public papers branch pin is `3712849c7b9a3113aac5fef288c27e30ff0fd42e`. The external workflow run 52925034924 succeeded, but no local Dart or Lean execution was performed. Private paper and Lean claims remain unverified. Keep GLP-Spec #31, IGLP #32/#33 and the TGLP extension of GLP-Spec Finding 1 open.
 
 [Evidence 303](../evidence/303-glp-tglp-iglp-20261231.json) · [PR406](https://github.com/udi-shapiro/Grassroots-Audit/pull/406)
+
+## Stage 309 · 31 December 2026 UTC
+
+Processed 8253655851 through 8257359105. #406 updates reader, lexer and idle cases. #411 records completed tagged SGLP 219/235. Collect load diagnostics, compatible printer diffs and first-day traces. [Stage, heads and next checks](../../stages/309-childhood-and-recovery-20261231.json) · [Evidence and logs](../../evidence/309-childhood-and-recovery-20261231.json).

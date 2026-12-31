@@ -91,3 +91,7 @@ PR #363 supplied additional IVMAT evidence in comments 8223954909 and 8224004817
 Read [the revised pins](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8225298690). Stays Cancel confirmed at 5edd7b988 and later pins. Guardless first-tuple selection from ebafd9847 retained at 81886dc34. Recomputed 4,411, 6,064 and 4,708 steps. The Children lists share 124 identifiers, giving 630 of 6,429 distinct. IVMAT #365: review #372 and rerun the ten tests, planted controls and guardless proposer fixture on a Dart-capable host. Check the paper and formal correspondence only from available sources.
 
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/278-cssn-calculus-20261230.json) · [Evidence and checks](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/278-cssn-calculus-20261230.json) · [PR #378](https://github.com/udi-shapiro/Grassroots-Audit/pull/378) · [PR #380](https://github.com/udi-shapiro/Grassroots-Audit/pull/380)
+
+## Stage 309 · 31 December 2026 UTC
+
+Processed 8253507071 edit, 8254714889, 8255835460 and 8255966996. Later-rival snapshot and failing-recipient promotion checked at public source scope in #396. Replay generated GLP, check Tell and Redundant point, retain Promoted Matching and 199 input pins. [Stage, heads and next checks](../../stages/309-childhood-and-recovery-20261231.json) · [Evidence and logs](../../evidence/309-childhood-and-recovery-20261231.json).

@@ -140,3 +140,7 @@ The [iPhone log](https://github.com/EShapiro2/GLP/actions/runs/52949489035/job/1
 PR408 corrected the iPhone result. Check the residual #234 browser heading and #233 replay attribution on revision. Merge PR407 at 47723a8585e779ed83716b4bae700b73d311a96f only after eligible review. Retain the PR402 and PR406 review queue. Recheck browser installation and UI behaviour on a successful run. Obtain matching public paper, printed contracts and Lean inputs. Resolve the Table 1 program reference and mixed request denominator. Keep general compiler correspondence open. All six original core responses are present. Continue the recorded core queue after application work.
 
 [Stage 305](../../../auditor/stages/305-cssn-408-20261231.json) · [Evidence](../../../auditor/evidence/305-cssn-408-20261231.json)
+
+## Stage 309 · 31 December 2026 UTC
+
+Request and clarification 8258236765 reviewed. Partial response 8258508196 and #411. Obtain public 8–9 mapping and an offline removal / reconnect trace. Independent suites and wider Lean coverage pending. Audit T14 follow-up 8258536784 identifies a forthcoming plain-language revision with unchanged contracts. Retain the contract check and await the next pin for replaced formal sections. [Stage, heads and next checks](../../stages/309-childhood-and-recovery-20261231.json) · [Evidence and logs](../../evidence/309-childhood-and-recovery-20261231.json).
