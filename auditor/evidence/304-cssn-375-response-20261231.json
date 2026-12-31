@@ -1,0 +1,73 @@
+{
+  "stage": 304,
+  "recorded_at": "2026-12-31T11:00:00Z",
+  "trigger": {
+    "delivery_id": "87bc46b0-0508-11f2-8e00-40371be91b87",
+    "event_type": "issue_comment",
+    "pr": 375,
+    "comment_id": 8251954421,
+    "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+  },
+  "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+  "public_source": {
+    "repository": "EShapiro2/GLP",
+    "cssn_contract_commit": "24306d5e68e72865c6ee30fa68dfec720a46abe3",
+    "cssn_contract_files": {
+      "children": "8ff386735766bd5daf138bb309de1c23b6a59b72",
+      "cssn_readme": "07d1a1cb136d37802db38725440bc655c710b084",
+      "platform": "082d0e4937e182c3a52ec15a1581eabf3446116a"
+    },
+    "browser_commit": "8ce82c15af030e2c00511c0bf909347741d88e42",
+    "browser_files": {
+      "readme": "b80eafbe5a4f5e9738b83eccd5d7fca0fa3b6d15",
+      "iphone_readme": "2f32c6059ee2d6d12825547a933e1a54c6506285",
+      "android_runs": "710ec3df8a104c745a805fcc883b44a33eedaf38",
+      "iphone_runs": "9be57a1193555153a47fcac9ef1d82135144be31"
+    },
+    "workflow_runs": [
+      {
+        "id": 52949489006,
+        "head_sha": "8ce82c15af030e2c00511c0bf909347741d88e42",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 52949489035,
+        "head_sha": "8ce82c15af030e2c00511c0bf909347741d88e42",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "project_claims": {
+    "paper_commit": "0f7c5ba268587b94838947d0fe3da6da2bf20008",
+    "children_commit": "bf6abfdf14037b9868b9343cae581008a4c5918a",
+    "lean_commit": "6cbe9ce93460b37231fedae6ae2e24d4245ee6da",
+    "reported_checks": [
+      "ownsphere.py --check: 24 contracts, 0 faults",
+      "checks-w7.py: 161 tests, 0 fail"
+    ],
+    "browser_state": "Android and simulated-iPhone workflows observed successful; project says a physical iPhone has not yet been tried"
+  },
+  "disposition": {
+    "finding": "#353 / Childhood Finding 5 remains open",
+    "cssn": "paper-level change preserved; implementation acceptance and linked findings remain partial/open",
+    "verified": "public source structure and external workflow outcomes only",
+    "unverified": [
+      "private SGLP paper",
+      "private Children contracts",
+      "private Lean proof",
+      "submitted 24/161 command outputs",
+      "physical iPhone behavior"
+    ],
+    "local_execution": "none"
+  },
+  "publication": {
+    "branch": "gpt-auditor/publication-cssn-375-20261231",
+    "reports": [
+      "papers/Children.pdf.md",
+      "papers/CSSN.pdf.md"
+    ],
+    "status": "open awaiting review"
+  }
+}
