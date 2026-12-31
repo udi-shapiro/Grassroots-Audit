@@ -1,0 +1,19 @@
+{
+  "stage": 303,
+  "date": "2026-12-31",
+  "title": "Preserve GLP, TGLP and IGLP project answers",
+  "summary": "Processed PR368 comment 8251593511 and opened PRs 404 and 405. Preserved dated contributions in the three affected reports through publication PR406. Original findings remain open where paper, Lean, or exact claimed runs were not independently verified.",
+  "evidence": "auditor/evidence/303-glp-tglp-iglp-20261231.json",
+  "publication_pr": 406,
+  "next_work": [
+    "Review and merge PR406 with expected head 99b8c2eb741707439ae581ea63733978f465f82b when eligible",
+    "Keep PR404 and PR405 open as request-only project submissions unless they are amended with report updates",
+    "Recheck GLP-Spec #31, TGLP extension of Finding 1, and IGLP #32/#33 against public reproducible artifacts",
+    "Regenerate bin/status.py only when the published report state changes"
+  ],
+  "checks": {
+    "source_inspection": "public EShapiro2/GLP code inspected at 22078e11758d7b666fe07faa4d9bfc180506b1ac",
+    "observed_workflow": "Actions run 52925034924 at b416040466f7db7fb0455dd3c0f0c31bc1a43db2 completed successfully with five jobs",
+    "local_execution": "not run"
+  }
+}
