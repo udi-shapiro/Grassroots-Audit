@@ -1,0 +1,93 @@
+{
+  "stage": 303,
+  "recorded_at": "2026-12-31T10:47:00Z",
+  "trigger_events": [
+    {
+      "delivery_id": "382cee26-0506-11f2-88c3-5ae6effded94",
+      "action": "opened",
+      "pr": 404,
+      "head_sha": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b"
+    },
+    {
+      "delivery_id": "3a3ff01e-0506-11f2-80b3-d053fbfc93d3",
+      "action": "opened",
+      "pr": 405,
+      "head_sha": "d5261a00c185b2aa368d2d245e07d5de05f675d1"
+    },
+    {
+      "delivery_id": "358a6892-0506-11f2-808d-2edace34bcb1",
+      "action": "created",
+      "pr": 368,
+      "comment_id": 8251593511,
+      "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe"
+    },
+    {
+      "delivery_id": "58868ce4-0507-11f2-8bfa-b13be3527167",
+      "action": "opened",
+      "pr": 406,
+      "head_sha": "99b8c2eb741707439ae581ea63733978f465f82b",
+      "own_publication": true
+    }
+  ],
+  "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+  "public_source": {
+    "repository": "EShapiro2/GLP",
+    "code_commit": "22078e11758d7b666fe07faa4d9bfc180506b1ac",
+    "papers_branch": "3712849c7b9a3113aac5fef288c27e30ff0fd42e",
+    "files": {
+      "runner": "4d88534535e7372a2e1be1d92faca08a7e7edbfb",
+      "parser": "9f4c21b7d6ca8cc4c610838afc30fed91ef91009",
+      "body_kernels": "e79bf609ef5b5f6a08ca4939c4a739479fde2348",
+      "runtime": "44876801cad019c335574c146b53684e947cf953",
+      "link_protocol_test": "70f3cce3e5b93f7deb976bf54580e3c74f9a618d",
+      "time_guards_test": "b70fb167820c7048d9ac157be05fa3b39beb39f5",
+      "string_to_term_test": "0b99733a19bab38b5d64988dd6ecaa3380cb7c5f"
+    },
+    "correction_commits": [
+      "534a6ad9ed2a6e4b251e6a62deb0cefa128b6a7d",
+      "7332910952dbbe3937b3fab8407611996a0e5dda",
+      "14e8af82197def12707324e615faedcaf8beff95"
+    ],
+    "workflow": {
+      "run_id": 52925034924,
+      "head_sha": "b416040466f7db7fb0455dd3c0f0c31bc1a43db2",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": 5
+    }
+  },
+  "project_answers": {
+    "pr368_comment_8251593511": {
+      "status": "preserved",
+      "finding": "GLP-Spec Finding 1 and #31",
+      "verification": "partial public code corroboration; paper and Lean claims unverified"
+    },
+    "pr404": {
+      "status": "preserved",
+      "finding": "TGLP extends GLP-Spec Finding 1; no new numbered finding",
+      "verification": "public code inspected; paper and Lean not read"
+    },
+    "pr405": {
+      "status": "preserved",
+      "finding": "IGLP Findings #32 and #33",
+      "verification": "public link-protocol source and observed workflow; paper, Lean and run claims unverified"
+    }
+  },
+  "publication": {
+    "pr": 406,
+    "branch": "gpt-auditor/publication-glp-tglp-iglp-20261231",
+    "head_sha": "99b8c2eb741707439ae581ea63733978f465f82b",
+    "reports": [
+      "papers/GLP-Spec.pdf.md",
+      "papers/TGLP.pdf.md",
+      "papers/IGLP.pdf.md"
+    ],
+    "status": "open awaiting reviewed merge"
+  },
+  "limitations": [
+    "No private repository access was required or used",
+    "No local Dart or Lean execution was performed",
+    "Binary papers on the public papers branch were not text-read by the connector",
+    "PR404 and PR405 changed only papers/.requests files and remain open"
+  ]
+}
