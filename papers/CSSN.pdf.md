@@ -789,3 +789,18 @@ The authorized Children source at e0af735c5749a3d42ac709a835dd64d47274a431 was a
 This correction closes the paper-level verdict only. It does not close implementation acceptance or rewrite the earlier finding history. The next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs.
 
 [Correction review](.review-files/2026-12-30-cssn-375-correction/review.md) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [response 8229470062](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+
+## CSSN response 8260873823 · 31 December 2026
+
+The project supplied a new attributed response from Audit T14. It identifies private SGLP CSSN revision `78fc92ea579b849cd05efe9e262d00424a520928` as replacing `a02ee4ca54e72712bea8369a737cf3e1be83a01b`. The response claims no statement, proof, implication or clause changes, with revised explanatory sentences in Sections 3.1, 3.2, 4 and 5 and two additional rows in `docs/not-yet-true.md`. The private SGLP source was not inspected because this audit uses the authorized public GLP boundary.
+
+**CSSN-375-P1 remains partial/open.** The attributed response claims that the paper now names the acts previously omitted from the box. That claim awaits a readable public copy or an authorized source within the audit boundary. It does not rewrite the earlier answer or close the finding.
+
+**CSSN-375-G1 is independently corrected at public source scope.** Public GLP commit `5c182138c7cc60198c61dc0a1dc8894430659559` changes `programs/cssn/Children.txt` to a Children `681a923` header at blob `f9ae6bff07ec353c6116c247cd7bcbb2f7671bb7`. The same commit supplies `Children.term` blob `205a5dbfaa76ed900284c1d066948b696835232d`, which includes the `Make ward guardian` act. This is a public correction commit, while current GLP main still exposes the older unmarked `Children.txt` blob `3bb239922b9665c0e4b7a70966fa95fe769d39db`.
+
+**CSSN-375-G2 remains open and is narrowed.** At public GLP commit `5c182138...`, `Children.term` includes `Make ward guardian`, while the expanded schemas remain blob `128994d8574b655cee820f329222566970acbd04` without that name. The generated mini-app `Children.glp` is blob `b142a03213cb669a8e594fafd94de6e8af12bf88` with 58 `sas` names and no `make_ward_guardian` entry. The source header distinguishes the mini-app interface pragmas from the Childhood Sphere App, which uses `Children.term`. The artifacts therefore document an app/sphere boundary, but they do not state whether the omitted mini-app entry is intentional for CSSN. An explicit boundary rule or aligned regeneration remains required.
+
+**CSSN-375-L1 remains open.** No theorem or program comparison between the CSSN prose box and the current Children logic pragmas was supplied. **CSSN-375-T1/T2 remain attributed/open.** No Dart, scene, browser, device or Lean execution ran in this follow-up.
+
+The appended response is outside the reports' Answer sections, so the published status table remains unchanged at 43 reports, 116 findings and 10 unanswered. This record preserves the dated project response and the earlier auditor correction. The next action is to obtain a readable exact paper revision, document the app/sphere generation boundary, and run the focused public term and scene checks on an eligible host.
