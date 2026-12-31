@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T16:38:00.000Z",
-  "active_run": {
-    "event_id": "38a5c802-0536-11f2-9f14-f1156da7bac7",
-    "started_at_utc": "2026-12-31T16:38:00Z",
-    "expires_at_utc": "2026-12-31T17:08:00Z",
-    "purpose": "Record already-processed PR414 synchronize deliveries and PR375 unchanged verdict",
-    "expected_branch": "GPT-Auditor"
-  },
+  "updated_at": "2026-12-31T16:39:00.000Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10048,7 +10042,8 @@
         "87bc46b0-0508-11f2-8e00-40371be91b87",
         "6f2266ec-0509-11f2-8b9c-a990f4c39296",
         "ca1e0aec-0509-11f2-980e-307b3b076132",
-        "b1c7f856-0534-11f2-9577-8ed48a4989a1"
+        "b1c7f856-0534-11f2-9577-8ed48a4989a1",
+        "496c4e40-0536-11f2-8419-fe61629bba83"
       ],
       "own_publication": false,
       "own_merge": true,
@@ -52156,6 +52151,338 @@
       "own_merge": false,
       "outcome": "Discussion version was already observed and the verdict matches the published PR414 addendum. Recorded without a duplicate reply or publication.",
       "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
+    },
+    {
+      "event_id": "38a5c802-0536-11f2-9f14-f1156da7bac7",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "38a5c802-0536-11f2-9f14-f1156da7bac7",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "414",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T16:39:00.000Z",
+      "stage": 312,
+      "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": null,
+        "latest_item_at": null,
+        "observed_at": "2026-12-31T16:29:00.000Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Self-generated PR414 synchronize event at the recorded publication head and unchanged discussion version; skipped without reply or publication.",
+      "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
+    },
+    {
+      "event_id": "3e97240e-0536-11f2-9f37-335b631cacb1",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "3e97240e-0536-11f2-9f37-335b631cacb1",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "414",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T16:39:00.000Z",
+      "stage": 312,
+      "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": null,
+        "latest_item_at": null,
+        "observed_at": "2026-12-31T16:29:00.000Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Self-generated PR414 synchronize event at the recorded publication head and unchanged discussion version; skipped without reply or publication.",
+      "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
+    },
+    {
+      "event_id": "496c4e40-0536-11f2-8419-fe61629bba83",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8259442178,
+        "delivery_id": "496c4e40-0536-11f2-8419-fe61629bba83",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "375",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T16:39:00.000Z",
+      "stage": 312,
+      "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+      "comment_id": 8259442178,
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "closed",
+        "comments": 25,
+        "comment_ids": [
+          8225631398,
+          8225691430,
+          8227002596,
+          8227268749,
+          8227292954,
+          8229178391,
+          8229446451,
+          8229470062,
+          8230861544,
+          8231031448,
+          8231170482,
+          8231561291,
+          8232057335,
+          8232621017,
+          8232791280,
+          8247503600,
+          8247655848,
+          8251954421,
+          8252097245,
+          8252153320,
+          8259174314,
+          8259318238,
+          8259406212,
+          8259438415,
+          8259442178
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          },
+          {
+            "id": 8227002596,
+            "updated_at": "2026-12-30T16:24:03Z"
+          },
+          {
+            "id": 8227268749,
+            "updated_at": "2026-12-30T16:24:38Z"
+          },
+          {
+            "id": 8227292954,
+            "updated_at": "2026-12-30T16:25:30Z"
+          },
+          {
+            "id": 8229178391,
+            "updated_at": "2026-12-30T18:14:31Z"
+          },
+          {
+            "id": 8229446451,
+            "updated_at": "2026-12-30T17:44:40Z"
+          },
+          {
+            "id": 8229470062,
+            "updated_at": "2026-12-30T17:45:32Z"
+          },
+          {
+            "id": 8230861544,
+            "updated_at": "2026-12-30T18:40:14Z"
+          },
+          {
+            "id": 8231031448,
+            "updated_at": "2026-12-30T18:43:23Z"
+          },
+          {
+            "id": 8231170482,
+            "updated_at": "2026-12-30T18:48:45Z"
+          },
+          {
+            "id": 8231561291,
+            "updated_at": "2026-12-30T19:03:51Z"
+          },
+          {
+            "id": 8232057335,
+            "updated_at": "2026-12-30T19:23:20Z"
+          },
+          {
+            "id": 8232621017,
+            "updated_at": "2026-12-30T20:12:16Z"
+          },
+          {
+            "id": 8232791280,
+            "updated_at": "2026-12-30T19:52:26Z"
+          },
+          {
+            "id": 8247503600,
+            "updated_at": "2026-12-31T07:22:30Z"
+          },
+          {
+            "id": 8247655848,
+            "updated_at": "2026-12-31T07:30:19Z"
+          },
+          {
+            "id": 8251954421,
+            "updated_at": "2026-12-31T11:00:30Z"
+          },
+          {
+            "id": 8252097245,
+            "updated_at": "2026-12-31T11:00:47Z"
+          },
+          {
+            "id": 8252153320,
+            "updated_at": "2026-12-31T11:03:19Z"
+          },
+          {
+            "id": 8259174314,
+            "updated_at": "2026-12-31T16:10:26Z"
+          },
+          {
+            "id": 8259318238,
+            "updated_at": "2026-12-31T16:16:26Z"
+          },
+          {
+            "id": 8259406212,
+            "updated_at": "2026-12-31T16:20:16Z"
+          },
+          {
+            "id": 8259438415,
+            "updated_at": "2026-12-31T16:21:40Z"
+          },
+          {
+            "id": 8259442178,
+            "updated_at": "2026-12-31T16:21:50Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T16:21:50Z",
+        "latest_item_at": "2026-12-31T16:21:50Z",
+        "observed_at": "2026-12-31T16:24:30Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "PR375 comment 8259442178 repeats the published CSSN verdict; recorded without duplicate reply or publication.",
+      "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
+    },
+    {
+      "event_id": "5fd1a20c-0536-11f2-88da-6638220406cd",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "5fd1a20c-0536-11f2-88da-6638220406cd",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "414",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T16:39:00.000Z",
+      "stage": 312,
+      "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": null,
+        "latest_item_at": null,
+        "observed_at": "2026-12-31T16:29:00.000Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Self-generated PR414 synchronize event at the recorded publication head and unchanged discussion version; skipped without reply or publication.",
+      "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
+    },
+    {
+      "event_id": "673b18c0-0536-11f2-8abd-cc88844198f6",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "673b18c0-0536-11f2-8abd-cc88844198f6",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "414",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T16:39:00.000Z",
+      "stage": 312,
+      "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": null,
+        "latest_item_at": null,
+        "observed_at": "2026-12-31T16:29:00.000Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Self-generated PR414 synchronize event at the recorded publication head and unchanged discussion version; skipped without reply or publication.",
+      "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -55026,9 +55353,9 @@
   "evidence_latest": "auditor/evidence/312-childhood-410-followup-8259346282-20261231.json",
   "next_work": "Obtain an eligible independent review for PR415 and preserve PR413's separate Childhood review. Obtain readable Children 7ca0828 paper boxes and contract/logic-pragmas source, regenerate/pin the public Children artifact and app from the same revision, then run world.py, ownsphere.py, W7 and a clause-9 play with retained logs. Keep CH-410-L1/L2, G1/G2 and T1/T2 open. PR414 remains pending review.",
   "last_run_release": {
-    "event_id": "10ef68d6-0536-11f2-9229-5aca8d9639e7",
-    "released_at": "2026-12-31T16:36:00.000Z",
-    "outcome": "Recorded PR375 comment 8259406212 at its observed discussion version. Verdict unchanged, no duplicate reply or publication, lease released."
+    "event_id": "673b18c0-0536-11f2-8abd-cc88844198f6",
+    "released_at": "2026-12-31T16:39:00.000Z",
+    "outcome": "Processed four self-generated PR414 synchronize events and one PR375 unchanged-verdict comment. No duplicate replies or publications; lease released."
   },
   "latest_stage": 312,
   "pending_publication_pr": 415,
