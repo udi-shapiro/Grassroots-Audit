@@ -459,3 +459,14 @@ The plural and person-checker corrections, Rendezvous fixture changes, Organisat
 * **Organisation and checker.** Join targeting, vote cleanup, replay and the tested person restrictions passed in both spheres. A synthetic Friendship act requiring and forbidding the same knowledge passed generation and syntax. This limits what a clean syntax result establishes.
 
 **Paper scope.** The [public Calculus PDF](https://github.com/EShapiro2/GLP/blob/505bfead37f0d6de938f2645a2a87abf369ec7d7/papers/Calculus.pdf) still defines volition by participants and head. The newer manuscript and Lean comparisons are the specialist's evidence. This replay covered Python and public text only. [Inputs, commands and output](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/302-calculus-403-20261231.json).
+
+
+## Calculus and Digital response review · 31 December 2026 · PR #363 comment 8253795773
+
+[Independent public-source review](.review-files/2026-12-31-calculus-363-response-8253795773/review.md) of the new attributed response at audit head 37afa041f22582bfa0164517d8635155d6164f3c.
+
+**Project claims.** The response names Calculus 8fec415b625833d43a55d3f0a02410460114d3ac, Digital Realisation bc921ad5bc1177afdb0f4cea59ddfdc225a495a8, public GLP commits 24306d5e6 and b0e428400, Lean 28961fded604db06a9bb71349953c3416d86e213, and reports 81 abstract plus 104 digital contracts, 59 plays, and 92 checker cases without reported faults. These remain attributed.
+
+**Public source inspection.** GLP 24306d5e6 adds True homepage clauses and changes Time to use the machine clock. GLP b0e428400 canonicalizes implication heads, bodies and guards as sets, rejects checker faults before compiler output, adds a reordered fixture and updates timeout/no-server reporting. These observations corroborate source-text intent and compiler direction only.
+
+**Disposition.** Auction C3, equal-implication identity, expiry behavior, Auction/Stays/Websites output, the reported counts, Lean correspondence and the private manuscript remain open or attributed. No local command ran, and no existing finding is independently closed.
