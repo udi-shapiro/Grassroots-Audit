@@ -123,3 +123,10 @@ Keep all original IVMAT findings open or partial. Next action is to review PR423
 Udi's verification closes R1–R4 for the paper and retains R5 open. The new protocol has no Lean proof and the Veil fault remains undiagnosed. Public GLP run 52996719888 was independently read. Its vGLP jobs report 1,633/1,638 and 1,634/1,639, both ending FAILED despite green jobs. Public source inspection confirmed the missing `programs/cssn/Warded-Groups.txt` fixture at both pins and its use by `pragmas.sh --from`, explaining the diagnostic failure without establishing an ordering defect.
 
 The report is updated in [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) at `0216fed0f4c93bafdac137ae86c9dd15f4273b80`. Keep all original IVMAT findings open or partial pending public artifact review, Veil evidence, resolution of the public failures and new-rule Lean proof.
+
+
+## Stage 324 · 31 December 2026 UTC · PR423 comment 8262889618
+
+Stage 321 attribution was corrected by dated appendix. The PR365 reviewer contribution is 15/27 sets, 100 ordinary runs, 23/25 planted detections and the 8/21 cleanup check. The project contribution is 34,903 new-rule trials without withdrawals or stops. R1–R4 remain closed for the manuscript by the subsequent private-source verdict. R5 and Veil remain open. No older numbered VMAT finding changes.
+
+[PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) is at `b627f8e51de59aeca2b5ab51d14e0d0daa7fb094`. Keep source separation and dated contributions intact through review.
