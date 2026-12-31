@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T07:59:00Z",
-  "active_run": {
-    "run_id": "2dc156c8-04ef-11f2-8c5c-48452bf0eb7a",
-    "started_at": "2026-12-31T07:54:52.406Z",
-    "event_ids": [
-      "2dc156c8-04ef-11f2-8c5c-48452bf0eb7a"
-    ],
-    "scope": "Childhood #399 and correct CSSN ownership in #394/#396"
-  },
+  "updated_at": "2026-12-31T07:58:41.975Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -10642,64 +10635,76 @@
     },
     {
       "number": 394,
-      "head_sha": "93f84ee453ba3ed7cae7e9946075827e825fbcf9",
+      "head_sha": "53d2e1a9e6e1fea1dabc221ae8f19c981e32390d",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
-      "updated_at": "2026-12-30T19:52:09Z",
+      "updated_at": "2026-12-31T07:56:54Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
-      "notes": "auditor publication for PR375 response 8232621017; self-generated opening event reconciled",
+      "notes": "CSSN owns the two dated reviews on PR 375. Term hash and recorded counts verified.",
       "discussion_version": {
-        "head_sha": "93f84ee453ba3ed7cae7e9946075827e825fbcf9",
+        "head_sha": "53d2e1a9e6e1fea1dabc221ae8f19c981e32390d",
         "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
         "state": "open",
         "comments": 0,
         "comment_ids": [],
         "comment_versions": [],
         "reviews": 0,
-        "review_threads": 0,
         "review_ids": [],
         "review_versions": [],
+        "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2026-12-30T19:52:09Z",
-        "observed_at": "2026-12-30T20:00:00Z"
+        "observed_at": "2026-12-31T07:58:41.975Z"
       },
       "delivery_ids": [
-        "8074b97e-048a-11f2-8136-dfdf699492cc"
+        "8074b97e-048a-11f2-8136-dfdf699492cc",
+        "be8bcada-04ef-11f2-8c94-d463a77c1b6b"
       ],
       "own_publication": true,
       "own_merge": false,
       "source_pins": {
         "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
-        "pr_head": "93f84ee453ba3ed7cae7e9946075827e825fbcf9"
+        "pr_head": "53d2e1a9e6e1fea1dabc221ae8f19c981e32390d",
+        "stage_297": {
+          "abstract": [
+            "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+            "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d"
+          ],
+          "papers": "1ab962e538b7d96c82a0160a786321ce1256c44e",
+          "app": "fd0f2aa12027c6734e62598d1777944272bb18da",
+          "archive": "b7f9af51e409447c49830dffd38ad6625c83a97a",
+          "audit_main": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+          "prior_ivmat": "e95eeae48b38406df5b05eb3200b3a8f1c02e495"
+        },
+        "publication_head": "53d2e1a9e6e1fea1dabc221ae8f19c981e32390d"
       },
-      "evidence": "auditor/evidence/290-cssn-375-response-20261230.json"
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json",
+      "merge_commit_sha": null
     },
     {
       "number": 396,
-      "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
+      "head_sha": "475f0978c12cc29c1f05891e81738964ee8628d9",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
-      "updated_at": "2026-12-31T07:49:34Z",
+      "updated_at": "2026-12-31T07:57:08Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
-      "notes": "Stage296 publication update for PR365 response 8247655848; all observed synchronize events reconciled at current publication head; open pending review.",
+      "notes": "Restored the original IVMAT-only tree. Comparison to e95eeae4 returned zero changed files.",
       "discussion_version": {
-        "head_sha": "3bcd74287f874c304548cf49b26f67be02fe5182",
+        "head_sha": "475f0978c12cc29c1f05891e81738964ee8628d9",
         "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
         "state": "open",
         "comments": 0,
         "comment_ids": [],
         "comment_versions": [],
         "reviews": 0,
-        "review_threads": 0,
         "review_ids": [],
         "review_versions": [],
+        "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2026-12-31T07:49:34Z",
-        "observed_at": "2026-12-31T07:55:00Z"
+        "observed_at": "2026-12-31T07:58:41.975Z"
       },
       "delivery_ids": [
         "b6740970-048b-11f2-8ce3-51a1ef4a2fe3",
@@ -10708,17 +10713,32 @@
         "45c3edec-04ec-11f2-82a0-70397a727d2f",
         "21cdf0aa-04eb-11f2-98f0-1d5099a8d920",
         "4bc49de8-04ee-11f2-8656-26eb8a461b44",
-        "6819781a-04ee-11f2-8918-a085695ed83d"
+        "6819781a-04ee-11f2-8918-a085695ed83d",
+        "c6fbfbc2-04ef-11f2-86e0-a014a80a031c",
+        "af2bf6ce-04ee-11f2-9aeb-1e86e8ba0c84",
+        "b8a7aed2-04ee-11f2-8c41-5fb87dac8f1b"
       ],
       "own_publication": true,
       "own_merge": false,
       "source_pins": {
         "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
-        "pr_head": "3bcd74287f874c304548cf49b26f67be02fe5182",
-        "publication_head": "3bcd74287f874c304548cf49b26f67be02fe5182",
-        "previous_publication_head": "3315b815b94e985452f32635dc5d5e51bc484bfb"
+        "pr_head": "475f0978c12cc29c1f05891e81738964ee8628d9",
+        "publication_head": "475f0978c12cc29c1f05891e81738964ee8628d9",
+        "previous_publication_head": "3315b815b94e985452f32635dc5d5e51bc484bfb",
+        "stage_297": {
+          "abstract": [
+            "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+            "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d"
+          ],
+          "papers": "1ab962e538b7d96c82a0160a786321ce1256c44e",
+          "app": "fd0f2aa12027c6734e62598d1777944272bb18da",
+          "archive": "b7f9af51e409447c49830dffd38ad6625c83a97a",
+          "audit_main": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+          "prior_ivmat": "e95eeae48b38406df5b05eb3200b3a8f1c02e495"
+        }
       },
-      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json"
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json",
+      "merge_commit_sha": null
     },
     {
       "number": 395,
@@ -10793,6 +10813,100 @@
         "pr_head": "25849347474d87b10f320d0a92afb1ff9baf17d1"
       },
       "evidence": "auditor/evidence/294-glp-368-response-20261231.json"
+    },
+    {
+      "number": 399,
+      "delivery_ids": [
+        "2dc156c8-04ef-11f2-8c5c-48452bf0eb7a",
+        "897487ba-04ef-11f2-8674-d7bcf7da4aa7"
+      ],
+      "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "closed",
+      "updated_at": "2026-12-31T07:55:24Z",
+      "merged_at": "2026-12-31T07:55:24Z",
+      "merge_commit_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "discussion_version": {
+        "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T07:58:41.975Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "notes": "Merged the dated Childhood request and eight answers. Direct revision checks pending.",
+      "own_publication": false,
+      "own_merge": true,
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json",
+      "source_pins": {
+        "stage_297": {
+          "abstract": [
+            "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+            "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d"
+          ],
+          "papers": "1ab962e538b7d96c82a0160a786321ce1256c44e",
+          "app": "fd0f2aa12027c6734e62598d1777944272bb18da",
+          "archive": "b7f9af51e409447c49830dffd38ad6625c83a97a",
+          "audit_main": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+          "prior_ivmat": "e95eeae48b38406df5b05eb3200b3a8f1c02e495"
+        },
+        "pr_head": "558df3847763975b8121feada79c60830010dfdb"
+      }
+    },
+    {
+      "number": 400,
+      "delivery_ids": [
+        "d668b1c2-04ef-11f2-845c-b9e7d5521321"
+      ],
+      "head_sha": "a746388518a1402273afd6a3f99ad096e17ed24b",
+      "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "state": "open",
+      "updated_at": "2026-12-31T07:57:32Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "a746388518a1402273afd6a3f99ad096e17ed24b",
+        "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T07:58:41.975Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "notes": "Published the Childhood dependency comparison and eight dispositions for review.",
+      "own_publication": true,
+      "own_merge": false,
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json",
+      "source_pins": {
+        "stage_297": {
+          "abstract": [
+            "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+            "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d"
+          ],
+          "papers": "1ab962e538b7d96c82a0160a786321ce1256c44e",
+          "app": "fd0f2aa12027c6734e62598d1777944272bb18da",
+          "archive": "b7f9af51e409447c49830dffd38ad6625c83a97a",
+          "audit_main": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+          "prior_ivmat": "e95eeae48b38406df5b05eb3200b3a8f1c02e495"
+        },
+        "pr_head": "a746388518a1402273afd6a3f99ad096e17ed24b",
+        "publication_head": "a746388518a1402273afd6a3f99ad096e17ed24b"
+      }
     }
   ],
   "source_observed_after_tests": {
@@ -45944,7 +46058,7 @@
       "own_publication": true,
       "own_merge": false,
       "outcome": "Reconciled self-generated PR396 synchronize event at the publication head. No reply or additional publication action.",
-      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json",
       "delivery_id": "21cdf0aa-04eb-11f2-98f0-1d5099a8d920"
     },
     {
@@ -45961,7 +46075,7 @@
       "own_publication": true,
       "own_merge": false,
       "outcome": "Reconciled self-generated PR396 synchronize event after Stage295/296 publication updates. No reply or additional publication action.",
-      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json",
       "delivery_id": "4bc49de8-04ee-11f2-8656-26eb8a461b44"
     },
     {
@@ -45978,7 +46092,7 @@
       "own_publication": true,
       "own_merge": false,
       "outcome": "Reconciled self-generated PR396 synchronize event after Stage296 publication update. No reply or additional publication action.",
-      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json",
       "delivery_id": "6819781a-04ee-11f2-8918-a085695ed83d"
     },
     {
@@ -45995,7 +46109,7 @@
       "own_publication": true,
       "own_merge": false,
       "outcome": "Reconciled self-generated PR396 synchronize event at the recorded publication head. No reply or additional publication action.",
-      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json",
       "delivery_id": "af2bf6ce-04ee-11f2-9aeb-1e86e8ba0c84"
     },
     {
@@ -46012,8 +46126,148 @@
       "own_publication": true,
       "own_merge": false,
       "outcome": "Reconciled duplicate self-generated PR396 synchronize event at the recorded publication head. No reply or additional publication action.",
-      "evidence": "auditor/evidence/296-cssn-375-response-8247655848.json",
+      "evidence": "auditor/evidence/296-cssn-375-response-20261231.json",
       "delivery_id": "b8a7aed2-04ee-11f2-8c41-5fb87dac8f1b"
+    },
+    {
+      "event_id": "2dc156c8-04ef-11f2-8c5c-48452bf0eb7a",
+      "delivery_id": "2dc156c8-04ef-11f2-8c5c-48452bf0eb7a",
+      "event_type": "pull_request",
+      "action": "opened",
+      "pull_request_number": 399,
+      "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+      "discussion_version": {
+        "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T07:58:41.975Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "processed_at": "2026-12-31T07:58:41.975Z",
+      "stage": 297,
+      "outcome": "Merged the dated Childhood request and eight answers. Direct revision checks pending.",
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json"
+    },
+    {
+      "event_id": "897487ba-04ef-11f2-8674-d7bcf7da4aa7",
+      "delivery_id": "897487ba-04ef-11f2-8674-d7bcf7da4aa7",
+      "event_type": "pull_request",
+      "action": "closed",
+      "pull_request_number": 399,
+      "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+      "discussion_version": {
+        "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T07:58:41.975Z"
+      },
+      "own_publication": false,
+      "own_merge": true,
+      "processed_at": "2026-12-31T07:58:41.975Z",
+      "stage": 297,
+      "outcome": "Merged the dated Childhood request and eight answers. Direct revision checks pending.",
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json"
+    },
+    {
+      "event_id": "be8bcada-04ef-11f2-8c94-d463a77c1b6b",
+      "delivery_id": "be8bcada-04ef-11f2-8c94-d463a77c1b6b",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "pull_request_number": 394,
+      "head_sha": "53d2e1a9e6e1fea1dabc221ae8f19c981e32390d",
+      "discussion_version": {
+        "head_sha": "53d2e1a9e6e1fea1dabc221ae8f19c981e32390d",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T07:58:41.975Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "processed_at": "2026-12-31T07:58:41.975Z",
+      "stage": 297,
+      "outcome": "CSSN owns the two dated reviews on PR 375. Term hash and recorded counts verified.",
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json"
+    },
+    {
+      "event_id": "c6fbfbc2-04ef-11f2-86e0-a014a80a031c",
+      "delivery_id": "c6fbfbc2-04ef-11f2-86e0-a014a80a031c",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "pull_request_number": 396,
+      "head_sha": "475f0978c12cc29c1f05891e81738964ee8628d9",
+      "discussion_version": {
+        "head_sha": "475f0978c12cc29c1f05891e81738964ee8628d9",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T07:58:41.975Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "processed_at": "2026-12-31T07:58:41.975Z",
+      "stage": 297,
+      "outcome": "Restored the original IVMAT-only tree. Comparison to e95eeae4 returned zero changed files.",
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json"
+    },
+    {
+      "event_id": "d668b1c2-04ef-11f2-845c-b9e7d5521321",
+      "delivery_id": "d668b1c2-04ef-11f2-845c-b9e7d5521321",
+      "event_type": "pull_request",
+      "action": "opened",
+      "pull_request_number": 400,
+      "head_sha": "a746388518a1402273afd6a3f99ad096e17ed24b",
+      "discussion_version": {
+        "head_sha": "a746388518a1402273afd6a3f99ad096e17ed24b",
+        "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "observed_at": "2026-12-31T07:58:41.975Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "processed_at": "2026-12-31T07:58:41.975Z",
+      "stage": 297,
+      "outcome": "Published the Childhood dependency comparison and eight dispositions for review.",
+      "evidence": "auditor/evidence/297-childhood-399-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -48319,34 +48573,32 @@
       "observed_at": "2026-12-30T19:50:00Z"
     },
     "394": {
-      "head_sha": "93f84ee453ba3ed7cae7e9946075827e825fbcf9",
+      "head_sha": "53d2e1a9e6e1fea1dabc221ae8f19c981e32390d",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
       "comments": 0,
       "comment_ids": [],
       "comment_versions": [],
       "reviews": 0,
-      "review_threads": 0,
       "review_ids": [],
       "review_versions": [],
+      "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2026-12-30T19:52:09Z",
-      "observed_at": "2026-12-30T20:00:00Z"
+      "observed_at": "2026-12-31T07:58:41.975Z"
     },
     "396": {
-      "head_sha": "e95eeae48b38406df5b05eb3200b3a8f1c02e495",
+      "head_sha": "475f0978c12cc29c1f05891e81738964ee8628d9",
       "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
       "state": "open",
       "comments": 0,
       "comment_ids": [],
       "comment_versions": [],
       "reviews": 0,
-      "review_threads": 0,
       "review_ids": [],
       "review_versions": [],
+      "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2026-12-31T07:34:08.030Z",
-      "observed_at": "2026-12-31T07:34:08.030Z"
+      "observed_at": "2026-12-31T07:58:41.975Z"
     },
     "398": {
       "head_sha": "25849347474d87b10f320d0a92afb1ff9baf17d1",
@@ -48362,21 +48614,49 @@
       "inline_versions": [],
       "latest_item_at": "2026-12-31T07:38:54Z",
       "observed_at": "2026-12-31T07:40:58.437Z"
+    },
+    "399": {
+      "head_sha": "558df3847763975b8121feada79c60830010dfdb",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "closed",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "observed_at": "2026-12-31T07:58:41.975Z"
+    },
+    "400": {
+      "head_sha": "a746388518a1402273afd6a3f99ad096e17ed24b",
+      "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "observed_at": "2026-12-31T07:58:41.975Z"
     }
   },
   "publication_head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
-  "latest_publication_pr": 398,
-  "latest_publication_head": "25849347474d87b10f320d0a92afb1ff9baf17d1",
-  "evidence_latest": "auditor/evidence/296-cssn-375-response-20261231.json",
-  "next_work": "Review PR396. The project claims specific closures for CSSN #232 and #233, but no audit commands ran. Rerun the public voter, scene and step checks on a Dart-capable host, retain exact logs and source pins, and keep general compiler/model correspondence and #234 open.",
+  "latest_publication_pr": 400,
+  "latest_publication_head": "a746388518a1402273afd6a3f99ad096e17ed24b",
+  "evidence_latest": "auditor/evidence/297-childhood-399-20261231.json",
+  "next_work": "Review #400, #394 and #396. Compare the four class acts and seven added tests when public artifacts appear. Dart voter, scene and step replay pending. Retain the Stage 294 text reader checks.",
   "last_run_release": {
-    "event_id": "b8a7aed2-04ee-11f2-8c41-5fb87dac8f1b",
-    "released_at": "2026-12-31T07:59:00Z",
-    "stage": 296,
-    "outcome": "Reconciled self-generated PR396 synchronize events at the current publication head and released the lease."
+    "event_id": "d668b1c2-04ef-11f2-845c-b9e7d5521321",
+    "released_at": "2026-12-31T07:58:41.975Z",
+    "stage": 297,
+    "outcome": "Published the Childhood dependency comparison and eight dispositions for review."
   },
-  "latest_stage": 296,
-  "pending_publication_pr": 398,
-  "pending_publication_head": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+  "latest_stage": 297,
+  "pending_publication_pr": 400,
+  "pending_publication_head": "a746388518a1402273afd6a3f99ad096e17ed24b",
   "pending_publication_status": "open_pending_review"
 }

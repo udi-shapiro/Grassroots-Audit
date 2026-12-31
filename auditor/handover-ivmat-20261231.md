@@ -18,3 +18,7 @@ Under the authorized public EShapiro2/GLP source boundary, the paper and general
 Next action is a Dart-capable audit rerun of the public voter, scene and step commands with exact logs and source pins.
 
 [Stage](stages/296-cssn-375-response-20261231.json) · [Evidence](evidence/296-cssn-375-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
+
+## Stage 297 correction
+
+The two PR 375 reviews belong to [CSSN](handover-cssn-20261231.md). PR 396 at `475f0978c12cc29c1f05891e81738964ee8628d9` restores the IVMAT-only tree. Stage 293 governs the IVMAT work.
