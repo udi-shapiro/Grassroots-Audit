@@ -7,3 +7,12 @@ Correction to stages 295–296. Both PR 375 comments are reviews from Udi’s ch
 Review #400, #394 and #396. Compare the four class acts and seven added tests when public artifacts appear. Dart voter, scene and step replay pending. Retain the Stage 294 text reader checks.
 
 [Stage](stages/297-childhood-399-20261231.json) · [Evidence and checks](evidence/297-childhood-399-20261231.json)
+
+
+## Stage 301 · 31 December 2026
+
+Processed PR #399 comments [8249367712](https://github.com/udi-shapiro/Grassroots-Audit/pull/399#issuecomment-8249367712) and [8249471960](https://github.com/udi-shapiro/Grassroots-Audit/pull/399#issuecomment-8249471960). The response supplies a Children checker claim of 160/160 and a later Lean archive claim. Those remain attributed project evidence because no command ran in this environment and the referenced Children and Lean repositories are outside the authorized public GLP source boundary.
+
+At public GLP `28c4c18450c2760ab16dc9b42c836ba48c3b486e`, likely Childhood contract, abstract fixture, digital fixture and app paths were absent. This is consistent with the response's explicit exclusion of the Childhood app from its scope. It does not independently verify implementation or formalisation. Paper-level acceptance and the open execution, formalisation and app boundaries remain unchanged.
+
+The existing [PR #401](https://github.com/udi-shapiro/Grassroots-Audit/pull/401) now contains the follow-up at head `21f8f653d2baa6e16bef46254f4d939418010d1a`. The three PR401 synchronize events were self-generated publication reconciliations. Review and merge #401 only after eligible review. [Stage](stages/301-cssn-399-response-20261231.json) · [Evidence](evidence/301-cssn-399-response-20261231.json)
