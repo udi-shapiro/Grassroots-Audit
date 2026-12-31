@@ -130,3 +130,10 @@ The report is updated in [PR423](https://github.com/udi-shapiro/Grassroots-Audit
 Stage 321 attribution was corrected by dated appendix. The PR365 reviewer contribution is 15/27 sets, 100 ordinary runs, 23/25 planted detections and the 8/21 cleanup check. The project contribution is 34,903 new-rule trials without withdrawals or stops. R1–R4 remain closed for the manuscript by the subsequent private-source verdict. R5 and Veil remain open. No older numbered VMAT finding changes.
 
 [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) is at `b627f8e51de59aeca2b5ab51d14e0d0daa7fb094`. Keep source separation and dated contributions intact through review.
+
+
+## Stage 325 · 31 December 2026 UTC · PR365 comment 8263032534
+
+The attributed verification reproduces 225 old-protocol trials and finds a checker omission in the final free-act loop. Public source inspection at `9aed10e7c08ca3b04951eca72a27e86ecc5368fc` confirmed the extra stopped-participant filter. The checker diagnostic and 15 skipped Tell checks are preserved as attributed results, not auditor execution. R5 and Veil remain open.
+
+[PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) is at `7c27a7bc1bdb031ac2c62f56c516171b8e1c5615`. Keep the checker omission under existing liveness work and retain all original findings.
