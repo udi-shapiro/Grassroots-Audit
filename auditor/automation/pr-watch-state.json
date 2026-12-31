@@ -1,26 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T17:20:30.000Z",
-  "active_run": {
-    "event_id": "e7721a40-053e-11f2-8997-889e16bd4ee0",
-    "delivery_ids": [
-      "e7721a40-053e-11f2-8997-889e16bd4ee0",
-      "230d7a22-053f-11f2-8d21-e46e12c09aca"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 375,
-    "comment_ids": [
-      8260836698,
-      8260873823
-    ],
-    "actor_login": "udi-shapiro/EShapiro2",
-    "author_login": "udi-shapiro/eshapiro2",
-    "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
-    "started_at": "2026-12-31T17:26:14Z",
-    "purpose": "record CSSN response 8260873823 and public GLP correction"
-  },
+  "updated_at": "2026-12-31T17:32:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -55,7 +37,7 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 419,
+  "publication_pr": 420,
   "publication_merge_sha": null,
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
@@ -12358,6 +12340,27 @@
       "evidence": "auditor/evidence/316-cssn-419-20261231.json",
       "own_publication": true,
       "notes": "Audit publication opened for PR417 correction review. Pending eligible independent review."
+    },
+    {
+      "number": 420,
+      "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "updated_at": "2026-12-31T17:30:41Z",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_cursor": null,
+      "latest_comment_updated_at": null,
+      "observed_at": "2026-12-31T17:32:00Z",
+      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json",
+      "own_publication": true,
+      "notes": "Audit publication for PR375 response. Pending eligible independent review.",
+      "source_pins": {
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "public_glp_correction": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "publication_commit": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448"
+      }
     }
   ],
   "source_observed_after_tests": {
@@ -53950,6 +53953,421 @@
       "own_merge": false,
       "outcome": "Recorded the new CSSN correction review publication. It corrects the earlier full-schemas statement and opens CSSN-375-G2. No finding closed and no duplicate reply.",
       "evidence": "auditor/evidence/316-cssn-419-20261231.json"
+    },
+    {
+      "event_id": "e7721a40-053e-11f2-8997-889e16bd4ee0",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8260836698,
+        "delivery_id": "e7721a40-053e-11f2-8997-889e16bd4ee0",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "375",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T17:32:00Z",
+      "stage": 317,
+      "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+      "comment_id": 8260836698,
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "closed",
+        "comments": 29,
+        "comment_ids": [
+          8225631398,
+          8225691430,
+          8227002596,
+          8227268749,
+          8227292954,
+          8229178391,
+          8229446451,
+          8229470062,
+          8230861544,
+          8231031448,
+          8231170482,
+          8231561291,
+          8232057335,
+          8232621017,
+          8232791280,
+          8247503600,
+          8247655848,
+          8251954421,
+          8252097245,
+          8252153320,
+          8259174314,
+          8259318238,
+          8259406212,
+          8259438415,
+          8259442178,
+          8260261617,
+          8260523443,
+          8260836698,
+          8260873823
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          },
+          {
+            "id": 8227002596,
+            "updated_at": "2026-12-30T16:24:03Z"
+          },
+          {
+            "id": 8227268749,
+            "updated_at": "2026-12-30T16:24:38Z"
+          },
+          {
+            "id": 8227292954,
+            "updated_at": "2026-12-30T16:25:30Z"
+          },
+          {
+            "id": 8229178391,
+            "updated_at": "2026-12-30T18:14:31Z"
+          },
+          {
+            "id": 8229446451,
+            "updated_at": "2026-12-30T17:44:40Z"
+          },
+          {
+            "id": 8229470062,
+            "updated_at": "2026-12-30T17:45:32Z"
+          },
+          {
+            "id": 8230861544,
+            "updated_at": "2026-12-30T18:40:14Z"
+          },
+          {
+            "id": 8231031448,
+            "updated_at": "2026-12-30T18:43:23Z"
+          },
+          {
+            "id": 8231170482,
+            "updated_at": "2026-12-30T18:48:45Z"
+          },
+          {
+            "id": 8231561291,
+            "updated_at": "2026-12-30T19:03:51Z"
+          },
+          {
+            "id": 8232057335,
+            "updated_at": "2026-12-30T19:23:20Z"
+          },
+          {
+            "id": 8232621017,
+            "updated_at": "2026-12-30T20:12:16Z"
+          },
+          {
+            "id": 8232791280,
+            "updated_at": "2026-12-30T19:52:26Z"
+          },
+          {
+            "id": 8247503600,
+            "updated_at": "2026-12-31T07:22:30Z"
+          },
+          {
+            "id": 8247655848,
+            "updated_at": "2026-12-31T07:30:19Z"
+          },
+          {
+            "id": 8251954421,
+            "updated_at": "2026-12-31T11:00:30Z"
+          },
+          {
+            "id": 8252097245,
+            "updated_at": "2026-12-31T11:00:47Z"
+          },
+          {
+            "id": 8252153320,
+            "updated_at": "2026-12-31T11:03:19Z"
+          },
+          {
+            "id": 8259174314,
+            "updated_at": "2026-12-31T16:10:26Z"
+          },
+          {
+            "id": 8259318238,
+            "updated_at": "2026-12-31T16:16:26Z"
+          },
+          {
+            "id": 8259406212,
+            "updated_at": "2026-12-31T16:20:16Z"
+          },
+          {
+            "id": 8259438415,
+            "updated_at": "2026-12-31T16:21:40Z"
+          },
+          {
+            "id": 8259442178,
+            "updated_at": "2026-12-31T16:21:50Z"
+          },
+          {
+            "id": 8260261617,
+            "updated_at": "2026-12-31T16:57:55Z"
+          },
+          {
+            "id": 8260523443,
+            "updated_at": "2026-12-31T17:09:31Z"
+          },
+          {
+            "id": 8260836698,
+            "updated_at": "2026-12-31T17:23:34.130Z"
+          },
+          {
+            "id": 8260873823,
+            "updated_at": "2026-12-31T17:25:14.562Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T17:25:14.562Z",
+        "latest_item_at": "2026-12-31T17:25:14.562Z",
+        "observed_at": "2026-12-31T17:32:00Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Own correction recorded; no duplicate response or publication.",
+      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json"
+    },
+    {
+      "event_id": "230d7a22-053f-11f2-8d21-e46e12c09aca",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "eshapiro2",
+        "comment_id": 8260873823,
+        "delivery_id": "230d7a22-053f-11f2-8d21-e46e12c09aca",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "375",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T17:32:00Z",
+      "stage": 317,
+      "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+      "comment_id": 8260873823,
+      "discussion_version": {
+        "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+        "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
+        "state": "closed",
+        "comments": 29,
+        "comment_ids": [
+          8225631398,
+          8225691430,
+          8227002596,
+          8227268749,
+          8227292954,
+          8229178391,
+          8229446451,
+          8229470062,
+          8230861544,
+          8231031448,
+          8231170482,
+          8231561291,
+          8232057335,
+          8232621017,
+          8232791280,
+          8247503600,
+          8247655848,
+          8251954421,
+          8252097245,
+          8252153320,
+          8259174314,
+          8259318238,
+          8259406212,
+          8259438415,
+          8259442178,
+          8260261617,
+          8260523443,
+          8260836698,
+          8260873823
+        ],
+        "comment_versions": [
+          {
+            "id": 8225631398,
+            "updated_at": "2026-12-30T15:25:24Z"
+          },
+          {
+            "id": 8225691430,
+            "updated_at": "2026-12-30T15:27:33Z"
+          },
+          {
+            "id": 8227002596,
+            "updated_at": "2026-12-30T16:24:03Z"
+          },
+          {
+            "id": 8227268749,
+            "updated_at": "2026-12-30T16:24:38Z"
+          },
+          {
+            "id": 8227292954,
+            "updated_at": "2026-12-30T16:25:30Z"
+          },
+          {
+            "id": 8229178391,
+            "updated_at": "2026-12-30T18:14:31Z"
+          },
+          {
+            "id": 8229446451,
+            "updated_at": "2026-12-30T17:44:40Z"
+          },
+          {
+            "id": 8229470062,
+            "updated_at": "2026-12-30T17:45:32Z"
+          },
+          {
+            "id": 8230861544,
+            "updated_at": "2026-12-30T18:40:14Z"
+          },
+          {
+            "id": 8231031448,
+            "updated_at": "2026-12-30T18:43:23Z"
+          },
+          {
+            "id": 8231170482,
+            "updated_at": "2026-12-30T18:48:45Z"
+          },
+          {
+            "id": 8231561291,
+            "updated_at": "2026-12-30T19:03:51Z"
+          },
+          {
+            "id": 8232057335,
+            "updated_at": "2026-12-30T19:23:20Z"
+          },
+          {
+            "id": 8232621017,
+            "updated_at": "2026-12-30T20:12:16Z"
+          },
+          {
+            "id": 8232791280,
+            "updated_at": "2026-12-30T19:52:26Z"
+          },
+          {
+            "id": 8247503600,
+            "updated_at": "2026-12-31T07:22:30Z"
+          },
+          {
+            "id": 8247655848,
+            "updated_at": "2026-12-31T07:30:19Z"
+          },
+          {
+            "id": 8251954421,
+            "updated_at": "2026-12-31T11:00:30Z"
+          },
+          {
+            "id": 8252097245,
+            "updated_at": "2026-12-31T11:00:47Z"
+          },
+          {
+            "id": 8252153320,
+            "updated_at": "2026-12-31T11:03:19Z"
+          },
+          {
+            "id": 8259174314,
+            "updated_at": "2026-12-31T16:10:26Z"
+          },
+          {
+            "id": 8259318238,
+            "updated_at": "2026-12-31T16:16:26Z"
+          },
+          {
+            "id": 8259406212,
+            "updated_at": "2026-12-31T16:20:16Z"
+          },
+          {
+            "id": 8259438415,
+            "updated_at": "2026-12-31T16:21:40Z"
+          },
+          {
+            "id": 8259442178,
+            "updated_at": "2026-12-31T16:21:50Z"
+          },
+          {
+            "id": 8260261617,
+            "updated_at": "2026-12-31T16:57:55Z"
+          },
+          {
+            "id": 8260523443,
+            "updated_at": "2026-12-31T17:09:31Z"
+          },
+          {
+            "id": 8260836698,
+            "updated_at": "2026-12-31T17:23:34.130Z"
+          },
+          {
+            "id": 8260873823,
+            "updated_at": "2026-12-31T17:25:14.562Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T17:25:14.562Z",
+        "latest_item_at": "2026-12-31T17:25:14.562Z",
+        "observed_at": "2026-12-31T17:32:00Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "New attributed CSSN response preserved and independently assessed; publication opened.",
+      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json"
+    },
+    {
+      "event_id": "e753a802-053f-11f2-97a9-74d049fbe712",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "e753a802-053f-11f2-97a9-74d049fbe712",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "420",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T17:32:00Z",
+      "stage": 317,
+      "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T17:30:41Z",
+        "observed_at": "2026-12-31T17:32:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own publication PR420 opened at recorded head; skipped without reply loop.",
+      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -56035,7 +56453,7 @@
       "head_sha": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
       "base_sha": "3e8f36dcf0b2cf499b3c00f83fa4c8498c0f1f01",
       "state": "closed",
-      "comments": 27,
+      "comments": 29,
       "comment_ids": [
         8225631398,
         8225691430,
@@ -56063,7 +56481,9 @@
         8259438415,
         8259442178,
         8260261617,
-        8260523443
+        8260523443,
+        8260836698,
+        8260873823
       ],
       "comment_versions": [
         {
@@ -56173,6 +56593,14 @@
         {
           "id": 8260523443,
           "updated_at": "2026-12-31T17:09:31Z"
+        },
+        {
+          "id": 8260836698,
+          "updated_at": "2026-12-31T17:23:34.130Z"
+        },
+        {
+          "id": 8260873823,
+          "updated_at": "2026-12-31T17:25:14.562Z"
         }
       ],
       "reviews": 0,
@@ -56180,9 +56608,9 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_comment_updated_at": "2026-12-31T17:09:31Z",
-      "latest_item_at": "2026-12-31T17:09:31Z",
-      "observed_at": "2026-12-31T17:17:17.000Z"
+      "latest_comment_updated_at": "2026-12-31T17:25:14.562Z",
+      "latest_item_at": "2026-12-31T17:25:14.562Z",
+      "observed_at": "2026-12-31T17:32:00Z"
     },
     "376": {
       "head_sha": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
@@ -56895,39 +57323,27 @@
       "observed_at": "2026-12-31T17:20:05Z"
     }
   },
-  "publication_head": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
-  "latest_publication_pr": 419,
-  "latest_publication_head": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
-  "evidence_latest": "auditor/evidence/316-cssn-419-20261231.json",
-  "next_work": "Review PR419 at cf5c202ca9ef3f892c808a245210ee46cdc41f16 before expected-head merge. Require an eligible independent review, retain CSSN-375-G2 unless a public explanation or regeneration resolves the discrepancy, and obtain retained scene/compiler checks. Keep CSSN-375-P1 partial and CSSN-375-L1/G1 open.",
+  "publication_head": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+  "latest_publication_pr": 420,
+  "latest_publication_head": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+  "evidence_latest": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json",
+  "next_work": "Review PR420 at bd8f16574ac6e948c9ec1dd8b0136697f7cc7448 before expected-head merge. Obtain a readable exact paper revision or authorized public copy for CSSN-375-P1, document the mini-app/Childhood Sphere generation boundary or align artifacts for CSSN-375-G2, and retain CSSN-375-L1/T1/T2 as open or attributed pending formal/runtime checks.",
   "last_run_release": {
-    "event_id": "64ef8238-053e-11f2-99e1-7b2fd6a6f235",
-    "released_at": "2026-12-31T17:20:30.000Z",
-    "outcome": "Recorded PR419 as an open audit publication. Public source inspection confirms the contract/prose versus generated artifact discrepancy and opens CSSN-375-G2. No finding closed."
+    "event_id": "e7721a40-053e-11f2-8997-889e16bd4ee0",
+    "released_at": "2026-12-31T17:32:00Z",
+    "outcome": "Processed PR375 comments 8260836698 and 8260873823. Preserved the project response, independently verified public G1 at 5c182..., narrowed G2, opened PR420, and released the lease."
   },
-  "latest_stage": 316,
-  "pending_publication_pr": 419,
-  "pending_publication_head": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+  "latest_stage": 317,
+  "pending_publication_pr": 420,
+  "pending_publication_head": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
-    "pr": 419,
-    "head_sha": "cf5c202ca9ef3f892c808a245210ee46cdc41f16",
+    "pr": 420,
+    "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
     "reason": "No eligible independent review recorded",
-    "required_next_action": "Review current PR419 head before expected-head merge"
+    "required_next_action": "Review current PR420 head before expected-head merge"
   },
-  "status_table_regenerated": {
-    "script": "bin/status.py",
-    "at": "2026-12-31T17:17:17.000Z",
-    "reports": 43,
-    "findings": 116,
-    "unanswered": 10,
-    "changed": false,
-    "blob": "ec2cfab868e68f029d6c5d05d928b88d7cd22b31",
-    "compared": [
-      "main",
-      417
-    ]
-  },
+  "status_table_regenerated": true,
   "publication_updates": [
     {
       "pr": 406,
@@ -57012,6 +57428,24 @@
       "status": "open_pending_review",
       "updated_at": "2026-12-31T17:20:30.000Z",
       "evidence": "auditor/evidence/316-cssn-419-20261231.json"
+    },
+    {
+      "pr": 420,
+      "head_sha": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+      "status": "open_pending_review",
+      "updated_at": "2026-12-31T17:32:00Z",
+      "evidence": "auditor/evidence/317-cssn-375-response-8260873823-20261231.json"
     }
-  ]
+  ],
+  "status": {
+    "at": "2026-12-31T17:32:00Z",
+    "reports": 43,
+    "findings": 116,
+    "unanswered": 10,
+    "changed": false,
+    "compared": [
+      "main",
+      420
+    ]
+  }
 }
