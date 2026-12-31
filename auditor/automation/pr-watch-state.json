@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T07:34:08.030Z",
-  "active_run": {
-    "run_id": "run-20261231-ledger-fix-8247568603",
-    "started_at": "2026-12-31T07:34:38.076Z",
-    "owner": "GPT-Auditor",
-    "events": [
-      "6680cb5a-04eb-11f2-9c30-0ee6ae5f00ec"
-    ],
-    "expected_head": "904f056336fa67c61cb5aab744d14cc753cf2ab6"
-  },
+  "updated_at": "2026-12-31T07:34:58.650Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -45722,6 +45714,53 @@
       "outcome": "Reconciled self-generated PR396 synchronize event after Stage293 report/review updates. No reply or additional publication action.",
       "evidence": "auditor/evidence/293-ivmat-365-response-20261231.json",
       "delivery_id": "45c3edec-04ec-11f2-82a0-70397a727d2f"
+    },
+    {
+      "event_id": "6680cb5a-04eb-11f2-9c30-0ee6ae5f00ec",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 365,
+      "comment_id": 8247568603,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "processed_at": "2026-12-31T07:34:58.650Z",
+      "stage": 293,
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 18,
+        "comment_ids": [
+          8221773342,
+          8222389803,
+          8223005968,
+          8223164021,
+          8223838859,
+          8223944374,
+          8225298690,
+          8225701960,
+          8230155689,
+          8230306333,
+          8231302340,
+          8231501231,
+          8231681558,
+          8231759143,
+          8232574764,
+          8233007347,
+          8247452860,
+          8247568603
+        ],
+        "review_ids": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T07:30:00Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Processed and preserved the dated IVMAT response. Updated Stage293, evidence and main-based PR396. Paper remains open at authorized public-source scope; code and runs remain partial.",
+      "evidence": "auditor/evidence/293-ivmat-365-response-20261231.json",
+      "delivery_id": "6680cb5a-04eb-11f2-9c30-0ee6ae5f00ec"
     }
   ],
   "source_observed_after_event": {
@@ -48058,10 +48097,10 @@
   "evidence_latest": "auditor/evidence/293-ivmat-365-response-20261231.json",
   "next_work": "Review updated PR396. Then execute pinned public GLP checks on a Dart-capable host and obtain a permitted public IVMAT/formal correspondence package if published.",
   "last_run_release": {
-    "event_id": "45c3edec-04ec-11f2-82a0-70397a727d2f",
-    "released_at": "2026-12-31T07:34:08.030Z",
+    "event_id": "6680cb5a-04eb-11f2-9c30-0ee6ae5f00ec",
+    "released_at": "2026-12-31T07:34:58.650Z",
     "stage": 293,
-    "outcome": "Processed PR365 response 8247568603, updated Stage293/evidence/report/review, reconciled both self-generated PR396 synchronize events at the current publication head, and released the lease."
+    "outcome": "Reconciled the triggering PR365 comment ledger entry after verification. Stage293 publication and both self-generated PR396 synchronize events remain recorded."
   },
   "latest_stage": 293,
   "pending_publication_pr": 396,
