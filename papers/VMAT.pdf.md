@@ -185,3 +185,26 @@ The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` 
 No existing finding is independently closed by this response. The next action is to obtain a permitted reproducible paper/Lean correspondence package and run the pinned public GLP checks on a Dart-capable host.
 
 [Review](.review-files/2026-12-30-ivmat-365-response-8232574764/review.md) · [response 8232574764](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8232574764)
+
+
+## IVMAT PR365 follow-up · project response 8247452860 · 31 December 2026
+
+**Project response.** The new dated response says the seven points from the edited IVMAT response are closed and states that liveness remains conditional on fair service. It reports 13 application checks, 21 test-contract runs totaling 4,614 steps, 32 Digital Children runs totaling 58,533 steps, a 104-contract compilation summary and a full GLP suite with 10,889 tests, 10,495 passed and 394 failed. These are attributed project records.
+
+**Independent public-source verification.** The public GLP application at `e2b710fc523fa69eb6940651193234cd5132e4cb` and correction comparison from `94c8fa299f5cc17d5c1d356fb84246320797aced` were inspected. The persistent multiway merge, delayed-message fairness test, receiver-directed network delivery, sender-bearing wires, request-numbered refusal paths, late-no test and updated step checker are present. No Lean, Dart, GLP runtime, app runner, step checker, contract sweep or full-suite command ran in this audit run.
+
+### Finding disposition
+
+- **Propose binding equivalence remains open at public correspondence scope.** The paper and Lean corrections are project claims. Public GLP source does not prove equivalence with the claimed Lean selection conditions.
+- **Fair merge and message service remain open for implementation verification.** The source encodes the reported test and persistent merge, but runtime fairness remains unexecuted.
+- **Finite delivery state and cold-call sender remain open at correspondence scope.** The public source contains the sender and receiver changes, while the paper/Lean bridge remains attributed.
+- **Late “no” remains partial.** Request-numbered refusal paths and the late-no test are present, but the reported pass remains a project record.
+- **PR356 destination correction is recorded as a project correction.** Independent paper closure is unchanged under the authorized public-source scope.
+- **Phrase-ordering objection remains open.** The Calculus condition and 103-contract check are attributed and were not independently run.
+- **Shortening edits are recorded as project changes without a separate correctness claim.**
+
+**Paper verdict: open at authorized public-source scope.** The exact IVMAT manuscript revision and Lean correspondence are outside EShapiro2/GLP and its papers branch under a matching public pin. Earlier finding history remains intact.
+
+**Code and runs verdict: partial.** Public source corrections are inspectable. The reported runs and Lean log remain attributed. No existing finding is independently closed by this response.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8247452860/review.md) · [response 8247452860](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8247452860)
