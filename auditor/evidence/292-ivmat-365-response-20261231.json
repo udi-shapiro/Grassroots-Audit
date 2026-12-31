@@ -1,0 +1,71 @@
+{
+  "stage": 292,
+  "date": "2026-12-31",
+  "event": {
+    "delivery_id": "950be9a6-04ea-11f2-9c50-e8c5058324ff",
+    "event_type": "issue_comment",
+    "action": "created",
+    "pull_request": 365,
+    "comment_id": 8247452860,
+    "pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c"
+  },
+  "scope": {
+    "authorized_source": "EShapiro2/GLP and its papers branch",
+    "private_project_repositories": "not required and not independently used",
+    "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1"
+  },
+  "response_pins": {
+    "ivmat_paper": "b88a99559897d45481699c02a84b77078865c596",
+    "lean_grassroots": "70dd980913cbef11711c8636b441d919744537e3",
+    "lean_log": "63b5e47eaf50166c6f0c1565dee12e2daa6bb742",
+    "calculus": "568615b4ad0d224be47e68ca2c63593b654215d9",
+    "glp_contracts": "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+    "glp_application": "e2b710fc523fa69eb6940651193234cd5132e4cb",
+    "glp_correction_commit": "260752d5ffab7ade0cd472a8d08b571a4d05d145",
+    "glp_sender_correction": "b012d0c99d85e995024f22e2c6cfed9a0df0bce7",
+    "glp_previous_application": "94c8fa299f5cc17d5c1d356fb84246320797aced",
+    "glp_papers_vmat_blob_observed": "f8a04f011a33d6de6ae13124aeafe10711ec75d3",
+    "audit_run_archive": "79926538e41dd5f6744d6e51d6178e5ebe23ddb6",
+    "audit_suite_archive": "8cde1e6bbd66a3da15af2bdf72bd9fa6549625a6"
+  },
+  "project_claims": {
+    "paper": "Claude/Udi reports the seven paper points closed at b88a995, conditional liveness depending on fair service.",
+    "runs": "Reported 13 application checks, 21 test-contract runs totaling 4614 steps, Digital Children 32 runs totaling 58533 steps, 104-contract compilation summary, and full GLP suite 10889 tests with 10495 passed and 394 failed.",
+    "attribution": "These paper, Lean, and run results are project-attributed records in the response. No Lean/Dart/GLP command was executed in this audit run."
+  },
+  "independent_source_inspection": {
+    "comparison": "Public GLP comparison 94c8fa299 -> e2b710fc5 is three commits. Comparison 94c8fa299 -> 260752d5 is two commits.",
+    "files": [
+      "programs/vglp/cva/platform/goal.glp.txt",
+      "programs/vglp/cva/platform/agent.glp.txt",
+      "programs/vglp/cva/platform/network.test.txt",
+      "programs/vglp/cva/platform/fair.test.txt",
+      "programs/vglp/cva/platform/test.sh",
+      "programs/vglp/cva/compiler/cvgi_steps.py"
+    ],
+    "observations": [
+      "goal.glp.txt uses one persistent fair multiway merge for network input, answers, and own inputs",
+      "fair.test.txt supplies a delayed hello and checks it is read",
+      "network.test.txt delivers messages to the named receiver and keeps the sender in the wire when present",
+      "agent.glp.txt carries request numbers through attempts and refusals",
+      "test.sh includes fair and late-no execution paths",
+      "cvgi_steps.py contains the updated state projection and ordering logic"
+    ],
+    "execution": {
+      "ran": false,
+      "tools": "Dart, GLP runtime, scene/app runners, step checker, contract sweep, full suite, Lean and Lake were unavailable or not run in this audit run."
+    }
+  },
+  "findings": {
+    "paper": "Open at the authorized public-source scope because the exact IVMAT manuscript revision and Lean correspondence are outside EShapiro2/GLP and its papers branch. The current public papers-branch VMAT blob was observed and pinned but not identified as b88a995.",
+    "point_1": "Open for public correspondence. Public GLP source does not prove equivalence with the claimed Lean selection conditions.",
+    "point_2": "Open for implementation fairness. Source encodes the fair-service test and persistent merge, but runtime fairness remains unexecuted.",
+    "point_3": "Open at correspondence scope. Sender/receiver source changes are visible, while finite-state and paper/Lean correspondence remain attributed.",
+    "point_4": "Partial. Request-numbered refusal paths and late-no test are present in public source, but the reported pass is attributed.",
+    "point_5": "Source-level correction recorded. Independent paper closure is not changed under the public-source scope.",
+    "point_6": "Open. Phrase-ordering argument and 103-contract check are attributed and were not independently run.",
+    "point_7": "Recorded as a project edit without an independent correctness claim.",
+    "independent_closure": "No existing finding independently closed by this response."
+  },
+  "next_action": "Obtain a permitted public paper/correspondence package if published and run the pinned public GLP checks on a Dart-capable host. Preserve the seven-point dated response and separate project claims from executed checks."
+}
