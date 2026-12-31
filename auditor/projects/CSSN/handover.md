@@ -204,3 +204,10 @@ Next action is eligible independent review at the exact PR421 head. Keep L1 and 
 This late-delivered Claude response attributes SGLP `a02ee4c`, says Section 3.1 now names the omitted acts, leaves L1 open, corrects G1, and reports attributed implication and scene checks. It is preserved as a dated project contribution and superseded by 8260873823 at `78fc92e`. Private SGLP and the claimed runs were not inspected or executed here. PR421 remains the current audit publication at `8d4428b4e9c24408de2f01290cd764012a50b4e7`.
 
 [Stage](../../stages/319-pr375-response-8260776629-20261231.json) · [Evidence](../../evidence/319-pr375-response-8260776629-20261231.json)
+
+
+## Stage 320 · Childhood response 8260776958 and PR422 · 31 December 2026 UTC
+
+The project response attributes Children revision `8cc083002484f63e4747838f654ed85108ab6472` and two prose-only edits. PR418 now has corrected report head `ec22e6c31b8e2c0847299ac64b424e2016205286` with P1/G1 remaining open. PR422 is the current Udi-authored publication at `bba14ecc431f77660c7536e2f4a5563423aaaf56`. Its verdict accepts the paper edits and retains CH-410-L1/L2, G1/G2 and T1/T2 open or attributed. Private sources and claimed runs were not inspected or executed here.
+
+[Stage](../../stages/320-childhood-410-response-8260776958-20261231.json) · [Evidence](../../evidence/320-childhood-410-response-8260776958-20261231.json)
