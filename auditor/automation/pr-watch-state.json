@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T17:58:00Z",
-  "active_run": {
-    "event_id": "7de69878-0541-11f2-8be6-478ea582c9f8",
-    "delivery_ids": [
-      "7de69878-0541-11f2-8be6-478ea582c9f8"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 410,
-    "comment_ids": [
-      8261249714
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "eshapiro2",
-    "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
-    "started_at": "2026-12-31T17:58:00Z",
-    "purpose": "record no-change PR410 verdict 8261249714"
-  },
+  "updated_at": "2026-12-31T18:00:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -55029,6 +55013,84 @@
       "own_merge": false,
       "outcome": "Own audit publication PR422 recorded at exact head and left open pending review.",
       "evidence": "auditor/evidence/320-childhood-410-response-8260776958-20261231.json"
+    },
+    {
+      "event_id": "7de69878-0541-11f2-8be6-478ea582c9f8",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8261249714,
+        "delivery_id": "7de69878-0541-11f2-8be6-478ea582c9f8",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "410",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T18:00:00Z",
+      "stage": 320,
+      "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+      "comment_id": 8261249714,
+      "discussion_version": {
+        "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 7,
+        "comment_ids": [
+          8258236765,
+          8258508196,
+          8258536784,
+          8258723257,
+          8259346282,
+          8259655259,
+          8261249714
+        ],
+        "comment_versions": [
+          {
+            "id": 8258236765,
+            "updated_at": "2026-12-31T15:31:56Z"
+          },
+          {
+            "id": 8258508196,
+            "updated_at": "2026-12-31T15:41:47Z"
+          },
+          {
+            "id": 8258536784,
+            "updated_at": "2026-12-31T15:43:00Z"
+          },
+          {
+            "id": 8258723257,
+            "updated_at": "2026-12-31T15:51:07Z"
+          },
+          {
+            "id": 8259346282,
+            "updated_at": "2026-12-31T16:17:39Z"
+          },
+          {
+            "id": 8259655259,
+            "updated_at": "2026-12-31T16:31:12Z"
+          },
+          {
+            "id": 8261249714,
+            "updated_at": "2026-12-31T17:42:03Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T17:42:03Z",
+        "latest_item_at": "2026-12-31T17:42:03Z",
+        "observed_at": "2026-12-31T18:00:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Udi-authored verdict points to PR422 and raises no new finding. Recorded without duplicate reply or publication.",
+      "evidence": "auditor/evidence/320-childhood-410-response-8260776958-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -57798,14 +57860,15 @@
       "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 6,
+      "comments": 7,
       "comment_ids": [
         8258236765,
         8258508196,
         8258536784,
         8258723257,
         8259346282,
-        8259655259
+        8259655259,
+        8261249714
       ],
       "comment_versions": [
         {
@@ -57831,6 +57894,10 @@
         {
           "id": 8259655259,
           "updated_at": "2026-12-31T16:31:12Z"
+        },
+        {
+          "id": 8261249714,
+          "updated_at": "2026-12-31T17:42:03Z"
         }
       ],
       "reviews": 0,
@@ -57838,9 +57905,9 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_comment_updated_at": "2026-12-31T16:31:12Z",
-      "latest_item_at": "2026-12-31T16:31:12Z",
-      "observed_at": "2026-12-31T16:34:30.000Z"
+      "latest_comment_updated_at": "2026-12-31T17:42:03Z",
+      "latest_item_at": "2026-12-31T17:42:03Z",
+      "observed_at": "2026-12-31T18:00:00Z"
     },
     "411": {
       "head_sha": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
@@ -58035,9 +58102,9 @@
   "evidence_latest": "auditor/evidence/320-childhood-410-response-8260776958-20261231.json",
   "next_work": "Review PR422 at bba14ecc431f77660c7536e2f4a5563423aaaf56 and PR418 at ec22e6c31b8e2c0847299ac64b424e2016205286 before expected-head merges. Keep CH-410-L1/L2, G1/G2 and T1/T2 open or attributed under the authorized public GLP boundary.",
   "last_run_release": {
-    "event_id": "751c631c-0541-11f2-9c57-6d0e66db41fe",
-    "released_at": "2026-12-31T17:55:00Z",
-    "outcome": "Processed PR410 comment 8260776958, synchronized PR418 at ec22e6c, and PR422 publication. Preserved the Claude response, recorded exact heads, and released the lease."
+    "event_id": "7de69878-0541-11f2-8be6-478ea582c9f8",
+    "released_at": "2026-12-31T18:00:00Z",
+    "outcome": "Recorded PR410 verdict 8261249714 as a no-new-finding follow-up pointing to PR422. No duplicate comment or publication was created and the lease was released."
   },
   "latest_stage": 320,
   "pending_publication_pr": 422,
