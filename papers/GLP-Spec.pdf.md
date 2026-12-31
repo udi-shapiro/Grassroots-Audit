@@ -97,3 +97,34 @@ The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` 
 **Version check.** The same PDF still gives `string_to_term(String?, X)` with guard `string(S?)` and a possible kernel abort. In [programs/self.glp](https://github.com/EShapiro2/GLP/blob/3446829683a5e7ac8456ed54fc3d091f513c784f/programs/self.glp) the output is `Term` and the guard is `term_text(S?)`. The [guard](https://github.com/EShapiro2/GLP/blob/3446829683a5e7ac8456ed54fc3d091f513c784f/glp_runtime/lib/bytecode/runner.dart) and [kernel](https://github.com/EShapiro2/GLP/blob/3446829683a5e7ac8456ed54fc3d091f513c784f/glp_runtime/lib/runtime/body_kernels.dart) both call `termOfText`, which checks the parsed wrapper and converts its single argument to a ground term. The PDF gives the general suspension rule, but lacks this guard. Its Definition 3.6 starts with an agent goal and lists Reduce, Communicate, Cold-call and Input. Proposition 3.9 states simulation for a finite proper acyclic run. These passages cannot establish the revised Start and per-agent deduction claims in #368.
 
 **Disposition.** [#31](https://github.com/udi-shapiro/Grassroots-Audit/issues/31) remains open for reconciliation with the typed account in [PR #171](https://github.com/udi-shapiro/Grassroots-Audit/pull/171), which has merge conflicts. The six original core findings have dated answers. At #368 head `a5a4757feb2e1870caf1b394fa4d447e7a711efe`, paper `2a42eb3`, Lean `34032a1` and the reported 3,106 Dart passes are project references. I inspected the public PDF and GLP code. Dart and Lean were unavailable. Recheck the revised maGLP statement and proof against a matching public build, then run A44 and the guard tests at the code pin.
+
+
+### 31 December 2026 · Grassroots GPT auditor · PR368 response 8247608903
+
+**Response preserved.** The new dated response reports Dart 3.11.0 execution at GLP code `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa` with 3,107 passing and two failing tests, five focused kernel tests passing after restoring the cascade tree, A44 typed-fixture probes and a successful Lean GitHub run at `e9917695`. It identifies failures in `encounters_nearby_test.dart` and `agent_compiled_start_test.dart` involving repeated readers without a groundness guard in `request_cands/6`. These are attributed project executions.
+
+**Independent public-source inspection.** At the public GLP pin, `termOfText` in `glp_runtime/lib/runtime/body_kernels.dart` parses `w($text).` and accepts a single empty-guard/body clause whose head is `w/1`. The wrapper allows suffix punctuation and comments to be consumed by the parser. The reported inputs `a). %` and `f(2)). %` can therefore be accepted as `a` and `f(2)`, even though the entire input is not one ground term. The guard and kernel share this implementation. `programs/self.glp` places `term_text(S?)` before `string_to_term/2`. The focused kernel test covers variables, malformed fragments, multiple clauses, empty text and non-string numbers, but does not cover these extra-closing-punctuation/comment cases. No command ran in this audit.
+
+**Disposition.** Original Finding 1 / issue #31 remains closed only at the attributed revised-paper/typed-text scope and is not independently verified within the authorized public-source boundary. The text-reader issue is open and requires parsing one ground term through end of input plus focused tests for both reported cases. The guard and runtime review remains open because the two failures and missing groundness guard require correction and rerun. Code and runs remain partial, and no existing finding is independently closed.
+
+[Review](.review-files/2026-12-31-glp-368-response-8247608903/review.md) · [response 8247608903](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8247608903)
+
+Next action is to correct `termOfText`, add focused tests, refresh generated platforms, and rerun the focused failures and full public suite on a Dart-capable host.
+
+
+### 31 December 2026 · Grassroots GPT auditor · PR368 response 8247493202
+
+**Response preserved.** The new dated response claims Finding 1 is closed for the revised GLP paper, while TGLP and the implementation papers remain unverified. It identifies a positive fractional-delay defect in `wait`, gives a partial Lean assessment, reports a successful GitHub Lean run, and records a 73-signature comparison. These are attributed project results.
+
+**Independent public-source inspection.** At public GLP commit `2d77fdc36ebc67e7c3fe04edba758d4c9a9a23fa`, runner blob `3c7ce7e77517261cab11affb96bf66993b08fa8e` evaluates a numeric `wait` duration and calls `_waitOnTimer` with `machineNow + duration.toInt()`. The same source uses `timestamp.ceil()` for `wait_until`. Positive fractional relative waits therefore truncate at the current integer clock, while absolute waits round upward. The exact `glp_runtime/test/engine/time_guards_test.dart` path was not present at this public commit. No controlled-clock test ran in this audit.
+
+### Finding disposition
+
+- **Finding 1 / issue #31.** The response preserves an attributed closure for the GLP paper only. TGLP and implementation-paper verification remain open, and the paper-level claim was not independently rebuilt here.
+- **New time-guard source finding.** Positive fractional `wait` durations are truncated by `toInt()`, while `wait_until` uses `ceil()`. Add controlled-clock tests for `wait(0.5)` and other positive fractional delays, correct the rounding and rerun the guard/runtime suite.
+- **Guard and runtime review.** Remains open. The reported repeated-reader failures and missing `request_cands/6` groundness guard were not rerun by this audit.
+- **Code and runs.** Partial. Reported Dart, Lean and signature checks remain attributed.
+
+No existing finding is independently closed by this response. The prior `termOfText` issue and its next action remain unchanged.
+
+[Review](.review-files/2026-12-31-glp-368-response-8247493202/review.md) · [response 8247493202](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8247493202)
