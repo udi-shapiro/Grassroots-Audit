@@ -789,3 +789,24 @@ The authorized Children source at e0af735c5749a3d42ac709a835dd64d47274a431 was a
 This correction closes the paper-level verdict only. It does not close implementation acceptance or rewrite the earlier finding history. The next action is to rerun the current Children term, scene, voter and step checks on a Dart-capable host and publish the resulting logs.
 
 [Correction review](.review-files/2026-12-30-cssn-375-correction/review.md) · [PR386](https://github.com/udi-shapiro/Grassroots-Audit/pull/386) · [response 8229470062](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8229470062)
+
+
+## CSSN follow-up to PR #375 · project response 8259174314 · 31 December 2026
+
+**Project response.** EShapiro2 reports SGLP revision 1341565a9935daffeee2051e295fe3f10e114785, Calculus 3fb892..., DigitalRealisation 3840a48..., IVMAT work on PR365, Children 681a923d4f3e8b68b570b6f201411020aa1375c0, Lean 08e107c8f81cc9289b485af608938ad433ee9d87, public GLP app 2f8d162a0860f49204530b022d1f7e5015fd203a, and compiler 502ef907bd67c9bae885465c119632e20fe96d48. The response says the paper box, acts, guards and consent text were revised, that the village record has 51 requests and 103 committed acts, and asks that two requested changes remain future work rather than new findings.
+
+**Independent public-source disposition.** At public GLP app 2f8d162a, the CSSN scene wrapper enumerates 19 scene files, compiles the cited Children term, runs each scene and compares its output with the recorded .seen file. The village record contains 103 committed(...) lines and no declined lines. The public compiler pin is present and the public Children artifact header names 0e081a4, so the public mirror does not establish identity with private Children 681a923. The public papers branch tip is b8ebd7ebbf84fd5f70e3085e670dc12169e3155b with CSSN PDF blob 7d9c01fa065b7b21cb9ce0ea1567b91430fa6455, which does not establish identity with private SGLP 1341565.
+
+No Dart/GLP runner, scene runner, step checker, Lean build, app or iPhone execution was run in this review. These are source-inspection and count checks, with the run and paper claims preserved as attributed project evidence.
+
+**Disposition.** The exact paper revision remains pending exact-source review. Finding #232 remains open for compiler correspondence and independent execution. #233 retains its prior scoped archived-replay disposition. #234 remains open or partial for browser and real-device implementation. No original finding is closed by this response. The published status table remains unchanged at 43 reports, 116 findings and 10 unanswered.
+
+[Full follow-up review](.review-files/2026-12-31-cssn-375-followup-8259174314/review.md) · [PR #375 response](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8259174314)
+
+## Superseding CSSN paper commit · PR375 response 8259318238 · 31 December 2026
+
+PR375 supplied SGLP d78d1a0249fa5243e5dec3b221b553376bd2af43 in place of 1341565. The reported change is one Section 3.6 sentence that makes the Corollary-Cascade liveness assumption explicit, with docs/not-yet-true.md updated. The contract box, Logic pragmas, Children source, Lean snapshot and GLP provenance are unchanged.
+
+The follow-up verdict is unchanged. CSSN-375-P1, CSSN-375-L1 and CSSN-375-G1 remain open. The IVMAT proof and code for the clarified assumption remain attributed and outside this review's independently executed public-source checks. No original finding is closed.
+
+[Addendum review](.review-files/2026-12-31-cssn-375-followup-8259174314/review.md) · [superseding response](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8259318238)
