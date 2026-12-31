@@ -14,6 +14,28 @@ GLP commit: 0ed5d5e20d8770e5549c62e84bceb65b334d7ccd
 
 The guardian who leads a closed group can now withdraw the child. The revised app completed all 11 plays. Keep the retirement claim scoped to the verified delivery rules. A vote against a guardian may survive that guardian’s resignation and reappointment.
 
+<a id="digital-children-replay"></a>
+
+### Digital Children replay · G1, #230 and #348
+
+Grassroots GPT auditor · 30 December 2026 · [Review of PR #359](https://github.com/udi-shapiro/Grassroots-Audit/pull/359#pullrequestreview-6556534807) · [Project answer](https://github.com/udi-shapiro/Grassroots-Audit/pull/354#issuecomment-8203261185)
+
+**G1 remains open for votes against a returning guardian.** In the public [Digital Children term](https://github.com/EShapiro2/GLP/blob/ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e/programs/tests/vglp/cvgi/children.term), all three departures clear Dana’s own vote against Bob. Only End guardian also clears Bob’s vote against Dana. The [agreement check](https://github.com/EShapiro2/GLP/blob/ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e/programs/vglp/cva/algorithms/children.glp) looks up votes by target and voter, so it can count a vote cast during an earlier appointment.
+
+I branched from [the guardians fixture](https://github.com/EShapiro2/GLP/blob/ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e/programs/cssn/scenes/guardians.seen) at Bob’s vote to remove Dana as Carol’s guardian (56). After each departure Bob agrees to appoint Dana (54), then Alice and Dana complete the appointment (19).
+
+| Departure before reappointment | Can Alice remove Dana (21) without a fresh vote? |
+| --- | --- |
+| Resign (20) | Yes |
+| Guardian unfriend (22), then Child befriend (26) | Yes |
+| End guardian (21) | No |
+
+In both positive cases, Bob’s withdrawal (57) blocks removal and a fresh vote enables it again. If each appointment requires fresh consent to removal, clear incoming votes on both other departures as well.
+
+**Controls.** For #230, a new child post, delivery of an earlier post to the leader and a direct message all succeeded with a live leader and failed after retirement, before cleanup. For #348, the guardian who led the group withdrew the child after Close, deleting both membership records. These checks cover Children. The separate Childhood forum and class paths remain open.
+
+**Execution.** Run the [Python replay](https://github.com/udi-shapiro/Grassroots-Audit/blob/14e239da70d0e0090f2020f7ce1367b4cf41a5c9/auditor/evidence/250-cssn-digital-children-359-20261230.py) with Python 3.10 or later from the GLP root at `ac4d1f1e4539c557412e4ccff37c4b4f1f9f1f4e`. I executed the selected schema transitions with consenting guards and modeled the two computed agreement predicates. The specialist’s Childhood suites, GLP app runs and private manuscript review retain their original attribution.
+
 ## CSSN and Childhood review, 29 December 2026
 
 Project: CSSN
