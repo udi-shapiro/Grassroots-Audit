@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T16:28:00.000Z",
-  "active_run": {
-    "event_id": "dee3536a-0536-11f2-9e2a-86a2932a7984",
-    "delivery_ids": [
-      "dee3536a-0536-11f2-9e2a-86a2932a7984"
-    ],
-    "started_at": "2026-12-31T16:28:00.000Z",
-    "expires_at": "2026-12-31T16:58:00.000Z",
-    "actor": "gpt-auditor",
-    "purpose": "Process PR414 synchronize event at recorded publication head"
-  },
+  "updated_at": "2026-12-31T16:29:00.000Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -11937,6 +11928,41 @@
       ],
       "latest_comment_updated_at": "2026-12-31T15:51:57Z",
       "observed_at": "2026-12-31T15:54:39.740Z"
+    },
+    {
+      "number": 414,
+      "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "updated_at": "2026-12-31T16:26:49Z",
+      "merged_at": null,
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": null,
+        "latest_item_at": null,
+        "observed_at": "2026-12-31T16:29:00.000Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "source_pins": {
+        "publication_pr": 414,
+        "publication_head": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+        "source_review": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
+      },
+      "notes": "PR414 synchronize event at the same recorded publication head and empty discussion version. Skipped without a duplicate comment or publication.",
+      "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
     }
   ],
   "source_observed_after_tests": {
@@ -51744,6 +51770,46 @@
       "own_merge": false,
       "outcome": "Processed substantive response and superseding paper response. Published PR414 at de6a6415be832651fa64cfbcebb5f9076e3163dc. No original finding closed. Follow-up findings remain open and runtime/formal/browser checks pending.",
       "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
+    },
+    {
+      "event_id": "dee3536a-0536-11f2-9e2a-86a2932a7984",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "dee3536a-0536-11f2-9e2a-86a2932a7984",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "414",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T16:29:00.000Z",
+      "stage": 311,
+      "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+      "discussion_version": {
+        "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": null,
+        "latest_item_at": null,
+        "observed_at": "2026-12-31T16:29:00.000Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "PR414 synchronize event is already at the recorded publication head and has no comments or reviews. Skipped without a duplicate comment or publication.",
+      "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -54562,6 +54628,22 @@
       "latest_comment_updated_at": "2026-12-31T15:51:57Z",
       "latest_item_at": "2026-12-31T15:51:57Z",
       "observed_at": "2026-12-31T15:54:39.740Z"
+    },
+    "414": {
+      "head_sha": "de6a6415be832651fa64cfbcebb5f9076e3163dc",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_comment_updated_at": null,
+      "latest_item_at": null,
+      "observed_at": "2026-12-31T16:29:00.000Z"
     }
   },
   "publication_head": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
@@ -54570,9 +54652,9 @@
   "evidence_latest": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json",
   "next_work": "Obtain an eligible independent review for PR414 at its current head before merge. Reconcile the CSSN contract box with Children 681a923 logic pragmas and regenerate/pin downstream Children.txt to the same source. Run the public Children term, scene, voter and step checks on a Dart-capable host with retained logs. Keep browser/real-device, general compiler correspondence and deferred IVMAT claims attributed.",
   "last_run_release": {
-    "event_id": "b1c7f856-0534-11f2-9577-8ed48a4989a1",
-    "released_at": "2026-12-31T16:24:30.000Z",
-    "outcome": "Processed PR375 comment 8259174314 and superseding 8259318238. Published PR414 and released the lease after recording source inspection and pending verification."
+    "event_id": "dee3536a-0536-11f2-9e2a-86a2932a7984",
+    "released_at": "2026-12-31T16:29:00.000Z",
+    "outcome": "PR414 synchronize event matched the recorded publication head with no discussion changes. No duplicate comment or publication; lease released."
   },
   "latest_stage": 311,
   "pending_publication_pr": 414,
