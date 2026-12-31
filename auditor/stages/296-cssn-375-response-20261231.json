@@ -1,0 +1,48 @@
+{
+  "stage": 296,
+  "date": "2026-12-31",
+  "project": "CSSN",
+  "processed_pr": 375,
+  "processed_comment": 8247655848,
+  "source_boundary": "public EShapiro2/GLP and papers branch only",
+  "source_pins": {
+    "audit_pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "glp_public_app": "fd0f2aa12027c6734e62598d1777944272bb18da",
+    "glp_public_contracts": "28c4c18450c2760ab16dc9b42c836ba48c3b486e",
+    "glp_public_sglp": "0aea50c4a271d81b22dd645a9d7b47f269309553",
+    "glp_public_children": "2c5ef424ae6cb1907b217cd202c0718e4d8d59ab",
+    "glp_public_runner": "db5dc948fb27fcfae686039c8349e8abd389a550",
+    "lean_claim": "8ab0bd2bb0af0b3241dd26387890d024542ae1ac",
+    "audit_pr396_head_before": "096a3b99ba35bdb663e01f657916864f53cd5aea",
+    "audit_pr396_publication_after": "3bcd74287f874c304548cf49b26f67be02fe5182"
+  },
+  "response": "The project claims six local checks passed using Python 3.9.6 and Dart 3.11.0 AOT REPL. It claims #233 closed for the revised village replay and #232 closed for the specific voter/non-guard-opener objection, while general compiler/model correspondence remains open.",
+  "attributed_execution": {
+    "tools": [
+      "Python 3.9.6",
+      "Dart 3.11.0 AOT REPL"
+    ],
+    "checks": [
+      "24 contracts, 0 faults",
+      "seven-line term byte-identical",
+      "153 checks, 0 failures",
+      "19/19 scene matches",
+      "voter success, zero recipient lines",
+      "12,461 steps, 763/6,179 implications, 0 faults"
+    ],
+    "audit_execution": false
+  },
+  "independent_verdict": {
+    "232": "project-claimed closure for specific instantiation; general correspondence open",
+    "233": "project-claimed closure for revised village replay; audit rerun pending",
+    "234": "open",
+    "paper_and_general_correspondence": "open at authorized public-source scope",
+    "no_independent_finding_closure": true
+  },
+  "publication": {
+    "pr": 396,
+    "head": "3bcd74287f874c304548cf49b26f67be02fe5182",
+    "status": "open_pending_review"
+  },
+  "next_action": "Rerun public voter, scene and step commands on a Dart-capable host with exact logs and source pins."
+}
