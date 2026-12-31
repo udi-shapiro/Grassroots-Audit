@@ -1,0 +1,69 @@
+{
+  "stage": 317,
+  "date": "2026-12-31",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "source_repository": "EShapiro2/GLP",
+  "trigger_events": [
+    {
+      "event_id": "e7721a40-053e-11f2-8997-889e16bd4ee0",
+      "delivery_id": "e7721a40-053e-11f2-8997-889e16bd4ee0",
+      "pr": 375,
+      "action": "created",
+      "event_type": "issue_comment",
+      "comment_id": 8260836698,
+      "actor": "udi-shapiro"
+    },
+    {
+      "event_id": "230d7a22-053f-11f2-8d21-e46e12c09aca",
+      "delivery_id": "230d7a22-053f-11f2-8d21-e46e12c09aca",
+      "pr": 375,
+      "action": "created",
+      "event_type": "issue_comment",
+      "comment_id": 8260873823,
+      "actor": "EShapiro2",
+      "author": "eshapiro2"
+    }
+  ],
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "public_glp_correction": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "public_children_txt_blob": "f9ae6bff07ec353c6116c247cd7bcbb2f7671bb7",
+    "public_children_term_blob": "205a5dbfaa76ed900284c1d066948b696835232d",
+    "public_full_contract_blob": "5b5ab9f6faa90f48809be6c235aa93c9a4a367d6",
+    "public_full_schemas_blob": "128994d8574b655cee820f329222566970acbd04",
+    "public_children_glp_blob": "b142a03213cb669a8e594fafd94de6e8af12bf88",
+    "public_main_children_txt_blob": "3bb239922b9665c0e4b7a70966fa95fe769d39db",
+    "publication_pr": 420,
+    "publication_head": "bd8f16574ac6e948c9ec1dd8b0136697f7cc7448",
+    "publication_base": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86"
+  },
+  "project_claim": {
+    "private_repository_revision": "SGLP 78fc92ea579b849cd05efe9e262d00424a520928 replacing a02ee4ca54e72712bea8369a737cf3e1be83a01b",
+    "claim": "No statement, proof, implication or clause changes, with explanatory revisions in Sections 3.1, 3.2, 4 and 5 and two docs/not-yet-true.md rows",
+    "source_access": "Private SGLP source was not inspected"
+  },
+  "findings": {
+    "CSSN-375-P1": "partial/open, private paper claim preserved and awaits readable public or authorized source",
+    "CSSN-375-G1": "public correction independently verified at 5c182... Children.txt points to 681a923 and Children.term includes Make ward guardian",
+    "CSSN-375-G2": "open, narrowed to full-contract/local-schema versus expanded-schemas/generated-mini-app boundary",
+    "CSSN-375-L1": "open, no formal prose-to-program equivalence supplied",
+    "CSSN-375-T1/T2": "attributed/open, no runtime, scene, browser, device or Lean execution"
+  },
+  "checks": {
+    "executed": [],
+    "source_inspection": [
+      "Public GLP files and blobs listed above inspected through authorized GitHub connector"
+    ],
+    "project_claims": [
+      "Project response 8260873823 preserved as attribution"
+    ]
+  },
+  "status_table": {
+    "reports": 43,
+    "findings": 116,
+    "unanswered": 10,
+    "changed": false
+  },
+  "disposition": "Preserve both dated discussion contributions. Publish PR420 for independent review. Keep G2 open pending explicit generation-boundary rule or aligned regeneration."
+}
