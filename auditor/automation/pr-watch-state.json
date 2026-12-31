@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T07:34:58.650Z",
-  "active_run": {
-    "run_id": "run-20261231-pr368-8247608903",
-    "started_at": "2026-12-31T07:37:21.191Z",
-    "owner": "GPT-Auditor",
-    "events": [
-      "b1098838-04eb-11f2-8d0b-88c95cd4ef28"
-    ],
-    "expected_head": "fc7637172947f2655270692fb88cad69ed5bb7a7"
-  },
+  "updated_at": "2026-12-31T07:40:58.437Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9353,7 +9345,8 @@
         "27250db6-0452-11f2-85b9-d55bee0cade8",
         "397907da-0455-11f2-9820-8a48091c6b95",
         "3ae5e268-0488-11f2-9a87-527bf2dec3c1",
-        "08f39d9e-0489-11f2-87ed-593a00284b04"
+        "08f39d9e-0489-11f2-87ed-593a00284b04",
+        "b1098838-04eb-11f2-8d0b-88c95cd4ef28"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -9365,18 +9358,19 @@
       "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
       "base_sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
       "state": "open",
-      "updated_at": "2026-12-30T19:54:00Z",
+      "updated_at": "2026-12-31T07:40:58.437Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
         "base_sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
         "state": "open",
-        "comments": 3,
+        "comments": 4,
         "comment_ids": [
           8222473373,
           8232375980,
-          8232521614
+          8232521614,
+          8247608903
         ],
         "comment_versions": [
           {
@@ -9390,6 +9384,10 @@
           {
             "id": 8232521614,
             "updated_at": "2026-12-30T19:52:11Z"
+          },
+          {
+            "id": 8247608903,
+            "updated_at": "2026-12-31T07:27:52Z"
           }
         ],
         "reviews": 0,
@@ -9397,11 +9395,11 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T19:52:11Z",
-        "latest_item_at": "2026-12-30T19:52:11Z",
-        "observed_at": "2026-12-30T19:54:00Z"
+        "latest_comment_updated_at": "2026-12-31T07:27:52Z",
+        "latest_item_at": "2026-12-31T07:27:52Z",
+        "observed_at": "2026-12-31T07:40:58.437Z"
       },
-      "comment_cursor": 8232521614,
+      "comment_cursor": 8247608903,
       "review_cursor": null,
       "source_pins": {
         "pr368_head": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
@@ -9429,8 +9427,13 @@
         "glp_papers_branch": "05ee948922907de456ac7c4114ebfc4967a97f16",
         "glp_spec_blob": "ed1ece74bbf5810bd9dd0c2efd7e67a650ca92ac"
       },
-      "notes": "Stage 289 processed replacement response and posted auditor verdict 8232521614; public GLP code inspected, paper and Lean claims attributed, Finding 1 remains open.",
-      "evidence": "https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/289-glp-368-response-20261230.json"
+      "notes": "Processed GLP response 8247608903, inspected public source, identified a new termOfText text-reader defect, and published Stage294/PR398. Original Finding 1 remains attributed; guard/runtime review remains open.",
+      "evidence": "auditor/evidence/294-glp-368-response-20261231.json",
+      "comments": 4,
+      "comment_ids": [
+        8247608903
+      ],
+      "latest_comment_updated_at": "2026-12-31T07:27:52Z"
     },
     {
       "number": 370,
@@ -10731,6 +10734,43 @@
         "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
         "pr_head": "980a93723bf0381668108fff3d404444ce80b2ac"
       }
+    },
+    {
+      "number": 398,
+      "head_sha": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "updated_at": "2026-12-31T07:40:58.437Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "comment_cursor": null,
+      "review_cursor": null,
+      "notes": "Stage294 publication for PR368 response 8247608903; open pending review.",
+      "discussion_version": {
+        "head_sha": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-31T07:38:54Z",
+        "observed_at": "2026-12-31T07:40:58.437Z"
+      },
+      "delivery_ids": [
+        "3b753250-04ed-11f2-9d2d-19b3e7938b26"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "source_pins": {
+        "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "pr_head": "25849347474d87b10f320d0a92afb1ff9baf17d1"
+      },
+      "evidence": "auditor/evidence/294-glp-368-response-20261231.json"
     }
   ],
   "source_observed_after_tests": {
@@ -45769,6 +45809,70 @@
       "outcome": "Processed and preserved the dated IVMAT response. Updated Stage293, evidence and main-based PR396. Paper remains open at authorized public-source scope; code and runs remain partial.",
       "evidence": "auditor/evidence/293-ivmat-365-response-20261231.json",
       "delivery_id": "6680cb5a-04eb-11f2-9c30-0ee6ae5f00ec"
+    },
+    {
+      "event_id": "b1098838-04eb-11f2-8d0b-88c95cd4ef28",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 368,
+      "comment_id": 8247608903,
+      "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+      "processed_at": "2026-12-31T07:40:58.437Z",
+      "stage": 294,
+      "own_publication": false,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+        "base_sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
+        "state": "open",
+        "comments": 4,
+        "comment_ids": [
+          8222473373,
+          8232375980,
+          8232521614,
+          8247608903
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "latest_item_at": "2026-12-31T07:27:52Z"
+      },
+      "outcome": "Processed the dated GLP response, inspected public source, identified the text-reader defect in termOfText and published PR398. Original Finding 1 remains attributed and the guard/runtime review remains open.",
+      "evidence": "auditor/evidence/294-glp-368-response-20261231.json",
+      "delivery_id": "b1098838-04eb-11f2-8d0b-88c95cd4ef28"
+    },
+    {
+      "event_id": "3b753250-04ed-11f2-9d2d-19b3e7938b26",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 398,
+      "comment_id": null,
+      "head_sha": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+      "processed_at": "2026-12-31T07:40:58.437Z",
+      "stage": 294,
+      "own_publication": true,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+        "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+        "state": "open",
+        "comments": 0,
+        "reviews": 0,
+        "review_threads": 0,
+        "comment_ids": [],
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_item_at": "2026-12-31T07:38:54Z"
+      },
+      "outcome": "Reconciled self-generated PR398 opening event at recorded publication head. No reply or additional publication action.",
+      "evidence": "auditor/evidence/294-glp-368-response-20261231.json",
+      "delivery_id": "3b753250-04ed-11f2-9d2d-19b3e7938b26"
     }
   ],
   "source_observed_after_event": {
@@ -47622,11 +47726,12 @@
       "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
       "base_sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
       "state": "open",
-      "comments": 3,
+      "comments": 4,
       "comment_ids": [
         8222473373,
         8232375980,
-        8232521614
+        8232521614,
+        8247608903
       ],
       "comment_versions": [
         {
@@ -47640,6 +47745,10 @@
         {
           "id": 8232521614,
           "updated_at": "2026-12-30T19:52:11Z"
+        },
+        {
+          "id": 8247608903,
+          "updated_at": "2026-12-31T07:27:52Z"
         }
       ],
       "reviews": 0,
@@ -47647,9 +47756,9 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T19:52:11Z",
-      "latest_item_at": "2026-12-30T19:52:11Z",
-      "observed_at": "2026-12-30T19:54:00Z"
+      "latest_comment_updated_at": "2026-12-31T07:27:52Z",
+      "latest_item_at": "2026-12-31T07:27:52Z",
+      "observed_at": "2026-12-31T07:40:58.437Z"
     },
     "369": {
       "head_sha": "745b86b985c984b482de216e1b8639f04dff1c0f",
@@ -48097,21 +48206,36 @@
       "inline_versions": [],
       "latest_item_at": "2026-12-31T07:34:08.030Z",
       "observed_at": "2026-12-31T07:34:08.030Z"
+    },
+    "398": {
+      "head_sha": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+      "base_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_threads": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "latest_item_at": "2026-12-31T07:38:54Z",
+      "observed_at": "2026-12-31T07:40:58.437Z"
     }
   },
   "publication_head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
-  "latest_publication_pr": 396,
-  "latest_publication_head": "e95eeae48b38406df5b05eb3200b3a8f1c02e495",
-  "evidence_latest": "auditor/evidence/293-ivmat-365-response-20261231.json",
-  "next_work": "Review updated PR396. Then execute pinned public GLP checks on a Dart-capable host and obtain a permitted public IVMAT/formal correspondence package if published.",
+  "latest_publication_pr": 398,
+  "latest_publication_head": "25849347474d87b10f320d0a92afb1ff9baf17d1",
+  "evidence_latest": "auditor/evidence/294-glp-368-response-20261231.json",
+  "next_work": "Review PR398. Correct termOfText to require one ground term through end of input, add focused tests, refresh generated platforms and rerun the focused failures and full public suite on a Dart-capable host.",
   "last_run_release": {
-    "event_id": "6680cb5a-04eb-11f2-9c30-0ee6ae5f00ec",
-    "released_at": "2026-12-31T07:34:58.650Z",
-    "stage": 293,
-    "outcome": "Reconciled the triggering PR365 comment ledger entry after verification. Stage293 publication and both self-generated PR396 synchronize events remain recorded."
+    "event_id": "3b753250-04ed-11f2-9d2d-19b3e7938b26",
+    "released_at": "2026-12-31T07:40:58.437Z",
+    "stage": 294,
+    "outcome": "Processed PR368 response 8247608903, published PR398 with the new text-reader defect, reconciled self-generated PR398 opening event, and released the lease."
   },
-  "latest_stage": 293,
-  "pending_publication_pr": 396,
-  "pending_publication_head": "e95eeae48b38406df5b05eb3200b3a8f1c02e495",
+  "latest_stage": 294,
+  "pending_publication_pr": 398,
+  "pending_publication_head": "25849347474d87b10f320d0a92afb1ff9baf17d1",
   "pending_publication_status": "open_pending_review"
 }
