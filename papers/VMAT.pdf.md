@@ -208,3 +208,28 @@ No existing finding is independently closed by this response. The next action is
 **Code and runs verdict: partial.** Public source corrections are inspectable. The reported runs and Lean log remain attributed. No existing finding is independently closed by this response.
 
 [Review](.review-files/2026-12-31-ivmat-365-response-8247452860/review.md) · [response 8247452860](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8247452860)
+
+
+## IVMAT PR365 follow-up · project response 8247568603 · 31 December 2026
+
+**Response preserved.** The new dated response independently analyzes the edited run evidence and qualifies coverage across two judgment policies. It reports 27 random and village/scene runs covering 54 of 57 numbered Digital Children acts, five rare-act runs supplying commit entries for acts 27, 47 and 53, 1,336 distinct archived rule/index pairs matched to rule names, 6,179 implications and 58,533 steps over 32 runs. It reports a 104-row sweep with 94 zero and 10 nonzero exits, 10,495 passed and 394 failed suite cases, and categorized failures. These are attributed analyses of submitted outputs. The response states that GLP, Dart, app, mutation, scene, step and full-suite commands were not executed in this environment.
+
+**Independent public-source inspection.** At public GLP application commit `e2b710fc523fa69eb6940651193234cd5132e4cb`, `steps.sh` blob `7ef016ffab62fc6bb170f3ce4b05b141155a4c06` contains a `children_acts` policy that changes `judges_end` from no to yes and exports `JUDGES=1` before invoking `cvgi_steps.py`. Public `gcsas.py` blob `464da159719b9e79927ad5a328b494827aed11bd` contains the 103-contract generation/check procedure, and public `syntax.py` blob `d2b814a7736d31c189e934c15785cf642f34ed43` contains the syntax diagnostics. These observations support the response's scope qualification and tooling description. They do not rerun the analysis or validate each archive row. No executable check ran in this audit.
+
+### Finding disposition
+
+- **Propose binding equivalence remains open at public correspondence scope.** The paper and Lean corrections remain attributed.
+- **Fair merge and message service remain open for implementation verification.** The public source encodes the reported scenarios, while runtime fairness remains unexecuted.
+- **Finite delivery state and cold-call sender remain open at correspondence scope.** Public sender and receiver changes are visible, while the paper/Lean bridge remains attributed.
+- **Late “no” remains partial.** Request-numbered refusal paths and the late-no test are present, while the reported pass remains project evidence.
+- **PR356 destination correction is recorded as a project correction.** Independent paper closure is unchanged.
+- **Phrase-ordering objection is withdrawn at attributed analysis/source-generation scope.** The response reports generation, `gcsas.py` and `syntax.py` analysis with no common-instance fault. The full syntax run's four diagnostics are attributed. Because no audit execution ran, executable reproduction remains pending.
+- **Shortening edits are recorded as project changes without a separate correctness claim.**
+
+**Paper verdict: open at authorized public-source scope.** The exact IVMAT manuscript and formal correspondence remain unavailable in the authorized public GLP source boundary.
+
+**Code and runs verdict: partial.** Public source supports the described policy and tooling structure. Counts, diagnostics and archive arithmetic remain attributed analyses. No existing finding is independently closed by this response.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8247568603/review.md) · [response 8247568603](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8247568603)
+
+Next action is to execute the pinned public GLP checks on a Dart-capable host, retain logs, and obtain a permitted public IVMAT/formal correspondence package if published.
