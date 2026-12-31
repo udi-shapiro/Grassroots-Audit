@@ -4,15 +4,30 @@
   "title": "Preserve CSSN and Childhood response",
   "summary": "Processed PR375 comment 8251954421. Preserved the dated project response for Childhood Finding #5/#353 and CSSN T25 in the affected reports. Public GLP source and external browser workflows were inspected, while private paper/contract/Lean claims and command outputs remain unverified.",
   "evidence": "auditor/evidence/304-cssn-375-response-20261231.json",
-  "publication_pr": null,
+  "publication_pr": 407,
   "next_work": [
-    "Open a main-based publication PR from the current main head",
-    "Keep #353 and linked CSSN implementation findings open until public reproducible artifacts or authorized verification are available",
-    "Regenerate status table after publication if report answer counts change"
+    "Obtain an eligible independent review for PR407, then retry expected-head merge",
+    "Keep Childhood #353 and linked CSSN implementation findings open where private paper, contract, Lean, or command evidence remains unverified",
+    "Retain prior PR406 and PR402 review blockers in the queue"
   ],
   "checks": {
     "source_inspection": "public GLP commits 24306d5e6 and 8ce82c15 inspected",
     "observed_workflows": "52949489006 and 52949489035 completed successfully",
     "local_execution": "not run"
+  },
+  "publication_head": "6836587c461a0c358f350038c12387d3de76307f",
+  "publication": {
+    "pr": 407,
+    "branch": "gpt-auditor/publication-cssn-375-20261231",
+    "head_sha": "6836587c461a0c358f350038c12387d3de76307f",
+    "status": "open pending eligible independent review"
+  },
+  "status_table": {
+    "script": "bin/status.py",
+    "regenerated_at": "2026-12-31T11:02:00Z",
+    "reports": 43,
+    "findings": 116,
+    "unanswered": 10,
+    "result": "counts unchanged by project-response sections"
   }
 }
