@@ -1,0 +1,231 @@
+{
+  "stage": 302,
+  "date": "2026-12-31",
+  "events": [
+    "60ad5fc2-04fa-11f2-8280-5a3d3fdf50c6",
+    "0670d966-04fb-11f2-8cbf-2d22c12b6887",
+    "36261234-04fb-11f2-91fb-ef3ed9cb539e"
+  ],
+  "pins": {
+    "glp": "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+    "digital_revision": "17149bb1ce83cd8e5172899d98562283efc147b6",
+    "papers": "505bfead37f0d6de938f2645a2a87abf369ec7d7",
+    "calculus_pdf": "4df62aa31fa0627d1e397e3e7ddc4b18a76d9792",
+    "persons_commit": "380b931c4a95e585f248d8bd2375f2878524a365",
+    "persons_py": "42a11a2bb7b7c827c2de6ce2ecc61f2d2ebbba4c",
+    "persons_txt": "87d61ce8d3f6f4ffea147924347ed645297c0b8d",
+    "base": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+    "main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86"
+  },
+  "prs": [
+    {
+      "number": 403,
+      "head": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+      "state": "closed",
+      "base": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "merge": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "reviews": 0,
+      "threads": 0,
+      "comments": []
+    },
+    {
+      "number": 402,
+      "head": "76511edec6398f35ea505fd43257de93bc2d63a7",
+      "state": "open",
+      "base": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "merge": null,
+      "reviews": 0,
+      "threads": 0,
+      "comments": []
+    },
+    {
+      "number": 363,
+      "head": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "state": "open",
+      "base": "161cbf399f8322df626cb669503b769739f9ab47",
+      "merge": null,
+      "reviews": 0,
+      "threads": 0,
+      "comments": [
+        {
+          "id": 8221518244,
+          "updated_at": "2026-12-30T12:54:25Z"
+        },
+        {
+          "id": 8221555094,
+          "updated_at": "2026-12-30T12:55:44Z"
+        },
+        {
+          "id": 8221871557,
+          "updated_at": "2026-12-30T13:07:40Z"
+        },
+        {
+          "id": 8223005589,
+          "updated_at": "2026-12-30T14:00:17Z"
+        },
+        {
+          "id": 8223381715,
+          "updated_at": "2026-12-30T14:05:22Z"
+        },
+        {
+          "id": 8223421343,
+          "updated_at": "2026-12-30T14:06:49Z"
+        },
+        {
+          "id": 8223592131,
+          "updated_at": "2026-12-30T14:13:07Z"
+        },
+        {
+          "id": 8223954909,
+          "updated_at": "2026-12-30T14:25:58Z"
+        },
+        {
+          "id": 8224004817,
+          "updated_at": "2026-12-30T14:27:45Z"
+        },
+        {
+          "id": 8224050052,
+          "updated_at": "2026-12-30T14:29:22Z"
+        },
+        {
+          "id": 8224450107,
+          "updated_at": "2026-12-30T14:43:41Z"
+        },
+        {
+          "id": 8224541726,
+          "updated_at": "2026-12-30T14:46:46Z"
+        },
+        {
+          "id": 8224855071,
+          "updated_at": "2026-12-30T14:59:44Z"
+        },
+        {
+          "id": 8225421102,
+          "updated_at": "2026-12-30T15:17:52Z"
+        },
+        {
+          "id": 8225697882,
+          "updated_at": "2026-12-30T15:27:47Z"
+        },
+        {
+          "id": 8225797782,
+          "updated_at": "2026-12-30T15:31:27Z"
+        },
+        {
+          "id": 8227503750,
+          "updated_at": "2026-12-30T16:33:17Z"
+        },
+        {
+          "id": 8227642964,
+          "updated_at": "2026-12-30T16:38:15Z"
+        },
+        {
+          "id": 8227911815,
+          "updated_at": "2026-12-30T16:48:00Z"
+        },
+        {
+          "id": 8249348140,
+          "updated_at": "2026-12-31T08:54:50Z"
+        },
+        {
+          "id": 8249795848,
+          "updated_at": "2026-12-31T09:13:52Z"
+        }
+      ]
+    }
+  ],
+  "outcome": "Merged independently reviewed #403 at 91a8bba78d521c0f3d267f3cf3a7c6d159392e86. Reproduced local-only Agora withdrawals in four cases and Directory #16 stale handoff in both modes. Organisation controls passed. Contradictory Friendship passed syntax. Public PDF retains the pair. #402 adds replay and corrects Stage 300's root lookup for calculus/tools/persons.py and persons.txt.",
+  "next_work": "Review #402 at 76511edec6398f35ea505fd43257de93bc2d63a7 and #401. Retest Agora keeper withdrawal and cleanup, Directory direct use before handoff and contradictory bodies after revision. Keep 10 and 15 pending. All six core answers present. Continue application and recorded core queues.",
+  "evidence": "auditor/evidence/302-calculus-403-20261231.json",
+  "setup": "Copy calculus/tools and NAMES.txt under each sphere using the listed files. Copy each selected logic-pragmas.txt to sphere/gr/<folder>.txt. Copy the three probes from #403 papers/.review-files/2026-12-31-calculus-363-volitions. Audit status regenerated with all 43 published report paths, then with prospective #402 text over merged #403. Both equal the published blob.",
+  "inputs": {
+    "abstract/Agora/logic-pragmas.txt": "899283b3f7b1fad3755cba7732542eb8254ef36c",
+    "abstract/Organisation/logic-pragmas.txt": "f95a393dc6efbf42ab4e1811366542f3fed4a1e6",
+    "digital/Digital-Agora/logic-pragmas.txt": "4e2cebee5e13a8830b121b5b74d0f3e12c9ddb47",
+    "digital/Digital-Organisation/logic-pragmas.txt": "02fa5b352431e2266cfa632c51ffa6b7b26ab9a7",
+    "digital/Directory/logic-pragmas.txt": "06303d5a48a3efef7bb02b045ebe6d5f59bdbd2d",
+    "tools/gcsas.py": "464da159719b9e79927ad5a328b494827aed11bd",
+    "NAMES.txt": "4a2d35c2f433053a996a3bc2582b52bff54873a8",
+    "abstract/Bonds/logic-pragmas.txt": "67ee4c92f346fa0222978faef6a6e01ee7169830",
+    "abstract/Guardians/logic-pragmas.txt": "021b02f2a5f18630da3022b83bcba46a4ada4d7c",
+    "digital/Digital-Bonds/logic-pragmas.txt": "a9a82023a4c51d9be6153b581939008663c1735a",
+    "digital/Digital-Guardians/logic-pragmas.txt": "05105e99e55b74639ceb61b683a0c97916eca26c",
+    "digital/Rendezvous/logic-pragmas.txt": "71f2569aaf248a7f1cf08a56baa1e8e7d67b2520",
+    "tools/names.py": "e393bd6a576b0a37b04e7004d250e04330882e4f",
+    "tools/nameslines.py": "9ed426f219ea397e2b7212a5fcb72b4cd6e96b8a",
+    "abstract/Coins/logic-pragmas.txt": "dd50b4180d883ebb2b61aad902ad5b95354a9ba0",
+    "abstract/Time/logic-pragmas.txt": "7867fc7411740ffdfc7a2c3cee19b702cc5cb3bc",
+    "abstract/Ward/logic-pragmas.txt": "5ca5a03f20c31a492bc631b160a52740b455c928",
+    "abstract/Friendship/logic-pragmas.txt": "4a0ecea9d9ad7dc341e180f11402e066d732bcc2",
+    "digital/Digital-Coins/logic-pragmas.txt": "bba37a774d399333aede367e2a2864b40fd399f1",
+    "digital/Digital-Time/logic-pragmas.txt": "8481649f9f09ba11c850076493500a4f4bf77621",
+    "digital/Digital-Ward/logic-pragmas.txt": "cd74d20dd7fbf150a0b3c730c1f49553f6cab56a",
+    "digital/Digital-Friendship/logic-pragmas.txt": "89cb85638f1fed02ba584ffafa9008b1a6073c4c",
+    "digital/Services/logic-pragmas.txt": "58eefeb8e9722227c22a0821d6a5f88d50f3e707",
+    "abstract/Identity/logic-pragmas.txt": "949e7221fc0388bbcf942114c8a37c2614eff995",
+    "digital/Digital-Identity/logic-pragmas.txt": "6c90a6c551397689b1fb349986824672dac3ed66",
+    "abstract/Acquaintance/logic-pragmas.txt": "2a0a8f1857a6f21721be930269457cdb93c36f9d",
+    "digital/Digital-Acquaintance/logic-pragmas.txt": "b49f99adb7279df0a174d32f0f6bb6874d295fe4",
+    "tools/redundant.py": "dd35de77afb436c83804db2734b0fbd8da0e60c5",
+    "abstract/Notes/logic-pragmas.txt": "e5e7a32c9ed1d51b7768fba63cf472f4448314b4",
+    "digital/Digital-Notes/logic-pragmas.txt": "6bd5de5c8e7e28b4015f99894ebe189722068e92",
+    "tools/toglp.py": "60e53218de995f308ec579bf9bf2b8eb2c891c91",
+    "tools/syntax.py": "d2b814a7736d31c189e934c15785cf642f34ed43",
+    "agora.py": "71ffd9ad5c20e1c153ae29c881122acaf6619348",
+    "control.py": "79a8b1452365aed0946543845b0eb50fdaa34a4b",
+    "impossible.py": "44255bcfe5c8e1df514712454eceee252d6f824e"
+  },
+  "runs": [
+    {
+      "cmd": "python3 -I abstract/tools/gcsas.py",
+      "exit": 0,
+      "stdout": "Identity   commute yes; return yes; recover same\nAcquaintance commute yes; return yes; recover same\nNotes      commute yes; return yes; recover same\nCoins      commute yes; return yes; recover same\nTime       commute yes; return yes; recover equivalent\nBonds      commute yes; return yes; recover same\nAgora      commute yes; return yes; recover same\nFriendship commute yes; return equivalent; recover same\nWard       commute yes; return equivalent; recover equivalent\nGuardians  commute yes; return equivalent; recover equivalent\nOrganisation commute yes; return equivalent; recover equivalent\nnames: 0 names of two kinds neither of which is under the other\n11 contracts, 0 with a fault\n"
+    },
+    {
+      "cmd": "python3 -I digital/tools/gcsas.py",
+      "exit": 0,
+      "stdout": "Digital Identity commute yes; return yes; recover same\nDigital Acquaintance commute yes; return yes; recover same\nDigital Notes commute yes; return yes; recover same\nDigital Coins commute yes; return yes; recover same\nDigital Time commute yes; return yes; recover equivalent\nDigital Bonds commute yes; return yes; recover same\nDigital Agora commute yes; return yes; recover same\nDigital Friendship commute yes; return equivalent; recover same\nDigital Ward commute yes; return equivalent; recover equivalent\nDigital Guardians commute yes; return equivalent; recover equivalent\nDigital Organisation commute yes; return equivalent; recover equivalent\nServices   commute yes; return equivalent; recover same\nRendezvous commute yes; return equivalent; recover equivalent\nDirectory  commute yes; return equivalent; recover equivalent\nnames: 0 names of two kinds neither of which is under the other\n14 contracts, 0 with a fault\n"
+    },
+    {
+      "cmd": "python3 -I control.py abstract/sasx digital/sasx",
+      "exit": 0,
+      "stdout": "Organisation.txt target, vote cleanup, immediate and post-Leave replay controls passed\nDigital-Organisation.txt target, vote cleanup, immediate and post-Leave replay controls passed\nshown reservation and local expiry controls pass, already accepted and spent links still delivered\nunshown reservation and local expiry controls pass, already accepted and spent links still delivered\nAgora.txt Withdraw own nonkeeper deletes local copy while keeper still shows post\nAgora.txt Withdraw own wanted nonkeeper deletes local copy while keeper still shows post\nDigital-Agora.txt Withdraw own nonkeeper deletes local copy while keeper still shows post\nDigital-Agora.txt Withdraw own wanted nonkeeper deletes local copy while keeper still shows post\n"
+    },
+    {
+      "cmd": "python3 -I agora.py abstract/sasx digital/sasx",
+      "exit": 0,
+      "stdout": "Agora Offer own extra premises in general rule []\nAgora Want own extra premises in general rule []\nAgora Withdraw own extra premises in general rule ['market_member(Alice,Mart,Alice)', 'posted_item(Alice,Item,Mart)']\nAgora Withdraw own wanted extra premises in general rule ['market_member(Alice,Mart,Alice)', 'posted_item(Alice,Wish,Mart)']\nDigital-Agora Offer own extra premises in general rule []\nDigital-Agora Want own extra premises in general rule []\nDigital-Agora Withdraw own extra premises in general rule ['market_member(Alice,Mart,Alice)', 'posted_item(Alice,Item,Mart)']\nDigital-Agora Withdraw own wanted extra premises in general rule ['market_member(Alice,Mart,Alice)', 'posted_item(Alice,Wish,Mart)']\n"
+    },
+    {
+      "cmd": "python3 -I impossible.py abstract",
+      "exit": 0,
+      "stdout": "Identity   commute yes; return yes; recover same\nAcquaintance commute yes; return yes; recover same\nFriendship commute yes; return equivalent; recover same\nnames: 0 names of two kinds neither of which is under the other\n3 contracts, 0 with a fault\nFriendship syntactically grassroots\n1 contracts, 0 not syntactically grassroots\nReproduced: impossible body passes both checks\n"
+    },
+    {
+      "cmd": "python3 audit/bin/status.py",
+      "exit": 0,
+      "stdout": "43 reports, 116 findings, 10 unanswered\n"
+    },
+    {
+      "cmd": "git hash-object audit/sections/status-table.tex",
+      "exit": 0,
+      "stdout": "ec2cfab868e68f029d6c5d05d928b88d7cd22b31\n"
+    },
+    {
+      "cmd": "git hash-object Calculus.pdf",
+      "exit": 0,
+      "stdout": "4df62aa31fa0627d1e397e3e7ddc4b18a76d9792\n"
+    },
+    {
+      "cmd": "pdftotext -layout Calculus.pdf calculus.txt",
+      "exit": 0,
+      "stdout": ""
+    }
+  ],
+  "inspection": "All 25 selected logic inputs match digital-revision. PDF text line 475 defines volition as participants and head. Directory tests assume an independent valid link copy, Agora uses distinct keeper and poster. No Dart, Lean, private manuscript, whole-catalogue or compiler run here. Further comparisons in #403 and #363 comment 8249795848 belong to the specialist.",
+  "links": [
+    "https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8249795848",
+    "https://github.com/udi-shapiro/Grassroots-Audit/pull/403",
+    "https://github.com/udi-shapiro/Grassroots-Audit/pull/402"
+  ]
+}

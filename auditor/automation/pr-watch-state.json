@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T09:17:17.149Z",
-  "active_run": {
-    "run_id": "audit-403-60ad5fc2-04fa-11f2-8280-5a3d3fdf50c6",
-    "event_id": "60ad5fc2-04fa-11f2-8280-5a3d3fdf50c6",
-    "pr_number": 403,
-    "head_sha": "438bdba428e44a0b0820e0439a01e4c4209273bd",
-    "started_at": "2026-12-31T09:17:17.149Z",
-    "lease_expires_at": "2026-12-31T09:32:17.149Z"
-  },
+  "updated_at": "2026-12-31T09:20:25.080Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -44,8 +37,8 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 393,
-  "publication_merge_sha": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
+  "publication_pr": 403,
+  "publication_merge_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
     {
@@ -8940,14 +8933,14 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-31T09:05:00Z",
+      "updated_at": "2026-12-31T09:13:52Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 20,
+        "comments": 21,
         "comment_ids": [
           8221518244,
           8221555094,
@@ -8968,7 +8961,8 @@
           8227503750,
           8227642964,
           8227911815,
-          8249348140
+          8249348140,
+          8249795848
         ],
         "comment_versions": [
           {
@@ -9050,18 +9044,22 @@
           {
             "id": 8249348140,
             "updated_at": "2026-12-31T08:54:50Z"
+          },
+          {
+            "id": 8249795848,
+            "updated_at": "2026-12-31T09:13:52Z"
           }
         ],
         "reviews": 0,
-        "review_threads": 0,
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-31T08:54:50Z",
-        "latest_item_at": "2026-12-31T08:54:50Z",
-        "observed_at": "2026-12-31T09:05:00Z"
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T09:13:52Z",
+        "latest_comment_updated_at": "2026-12-31T09:13:52Z",
+        "observed_at": "2026-12-31T09:20:25.080Z"
       },
-      "comment_cursor": 8249348140,
+      "comment_cursor": 8249795848,
       "review_cursor": null,
       "delivery_ids": [
         "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
@@ -9131,14 +9129,25 @@
           "audit_cases_374": "fd15b41a9949b07f56c2a60a20100e2b85c21259",
           "audit_types_376": "85773982f536ea5e8214ad9fab27f76bdcccdc9e",
           "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
+        },
+        "stage302": {
+          "glp": "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+          "digital_revision": "17149bb1ce83cd8e5172899d98562283efc147b6",
+          "papers": "505bfead37f0d6de938f2645a2a87abf369ec7d7",
+          "calculus_pdf": "4df62aa31fa0627d1e397e3e7ddc4b18a76d9792",
+          "persons_commit": "380b931c4a95e585f248d8bd2375f2878524a365",
+          "persons_py": "42a11a2bb7b7c827c2de6ce2ecc61f2d2ebbba4c",
+          "persons_txt": "87d61ce8d3f6f4ffea147924347ed645297c0b8d",
+          "base": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+          "main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86"
         }
       },
-      "notes": "New Calculus response preserved. Public source-text intent partly corroborated. No independent closure.",
+      "notes": "New Calculus response preserved. Public source-text intent partly corroborated. No independent closure. Stage 302. Specialist comment 8249795848 covered by merged #403.",
       "evidence": "auditor/evidence/300-calculus-363-response-20261231.json",
       "specialist_comment_ids": [
         8227911815
       ],
-      "latest_evidence": "auditor/evidence/300-calculus-363-response-20261231.json",
+      "latest_evidence": "auditor/evidence/302-calculus-403-20261231.json",
       "publication_pr": 402,
       "publication_head": "45afa43e254c1e07b088f776281a1952a4fbf96d"
     },
@@ -11009,15 +11018,15 @@
     },
     {
       "number": 402,
-      "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+      "head_sha": "76511edec6398f35ea505fd43257de93bc2d63a7",
       "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
       "state": "open",
-      "updated_at": "2026-12-31T09:12:00Z",
+      "updated_at": "2026-12-31T09:18:59Z",
       "merged_at": null,
       "comment_cursor": null,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+        "head_sha": "76511edec6398f35ea505fd43257de93bc2d63a7",
         "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
         "state": "open",
         "comments": 0,
@@ -11026,18 +11035,83 @@
         "reviews": 0,
         "review_ids": [],
         "review_versions": [],
-        "review_threads": 0,
         "inline_versions": [],
-        "observed_at": "2026-12-31T09:12:00Z",
-        "latest_item_at": "2026-12-31T09:12:00Z"
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T09:18:59Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2026-12-31T09:20:25.080Z"
       },
       "delivery_ids": [
-        "3adc0048-04f8-11f2-9750-2a054c1a1c77"
+        "3adc0048-04f8-11f2-9750-2a054c1a1c77",
+        "36261234-04fb-11f2-91fb-ef3ed9cb539e"
       ],
       "own_publication": true,
       "own_merge": false,
-      "notes": "Self-generated publication event reconciled. Await eligible review.",
-      "evidence": "auditor/evidence/300-calculus-363-response-20261231.json"
+      "notes": "Self-generated publication event reconciled. Await eligible review. Stage 302. Replay publication awaits review.",
+      "evidence": "auditor/evidence/300-calculus-363-response-20261231.json",
+      "merge_commit_sha": null,
+      "latest_evidence": "auditor/evidence/302-calculus-403-20261231.json",
+      "source_pins": {
+        "stage302": {
+          "glp": "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+          "digital_revision": "17149bb1ce83cd8e5172899d98562283efc147b6",
+          "papers": "505bfead37f0d6de938f2645a2a87abf369ec7d7",
+          "calculus_pdf": "4df62aa31fa0627d1e397e3e7ddc4b18a76d9792",
+          "persons_commit": "380b931c4a95e585f248d8bd2375f2878524a365",
+          "persons_py": "42a11a2bb7b7c827c2de6ce2ecc61f2d2ebbba4c",
+          "persons_txt": "87d61ce8d3f6f4ffea147924347ed645297c0b8d",
+          "base": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+          "main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86"
+        }
+      }
+    },
+    {
+      "number": 403,
+      "head_sha": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+      "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "state": "closed",
+      "merged_at": "2026-12-31T09:17:38Z",
+      "merge_commit_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "updated_at": "2026-12-31T09:17:39Z",
+      "discussion_version": {
+        "head_sha": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+        "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T09:17:39Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2026-12-31T09:20:25.080Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "60ad5fc2-04fa-11f2-8280-5a3d3fdf50c6",
+        "0670d966-04fb-11f2-8cbf-2d22c12b6887"
+      ],
+      "latest_evidence": "auditor/evidence/302-calculus-403-20261231.json",
+      "own_merge": true,
+      "own_publication": false,
+      "notes": " Stage 302. Merged independently reviewed #403 at 91a8bba78d521c0f3d267f3cf3a7c6d159392e86. Reproduced local-only Agora withdrawals in four cases and Directory #16 stale handoff in both modes. Organisation controls passed. Contradictory Friendship passed syntax. Public PDF retains the pair. #402 adds replay and corrects Stage 300's root lookup for calculus/tools/persons.py and persons.txt.",
+      "source_pins": {
+        "stage302": {
+          "glp": "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+          "digital_revision": "17149bb1ce83cd8e5172899d98562283efc147b6",
+          "papers": "505bfead37f0d6de938f2645a2a87abf369ec7d7",
+          "calculus_pdf": "4df62aa31fa0627d1e397e3e7ddc4b18a76d9792",
+          "persons_commit": "380b931c4a95e585f248d8bd2375f2878524a365",
+          "persons_py": "42a11a2bb7b7c827c2de6ce2ecc61f2d2ebbba4c",
+          "persons_txt": "87d61ce8d3f6f4ffea147924347ed645297c0b8d",
+          "base": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+          "main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86"
+        }
+      }
     }
   ],
   "source_observed_after_tests": {
@@ -47320,6 +47394,99 @@
       },
       "outcome": "Skipped because comment 8249367712 was already recorded at the same merged PR399 head and discussion version. No new audit action or reply.",
       "evidence": "auditor/evidence/301-cssn-399-response-20261231.json"
+    },
+    {
+      "event_id": "60ad5fc2-04fa-11f2-8280-5a3d3fdf50c6",
+      "event_type": "pull_request",
+      "action": "opened",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 403,
+      "head_sha": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+      "stage": 302,
+      "processed_at": "2026-12-31T09:20:25.080Z",
+      "own_merge": false,
+      "own_publication": false,
+      "discussion_version": {
+        "head_sha": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+        "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T09:17:39Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2026-12-31T09:20:25.080Z"
+      },
+      "evidence": "auditor/evidence/302-calculus-403-20261231.json",
+      "outcome": "Merged independently reviewed #403 at 91a8bba78d521c0f3d267f3cf3a7c6d159392e86. Reproduced local-only Agora withdrawals in four cases and Directory #16 stale handoff in both modes. Organisation controls passed. Contradictory Friendship passed syntax. Public PDF retains the pair. #402 adds replay and corrects Stage 300's root lookup for calculus/tools/persons.py and persons.txt."
+    },
+    {
+      "event_id": "0670d966-04fb-11f2-8cbf-2d22c12b6887",
+      "event_type": "pull_request",
+      "action": "closed",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 403,
+      "head_sha": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+      "stage": 302,
+      "processed_at": "2026-12-31T09:20:25.080Z",
+      "own_merge": true,
+      "own_publication": false,
+      "discussion_version": {
+        "head_sha": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+        "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+        "state": "closed",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T09:17:39Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2026-12-31T09:20:25.080Z"
+      },
+      "evidence": "auditor/evidence/302-calculus-403-20261231.json",
+      "outcome": "Expected-head merge confirmed, no follow-up reply."
+    },
+    {
+      "event_id": "36261234-04fb-11f2-91fb-ef3ed9cb539e",
+      "event_type": "pull_request",
+      "action": "synchronize",
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "pull_request_number": 402,
+      "head_sha": "76511edec6398f35ea505fd43257de93bc2d63a7",
+      "stage": 302,
+      "processed_at": "2026-12-31T09:20:25.080Z",
+      "own_merge": false,
+      "own_publication": true,
+      "discussion_version": {
+        "head_sha": "76511edec6398f35ea505fd43257de93bc2d63a7",
+        "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2026-12-31T09:18:59Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2026-12-31T09:20:25.080Z"
+      },
+      "evidence": "auditor/evidence/302-calculus-403-20261231.json",
+      "outcome": "Replay update already recorded."
     }
   ],
   "source_observed_after_event": {
@@ -48862,7 +49029,7 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 20,
+      "comments": 21,
       "comment_ids": [
         8221518244,
         8221555094,
@@ -48883,7 +49050,8 @@
         8227503750,
         8227642964,
         8227911815,
-        8249348140
+        8249348140,
+        8249795848
       ],
       "comment_versions": [
         {
@@ -48965,16 +49133,20 @@
         {
           "id": 8249348140,
           "updated_at": "2026-12-31T08:54:50Z"
+        },
+        {
+          "id": 8249795848,
+          "updated_at": "2026-12-31T09:13:52Z"
         }
       ],
       "reviews": 0,
-      "review_threads": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-31T08:54:50Z",
-      "latest_item_at": "2026-12-31T08:54:50Z",
-      "observed_at": "2026-12-31T09:05:00Z"
+      "review_threads": 0,
+      "latest_item_at": "2026-12-31T09:13:52Z",
+      "latest_comment_updated_at": "2026-12-31T09:13:52Z",
+      "observed_at": "2026-12-31T09:20:25.080Z"
     },
     "364": {
       "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
@@ -49761,7 +49933,7 @@
       "latest_item_at": "2026-12-31T09:28:00Z"
     },
     "402": {
-      "head_sha": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+      "head_sha": "76511edec6398f35ea505fd43257de93bc2d63a7",
       "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
       "state": "open",
       "comments": 0,
@@ -49770,25 +49942,42 @@
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
-      "review_threads": 0,
       "inline_versions": [],
-      "observed_at": "2026-12-31T09:12:00Z",
-      "latest_item_at": "2026-12-31T09:12:00Z"
+      "review_threads": 0,
+      "latest_item_at": "2026-12-31T09:18:59Z",
+      "latest_comment_updated_at": null,
+      "observed_at": "2026-12-31T09:20:25.080Z"
+    },
+    "403": {
+      "head_sha": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+      "base_sha": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+      "state": "closed",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_item_at": "2026-12-31T09:17:39Z",
+      "latest_comment_updated_at": null,
+      "observed_at": "2026-12-31T09:20:25.080Z"
     }
   },
-  "publication_head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
-  "latest_publication_pr": 401,
-  "latest_publication_head": "21f8f653d2baa6e16bef46254f4d939418010d1a",
-  "evidence_latest": "auditor/evidence/301-cssn-399-response-20261231.json",
-  "next_work": "Review PR401 at head 21f8f653d2baa6e16bef46254f4d939418010d1a and PR402 at head 45afa43e254c1e07b088f776281a1952a4fbf96d. Merge only after eligible review. Keep paper acceptance, execution boundaries, formalisation gaps and app scope explicit.",
+  "publication_head": "438bdba428e44a0b0820e0439a01e4c4209273bd",
+  "latest_publication_pr": 402,
+  "latest_publication_head": "76511edec6398f35ea505fd43257de93bc2d63a7",
+  "evidence_latest": "auditor/evidence/302-calculus-403-20261231.json",
+  "next_work": "Review #402 at 76511edec6398f35ea505fd43257de93bc2d63a7 and #401. Retest Agora keeper withdrawal and cleanup, Directory direct use before handoff and contradictory bodies after revision. Keep 10 and 15 pending. All six core answers present. Continue application and recorded core queues.",
   "last_run_release": {
-    "event_id": "b86df56c-04f7-11f2-95fc-59c7d39ab4b2",
-    "released_at": "2026-12-31T09:37:00Z",
-    "stage": 301,
-    "outcome": "Reconciled duplicate PR399 comment event and released the lease."
+    "event_id": "36261234-04fb-11f2-91fb-ef3ed9cb539e",
+    "released_at": "2026-12-31T09:20:25.080Z",
+    "stage": 302,
+    "outcome": "Merged independently reviewed #403 at 91a8bba78d521c0f3d267f3cf3a7c6d159392e86. Reproduced local-only Agora withdrawals in four cases and Directory #16 stale handoff in both modes. Organisation controls passed. Contradictory Friendship passed syntax. Public PDF retains the pair. #402 adds replay and corrects Stage 300's root lookup for calculus/tools/persons.py and persons.txt."
   },
-  "latest_stage": 301,
-  "pending_publication_pr": 401,
-  "pending_publication_head": "21f8f653d2baa6e16bef46254f4d939418010d1a",
+  "latest_stage": 302,
+  "pending_publication_pr": 402,
+  "pending_publication_head": "76511edec6398f35ea505fd43257de93bc2d63a7",
   "pending_publication_status": "open_pending_review"
 }
