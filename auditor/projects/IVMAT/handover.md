@@ -95,3 +95,10 @@ Read [the revised pins](https://github.com/udi-shapiro/Grassroots-Audit/pull/365
 ## Stage 309 · 31 December 2026 UTC
 
 Processed 8253507071 edit, 8254714889, 8255835460 and 8255966996. Later-rival snapshot and failing-recipient promotion checked at public source scope in #396. Replay generated GLP, check Tell and Redundant point, retain Promoted Matching and 199 input pins. [Stage, heads and next checks](../../stages/309-childhood-and-recovery-20261231.json) · [Evidence and logs](../../evidence/309-childhood-and-recovery-20261231.json).
+
+
+## Stage 313 · 31 December 2026 UTC · PR365 comment 8259317943
+
+The project reports IVMAT revision `d4b5239c4f5cfb96553682812f5afe957898d58c` with an each-voter-first rule, a small random test and Python printed-contract scenarios. It also reports an unexamined Veil run where an act was not taken and says the new rules have not yet been proved in Lean. Public GLP merge `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4` was inspected at `agent.glp.txt` blob `6675d419d07a0cc5d965c64d6548569f8ae51b21`, `pragmas.glp.txt` blob `9bcba7ee02304e226787ea9576c84ec2a33931bf` and `app.glp.txt` blob `dc54a0210e0d55903e4358aaf8849cf8d9d66f0f`. The source remains on the prior up_vote/up_propose path, consistent with the answer’s explicit code-old statement. No runtime or formal execution ran. No original finding closed and no duplicate finding opened. PR416 is the independent main-based publication at `bdeedcafd1a87211aa70a5af8591f5793b6c5425`, pending review. [Evidence](../../evidence/313-pr365-ivmat-response-8259317943-20261231.json)
+
+Next action: obtain readable public pins and retained Veil settings/trace, then run focused checks in an eligible environment.
