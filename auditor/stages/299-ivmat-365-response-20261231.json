@@ -1,0 +1,38 @@
+{
+  "stage": 299,
+  "date": "2026-12-31",
+  "project": "IVMAT",
+  "processed_events": [
+    {
+      "event_id": "9e169b28-04ee-11f2-9c3b-ac651cb74c5d",
+      "pr": 365,
+      "action": "created",
+      "comment_id": 8248023838,
+      "head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c"
+    },
+    {
+      "event_id": "3e322804-04f2-11f2-80c0-e778c4e7852b",
+      "pr": 396,
+      "action": "synchronize",
+      "head": "5030ba71dd2149c8ae311b7a2c2c46138c593bee",
+      "outcome": "self-generated publication update reconciled"
+    }
+  ],
+  "source_pins": {
+    "glp_commit": "e2b710fc523fa69eb6940651193234cd5132e4cb",
+    "goal_blob": "134ea4be2f6444273b174810b7a67c556413b83d",
+    "agent_blob": "3d41f4973d65d956653a152b6d674ecfee6d471d",
+    "steps_blob": "7ef016ffab62fc6bb170f3ce4b05b141155a4c06",
+    "fair_test_blob": "ca3292de1fba79567b9047e97cafe8ba382e04e7",
+    "network_test_blob": "020f6ec7fa4923bdd99cf047235e3dc219ef5732",
+    "pr365_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "pr396_head": "5030ba71dd2149c8ae311b7a2c2c46138c593bee"
+  },
+  "verdict": {
+    "paper": "open at authorized public-source scope because IVMAT manuscript and Lean correspondence are outside EShapiro2/GLP",
+    "code": "partial; public implementation changes inspected",
+    "runs": "attributed project evidence, no audit commands executed",
+    "findings": "Propose correspondence, fairness, finite-delivery correspondence remain open. Late-no partial. Phrase ordering withdrawn only at attributed analysis scope. Ten compilation failures remain open for precise disposition."
+  },
+  "next_work": "Review PR396. Clarify the ten compilation failures as missing implementations versus intentional open parameters, then execute pinned public GLP checks on a Dart-capable host and retain logs."
+}
