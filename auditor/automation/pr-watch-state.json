@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T12:07:00Z",
-  "active_run": {
-    "event_id": "1fd0b69e-0512-11f2-8976-8f034e2adc67",
-    "delivery_id": "1fd0b69e-0512-11f2-8976-8f034e2adc67",
-    "pr_number": 368,
-    "comment_id": 8253428495,
-    "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
-    "started_at": "2026-12-31T12:07:00Z",
-    "actor": "udi-shapiro"
-  },
+  "updated_at": "2026-12-31T12:08:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9386,7 +9378,8 @@
         "3ae5e268-0488-11f2-9a87-527bf2dec3c1",
         "08f39d9e-0489-11f2-87ed-593a00284b04",
         "b1098838-04eb-11f2-8d0b-88c95cd4ef28",
-        "358a6892-0506-11f2-808d-2edace34bcb1"
+        "358a6892-0506-11f2-808d-2edace34bcb1",
+        "1fd0b69e-0512-11f2-8976-8f034e2adc67"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -9399,7 +9392,7 @@
       "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
       "base_sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
       "state": "open",
-      "updated_at": "2026-12-31T12:05:00Z",
+      "updated_at": "2026-12-31T12:08:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
@@ -9502,7 +9495,7 @@
         "publication_pr": 406,
         "publication_head": "e78032aff28550ccbddcdcaa2300c73af4fce8cf"
       },
-      "notes": "Processed PR368 comment 8253258530, preserved the attributed response and recorded a substantive audit reply 8253428495. Public code and external workflow evidence corroborate fractional waits and reported whole-term tests. Unterminated block comment, repeated-reader matching and when_idle remain open. Finding 1 and #31 remain open.",
+      "notes": "Self-generated audit comment 8253428495 event recorded at the same head and discussion version. No reply loop.",
       "evidence": "auditor/evidence/306-glp-368-response-8253258530-20261231.json",
       "comments": 6,
       "comment_ids": [
@@ -9513,7 +9506,7 @@
         8247608903,
         8251593511
       ],
-      "latest_comment_updated_at": "2026-12-31T10:37:42Z"
+      "latest_comment_updated_at": "2026-12-31T12:02:58Z"
     },
     {
       "number": 370,
@@ -48396,6 +48389,79 @@
         "observed_at": "2026-12-31T12:05:00Z"
       },
       "evidence": "auditor/evidence/306-glp-368-response-8253258530-20261231.json"
+    },
+    {
+      "event_id": "1fd0b69e-0512-11f2-8976-8f034e2adc67",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "pull_request_number": 368,
+      "comment_id": 8253428495,
+      "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+      "processed_at": "2026-12-31T12:08:00Z",
+      "stage": 306,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Self-generated audit comment already recorded at the same head and version. Skipped without reply or publication action.",
+      "discussion_version": {
+        "head_sha": "a5a4757feb2e1870caf1b394fa4d447e7a711efe",
+        "base_sha": "52b3b6f84920f7c599a734d8fc381fddc152207b",
+        "state": "open",
+        "comments": 8,
+        "comment_ids": [
+          8222473373,
+          8232375980,
+          8232521614,
+          8247493202,
+          8247608903,
+          8251593511,
+          8253258530,
+          8253428495
+        ],
+        "comment_versions": [
+          {
+            "id": 8222473373,
+            "updated_at": "2026-12-30T13:30:47Z"
+          },
+          {
+            "id": 8232375980,
+            "updated_at": "2026-12-30T20:03:07Z"
+          },
+          {
+            "id": 8232521614,
+            "updated_at": "2026-12-30T19:41:39Z"
+          },
+          {
+            "id": 8247493202,
+            "updated_at": "2026-12-31T07:21:58Z"
+          },
+          {
+            "id": 8247608903,
+            "updated_at": "2026-12-31T07:27:52Z"
+          },
+          {
+            "id": 8251593511,
+            "updated_at": "2026-12-31T10:37:42Z"
+          },
+          {
+            "id": 8253258530,
+            "updated_at": "2026-12-31T11:55:18Z"
+          },
+          {
+            "id": 8253428495,
+            "updated_at": "2026-12-31T12:02:58Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-31T12:02:58Z",
+        "latest_item_at": "2026-12-31T12:02:58Z",
+        "observed_at": "2026-12-31T12:05:00Z"
+      },
+      "evidence": "auditor/evidence/306-glp-368-response-8253258530-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -51015,9 +51081,9 @@
   "evidence_latest": "auditor/evidence/306-glp-368-response-8253258530-20261231.json",
   "next_work": "Obtain eligible reviews for PR406, PR407, PR402 and the CSSN publication queue. Keep PR368 Finding 1/#31, the unterminated block-comment lexer path, repeated-reader matching and when_idle semantics open. Next public action is a focused lexer/reader/idle fix at the pinned GLP build followed by retained Dart logs. Private paper and Lean claims remain attributed.",
   "last_run_release": {
-    "event_id": "0d53f252-0511-11f2-86cd-292b063c346a",
-    "released_at": "2026-12-31T12:05:00Z",
-    "outcome": "Published Stage 306 evidence and released the lease."
+    "event_id": "1fd0b69e-0512-11f2-8976-8f034e2adc67",
+    "released_at": "2026-12-31T12:08:00Z",
+    "outcome": "Self-generated PR368 comment event recorded at existing head and comment version. No action taken."
   },
   "latest_stage": 306,
   "pending_publication_pr": 407,
