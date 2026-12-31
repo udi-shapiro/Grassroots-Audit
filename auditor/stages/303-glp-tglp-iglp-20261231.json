@@ -6,14 +6,31 @@
   "evidence": "auditor/evidence/303-glp-tglp-iglp-20261231.json",
   "publication_pr": 406,
   "next_work": [
-    "Review and merge PR406 with expected head 99b8c2eb741707439ae581ea63733978f465f82b when eligible",
-    "Keep PR404 and PR405 open as request-only project submissions unless they are amended with report updates",
-    "Recheck GLP-Spec #31, TGLP extension of Finding 1, and IGLP #32/#33 against public reproducible artifacts",
-    "Regenerate bin/status.py only when the published report state changes"
+    "Obtain an eligible independent review for PR406, then retry expected-head merge",
+    "Retain PR402 pending review",
+    "Keep PR404 and PR405 open as request-only submissions",
+    "Verify GLP-Spec #31, IGLP #32/#33 and TGLP extension only from public reproducible artifacts"
   ],
   "checks": {
     "source_inspection": "public EShapiro2/GLP code inspected at 22078e11758d7b666fe07faa4d9bfc180506b1ac",
     "observed_workflow": "Actions run 52925034924 at b416040466f7db7fb0455dd3c0f0c31bc1a43db2 completed successfully with five jobs",
     "local_execution": "not run"
+  },
+  "publication": {
+    "status": "open pending eligible independent review",
+    "merge_attempt": {
+      "attempted_at": "2026-12-31T10:52:00Z",
+      "expected_head_sha": "99b8c2eb741707439ae581ea63733978f465f82b",
+      "result": "rejected by approval gate because no eligible independent review is recorded"
+    }
+  },
+  "status_table": {
+    "script": "bin/status.py",
+    "regenerated_at": "2026-12-31T10:54:00Z",
+    "reports": 43,
+    "findings": 116,
+    "unanswered": 10,
+    "table_base_sha": "ec2cfab868e68f029d6c5d05d928b88d7cd22b31",
+    "result": "published table already matched regenerated output; no table diff needed"
   }
 }
