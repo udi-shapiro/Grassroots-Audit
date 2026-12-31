@@ -1,15 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T09:00:00Z",
-  "active_run": {
-    "run_id": "run-20261231-pr363-8249348140",
-    "event_id": "96be5272-04f7-11f2-9d0d-9530e337791e",
-    "pr_number": 363,
-    "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
-    "started_at": "2026-12-31T09:00:00Z",
-    "lease_expires_at": "2026-12-31T09:30:00Z"
-  },
+  "updated_at": "2026-12-31T09:05:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8940,14 +8933,14 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-30T16:48:00Z",
+      "updated_at": "2026-12-31T09:05:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 19,
+        "comments": 20,
         "comment_ids": [
           8221518244,
           8221555094,
@@ -8967,7 +8960,8 @@
           8225797782,
           8227503750,
           8227642964,
-          8227911815
+          8227911815,
+          8249348140
         ],
         "comment_versions": [
           {
@@ -9045,6 +9039,10 @@
           {
             "id": 8227911815,
             "updated_at": "2026-12-30T16:48:00Z"
+          },
+          {
+            "id": 8249348140,
+            "updated_at": "2026-12-31T08:54:50Z"
           }
         ],
         "reviews": 0,
@@ -9052,11 +9050,11 @@
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-30T16:48:00Z",
-        "latest_item_at": "2026-12-30T16:48:00Z",
-        "observed_at": "2026-12-30T16:52:55Z"
+        "latest_comment_updated_at": "2026-12-31T08:54:50Z",
+        "latest_item_at": "2026-12-31T08:54:50Z",
+        "observed_at": "2026-12-31T09:05:00Z"
       },
-      "comment_cursor": 8227911815,
+      "comment_cursor": 8249348140,
       "review_cursor": null,
       "delivery_ids": [
         "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
@@ -9128,12 +9126,14 @@
           "archive": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767"
         }
       },
-      "notes": "auditor verdict recorded; duplicate webhook event reconciled without reply Specialist review 8227911815 published in #384.",
-      "evidence": "auditor/evidence/280-calculus-363-followup-20261230.json",
+      "notes": "New Calculus response preserved. Public source-text intent partly corroborated. No independent closure.",
+      "evidence": "auditor/evidence/300-calculus-363-response-20261231.json",
       "specialist_comment_ids": [
         8227911815
       ],
-      "latest_evidence": "auditor/evidence/281-calculus-384-20261230.json"
+      "latest_evidence": "auditor/evidence/300-calculus-363-response-20261231.json",
+      "publication_pr": 402,
+      "publication_head": "45afa43e254c1e07b088f776281a1952a4fbf96d"
     },
     {
       "number": 367,
@@ -46913,12 +46913,151 @@
       },
       "outcome": "Reconciled duplicate self-generated PR396 synchronize event at the recorded publication head. No reply or additional publication action.",
       "evidence": "auditor/evidence/299-ivmat-365-response-20261231.json"
+    },
+    {
+      "event_id": "96be5272-04f7-11f2-9d0d-9530e337791e",
+      "event_type": "issue_comment",
+      "action": "created",
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "pull_request_number": 363,
+      "comment_id": 8249348140,
+      "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+      "processed_at": "2026-12-31T09:05:00Z",
+      "stage": 300,
+      "own_publication": false,
+      "own_merge": false,
+      "discussion_version": {
+        "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 20,
+        "comment_ids": [
+          8221518244,
+          8221555094,
+          8221871557,
+          8223005589,
+          8223381715,
+          8223421343,
+          8223592131,
+          8223954909,
+          8224004817,
+          8224050052,
+          8224450107,
+          8224541726,
+          8224855071,
+          8225421102,
+          8225697882,
+          8225797782,
+          8227503750,
+          8227642964,
+          8227911815,
+          8249348140
+        ],
+        "comment_versions": [
+          {
+            "id": 8221518244,
+            "updated_at": "2026-12-30T12:54:25Z"
+          },
+          {
+            "id": 8221555094,
+            "updated_at": "2026-12-30T12:55:44Z"
+          },
+          {
+            "id": 8221871557,
+            "updated_at": "2026-12-30T13:07:40Z"
+          },
+          {
+            "id": 8223005589,
+            "updated_at": "2026-12-30T14:00:17Z"
+          },
+          {
+            "id": 8223381715,
+            "updated_at": "2026-12-30T14:05:22Z"
+          },
+          {
+            "id": 8223421343,
+            "updated_at": "2026-12-30T14:06:49Z"
+          },
+          {
+            "id": 8223592131,
+            "updated_at": "2026-12-30T14:13:07Z"
+          },
+          {
+            "id": 8223954909,
+            "updated_at": "2026-12-30T14:25:58Z"
+          },
+          {
+            "id": 8224004817,
+            "updated_at": "2026-12-30T14:27:45Z"
+          },
+          {
+            "id": 8224050052,
+            "updated_at": "2026-12-30T14:29:22Z"
+          },
+          {
+            "id": 8224450107,
+            "updated_at": "2026-12-30T14:43:41Z"
+          },
+          {
+            "id": 8224541726,
+            "updated_at": "2026-12-30T14:46:46Z"
+          },
+          {
+            "id": 8224855071,
+            "updated_at": "2026-12-30T14:59:44Z"
+          },
+          {
+            "id": 8225421102,
+            "updated_at": "2026-12-30T15:17:52Z"
+          },
+          {
+            "id": 8225697882,
+            "updated_at": "2026-12-30T15:27:47Z"
+          },
+          {
+            "id": 8225797782,
+            "updated_at": "2026-12-30T15:31:27Z"
+          },
+          {
+            "id": 8227503750,
+            "updated_at": "2026-12-30T16:33:17Z"
+          },
+          {
+            "id": 8227642964,
+            "updated_at": "2026-12-30T16:38:15Z"
+          },
+          {
+            "id": 8227911815,
+            "updated_at": "2026-12-30T16:48:00Z"
+          },
+          {
+            "id": 8249348140,
+            "updated_at": "2026-12-31T08:54:50Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-31T08:54:50Z",
+        "latest_item_at": "2026-12-31T08:54:50Z",
+        "observed_at": "2026-12-31T09:05:00Z"
+      },
+      "outcome": "Processed and preserved the new Calculus response. Public GLP source-text intent was partly corroborated, but no finding was independently closed. Publication PR402 opened for review.",
+      "evidence": "auditor/evidence/300-calculus-363-response-20261231.json"
     }
   ],
   "source_observed_after_event": {
-    "audit_main": "b95494a4019c5eec46fe4c59ec5714b9e49769e1",
-    "glp_app": "e2b710fc523fa69eb6940651193234cd5132e4cb",
-    "audit_records": "d930ad52c32bc2029ef3f67f354510632eb6c9da"
+    "audit_main": "fcb0370195c255e2d14d5b7094c0e5523119b08b",
+    "glp_public_refs": [
+      "380b931c4a95e585f248d8bd2375f2878524a365",
+      "9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d",
+      "1f26d664e",
+      "75b8934929bb6afcd4e365fa290bcc087b7d6f41"
+    ],
+    "audit_records": "stage300"
   },
   "ledger_reconciliation": {
     "recorded_at": "2026-12-20T17:48:30.000Z",
@@ -48450,7 +48589,7 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 19,
+      "comments": 20,
       "comment_ids": [
         8221518244,
         8221555094,
@@ -48470,7 +48609,8 @@
         8225797782,
         8227503750,
         8227642964,
-        8227911815
+        8227911815,
+        8249348140
       ],
       "comment_versions": [
         {
@@ -48548,6 +48688,10 @@
         {
           "id": 8227911815,
           "updated_at": "2026-12-30T16:48:00Z"
+        },
+        {
+          "id": 8249348140,
+          "updated_at": "2026-12-31T08:54:50Z"
         }
       ],
       "reviews": 0,
@@ -48555,9 +48699,9 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-30T16:48:00Z",
-      "latest_item_at": "2026-12-30T16:48:00Z",
-      "observed_at": "2026-12-30T16:52:55Z"
+      "latest_comment_updated_at": "2026-12-31T08:54:50Z",
+      "latest_item_at": "2026-12-31T08:54:50Z",
+      "observed_at": "2026-12-31T09:05:00Z"
     },
     "364": {
       "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
@@ -49335,18 +49479,18 @@
     }
   },
   "publication_head": "4c135d760ec86d87eb29f96abe7ccdfffa68cec6",
-  "latest_publication_pr": 396,
-  "latest_publication_head": "5030ba71dd2149c8ae311b7a2c2c46138c593bee",
-  "evidence_latest": "auditor/evidence/299-ivmat-365-response-20261231.json",
-  "next_work": "Review PR396. Clarify the ten compilation failures as missing implementations versus intentional open parameters, then execute pinned public GLP checks on a Dart-capable host and retain logs.",
+  "latest_publication_pr": 402,
+  "latest_publication_head": "45afa43e254c1e07b088f776281a1952a4fbf96d",
+  "evidence_latest": "auditor/evidence/300-calculus-363-response-20261231.json",
+  "next_work": "Review and merge PR402 only after eligible review. Run pinned public GLP checker/compiler/suite on a Dart-capable host when available, retain logs and compare generated output with the papers branch. Keep Lean and manuscript claims attributed and await the digital paper commit.",
   "last_run_release": {
-    "event_id": "4bc55c16-04f2-11f2-9cea-1f0e0bdaf11a",
-    "released_at": "2026-12-31T08:29:00Z",
-    "stage": 299,
-    "outcome": "Reconciled self-generated PR396 synchronize event and released the lease."
+    "event_id": "96be5272-04f7-11f2-9d0d-9530e337791e",
+    "released_at": "2026-12-31T09:05:00Z",
+    "stage": 300,
+    "outcome": "Processed PR363 Calculus response, opened PR402 and released the lease."
   },
-  "latest_stage": 299,
-  "pending_publication_pr": 396,
-  "pending_publication_head": "5030ba71dd2149c8ae311b7a2c2c46138c593bee",
+  "latest_stage": 300,
+  "pending_publication_pr": 402,
+  "pending_publication_head": "45afa43e254c1e07b088f776281a1952a4fbf96d",
   "pending_publication_status": "open_pending_review"
 }
