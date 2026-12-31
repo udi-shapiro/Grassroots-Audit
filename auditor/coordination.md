@@ -1566,3 +1566,11 @@ Public GLP source was independently inspected at `e2b710fc523fa69eb6940651193234
 Updated existing publication [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396) on its main-based branch to publication head `3315b815b94e985452f32635dc5d5e51bc484bfb`. [Stage](stages/292-ivmat-365-response-20261231.json) · [Evidence](evidence/292-ivmat-365-response-20261231.json) · [IVMAT handover](handover-ivmat-20261230.md)
 
 Next action is to execute the pinned public GLP checks on a Dart-capable host and obtain a permitted public paper/correspondence package if published.
+
+## Stage 293 · IVMAT PR365 response 8247568603 · 31 December 2026 UTC
+
+Processed the new response [8247568603](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8247568603) at PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. It qualifies all 57 acts across two judgment policies and supplies attributed coverage, mapping, step, sweep and suite counts. Public GLP `steps.sh`, `gcsas.py` and `syntax.py` were inspected at exact blob pins. The source confirms the special `children_acts` policy and the cited tooling structure. No GLP, Dart, app, mutation, scene, step or full-suite command ran in this audit.
+
+The phrase-ordering objection is withdrawn at attributed analysis/source-generation scope, while executable reproduction remains pending. The exact IVMAT paper and formal correspondence remain outside the authorized EShapiro2/GLP and papers-branch boundary. Paper verdict remains open at authorized scope. Code and runs remain partial. No existing finding was independently closed. PR396 was updated on its existing main-based branch with the report and review note. [Stage](stages/293-ivmat-365-response-20261231.json) · [Evidence](evidence/293-ivmat-365-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
+
+Next action is a Dart-capable execution of the pinned public checks and a permitted public paper/formal correspondence package if published.
