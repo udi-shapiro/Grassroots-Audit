@@ -1,0 +1,65 @@
+{
+  "stage": 318,
+  "date": "2026-12-31",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "source_repository": "EShapiro2/GLP",
+  "trigger_events": [
+    {
+      "event_id": "16b92504-0540-11f2-97ae-256f891c4e44",
+      "delivery_id": "16b92504-0540-11f2-97ae-256f891c4e44",
+      "pr": 421,
+      "action": "opened",
+      "event_type": "pull_request",
+      "actor": "udi-shapiro"
+    },
+    {
+      "event_id": "2ee32a3a-0540-11f2-9af8-425c35343200",
+      "delivery_id": "2ee32a3a-0540-11f2-9af8-425c35343200",
+      "pr": 375,
+      "action": "created",
+      "event_type": "issue_comment",
+      "comment_id": 8261045935,
+      "actor": "udi-shapiro",
+      "author": "eshapiro2"
+    }
+  ],
+  "source_pins": {
+    "pr375_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+    "pr421_head": "8d4428b4e9c24408de2f01290cd764012a50b4e7",
+    "pr421_base": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "public_glp": "5c182138c7cc60198c61dc0a1dc8894430659559"
+  },
+  "publication": {
+    "pr": 421,
+    "title": "Independent CSSN follow-up for PR375 response 8260873823",
+    "changed_file": "papers/.review-files/2026-12-31-cssn-375-followup-8260873823/review.md",
+    "state": "open",
+    "reviews": 0,
+    "comments": 0,
+    "body_disposition": "P1 closed at paper level and G1/G2 resolved/explained in the publication. L1 and T1/T2 remain open or attributed."
+  },
+  "boundary": {
+    "private_sources_claimed_in_publication": [
+      "SGLP 78fc92ea579b849cd05efe9e262d00424a520928",
+      "Lean-Grassroots 08e107c8f81cc9289b485af608938ad433ee9d87"
+    ],
+    "accessed_by_this_run": false,
+    "public_source": "Earlier public inspection at GLP 5c182... supports the Children.txt pin and generated term. The Lean-based G2 explanation remains a publication claim pending an allowed public source or executable verification."
+  },
+  "outcome": "Recorded PR421 as an open audit publication and preserved Udi's follow-up verdict. No new project answer was supplied. No duplicate comment or reply was posted.",
+  "checks": {
+    "executed": [],
+    "source_inspection": [
+      "PR421 diff and PR375 comment read",
+      "Public GLP correction pins inherited from Stage317"
+    ],
+    "project_claims": [
+      "PR421's exact-source and Lean disposition retained as attributed publication content"
+    ]
+  },
+  "next_work": [
+    "Obtain eligible independent review for PR421 at exact head",
+    "Keep L1 and T1/T2 open",
+    "Reconcile P1/G1/G2 publication dispositions with allowed public source material before merge"
+  ]
+}
