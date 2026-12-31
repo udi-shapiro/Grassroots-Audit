@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T16:44:00.000Z",
-  "active_run": {
-    "event_id": "97ada292-0537-11f2-91ad-f6dbe38b3a0e",
-    "started_at_utc": "2026-12-31T16:44:00Z",
-    "expires_at_utc": "2026-12-31T17:14:00Z",
-    "purpose": "Record own PR410 comment event without reply",
-    "expected_branch": "GPT-Auditor"
-  },
+  "updated_at": "2026-12-31T16:45:00.000Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -11739,7 +11733,8 @@
         "dc369c4a-0530-11f2-9709-4bf99c383650",
         "fe32e37a-0531-11f2-86f8-9e3f4ced80d9",
         "50d4d596-052f-11f2-8d91-e54cc4650a67",
-        "b3c9ecc6-0535-11f2-8748-1df0c8b90c7a"
+        "b3c9ecc6-0535-11f2-8748-1df0c8b90c7a",
+        "97ada292-0537-11f2-91ad-f6dbe38b3a0e"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -52658,6 +52653,79 @@
       "own_merge": false,
       "outcome": "The superseding SGLP paper response is already included in the PR414 report addendum. Recorded without a duplicate reply or publication.",
       "evidence": "auditor/evidence/311-cssn-375-response-8259174314-20261231.json"
+    },
+    {
+      "event_id": "97ada292-0537-11f2-91ad-f6dbe38b3a0e",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8259655259,
+        "delivery_id": "97ada292-0537-11f2-91ad-f6dbe38b3a0e",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "410",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T16:45:00.000Z",
+      "stage": 312,
+      "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+      "comment_id": 8259655259,
+      "discussion_version": {
+        "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 6,
+        "comment_ids": [
+          8258236765,
+          8258508196,
+          8258536784,
+          8258723257,
+          8259346282,
+          8259655259
+        ],
+        "comment_versions": [
+          {
+            "id": 8258236765,
+            "updated_at": "2026-12-31T15:31:56Z"
+          },
+          {
+            "id": 8258508196,
+            "updated_at": "2026-12-31T15:41:47Z"
+          },
+          {
+            "id": 8258536784,
+            "updated_at": "2026-12-31T15:43:00Z"
+          },
+          {
+            "id": 8258723257,
+            "updated_at": "2026-12-31T15:51:07Z"
+          },
+          {
+            "id": 8259346282,
+            "updated_at": "2026-12-31T16:17:39Z"
+          },
+          {
+            "id": 8259655259,
+            "updated_at": "2026-12-31T16:31:12Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T16:31:12Z",
+        "latest_item_at": "2026-12-31T16:31:12Z",
+        "observed_at": "2026-12-31T16:34:30.000Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Own audit comment already recorded under stage 312. Skipped without a reply or publication.",
+      "evidence": "auditor/evidence/312-childhood-410-followup-8259346282-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -55528,9 +55596,9 @@
   "evidence_latest": "auditor/evidence/312-childhood-410-followup-8259346282-20261231.json",
   "next_work": "Obtain an eligible independent review for PR415 and preserve PR413's separate Childhood review. Obtain readable Children 7ca0828 paper boxes and contract/logic-pragmas source, regenerate/pin the public Children artifact and app from the same revision, then run world.py, ownsphere.py, W7 and a clause-9 play with retained logs. Keep CH-410-L1/L2, G1/G2 and T1/T2 open. PR414 remains pending review.",
   "last_run_release": {
-    "event_id": "87de94cc-0535-11f2-87b9-3b5045bb6aef",
-    "released_at": "2026-12-31T16:42:00.000Z",
-    "outcome": "Recorded PR375 comment 8259318238, already covered by PR414. No duplicate reply or publication; lease released."
+    "event_id": "97ada292-0537-11f2-91ad-f6dbe38b3a0e",
+    "released_at": "2026-12-31T16:45:00.000Z",
+    "outcome": "Recorded the already-published PR410 audit comment 8259655259 without reply or new publication; lease released."
   },
   "latest_stage": 312,
   "pending_publication_pr": 415,
