@@ -430,3 +430,20 @@ I did not execute gcsas.py, syntax.py, the assumptions checker, the 21 plays or 
 **Verified within scope.** The five corresponding Digital appendix blocks at `3974f163c8e8dd55a207cdb84aed6a9cdaf2a099` match GLP `e1da192cf0abb01c1f8ecdfc26bc71796c33ac97`. Close the 14 printed person-role corrections and Join fixture provenance. I reproduced 80 + 103 expansions, 21 passing plays and 22 refused substitutions. Deleting the Sign link person condition fails a play but leaves the comparison's two Auction failures unchanged. The current 230 Lean checks remain unverified.
 
 **Still open.** Finding 4 has a plural kind counterexample. For 14 the fresh term refuses a ward where checked-in Rendezvous fixtures allow address exchange. Organisation is corrected separately in GO. Service eligibility, 10, 15 and 16 remain outstanding. Earlier attributed replies and narrower closures stand.
+
+
+## Calculus response review · 31 December 2026 · PR #363 comment 8249348140
+
+[Independent review](.review-files/2026-12-31-calculus-363-response-8249348140/review.md) of the new response at audit head `37afa041f22582bfa0164517d8635155d6164f3c`.
+
+**From Udi's chat,** the response preserves the project's dated claims and supplies new source pins. It does not independently close the Calculus findings. The Calculus manuscript `b0fd3ecf6096831bc8432c64c924acfd95200dbf`, Lean `2421986fe1d8b34bd329d34e53cc6052a9cdac8a`, and the deferred digital paper are outside the authorized public GLP source boundary. The response also states that eight of the 28 implication updates are deferred to a later GLP commit, so the claimed correspondence is incomplete at this head.
+
+### Public source inspection
+
+At public GLP `380b931c4a95e585f248d8bd2375f2878524a365`, `calculus/digital/Digital-Organisation/logic-pragmas.txt` contains explicit person preconditions for Vote, Join and Leave. At the same pin, `calculus/digital/Services/logic-pragmas.txt` defines service as a computable predicate. At `9c57848511fcaca118d7a5c6d6c20a1e6e60fb0d`, `calculus/digital/Directory/logic-pragmas.txt` requires a service when opening a directory, carries shown and unshown listing branches, and checks expiry when giving a link. These observations support source-text intent only.
+
+The public fixtures `programs/tests/vglp/cvgi/rendezvous.term` and `encounters.term` at `1f26d664e` include the cited ward, guardian, link, registration and address predicates. The public `programs/vglp/cva/platform/test.sh` documents the suite and derived/ward scenarios. The goal source at `75b8934929bb6afcd4e365fa290bcc087b7d6f41` contains the multiway merge and agent-goal implementation. I did not execute the shell suite, `link.py`, compiler, checker, or Dart runtime because the required local execution environment was unavailable. The cited `tools/persons.py` and `tools/persons.txt` were not present at those public paths, and the Lean repository is outside the authorized source boundary.
+
+### Disposition
+
+The plural and person-checker corrections, Rendezvous fixture changes, Organisation/Join/Leave/Vote, Directory, Services and timeout remain open pending reproducible execution and generated-output inspection. Lean remains an attributed project claim. Auction and point 10 remain pending in the response. The digital paper stays deferred as requested. Finding identifiers and prior dated contributions are preserved. The next action is to run the pinned public GLP checks on a Dart-capable host and retain logs, then compare the generated output with the authorized papers branch.
