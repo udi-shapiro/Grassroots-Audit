@@ -148,3 +148,8 @@ Request and clarification 8258236765 reviewed. Partial response 8258508196 and #
 ## Stage 310 · 31 December 2026 UTC
 
 Reviewed [PR412](https://github.com/udi-shapiro/Grassroots-Audit/pull/412) and [PR413](https://github.com/udi-shapiro/Grassroots-Audit/pull/413). Public GLP checks support the generated-term and stale-provenance dispositions. Private manuscript, Lean, phone and project-run assertions remain attributed. No original finding closed. [Stage](../../stages/310-childhood-review-pr412-413-20261231.json) · [Evidence](../../evidence/310-childhood-review-pr412-413-20261231.json).
+
+
+## Stage 311 · PR375 response 8259174314 and superseding d78d1a0 · 31 December 2026 UTC
+
+Published the follow-up review in [PR414](https://github.com/udi-shapiro/Grassroots-Audit/pull/414), preserving the project response and its superseding paper response 8259318238. SGLP 1341565 was superseded by d78d1a0249fa5243e5dec3b221b553376bd2af43, which changes the Section 3.6 liveness sentence only. Public GLP app/compiler source was checked at 2f8d162a and 502ef907. The public Children artifact remains headed 0e081a4, so current Children 681a923 identity is unestablished. No runtime, Lean, app or iPhone command ran. CSSN-375-P1, CSSN-375-L1 and CSSN-375-G1 remain open, with #232 open, #233 scoped to attributed replay evidence, and #234 open/partial. [Stage](../../stages/311-cssn-375-response-8259174314-20261231.json) · [Evidence](../../evidence/311-cssn-375-response-8259174314-20261231.json).
