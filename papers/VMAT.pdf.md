@@ -233,3 +233,20 @@ No existing finding is independently closed by this response. The next action is
 [Review](.review-files/2026-12-31-ivmat-365-response-8247568603/review.md) · [response 8247568603](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8247568603)
 
 Next action is to execute the pinned public GLP checks on a Dart-capable host, retain logs, and obtain a permitted public IVMAT/formal correspondence package if published.
+
+
+## IVMAT PR365 follow-up · project response 8247503600 · 31 December 2026
+
+**Response preserved.** The new dated response reports Python checks over isolated exports verified against Git blob IDs. It reports 24 contracts with zero faults, 153 checks with zero failures, a seven-line application term digest, an empty `cvgi_voters.py` recipient list, and recomputed village arithmetic of 10,213 rule steps plus 2,248 unchanged steps. It states that the six-part wrapper was not run in clean clones, Dart/Flutter were unavailable, and Lean was not rebuilt. These are attributed project results.
+
+**Independent public-source disposition.** The public GLP application, contracts, SGLP source and audit records remain pinned to the source revisions recorded in the accompanying review. The cited Children trees and Lean source are outside the authorized public EShapiro2/GLP source boundary and were not used as independent source. This response adds no new public GLP source revision. No audit command ran in this pass.
+
+### Finding disposition
+
+- **Finding 232 remains open.** The response explicitly leaves executable correspondence open. The remaining bridge is from the generated agent and its voter selection to the CSSN cascade model. Reproducing a term or Python model does not establish that compiler correspondence.
+- **Finding 233 remains open or partial.** The recomputed record arithmetic improves the evidence, but scene comparisons and step replay remain attributed because Dart/Flutter were unavailable.
+- **Finding 234 remains unchanged open or partial.** No new browser or adversarial runtime evidence is supplied.
+
+No existing finding is independently closed by this response. The next action is to run the public GLP voter, scene and step checks on a Dart-capable host, retain logs and exact source pins, and obtain a permitted public correspondence package for #232 if one is published.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8247503600/review.md) · [response 8247503600](https://github.com/udi-shapiro/Grassroots-Audit/pull/375#issuecomment-8247503600)
