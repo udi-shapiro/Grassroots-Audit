@@ -137,3 +137,14 @@ Stage 321 attribution was corrected by dated appendix. The PR365 reviewer contri
 The attributed verification reproduces 225 old-protocol trials and finds a checker omission in the final free-act loop. Public source inspection at `9aed10e7c08ca3b04951eca72a27e86ecc5368fc` confirmed the extra stopped-participant filter. The checker diagnostic and 15 skipped Tell checks are preserved as attributed results, not auditor execution. R5 and Veil remain open.
 
 [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) is at `7c27a7bc1bdb031ac2c62f56c516171b8e1c5615`. Keep the checker omission under existing liveness work and retain all original findings.
+
+
+## Stage 326 · PR365 independent verdict 8263160993 and PR423 update · 31 December 2026 UTC
+
+The new Udi-authored verdict independently confirms the public checker omission at GLP `9aed10e7c08ca3b04951eca72a27e86ecc5368fc`. The final free-act loop in `cvgi_run.py` rejects any act with a stopped participant, including a stopped non-voter. The Tell construction is a valid source-level coverage counterexample. No reachability or protocol liveness failure is claimed.
+
+The 225-trial total remains project-attributed as 180 ordinary plus 45 planted. The 27-set replay and 42/45 detections remain attributed. The post-state-change `attempt_of(imp)` call is a plausible Coins diagnostic without auditor replay. The newer Lean comparison remains attributed and shows Ask/Drop rules that differ from the current paper. R5 remains open and the Veil failure remains undiagnosed.
+
+The checker omission is source-verified under existing liveness and verification work. No original finding closed and no duplicate opened. [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423) now contains the Stage326 report section at head `b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0`. [Stage](../../stages/326-pr365-independent-verdict-8263160993-20261231.json) · [Evidence](../../evidence/326-pr365-independent-verdict-8263160993-20261231.json)
+
+Next action is to fix or scope the checker, guard the counter by the commit transition, add Tell and Coins regressions, align the Lean Ask and Drop rules with the paper, and record a successful pinned formal build. Private repositories and local runtime or formal execution were not used.
