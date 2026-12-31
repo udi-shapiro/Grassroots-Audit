@@ -22,3 +22,14 @@ PR401 independently reviews merged PR399. It accepts the Childhood manuscript an
 [Stage](stages/298-glp-368-response-20261231.json) · [Evidence](evidence/298-glp-368-response-20261231.json) · [PR398](https://github.com/udi-shapiro/Grassroots-Audit/pull/398) · [PR401](https://github.com/udi-shapiro/Grassroots-Audit/pull/401)
 
 Next action is to correct positive fractional wait rounding, require `termOfText` to consume one ground term through end of input, add focused tests and rerun the guard/runtime and public suites on a Dart-capable host.
+
+
+## Stage 303 — GLP, TGLP and IGLP responses
+
+PR368 comment [8251593511](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8251593511) adds a dated project response covering GLP code, paper and Lean claims. Public GLP code at `22078e11758d7b666fe07faa4d9bfc180506b1ac` and observed Actions run 52925034924 provide partial corroboration. Paper and Lean claims remain unverified, so GLP-Spec Finding 1 and #31 remain open.
+
+PR404 is a request-only TGLP submission at head `e0e66ccfcd80bfafac25465e688f19c3a5616a7b`. PR405 is a request-only IGLP submission at head `d5261a00c185b2aa368d2d245e07d5de05f675d1`. Their dated answers are preserved through publication PR406, while the response PRs remain open because they modify only `papers/.requests/`.
+
+[Stage 303](stages/303-glp-tglp-iglp-20261231.json) · [Evidence 303](evidence/303-glp-tglp-iglp-20261231.json) · [PR406](https://github.com/udi-shapiro/Grassroots-Audit/pull/406)
+
+Next action is review and merge PR406 by expected head, then retain the paper/Lean verification queue and do not close Findings #31, #32 or #33 from attributed claims alone.
