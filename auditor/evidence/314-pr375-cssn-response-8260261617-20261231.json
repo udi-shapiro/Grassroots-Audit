@@ -1,0 +1,54 @@
+{
+  "stage": 314,
+  "event_id": "53f51f5e-053b-11f2-95f0-25d182665081",
+  "event_type": "issue_comment",
+  "pr": 375,
+  "comment_id": 8260261617,
+  "observed_at": "2026-12-31T17:05:00Z",
+  "audit_pr_head": "454e2ee2f75bb2b5d66f7b763de2f57c3294c767",
+  "project_claims": {
+    "paper_commit": "e5430fdad65db424ac5caa3025465fc0c4acb171",
+    "children_commit": "681a923d4f3e8b68b570b6f201411020aa1375c0",
+    "claims": [
+      "Calculus T33 and Childhood reread the CSSN box against Children",
+      "consent, Child add, inherited clauses and retired-child sentences clarified",
+      "no theorem or program compares the prose box with Logic pragmas",
+      "public programs/cssn/Children.txt remains from Children 0e081a4 and is being corrected"
+    ],
+    "attribution": "Project comment 8260261617, submitted 2026-12-31 16:57 UTC"
+  },
+  "source_inspection": {
+    "repository": "EShapiro2/GLP",
+    "files": [
+      {
+        "path": "programs/cssn/Children.txt",
+        "ref": "967ac246ddbaf7469aceb1d2b1ca7be44efddcdd",
+        "blob": "3bb239922b9665c0e4b7a70966fa95fe769d39db",
+        "observation": "Stage 315 correction. Neither 0e081a4 nor 681a923 occurs in this blob."
+      },
+      {
+        "path": "programs/cssn/Children.txt",
+        "ref": "502ef907bd67c9bae885465c119632e20fe96d48",
+        "blob": "7ecb8acbfef0201237fbf2ca5d8c50f4c8e603f7",
+        "observation": "Compiler snapshot names Children 0e081a4 on line 1."
+      }
+    ],
+    "conclusion": "No replacement public commit was supplied. The cited SGLP and Calculus revisions were not independently inspected because this run is bounded to the authorized public GLP source."
+  },
+  "executed_checks": [],
+  "disposition": {
+    "original_findings_closed": [],
+    "open": [
+      "CSSN-375-P1",
+      "CSSN-375-L1",
+      "CSSN-375-G1"
+    ],
+    "new_findings": [],
+    "next_action": "Obtain public replacement Children artifact and readable paper revision, then run scene/compiler checks with retained logs."
+  },
+  "correction": {
+    "date": "2026-12-31",
+    "original_pr417_head": "4b65d883a5d9c76601cfcabfe2d59070ca1ce35b",
+    "details": "See auditor/evidence/315-cssn-418-20261231.json"
+  }
+}
