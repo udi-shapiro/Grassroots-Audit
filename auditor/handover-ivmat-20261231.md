@@ -35,3 +35,8 @@ Propose correspondence, fairness, finite-delivery correspondence and paper/forma
 [Stage](stages/299-ivmat-365-response-20261231.json) · [Evidence](evidence/299-ivmat-365-response-20261231.json) · [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396)
 
 Next action is to clarify the ten compilation failures as missing implementations versus intentional open parameters, then execute the pinned public GLP checks on a Dart-capable host and retain logs.
+
+
+## Stage 307 · 31 December 2026
+
+PR365 comment 8253507071 adds a dated project response covering the IVMAT paper revision `3d5c12334a3b0dc5ca563a26339db4bad41415c3`, Lean branch `ff8eb09fcbfabe837586d524accac26ba92110da`, public GLP merge `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4`, and reported run 52932740234. The response itself identifies open Proposition Rest and liveness assumptions, a failed proposer assumption for six contracts, qualified 57-act coverage with act 27 absent under the default policy, and 16 CSSN waits among 10,873 checks. These remain attributed claims. The public GLP merge was pinned by source inspection. No local Dart, GLP, app, step, random, contract or Lean command ran. PR396 now carries the preserved response at head `51522521257a311554078dec08ea89b764bae056` and awaits eligible review.

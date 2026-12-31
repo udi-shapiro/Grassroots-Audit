@@ -1702,3 +1702,8 @@ The unterminated block-comment lexer path remains open. Repeated-reader matching
 [Stage](stages/306-glp-368-response-8253258530-20261231.json) · [Evidence](evidence/306-glp-368-response-8253258530-20261231.json)
 
 Next action is eligible review for PR406, then expected-head merge if approved. Keep the three runtime questions and paper/Lean claims open, and run focused public checks when a Dart-capable environment is available.
+
+
+## Stage 307 · 31 December 2026 UTC
+
+Processed PR365 comment [8253507071](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8253507071), preserved the attributed IVMAT paper/Lean/code answer, pinned public GLP merge [d0dcacd8](https://github.com/EShapiro2/GLP/commit/d0dcacd8c5c4ef6827afe4308ad66569e0d055b4), and recorded the project-reported run separately from audit execution. The existing main-based [PR396](https://github.com/udi-shapiro/Grassroots-Audit/pull/396) is updated to head `51522521257a311554078dec08ea89b764bae056`; audit comment [8253621102](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8253621102) records the disposition. Proposer binding, runtime fairness, paper/formal correspondence, compilation failures and qualified act coverage remain open or partial. No local Dart, GLP, app, step, random, contract or Lean command ran. The PR396 synchronize event `49623fb8-0513-11f2-96c4-45985e53e4d4` was self-generated and recorded without a reply loop. Next action is eligible review of PR396, then expected-head merge if approved, followed by pinned public checks with retained logs.

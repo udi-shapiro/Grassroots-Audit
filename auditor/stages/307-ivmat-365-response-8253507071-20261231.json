@@ -1,0 +1,41 @@
+{
+  "stage": 307,
+  "date": "2026-12-31",
+  "title": "IVMAT PR365 supplemental response",
+  "summary": "Processed PR365 comment 8253507071, preserved the attributed IVMAT response and updated the existing main-based PR396. Public GLP merge d0dcacd8 was pinned and earlier public source observations retained. No private paper/Lean claim was independently verified.",
+  "trigger_events": [
+    "9f3fde1e-0512-11f2-9c3b-ac651cb74c5d",
+    "49623fb8-0513-11f2-96c4-45985e53e4d4"
+  ],
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr365_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "glp_public_new": "d0dcacd8c5c4ef6827afe4308ad66569e0d055b4",
+    "ivmat_paper_claim": "3d5c12334a3b0dc5ca563a26339db4bad41415c3",
+    "lean_claim": "ff8eb09fcbfabe837586d524accac26ba92110da",
+    "publication_pr": 396,
+    "publication_head": "51522521257a311554078dec08ea89b764bae056"
+  },
+  "observations": [
+    "Public GLP merge commit d0dcacd8 pinned.",
+    "Prior source observations remain valid for multiway merge, delayed-message fairness, sender-bearing wires, receiver-directed delivery, request numbers and judgment-policy switch."
+  ],
+  "claims_vs_execution": {
+    "project_claims": "PR365 comment 8253507071 reports paper, Lean and run results, including 10,873 checks with 10,857 passed and 16 CSSN waits.",
+    "audit_execution": "No Dart, GLP runtime, app, step, random, contract or Lean command ran."
+  },
+  "disposition": [
+    "Proposer binding remains open at correspondence scope.",
+    "Runtime fairness and paper/formal correspondence remain open.",
+    "Liveness proof remains open because six contracts fail the proposer assumption and a weaker assumption is pending.",
+    "57-act coverage is qualified because act 27 is absent under the default policy.",
+    "Compilation sweep remains open for precise ten-failure disposition.",
+    "No existing finding independently closed."
+  ],
+  "publication": {
+    "pr": 396,
+    "head_sha": "51522521257a311554078dec08ea89b764bae056",
+    "status": "open_pending_review"
+  },
+  "next_action": "Obtain eligible review for PR396, then expected-head merge if approved. Update ten-failure disposition and execute pinned public GLP checks on a Dart-capable host with retained logs."
+}
