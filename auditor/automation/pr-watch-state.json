@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T18:07:00Z",
-  "active_run": {
-    "event_id": "e055403e-053e-11f2-8638-7c4d6acabcd7",
-    "delivery_ids": [
-      "e055403e-053e-11f2-8638-7c4d6acabcd7"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 418,
-    "comment_ids": [
-      8260832100
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "ec22e6c31b8e2c0847299ac64b424e2016205286",
-    "started_at": "2026-12-31T18:07:00Z",
-    "purpose": "record previously observed PR418 correction comment"
-  },
+  "updated_at": "2026-12-31T18:09:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -55155,6 +55139,59 @@
       "own_merge": false,
       "outcome": "Previously recorded own correction comment. No new finding or duplicate publication.",
       "evidence": "auditor/evidence/316-cssn-419-20261231.json"
+    },
+    {
+      "event_id": "e055403e-053e-11f2-8638-7c4d6acabcd7",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8260832100,
+        "delivery_id": "e055403e-053e-11f2-8638-7c4d6acabcd7",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "418",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2026-12-31T18:09:00Z",
+      "stage": 320,
+      "head_sha": "ec22e6c31b8e2c0847299ac64b424e2016205286",
+      "comment_id": 8260832100,
+      "discussion_version": {
+        "head_sha": "ec22e6c31b8e2c0847299ac64b424e2016205286",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8260671122,
+          8260832100
+        ],
+        "comment_versions": [
+          {
+            "id": 8260671122,
+            "updated_at": "2026-12-31T17:16:04Z"
+          },
+          {
+            "id": 8260832100,
+            "updated_at": "2026-12-31T17:23:20Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2026-12-31T17:23:20Z",
+        "latest_item_at": "2026-12-31T17:23:20Z",
+        "observed_at": "2026-12-31T17:55:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Previously observed Udi correction comment recorded without duplicate publication or reply.",
+      "evidence": "auditor/evidence/320-childhood-410-response-8260776958-20261231.json"
     }
   ],
   "source_observed_after_event": {
@@ -58166,9 +58203,9 @@
   "evidence_latest": "auditor/evidence/320-childhood-410-response-8260776958-20261231.json",
   "next_work": "Review PR422 at bba14ecc431f77660c7536e2f4a5563423aaaf56 and PR418 at ec22e6c31b8e2c0847299ac64b424e2016205286 before expected-head merges. Keep CH-410-L1/L2, G1/G2 and T1/T2 open or attributed under the authorized public GLP boundary.",
   "last_run_release": {
-    "event_id": "74aaca02-053e-11f2-90a1-978f6f59fcb0",
-    "released_at": "2026-12-31T18:05:00Z",
-    "outcome": "Recorded the delivered PR417 correction comment 8260765862 against its existing discussion version. No new work was required and the lease was released."
+    "event_id": "e055403e-053e-11f2-8638-7c4d6acabcd7",
+    "released_at": "2026-12-31T18:09:00Z",
+    "outcome": "Recorded PR418 correction comment 8260832100 against its existing discussion version. No new work was required and the lease was released."
   },
   "latest_stage": 320,
   "pending_publication_pr": 422,
