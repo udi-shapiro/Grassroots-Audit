@@ -438,3 +438,9 @@ I did not execute gcsas.py, syntax.py, the assumptions checker, the 21 plays or 
 **Verified within scope.** The five corresponding Digital appendix blocks at `3974f163c8e8dd55a207cdb84aed6a9cdaf2a099` match GLP `e1da192cf0abb01c1f8ecdfc26bc71796c33ac97`. Close the 14 printed person-role corrections and Join fixture provenance. I reproduced 80 + 103 expansions, 21 passing plays and 22 refused substitutions. Deleting the Sign link person condition fails a play but leaves the comparison's two Auction failures unchanged. The current 230 Lean checks remain unverified.
 
 **Still open.** Finding 4 has a plural kind counterexample. For 14 the fresh term refuses a ward where checked-in Rendezvous fixtures allow address exchange. Organisation is corrected separately in GO. Service eligibility, 10, 15 and 16 remain outstanding. Earlier attributed replies and narrower closures stand.
+
+## Calculus and Digital specialist verification · 1 January 2027 · PR #363
+
+[Submission 8291341015](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8291341015) · [prior verdict and attributed answers](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8254159358) · [full verification, pins and probes](.review-files/2027-01-01-calculus-363-alternatives/review.md).
+
+**Partial.** A shared implication can give two alternatives different volition keys in the formal representation. Rendezvous:4 satisfies W5 but a retired ward can still be reached before cleanup. A scratch check on the giver’s retirement blocks that order. The catalogue passes the syntax checks for Auction (finding 15), and Directory now qualifies delivery (finding 16). Three stored terms differ from current generation. The restricted Lean log remains attributed. This adds evidence to the earlier numbered findings and leaves their history and the other reviewers’ records intact.
