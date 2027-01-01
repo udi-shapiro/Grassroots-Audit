@@ -1,0 +1,39 @@
+{
+  "stage": 348,
+  "observed_at": "2027-01-01T20:55:00Z",
+  "event_id": "f968e12a-0624-11f2-9c8d-f831ce762529",
+  "source_pins": {
+    "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+    "pr435_head": "fbfc1f909fa38f5d0e9a9932f75acb482748988a",
+    "pr435_report_blob": "edbd99fc74ac7d2766171ae166b5b8f05f39c756",
+    "pr410_head": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+    "children_revision": "f8b72223be2ba01a031e2c2892baf71a8c29b83e",
+    "glp_main": "456137df267052465ee9a9aff5dedc1ddb4fbd05",
+    "glp_sphere_app": "5c182138c7cc60198c61dc0a1dc8894430659559"
+  },
+  "publication": {
+    "pr": 435,
+    "head": "fbfc1f909fa38f5d0e9a9932f75acb482748988a",
+    "base": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+    "changed_files": [
+      "papers/Children.pdf.md"
+    ],
+    "comments": [
+      8290667861
+    ],
+    "reviews": 0,
+    "threads": 0
+  },
+  "outcome": "PR435 appends a dated specialist review for private Children revision f8b7222. It identifies CH-410-P1/P2 wording corrections and separates later edits and implementation checks. I preserved the publication as open and unreviewed. No independent private-paper verification was claimed.",
+  "limits": [
+    "Private Children repository and its source pragmas were not independently read in this run.",
+    "Lean, phone and full composition remain unverified.",
+    "The public-source boundary remains GLP and the audit repository."
+  ],
+  "executed_checks": {
+    "audit_diff": "Compared PR435 against main and confirmed one changed report, with no status table change in this proposal.",
+    "discussion": "Read PR435 comments, reviews and threads. It had no reviews before this run. The auditor limitation comment was recorded as 8290667861.",
+    "status": "Kept the recorded main status at 43 reports, 116 findings and 10 unanswered."
+  },
+  "next": "Review PR435 at its exact head before any expected-head merge. Continue public verification of #433 and the existing queue."
+}
