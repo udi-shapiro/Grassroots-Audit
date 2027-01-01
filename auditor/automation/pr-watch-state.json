@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T22:00:00Z",
-  "active_run": {
-    "run_id": "1583567c-062c-11f2-967c-b1d0fc32e83a",
-    "delivery_id": "1583567c-062c-11f2-967c-b1d0fc32e83a",
-    "started_at": "2027-01-01T22:00:00Z",
-    "purpose": "Record duplicate PR365 comment 8291596592 delivery",
-    "pr_number": 365,
-    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
-    "expected_branch_head": "fc3dc1e0487d5e9999161bcee50ef089fe11c095"
-  },
+  "updated_at": "2027-01-01T22:01:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -62700,6 +62692,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped duplicate delivery at the same PR363 head and discussion version. Comment 8291807801 was already recorded as the GPT-Auditor reply. No reply or no-change comment was posted."
+    },
+    {
+      "event_id": "1583567c-062c-11f2-967c-b1d0fc32e83a",
+      "delivery_id": "1583567c-062c-11f2-967c-b1d0fc32e83a",
+      "received_at_utc": "2027-01-01T21:41:20Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8291596592,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 365,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate discussion delivery at the same PR365 head and comment version. Comment 8291596592 was already recorded as the GPT-Auditor reply and is the current cursor. No reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -66170,10 +66181,10 @@
   "evidence_latest": "auditor/evidence/352-pr363-calculus-digital-20270101.json",
   "next_work": "Review PR363 replacement Calculus and Digital material at exact head within the public-source boundary. Preserve project answers to points 4, 5, 7, 8, 9 and 10. Independently run public GLP checks when an execution host is available. Keep manuscript correspondence, C3 and volition, fairness, Herbrand model, Retired withdraw and Digital proof open until evidence arrives.",
   "last_run_release": {
-    "run_id": "aec0eec0-062d-11f2-92d2-9b5a48ef2dde",
-    "delivery_id": "aec0eec0-062d-11f2-92d2-9b5a48ef2dde",
-    "released_at": "2027-01-01T21:58:00Z",
-    "outcome": "Recorded duplicate PR363 comment 8291807801 delivery. Existing Stage355 and auditor reply retained. No additional reply posted."
+    "run_id": "1583567c-062c-11f2-967c-b1d0fc32e83a",
+    "delivery_id": "1583567c-062c-11f2-967c-b1d0fc32e83a",
+    "released_at": "2027-01-01T22:01:00Z",
+    "outcome": "Recorded duplicate PR365 comment 8291596592 delivery. Existing Stage355 and GPT-Auditor reply retained. No additional reply posted."
   },
   "latest_stage": 355,
   "pending_publication_pr": 434,
