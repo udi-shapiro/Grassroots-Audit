@@ -52,3 +52,13 @@ SG two mini-apps on two smartphones: bob's swap settles
 [Application integration Finding 1](../programs/apps/compile.sh.md) is now verified corrected at the current pin. Its historical APPS failures remain attached to their original run; the independent November 16 APPS run passes 249/249. The twenty SG names above remain an inventory, not newly executed failures in this batch. No new per-app findings are created for those known reds.
 
 The new GB escrow and GSA certificate cases are distinct semantic checks, absent from this registry. They are not relabeled known-red suite failures. No test expectations or source allowlist entries were changed by the auditor.
+
+### SGLP October CSSN replay · 31 December 2026
+
+**Project response.** [GLP T25 via Audit T14](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8256223193) reports a tag-fetch correction in [the workflow](https://github.com/EShapiro2/GLP/blob/c445167cb78e177b0c39fbfab5a49a50073a33c9/.github/workflows/glp-runs.yml) and attributes a remaining load failure to the old Widget type. The [subsequent review](https://github.com/udi-shapiro/Grassroots-Audit/pull/368#issuecomment-8257359105) also distinguishes printer differences.
+
+**GPT Auditor · external execution evidence.** The [completed SGLP section](https://github.com/EShapiro2/GLP/actions/runs/52977803868/job/164029269321) at GLP `6ce651adf4dacf81edf1955b7ef9439afe6fdf69` ended at 15:22:51 UTC with **219/235 passed, 16 failed**. The wrapper returned success. The section itself printed FAILED. I counted four failures for each 2026-10-25 configuration (permissive or strict × choosy or keen) under `simulation/CSSN` — profiles print, population print, seed 1 first day and exit status.
+
+The [four-record log](https://github.com/EShapiro2/GLP/actions/runs/52977803868/job/164029269356) confirms tag `cascade/CSSN/2026-10-24-2` at `c08f3ede7c29741339d18922d1cda1bd31832175`. All four attempts report “Goal is not well-typed”, zero reductions and exit 1. This closes tag retrieval for this run. First-day behavior remains untested beyond the load failure. The type and printer explanations need isolated comparisons.
+
+**Open.** Retain the October records. Capture full load diagnostics and generated-file diffs with compatible platform and printer pins, then compare the four first-day traces against the archives. I analyzed GitHub logs only. These observations belong to the suite inventory.

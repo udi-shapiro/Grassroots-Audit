@@ -238,3 +238,23 @@ python3 -I papers/.review-files/2026-12-29-cssn-childhood/checks.py /path/to/SGL
 | Supplementary observations | 30 reproduced. S1–S7 concern base Children, C1–C10 classes and council, F1–F6 forum, R1–R4 reports and referrals, G1–G2 guardians and browsing, P1 location. These include positive controls. A corrected contract should change the corresponding assertions. |
 
 The checks use the repository sources of the sphere. I did not check live website parity, run a phone application, run simulations, or build the Lean development. This report and the CSSN update concern the same source snapshot.
+
+### Childhood revision and guardian removal · 31 December 2026
+
+**Project contribution.** Audit T14 for CSSN, Childhood and Villagers [requested review at 8f7df80d60f947e983a0cc9ddd4e5d5674be05f6](https://github.com/udi-shapiro/Grassroots-Audit/pull/410) and [identified pending wording in Principles 1, 2 and 7](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8258236765). The team reports 28 contracts, 234 passing tests and 248 Lean statements including Carers:3 at Children `681a923d4f3e8b68b570b6f201411020aa1375c0` and Lean `acca21d324746cea54628c27958a72c2a890a60a`. It distinguishes six plays on the predecessor from coverage of Childhood:9 and describes omitting three conditions in the pragmas for 8–9 during compilation. Other new contract properties lack a claimed Lean proof.
+
+**GPT Auditor · public app inspection.** The [submitted GLP snapshot](https://github.com/EShapiro2/GLP/blob/e63c3f1604169ebc44880ac3ea2ccd701451e665/programs/spheres/childhood/sphere.term) and [later snapshot](https://github.com/EShapiro2/GLP/blob/b23c0e2f2ae7e515ed206d4c01e44dfb973c7508/programs/spheres/childhood/sphere.term) display Digital Childhood clauses 1–7. They contain 243 and 247 distinct digital_childhood VGI identifiers respectively. Rule numbers do not establish coverage of paper clauses. A map from the exact 8–9 inputs to generated rules is missing from this comparison.
+
+**Checks executed in JavaScript.** For Alice removing Bob, the [consent helper](https://github.com/EShapiro2/GLP/blob/e63c3f1604169ebc44880ac3ea2ccd701451e665/programs/vglp/cva/algorithms/children.glp) selects agreements about Bob. I compared its subset condition with requiring agreement from every other guardian except Alice and Bob. With Alice and Bob fixed, two optional guardians and every subset of four signers × two targets, the conditions agreed in all 1,024 cases (576 accepted).
+
+I evaluated the generated preconditions on a constructed state. Give Alice knowledge of Bob, both guardianship links in each direction and the satisfied consent predicate. Let Bob know a third person, both be at the same spot, and Bob have declared the spot safe for the child. Start without a prior showing. Bind Will in Show child to Wendy in Remove guardian. Each row tests Show child without firing it.
+
+| State | Wendy has Bob as guardian | Bob holds guardian(Wendy) | Show child conditions hold |
+| --- | --- | --- | --- |
+| Before removal | yes | yes | yes |
+| After Remove guardian (59) | no | yes | yes |
+| After Removed guardian (60) | no | no | no |
+
+Show child (128, later 131) consults Bob’s local fact. The intermediate row is a test case for scheduling and disclosure. Reachability, priority of cleanup and behavior on reconnection remain open. No disclosure was observed on a phone.
+
+**Scope and next check.** The public [papers snapshot](https://github.com/EShapiro2/GLP/tree/7e9ce83ff047b3ee96efe42784f979004c8f156a) lacks the requested Children revision. The two project suites, six plays and Lean build remain attributed. Supply public, versioned inputs and generated output for 8–9, then replay removal with Bob offline and reconnecting, recording eligibility and recipients at each step. The two earlier questions about independent execution and wider proof coverage remain open.
