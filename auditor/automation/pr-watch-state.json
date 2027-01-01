@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T20:55:00Z",
-  "active_run": {
-    "event_id": "568be97a-0624-11f2-8005-1b3bd9424f3a",
-    "delivery_ids": [
-      "568be97a-0624-11f2-8005-1b3bd9424f3a"
-    ],
-    "started_at": "2027-01-01T20:58:00Z",
-    "pr_number": 410,
-    "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
-    "purpose": "Record duplicate webhook delivery for already-posted auditor comment"
-  },
+  "updated_at": "2027-01-01T20:59:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12571,8 +12562,8 @@
       "inline_versions": [],
       "latest_item_at": "2027-01-01T20:45:53Z",
       "latest_comment_updated_at": "2027-01-01T20:45:53Z",
-      "observed_at": "2027-01-01T20:48:00Z",
-      "updated_at": "2027-01-01T20:48:00Z",
+      "observed_at": "2027-01-01T20:59:00Z",
+      "updated_at": "2027-01-01T20:59:00Z",
       "comment_cursor": 8290554751,
       "review_cursor": null,
       "discussion_version": {
@@ -12668,7 +12659,8 @@
       ],
       "delivery_ids": [
         "de9ff74c-061b-11f2-9d84-b21db85cebba",
-        "1a840d68-0624-11f2-95c2-63d40baa955d"
+        "1a840d68-0624-11f2-95c2-63d40baa955d",
+        "568be97a-0624-11f2-8005-1b3bd9424f3a"
       ],
       "notes": "Specialist 8290193316 and project replies 8290304658, 8290332981, 8290523504 preserved in #434. The latest paper revision f8b7222 supersedes 5a41163. It is an attributed private-paper claim, not independently verified. Welcome text accepted for change, current proposal awaiting approval.",
       "source_pins": {
@@ -60952,6 +60944,119 @@
       "own_merge": false,
       "outcome": "Recorded PR435 as an open audit publication. No merge or closure was performed because it has no review. Private Children-paper claims remain attributed rather than independently verified.",
       "evidence": "auditor/evidence/348-pr435-childhood-f8-review-20270101.json"
+    },
+    {
+      "event_id": "568be97a-0624-11f2-8005-1b3bd9424f3a",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8290554751,
+        "delivery_id": "568be97a-0624-11f2-8005-1b3bd9424f3a",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "410",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:59:00Z",
+      "stage": 348,
+      "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+      "comment_id": 8290554751,
+      "discussion_version": {
+        "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 14,
+        "comment_ids": [
+          8258236765,
+          8258508196,
+          8258536784,
+          8258723257,
+          8259346282,
+          8259655259,
+          8260776958,
+          8261249714,
+          8289402569,
+          8290193316,
+          8290304658,
+          8290332981,
+          8290523504,
+          8290554751
+        ],
+        "comment_versions": [
+          {
+            "id": 8258236765,
+            "updated_at": "2026-12-31T15:31:56Z"
+          },
+          {
+            "id": 8258508196,
+            "updated_at": "2026-12-31T15:41:47Z"
+          },
+          {
+            "id": 8258536784,
+            "updated_at": "2026-12-31T15:43:00Z"
+          },
+          {
+            "id": 8258723257,
+            "updated_at": "2026-12-31T15:51:07Z"
+          },
+          {
+            "id": 8259346282,
+            "updated_at": "2026-12-31T16:17:39Z"
+          },
+          {
+            "id": 8259655259,
+            "updated_at": "2026-12-31T16:31:12Z"
+          },
+          {
+            "id": 8260776958,
+            "updated_at": "2026-12-31T17:20:50Z"
+          },
+          {
+            "id": 8261249714,
+            "updated_at": "2026-12-31T17:42:03Z"
+          },
+          {
+            "id": 8289402569,
+            "updated_at": "2027-01-01T19:45:16Z"
+          },
+          {
+            "id": 8290193316,
+            "updated_at": "2027-01-01T20:26:42Z"
+          },
+          {
+            "id": 8290304658,
+            "updated_at": "2027-01-01T20:32:35Z"
+          },
+          {
+            "id": 8290332981,
+            "updated_at": "2027-01-01T20:44:13Z"
+          },
+          {
+            "id": 8290523504,
+            "updated_at": "2027-01-01T20:44:12Z"
+          },
+          {
+            "id": 8290554751,
+            "updated_at": "2027-01-01T20:45:53Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T20:45:53Z",
+        "latest_comment_updated_at": "2027-01-01T20:45:53Z",
+        "observed_at": "2027-01-01T20:48:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Skipped webhook delivery for already-recorded auditor comment 8290554751. No reply loop created.",
+      "evidence": "auditor/evidence/348-pr435-childhood-f8-review-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -64357,12 +64462,12 @@
   "evidence_latest": "auditor/evidence/348-pr435-childhood-f8-review-20270101.json",
   "next_work": "Review PR435 at its exact head before any expected-head merge. Preserve CH-410-P1/P2 as dated review material, but do not claim independent verification of the private Children paper, Lean, phone or composition checks. Continue #433 public welcome-screen verification and the existing IVMAT, DAO, withdrawal and core queue.",
   "last_run_release": {
-    "event_id": "f968e12a-0624-11f2-9c8d-f831ce762529",
+    "event_id": "568be97a-0624-11f2-8005-1b3bd9424f3a",
     "delivery_ids": [
-      "f968e12a-0624-11f2-9c8d-f831ce762529"
+      "568be97a-0624-11f2-8005-1b3bd9424f3a"
     ],
-    "released_at": "2027-01-01T20:55:00Z",
-    "outcome": "Stage 348 recorded PR435 as an open, unreviewed Childhood specialist publication and preserved its private-source claims as attributed evidence."
+    "released_at": "2027-01-01T20:59:00Z",
+    "outcome": "Recorded duplicate delivery for own comment 8290554751 and released the lease. No discussion or report changed."
   },
   "latest_stage": 348,
   "pending_publication_pr": 434,
