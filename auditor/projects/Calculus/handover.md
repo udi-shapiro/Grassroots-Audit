@@ -432,3 +432,14 @@ The generated Redeem/Swap fixture, four regressions, generated runtime, and Lean
 [Stage](../stages/329-pr424-auditor-followup-8277272692-20270101.md) · [Evidence](../evidence/329-pr424-auditor-followup-8277272692-20270101.json) · [PR424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
 
 Next action is to compile the actual Redeem/Swap pair, print mapped volition keys, execute the four requested regressions, and obtain pinned Lean evidence.
+
+
+## Stage 330 · PR424 checker withdrawal-label addendum 8277209023 · 1 January 2027 UTC
+
+The addendum says actual transitions behave correctly while the checker accepts withdrawal by the wrong person. Independent inspection of public GLP commit `5c182138c7cc60198c61dc0a1dc8894430659559` confirms the checker limitation. In `programs/vglp/cva/compiler/cvgi_run.py` lines 656–666, the singleton-withdrawal branch returns `None` after checking one removed will and no added wills, without validating the removed person and volition label. The later commit branch separately checks guard wills and removes the act volition.
+
+The submitted model probe and an AST check against the pinned source both passed. These checks confirm the checker omission. They do not verify generated GLP execution or a Lean build. No numbered finding was closed or duplicated. PR425 was updated to head `9975325584f5010360e4ce9dd22fdf8bc92a0b56` and remains pending independent review.
+
+[Stage](../stages/330-pr424-checker-withdrawal-8277209023-20270101.md) · [Evidence](../evidence/330-pr424-checker-withdrawal-8277209023-20270101.json) · [PR424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
+
+Next action is to add a wrong-person label-mismatch negative control, then execute generated GLP withdrawal/refusal and the requested end-to-end regressions.
