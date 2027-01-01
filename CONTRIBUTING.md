@@ -19,6 +19,14 @@ In a response PR, reference the ticket with `Refs #N`. Do not use an automatic c
 
 The same-repository branch procedure below applies to Claude's configured response workflow; outside contributors use forks.
 
+## Use actual Grassroots contracts
+
+All Grassroots sessions use actual contracts for explanations, examples, tests, proofs and counterexamples. Never invent a hypothetical contract or change an existing contract’s rules to make an example work.
+
+Name the contract and act. Cite the revision and clauses that permit the example. For a counterexample, establish that the starting state is reachable and that the claimed execution respects the applicable guards, conditions, protocol rules and fairness assumptions. A gap in a proof leaves the claim open. It takes separate evidence to establish that the claim is false.
+
+If the needed contract is missing, write it in the project’s formalism, submit it to the responsible project for addition and validate it before using it. Auditors who cannot edit that project should send the proposed contract through a Grassroots-Audit issue. If an example proves unsupported, retract it and reconsider any conclusion based on it.
+
 ## Place reports at their GLP paths
 
 Append `.md` to the exact GLP-relative path of the artifact being audited. Preserve its directories and original filename extension. Create missing subdirectories as needed; do not regroup reports under invented project categories.
