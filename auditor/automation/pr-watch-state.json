@@ -1,28 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T19:14:23.500Z",
-  "active_run": {
-    "event_id": "95d805fe-0616-11f2-8f50-1902b91806a4",
-    "delivery_ids": [
-      "95d805fe-0616-11f2-8f50-1902b91806a4",
-      "bd4eb63c-0616-11f2-9cdf-548ee6676232"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_numbers": [
-      429,
-      425
-    ],
-    "comment_ids": [
-      8288682509,
-      8288703819
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "started_at": "2027-01-01T19:14:23.500Z",
-    "purpose": "Process new PR429 DAO revision and PR425 renewal evidence comments"
-  },
+  "updated_at": "2027-01-01T19:18:13.744Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12836,36 +12816,44 @@
       "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2027-01-01T09:52:24Z",
+      "updated_at": "2027-01-01T19:18:13.744Z",
       "merged_at": null,
       "discussion_version": {
         "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 0,
-        "comment_ids": [],
-        "comment_versions": [],
+        "comments": 1,
+        "comment_ids": [
+          8288703819
+        ],
+        "comment_versions": [
+          {
+            "id": 8288703819,
+            "updated_at": "2027-01-01T19:08:33Z"
+          }
+        ],
         "reviews": 0,
         "review_ids": [],
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_comment_updated_at": null,
-        "latest_item_at": "2027-01-01T09:52:24Z",
-        "observed_at": "2027-01-01T09:53:49Z"
+        "latest_item_at": "2027-01-01T19:08:33Z",
+        "latest_comment_updated_at": "2027-01-01T19:08:33Z",
+        "observed_at": "2027-01-01T19:18:13.744Z"
       },
-      "comment_cursor": null,
+      "comment_cursor": 8288703819,
       "review_cursor": null,
       "delivery_ids": [
         "467b24a8-05be-11f2-8230-989b85953772",
         "3c9012a4-05bf-11f2-9d64-b5eacd6a1493",
         "2068775e-05c1-11f2-855a-016a8b468f95",
-        "0bc40612-05c9-11f2-85f1-b4b827a82592"
+        "0bc40612-05c9-11f2-85f1-b4b827a82592",
+        "bd4eb63c-0616-11f2-9cdf-548ee6676232"
       ],
       "own_publication": true,
       "own_merge": false,
       "own_comment_ids": [],
-      "notes": "Own Stage 332 publication or reply verified. No repeat action.",
+      "notes": "Preserved attributed five-renewal and generated-map evidence. General identity, withdrawal/refusal, generated execution and Lean remain open.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "pr424": "d66e7cb356865319b81370c753060a7ac6a42594",
@@ -12878,18 +12866,25 @@
         "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
         "publication_pr": 425
       },
-      "evidence": "auditor/evidence/332-pr424-act-identity-20270101.json",
-      "observed_at": "2027-01-01T09:53:49Z",
-      "comments": 0,
-      "comment_ids": [],
-      "comment_versions": [],
+      "evidence": "auditor/evidence/340-pr429-pr425-comments-20270101.json",
+      "observed_at": "2027-01-01T19:18:13.744Z",
+      "comments": 1,
+      "comment_ids": [
+        8288703819
+      ],
+      "comment_versions": [
+        {
+          "id": 8288703819,
+          "updated_at": "2027-01-01T19:08:33Z"
+        }
+      ],
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_comment_updated_at": null,
-      "latest_item_at": "2027-01-01T09:52:24Z"
+      "latest_comment_updated_at": "2027-01-01T19:08:33Z",
+      "latest_item_at": "2027-01-01T19:08:33Z"
     },
     null,
     {
@@ -12962,17 +12957,22 @@
     null,
     {
       "number": 429,
-      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+      "head_sha": "45942f0dcd090680caee37a2f071dec0c9413a",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 1,
+      "comments": 2,
       "comment_ids": [
-        8287986969
+        8287986969,
+        8288682509
       ],
       "comment_versions": [
         {
           "id": 8287986969,
           "updated_at": "2027-01-01T18:31:15Z"
+        },
+        {
+          "id": 8288682509,
+          "updated_at": "2027-01-01T19:07:26Z"
         }
       ],
       "reviews": 0,
@@ -12980,24 +12980,29 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T18:31:15Z",
-      "latest_comment_updated_at": "2027-01-01T18:31:15Z",
-      "observed_at": "2027-01-01T18:35:00Z",
-      "updated_at": "2027-01-01T18:31:15Z",
-      "comment_cursor": 8287986969,
+      "latest_item_at": "2027-01-01T19:07:26Z",
+      "latest_comment_updated_at": "2027-01-01T19:07:26Z",
+      "observed_at": "2027-01-01T19:18:13.744Z",
+      "updated_at": "2027-01-01T19:18:13.744Z",
+      "comment_cursor": 8288682509,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+        "head_sha": "45942f0dcd090680caee37a2f071dec0c9413a",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 1,
+        "comments": 2,
         "comment_ids": [
-          8287986969
+          8287986969,
+          8288682509
         ],
         "comment_versions": [
           {
             "id": 8287986969,
             "updated_at": "2027-01-01T18:31:15Z"
+          },
+          {
+            "id": 8288682509,
+            "updated_at": "2027-01-01T19:07:26Z"
           }
         ],
         "reviews": 0,
@@ -13005,17 +13010,18 @@
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2027-01-01T18:31:15Z",
-        "latest_comment_updated_at": "2027-01-01T18:31:15Z",
-        "observed_at": "2027-01-01T18:35:00Z"
+        "latest_item_at": "2027-01-01T19:07:26Z",
+        "latest_comment_updated_at": "2027-01-01T19:07:26Z",
+        "observed_at": "2027-01-01T19:18:13.744Z"
       },
       "own_comment_ids": [
         8287986969
       ],
       "delivery_ids": [
-        "880e8286-0611-11f2-8b5c-ca65a77b614b"
+        "880e8286-0611-11f2-8b5c-ca65a77b614b",
+        "95d805fe-0616-11f2-8f50-1902b91806a4"
       ],
-      "notes": "Vote and Join violate (E) for Pass when exchangeable at the DAO steward. The order changes will expiry. #429 is a design proposal. #430 awaits review.",
+      "notes": "Preserved the DAO exchange revision and Unfriend singleton-guard request. Proposal remains open design work; no finding closed.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "proposal": "45942f0dcd090680caeece37a2f071dec0c9413a",
@@ -13025,7 +13031,7 @@
         "glp_papers_observed": "58e681c98a81c522b1e1ab668b97689db3f63e34",
         "publication": "7d55ae91fa84246556b326221c31866eac3017be"
       },
-      "evidence": "auditor/evidence/334-pr429-dao-exchange-20270101.json",
+      "evidence": "auditor/evidence/340-pr429-pr425-comments-20270101.json",
       "own_publication": false
     },
     {
@@ -58961,6 +58967,107 @@
       "own_merge": false,
       "outcome": "Preserved the corrected Unfriend answer and auditor confirmation. Source inspection leaves East/West generated-key mismatch, withdrawal/Ask-Consent/Lean checks open. No numbered finding closed and no execution ran.",
       "evidence": "auditor/evidence/339-pr424-corrected-volition-identity-6f307364-20270101.json"
+    },
+    {
+      "event_id": "95d805fe-0616-11f2-8f50-1902b91806a4",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8288682509,
+        "delivery_id": "95d805fe-0616-11f2-8f50-1902b91806a4",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "429",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T19:18:13.744Z",
+      "stage": 340,
+      "head_sha": "45942f0dcd090680caee37a2f071dec0c9413a",
+      "comment_id": 8288682509,
+      "discussion_version": {
+        "head_sha": "45942f0dcd090680caee37a2f071dec0c9413a",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8287986969,
+          8288682509
+        ],
+        "comment_versions": [
+          {
+            "id": 8287986969,
+            "updated_at": "2027-01-01T18:31:15Z"
+          },
+          {
+            "id": 8288682509,
+            "updated_at": "2027-01-01T19:07:26Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T19:07:26Z",
+        "latest_comment_updated_at": "2027-01-01T19:07:26Z",
+        "observed_at": "2027-01-01T19:18:13.744Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Preserved the revision request for singleton Unfriend guards and the DAO Pass/Reject exchange objection. No finding closed; proposal revision remains pending.",
+      "evidence": "auditor/evidence/340-pr429-pr425-comments-20270101.json"
+    },
+    {
+      "event_id": "bd4eb63c-0616-11f2-9cdf-548ee6676232",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8288703819,
+        "delivery_id": "bd4eb63c-0616-11f2-9cdf-548ee6676232",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "425",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T19:18:13.744Z",
+      "stage": 340,
+      "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+      "comment_id": 8288703819,
+      "discussion_version": {
+        "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8288703819
+        ],
+        "comment_versions": [
+          {
+            "id": 8288703819,
+            "updated_at": "2027-01-01T19:08:33Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T19:08:33Z",
+        "latest_comment_updated_at": "2027-01-01T19:08:33Z",
+        "observed_at": "2027-01-01T19:18:13.744Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Preserved attributed renewal and generated-map evidence. No finding closed; broader act identity and generated/formal verification remain pending.",
+      "evidence": "auditor/evidence/340-pr429-pr425-comments-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -62111,17 +62218,24 @@
       "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 0,
-      "comment_ids": [],
-      "comment_versions": [],
+      "comments": 1,
+      "comment_ids": [
+        8288703819
+      ],
+      "comment_versions": [
+        {
+          "id": 8288703819,
+          "updated_at": "2027-01-01T19:08:33Z"
+        }
+      ],
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_comment_updated_at": null,
-      "latest_item_at": "2027-01-01T09:52:24Z",
-      "observed_at": "2027-01-01T09:53:49Z"
+      "latest_item_at": "2027-01-01T19:08:33Z",
+      "latest_comment_updated_at": "2027-01-01T19:08:33Z",
+      "observed_at": "2027-01-01T19:18:13.744Z"
     },
     "427": {
       "head_sha": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
@@ -62147,17 +62261,22 @@
       "observed_at": "2027-01-01T10:33:20Z"
     },
     "429": {
-      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+      "head_sha": "45942f0dcd090680caee37a2f071dec0c9413a",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 1,
+      "comments": 2,
       "comment_ids": [
-        8287986969
+        8287986969,
+        8288682509
       ],
       "comment_versions": [
         {
           "id": 8287986969,
           "updated_at": "2027-01-01T18:31:15Z"
+        },
+        {
+          "id": 8288682509,
+          "updated_at": "2027-01-01T19:07:26Z"
         }
       ],
       "reviews": 0,
@@ -62165,9 +62284,9 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T18:31:15Z",
-      "latest_comment_updated_at": "2027-01-01T18:31:15Z",
-      "observed_at": "2027-01-01T18:35:00Z"
+      "latest_item_at": "2027-01-01T19:07:26Z",
+      "latest_comment_updated_at": "2027-01-01T19:07:26Z",
+      "observed_at": "2027-01-01T19:18:13.744Z"
     },
     "430": {
       "head_sha": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
@@ -62211,17 +62330,18 @@
   "publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "latest_publication_pr": 430,
   "latest_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-  "evidence_latest": "auditor/evidence/339-pr424-corrected-volition-identity-6f307364-20270101.json",
-  "next_work": "Obtain source commits implementing corrected act identity. Independently verify East/West and Redeem/Swap generated keys, four regression cases, generated agents and Lean. Keep PR424 open until all layers agree.",
+  "evidence_latest": "auditor/evidence/340-pr429-pr425-comments-20270101.json",
+  "next_work": "Revise PR429 for alternative singleton guards, crossed requests and Ask terminology. Inspect affected DAO contracts and independently reproduce PR425 finite checks with negative controls, generated execution and Lean evidence.",
   "last_run_release": {
-    "event_id": "6f307364-0616-11f2-8a52-02c1f0d6fcb5",
+    "event_id": "95d805fe-0616-11f2-8f50-1902b91806a4",
     "delivery_ids": [
-      "6f307364-0616-11f2-8a52-02c1f0d6fcb5"
+      "95d805fe-0616-11f2-8f50-1902b91806a4",
+      "bd4eb63c-0616-11f2-9cdf-548ee6676232"
     ],
-    "released_at": "2027-01-01T19:12:24.443Z",
-    "outcome": "Stage339 recorded PR424 corrected volition identity at exact new head. No merge or source change. Lease released."
+    "released_at": "2027-01-01T19:18:13.744Z",
+    "outcome": "Stage340 recorded new PR429 and PR425 discussion. No merge or source change. Lease released."
   },
-  "latest_stage": 339,
+  "latest_stage": 340,
   "pending_publication_pr": 430,
   "pending_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "pending_publication_status": "open_pending_review",
@@ -62431,14 +62551,15 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T19:12:24.443Z",
+    "at": "2027-01-01T19:18:13.744Z",
     "reports": 44,
     "findings": 116,
     "unanswered": 10,
     "changed": false,
     "compared": [
       "main",
-      424
+      429,
+      425
     ]
   },
   "own_comment_ids": [
