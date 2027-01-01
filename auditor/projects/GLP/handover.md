@@ -162,3 +162,11 @@ PR #429 preserved the attributed answer 8288849815 and auditor follow-up 8288907
 [Stage](../stages/341-pr429-act-volition-followup-20270101.md) · [Evidence](../evidence/341-pr429-act-volition-followup-20270101.json) · [PR #429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429)
 
 Next action is to review the named public revision on PR365, retain withdrawal negative controls, and keep alternatives and DAO review open.
+
+## Stage 342 · PR410 Childhood d47d713 revision · 1 January 2027
+
+PR #410 preserves attributed project comment [8289402569](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8289402569) at head `8f7df80d60f947e983a0cc9ddd4e5d5674be05f6`. The comment claims private Childhood revision `d47d713` changes act names, paper wording, figures and Appendix B, and reports CSSN T25 and 234 tests. Private repositories were not accessed. Public GLP inspection still shows `Enter` in `programs/cssn/Children.txt` at blob `3bb239922b9665c0e4b7a70966fa95fe769d39db`. No finding closed and no command ran.
+
+[Stage](../stages/342-pr410-childhood-d47d713-20270101.md) · [Evidence](../evidence/342-pr410-childhood-d47d713-20270101.json) · [PR #410](https://github.com/udi-shapiro/Grassroots-Audit/pull/410)
+
+Next action is public source reconciliation and independent Children execution.
