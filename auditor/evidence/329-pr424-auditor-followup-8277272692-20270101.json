@@ -1,0 +1,45 @@
+{
+  "stage": 329,
+  "title": "PR424 auditor follow-up after specialist addendum",
+  "recorded_at": "2027-01-01T08:46:15Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "source_repository": "EShapiro2/GLP",
+  "trigger_event": "f16d8464-05be-11f2-965a-a09ded43087f",
+  "trigger_comment_id": 8277174429,
+  "observed_intervening_comment_id": 8277209023,
+  "published_comment_id": 8277272692,
+  "audit_pr": {
+    "number": 424,
+    "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594"
+  },
+  "publication_pr": {
+    "number": 425,
+    "head_sha": "bb53d7450b2be8babcda4bcaf9b367057e3977a5"
+  },
+  "source_pins": {
+    "glp_commit": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "coins_schemas_blob": "6235220899d7cc8e92f9d43730a722e2ef09aeef",
+    "cvgi_blob": "0f0a675c2afde6c729cdfeb85ae447934da980a8"
+  },
+  "source_inspection": {
+    "coins_signatures": {
+      "redeem_sha256_prefix": "806786a9e5ea5952",
+      "swap_sha256_prefix": "cd349345c2b73574",
+      "distinct_head_body_guards": true
+    },
+    "canonicalization": "cvgi.py uses the first representative for equal source head, body, and guards"
+  },
+  "executed_checks": [
+    {
+      "command": "verify_redeem_swap.py against pinned cascade/Coins/full-schemas.txt",
+      "result": "passed; two distinct source signatures"
+    }
+  ],
+  "claims_and_limits": {
+    "generated_redeem_swap_fixture": "pending",
+    "four_regression_execution": "pending",
+    "lean_build": "pending; Lean/Lake unavailable",
+    "generated_glp_runtime": "not claimed"
+  },
+  "disposition": "No numbered finding closed or duplicated. Follow-up comment published on PR424 and lease released."
+}
