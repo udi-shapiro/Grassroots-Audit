@@ -217,3 +217,9 @@ From Udi's chat — IVMAT
 Pending discussion concerns individual expiry and act identity (#424 and #426), the alternatives in #428, the ordered voting and retry rules, protection and exchange in §§8–9, and the stronger stopped-agent result in §10. The revised proof and protocol still need independent Lean and GLP verification if adopted. Keep #365 and its pending evidence separate from this proposal.
 
 Refs #365, #424, #426, #428 and #429.
+
+## Stage 334 · 1 January 2027 · Digital DAO and VG2PC
+
+[IVMAT #429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429#issuecomment-8287986969) at `45942f0dcd090680caeece37a2f071dec0c9413a` raised the DAO exchange question. At public GLP `d3145eb1ef001942dcf29978f4a90f788a336369` the [Python check](https://github.com/udi-shapiro/Grassroots-Audit/blob/603468c69fc0e2b176732075921db2cb9e6dab8b/auditor/evidence/334-pr429-dao-exchange-20270101.py) gave 2/3 → 3/3 → 3/4 with Pass retained and 2/3 → 2/4 → 3/4 with Pass expired. Vote and Join violate (E) for Pass when exchangeable at the DAO steward. The order changes will expiry. #429 is a design proposal. #430 awaits review. The proposed schedule was inspected. Generated GLP and Lean remain pending. [Publication #430](https://github.com/udi-shapiro/Grassroots-Audit/pull/430) at `7d55ae91fa84246556b326221c31866eac3017be` is a separate main-based review. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/643555d68cd3e8bb458643e62ac0e8ef1744aea1/auditor/evidence/334-pr429-dao-exchange-20270101.json) [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/f1aa84975136351ffb2886a7bc28eb8fa234b11e/auditor/stages/334-pr429-dao-exchange-20270101.md)
+
+Constrain which pairs can exchange in §§8–9. Check outstanding Yes until application and keep the conditional theorem distinct from the pending #365 review.
