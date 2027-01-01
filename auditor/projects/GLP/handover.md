@@ -154,3 +154,11 @@ PR #425 comment 8288703819 reports five renewal reproductions and generated Digi
 [Stage](../stages/340-pr429-pr425-comments-20270101.md) · [Evidence](../evidence/340-pr429-pr425-comments-20270101.json) · [PR #429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429) · [PR #425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
 
 Next action is to revise the proposal, inspect affected contracts, independently reproduce the finite checks with negative controls, and obtain generated and Lean evidence.
+
+## Stage 341 · PR429 act-versus-volition follow-up · 1 January 2027 UTC
+
+PR #429 preserved the attributed answer 8288849815 and auditor follow-up 8288907201 at head `45942f0dcd090680caee37a2f071dec0c9413a`. The answer distinguishes one volition from two Calculus instances with different fixed guards, retains the withdrawal checker limitation, and leaves alternative effects and DAO exchange open. The follow-up accepts that terminology distinction and withdraws the earlier fixed-guard objection, while requesting the exact volition-key changes. Public source inspection supports the distinction between volition and guarded act instances. Public Encounters places Spot in the condition/body rather than the head, so the East/West question remains open for the revised interpretation. Private formal references were not accessed and no command ran.
+
+[Stage](../stages/341-pr429-act-volition-followup-20270101.md) · [Evidence](../evidence/341-pr429-act-volition-followup-20270101.json) · [PR #429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429)
+
+Next action is to review the named public revision on PR365, retain withdrawal negative controls, and keep alternatives and DAO review open.
