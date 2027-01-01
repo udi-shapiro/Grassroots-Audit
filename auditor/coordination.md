@@ -1935,3 +1935,10 @@ Review #430. Require ordering of DAO admissions against outstanding ballots thro
 ## Stage 335 · Independent DAO exchange confirmation · 1 January 2027
 
 PR #430's independent IVMAT review confirms the five public GLP blobs and the Stage334 replay. Vote then Join preserves Pass through 3/3 to 3/4. Join then Vote expires Pass at 2/4 before the same 3/4 endpoint. This is a counterexample to applying (E) to the pair, not a liveness failure. A direct Vote/Join conflict misses the third-act majority dependency. The report was updated at publication head `3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c`. [Stage 335](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/335-pr430-independent-dao-confirmation-8288035190-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json)
+
+
+## Stage 336 · TGLP public-source boundary · 1 January 2027
+
+PR #404 requests private paper, Lean and code sources. Under the authorized public boundary, GLP main is `10685bb147de1fc064065df96b833e8a672b6540`, GLP papers is `58e681c98a81c522b1e1ab668b97689db3f63e34`, and no public `papers/TGLP.pdf` exists at that papers ref. The older `papers/TGLP.pdf.md` report remains a partial 2026-11-12 review linked to GLP-Spec Finding 1. No new answer or finding was established. Auditor response 8288409111 records the limit. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/336-pr404-tglp-public-boundary-8288377721-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/336-pr404-tglp-public-boundary-8288377721-20270101.json)
+
+Next action is a readable public TGLP artifact and public matching implementation evidence. Keep TGLP and GLP-Spec Finding 1 open.
