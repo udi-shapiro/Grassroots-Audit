@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T10:33:00Z",
-  "active_run": {
-    "event_id": "7814376a-05ce-11f2-9a85-da8fb65b7874",
-    "delivery_ids": [
-      "7814376a-05ce-11f2-9a85-da8fb65b7874"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 427,
-    "comment_ids": [
-      8278979686
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
-    "started_at": "2027-01-01T10:33:00Z",
-    "purpose": "reconcile own PR427 auditor response"
-  },
+  "updated_at": "2027-01-01T10:33:20Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12746,7 +12730,7 @@
       "inline_versions": [],
       "latest_item_at": "2027-01-01T10:31:12Z",
       "latest_comment_updated_at": "2027-01-01T10:31:12Z",
-      "observed_at": "2027-01-01T10:31:44Z",
+      "observed_at": "2027-01-01T10:33:20Z",
       "updated_at": "2027-01-01T10:31:12Z",
       "comment_cursor": 8278979686,
       "review_cursor": null,
@@ -12771,13 +12755,13 @@
         "inline_versions": [],
         "latest_item_at": "2027-01-01T10:31:12Z",
         "latest_comment_updated_at": "2027-01-01T10:31:12Z",
-        "observed_at": "2027-01-01T10:31:44Z"
+        "observed_at": "2027-01-01T10:33:20Z"
       },
       "own_comment_ids": [
         8278979686
       ],
       "delivery_ids": [
-        "12ff60a2-05ce-11f2-9ad1-17cf9f7b6816"
+        "7814376a-05ce-11f2-9a85-da8fb65b7874"
       ],
       "notes": "IVMAT retracted the library staffing example and loss-of-liveness inference. No affected finding identified. PR #427 open for scope review. R5 remains open.",
       "source_pins": {
@@ -57923,6 +57907,54 @@
       "own_merge": false,
       "outcome": "IVMAT retracted the library staffing example and loss-of-liveness inference. No affected finding identified. PR #427 open for scope review. R5 remains open.",
       "evidence": "auditor/evidence/333-pr427-library-retraction-20270101.json"
+    },
+    {
+      "event_id": "7814376a-05ce-11f2-9a85-da8fb65b7874",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8278979686,
+        "delivery_id": "7814376a-05ce-11f2-9a85-da8fb65b7874",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "427",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T10:33:20Z",
+      "stage": 333,
+      "head_sha": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
+      "comment_id": 8278979686,
+      "discussion_version": {
+        "head_sha": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8278979686
+        ],
+        "comment_versions": [
+          {
+            "id": 8278979686,
+            "updated_at": "2027-01-01T10:31:12Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T10:31:12Z",
+        "latest_comment_updated_at": "2027-01-01T10:31:12Z",
+        "observed_at": "2027-01-01T10:33:20Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own Stage333 auditor response 8278979686 reconciled at exact PR427 head. No reply or no-change comment.",
+      "evidence": "auditor/evidence/333-pr427-library-retraction-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -61071,7 +61103,7 @@
       "inline_versions": [],
       "latest_item_at": "2027-01-01T10:31:12Z",
       "latest_comment_updated_at": "2027-01-01T10:31:12Z",
-      "observed_at": "2027-01-01T10:31:44Z"
+      "observed_at": "2027-01-01T10:33:20Z"
     }
   },
   "publication_head": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
@@ -61080,12 +61112,12 @@
   "evidence_latest": "auditor/evidence/333-pr427-library-retraction-20270101.json",
   "next_work": "Check #427 for audit-specific wording or independent authority for broader scope. Review #425 and #423. Retain #365 R5 and #426 controls. Review #425 and #423. #426 requires act-specific keys, separate cancellation policy, generated agent and revised protocol controls, formal evidence and paper updates. Retain #365 R5.",
   "last_run_release": {
-    "event_id": "12ff60a2-05ce-11f2-9ad1-17cf9f7b6816",
+    "event_id": "7814376a-05ce-11f2-9a85-da8fb65b7874",
     "delivery_ids": [
-      "12ff60a2-05ce-11f2-9ad1-17cf9f7b6816"
+      "7814376a-05ce-11f2-9a85-da8fb65b7874"
     ],
-    "released_at": "2027-01-01T10:32:22Z",
-    "outcome": "IVMAT retracted the library staffing example and loss-of-liveness inference. No affected finding identified. PR #427 open for scope review. R5 remains open."
+    "released_at": "2027-01-01T10:33:20Z",
+    "outcome": "Own Stage333 PR427 response event reconciled at exact head. No reply loop or duplicate publication."
   },
   "latest_stage": 333,
   "pending_publication_pr": 425,
