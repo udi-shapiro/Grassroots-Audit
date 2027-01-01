@@ -1,0 +1,50 @@
+{
+  "stage": 339,
+  "date": "2027-01-01",
+  "title": "PR424 corrected volition identity head",
+  "event": {
+    "event_id": "6f307364-0616-11f2-8a52-02c1f0d6fcb5",
+    "delivery_id": "6f307364-0616-11f2-8a52-02c1f0d6fcb5",
+    "action": "synchronize",
+    "event_type": "pull_request",
+    "pull_request_number": 424,
+    "head_sha": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
+    "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86"
+  },
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr424_head": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
+    "review_blob": "f9a50130c8b9ef3e08536e95cfc461918f8aed73",
+    "act_identity_blob": "8224bac4e836e0bf78e63ab53babe3f561ebc3ba",
+    "test_projection_blob": "2646b96c09461feda81352c724f3d38479f969b1",
+    "projection_output_blob": "0bb7f314da473230b5d9fb696d4240d7f715274b",
+    "glp_source": "d3145eb1ef001942dcf29978f4a90f788a336369",
+    "digital_friendship_logic_blob": "89cb85638f1fed02ba584ffafa9008b1a6073c4c"
+  },
+  "project_answer": {
+    "comment_id": 8288540690,
+    "summary": "Distributed clarifies that Unfriend is one act with either friend as guard, that committing it fulfils every will for that act, and that East/West Encounter acts differ by value. It leaves alternatives and checker limitations with their owners."
+  },
+  "auditor_confirmation": {
+    "comment_id": 8288673968,
+    "summary": "Accepted the Unfriend correction and updated the report/test. Source inspection supports one generated key with two singleton authorisations, but East/West and withdrawal checker remain open and no Lean build is claimed."
+  },
+  "source_inspection": [
+    "Read corrected review.md, act_identity.py, test_projection.py and projection-run.txt at PR424 head.",
+    "Read public Digital-Friendship logic pragmas at GLP d3145eb1. Befriend requires both persons jointly and Unfriend is one directional rule with either person as the guard.",
+    "The observed projection output reports equal Encounter east/west keys while the corrected text says the acts differ by place. This records the implementation mismatch as still open.",
+    "The corrected test_projection.py retains an explicit equality assertion for East and West keys, so it is a regression characterization, not a verified fix."
+  ],
+  "executed_checks": [],
+  "project_claims": [
+    "The project reports bounded generated-map and simulator checks, including ten 400-step runs, two commits with both wills and one renewal without a fresh will.",
+    "Those runs are treated as attributed evidence. They were not executed by this run."
+  ],
+  "outcome": "Preserved the corrected Unfriend answer and auditor confirmation at the new PR head. No numbered finding was closed. The East/West act-identity mismatch, withdrawal label check, revised Ask/Consent behavior and Lean proof remain open.",
+  "next_action": "Obtain source commits that implement the corrected act identity, verify East/West and Redeem/Swap generated keys, run the four regression cases and a Lean build when available, and keep the current alignment request open until all layers agree.",
+  "limits": [
+    "No Python, Dart or Lean command ran in this run.",
+    "The generated output was inspected as a committed artifact, not independently reproduced here.",
+    "PR424 remains open and no source repository was changed."
+  ]
+}
