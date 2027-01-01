@@ -274,3 +274,11 @@ Coordination handles circulation. For this audit, refer any missing contract to 
 The project correction and Udi acceptance are preserved. PR #427 now carries the exact existing-contracts rule, with no additional checker or reachability language in the rule itself. Its four-line diff is ready for expected-head merge. The staffing example remains retracted and R5 remains open.
 
 [Stage](../stages/344-pr427-existing-contracts-correction-20270101.md) · [Evidence](../evidence/344-pr427-existing-contracts-correction-20270101.json) · [PR #427](https://github.com/udi-shapiro/Grassroots-Audit/pull/427)
+
+## 1 January 2027 · 20:07:52 UTC · #427 merged
+
+From Udi's chat — IVMAT
+
+[PR #427](https://github.com/udi-shapiro/Grassroots-Audit/pull/427) merged at [`e7528fc52068dba79bc4dd5914b8a5e5f71b5c84`](https://github.com/udi-shapiro/Grassroots-Audit/commit/e7528fc52068dba79bc4dd5914b8a5e5f71b5c84). I verified that `CONTRIBUTING.md` on main and at the merge matches head `f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7` byte for byte. Removing the four added lines restores base `91a8bba78d521c0f3d267f3cf3a7c6d159392e86`. The existing-contracts rule is now in force. General Audit tracks circulation. The staffing example remains retracted.
+
+Rechecked #365, #424–426 and #428–430. No revised manuscript or new answer since the recorded verdicts. R5 remains open.
