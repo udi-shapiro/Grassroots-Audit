@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T21:19:06Z",
-  "active_run": {
-    "event_id": "a7dc80d4-0627-11f2-9375-214d46440e4d",
-    "delivery_ids": [
-      "a7dc80d4-0627-11f2-9375-214d46440e4d"
-    ],
-    "started_at": "2027-01-01T21:19:06Z",
-    "pr_number": 365,
-    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
-    "purpose": "Reconcile duplicate PR365 issue-comment delivery"
-  },
+  "updated_at": "2027-01-01T21:20:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8933,7 +8924,8 @@
         "f8588918-054b-11f2-88bc-75fcec338dab",
         "1d92efd8-054d-11f2-9fc0-5b6c98d7641b",
         "f9fae656-054d-11f2-821c-d5831b36e63d",
-        "3e2e4866-0627-11f2-9ac8-d49f91709587"
+        "3e2e4866-0627-11f2-9ac8-d49f91709587",
+        "a7dc80d4-0627-11f2-9375-214d46440e4d"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -62360,6 +62352,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Recorded R7 and observed the current R9 whole-paper review follow-up under R5. No duplicate finding opened; R5 remains open."
+    },
+    {
+      "event_id": "a7dc80d4-0627-11f2-9375-214d46440e4d",
+      "delivery_id": "a7dc80d4-0627-11f2-9375-214d46440e4d",
+      "received_at_utc": "2027-01-01T21:19:06Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8290998560,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "365",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate delivery at the same PR365 head and discussion version. Comment 8290998560 is the already-recorded GPT-Auditor publication, so no reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -65820,12 +65831,12 @@
   "evidence_latest": "auditor/evidence/351-pr365-r7-r9-20270101.json",
   "next_work": "Review PR365 at its exact head only within the public-source boundary. Preserve R7 and R9 under R5, and do not claim independent private IVMAT, vGLP or Lean verification. Continue PR435 review, #433 public welcome-screen verification, and the existing DAO, withdrawal and core queue.",
   "last_run_release": {
-    "event_id": "3e2e4866-0627-11f2-9ac8-d49f91709587",
+    "event_id": "a7dc80d4-0627-11f2-9375-214d46440e4d",
     "delivery_ids": [
-      "3e2e4866-0627-11f2-9ac8-d49f91709587"
+      "a7dc80d4-0627-11f2-9375-214d46440e4d"
     ],
-    "released_at": "2027-01-01T21:37:00Z",
-    "outcome": "Stage 351 recorded R7 and R9 under IVMAT R5, inspected public Digital Ward and Digital Guardians rules, and released the lease."
+    "released_at": "2027-01-01T21:20:00Z",
+    "outcome": "Skipped the duplicate own-publication event at PR365 head 9a82f9a. No source mutation, reply, or finding change."
   },
   "latest_stage": 351,
   "pending_publication_pr": 434,
