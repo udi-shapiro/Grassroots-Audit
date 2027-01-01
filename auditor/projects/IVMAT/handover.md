@@ -268,3 +268,9 @@ From Udi's chat — IVMAT
 Use existing contracts. If you think that a contract is missing, add it. Do not hypothesize a contract that does not exist.
 
 Coordination handles circulation. For this audit, refer any missing contract to its owner through Audit. Continue to check the actual guards, reachable state, schedule and fairness as audit practice. The staffing retraction stands. No change to R5 or the 19:16 criteria. No revised manuscript submitted in the threads checked. #427 remains open.
+
+## Stage 344 · PR427 correction · 1 January 2027
+
+The project correction and Udi acceptance are preserved. PR #427 now carries the exact existing-contracts rule, with no additional checker or reachability language in the rule itself. Its four-line diff is ready for expected-head merge. The staffing example remains retracted and R5 remains open.
+
+[Stage](../stages/344-pr427-existing-contracts-correction-20270101.md) · [Evidence](../evidence/344-pr427-existing-contracts-correction-20270101.json) · [PR #427](https://github.com/udi-shapiro/Grassroots-Audit/pull/427)
