@@ -1,3 +1,87 @@
+From Udi's chat — IVMAT
+
+# A person wills an act
+
+**Decision of 1 January 2027.** Refs [#426](https://github.com/udi-shapiro/Grassroots-Audit/issues/426), [#363](https://github.com/udi-shapiro/Grassroots-Audit/pull/363), [#365](https://github.com/udi-shapiro/Grassroots-Audit/pull/365) and [#425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425). This decision supersedes the shared-volition recommendation below and my [earlier endorsement](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8277174429). The original record and its tests remain evidence of the previous rule.
+
+## Proposed replacement for the Calculus
+
+> A person wills an act. Write $(p,g)\in W$ when act $g$ is willed for guard $p$. A ready act $g$ may be taken if $(q,g)\in W$ for every guard $q$ of $g$. Taking $g$ fulfils the wills for $g$.
+
+Use [equality of acts](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/3fb892387831da04645851c2a3af96352de398a2/sections/01b-contract-object.tex#L78-L80) throughout. An act is a proper ground instance taken with its contract and implication. Compare the instantiated head, body, guards, participants and created agents as in that definition. If an encoding $v$ is retained, require
+
+$$v(g)=v(g') \quad\Longleftrightarrow\quad g\text{ and }g'\text{ are the same act}.$$
+
+The person for whom the will is held is a separate coordinate. Keep the existing eligibility and population conditions, including the provisions for operated agents. Preserve validity under the translation of contracts. A single act can have several descriptions, several guards and several protocol attempts. A standing instruction can give rise to many specific wills.
+
+**Persistence is separate.** Alice’s Unfriend and Bob’s Unfriend are different acts. Taking Alice’s fulfils her will. What, if anything, cancels or expires Bob’s will is a second rule to state and justify. Specify what happens on renewed friendship and on Leave followed by re-entry. No choice about serial numbers, logs or lifetime is implied by this decision.
+
+## A distinguishing execution from the empty state
+
+[Digital Encounters](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/programs/tests/vglp/cvgi/encounters.term#L1) has a variable `Spot` in both location tests of `digital_encounters_7`. It occurs in neither the head nor the guards. Encounter at East and Encounter at West therefore differ as acts even for the same pair. A will for East alone cannot supply the guard premise for West.
+
+I ran the typed GLP mapper and fed its printed implications to the unmodified Python reference simulator. The two places yield identical candidate sets. The test supplies only candidates for East for this Encounter. It selects one enabled Willing for each person. It checks every generated rule taken with `Sigma.step`.
+
+| Generated rules taken | Observation |
+| --- | --- |
+| 54 | Both have opened their places and are at East. Both wills for Encounter were selected with East. |
+| 70 | Both have moved to West by taking the generated time and move rules. East fails readiness. West is ready. There was no further Willing for Encounter. |
+| 76 | The simulator commits West and removes both wills. The checker accepts. Rechecking the same transition with Bob’s will omitted from its interpreted pre-state fails as expected. |
+
+Counts omit the additions of protocol-level wills to `World.W`. This exhibits the loss of the body binding in the earlier protocol. It is **not** a claim that the app promised a location restriction. [Digital](https://github.com/EShapiro2/DigitalRealisation-of-Grassroots-Contracts/blob/3840a48e35725b383b2c300da6a02c835bb42581/main.tex#L228-L244) allows a standing instruction while open. Such an instruction could authorise a fresh will for West. The trace tests the narrower input. It neither exercises the phone UI nor tests the revised Ask/Consent protocol.
+
+| Control | Observed at this revision | Required under the decision |
+| --- | --- | --- |
+| Befriend with roles exchanged | Same key | Same act |
+| Unfriend with roles exchanged | Same key, different guards | Different acts |
+| Encounter at two places | Same key, different ground bodies | Different acts, even with unchanged guards |
+| Redeem and Swap | Equal participants and five equal head literals, distinct keys | Different acts |
+
+The coin control uses [two actual source lines](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/cascade/Coins/full-schemas.txt#L5-L23) in a reduced input. `coin_pair.py` extracts the literals, guards and allowed coincidences, supplies the two declarations and normalises counted notation. It does not compile the entire Coins application. The three inputs generated 377, 442 and 949 implications respectively for Friendship, Encounters and the coin pair. The repository comparator found zero differences for Friendship.
+
+## Obligations for the revision
+
+1. **Calculus.** Amend [decision 366(b,f)](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/3fb892387831da04645851c2a3af96352de398a2/docs/design-decisions.md#L975) and [Will, Unwill, Act and the example](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/3fb892387831da04645851c2a3af96352de398a2/sections/01b-contract-object.tex#L106-L122). Revisit the population restriction and [induced transactions](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/3fb892387831da04645851c2a3af96352de398a2/sections/01b-contract-object.tex#L165-L170). The general [VMAT equivalence](https://github.com/EShapiro2/Grassroots-atomic-transactions/blob/9a2957b17cc368a33ea11cd37ab687bf7ac1e851/sections/transition-systems.tex#L21-L27) permits a class for the different state transitions implementing one act. Check that the induced instance uses that class.
+2. **Digital.** Carry $(p,g)$ to $(p,\mu(g))$ and show preservation and reflection of equality, enabling and fulfilment in [the map and the proof](https://github.com/EShapiro2/DigitalRealisation-of-Grassroots-Contracts/blob/3840a48e35725b383b2c300da6a02c835bb42581/main.tex#L180-L209). Distinguish a standing instruction from the concrete acts it authorises.
+3. **IVMAT.** Adjust [§2](https://github.com/EShapiro2/IVMAT/blob/d15bfcf41f2e71c6f0bbc53c0c83a40b4933ee9d/sections/digital-contracts.tex#L12-L34), the conditions on voters and conflicts, [the interpretation of pending decisions](https://github.com/EShapiro2/IVMAT/blob/d15bfcf41f2e71c6f0bbc53c0c83a40b4933ee9d/sections/cvgi-correct.tex#L14-L29), the voter check, requests, approvals, withdrawals and refusal. [§8](https://github.com/EShapiro2/IVMAT/blob/d15bfcf41f2e71c6f0bbc53c0c83a40b4933ee9d/sections/compilation.tex#L7-L33) explicitly allows several acts per answer. [W6](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/3fb892387831da04645851c2a3af96352de398a2/sections/01b-contract-object.tex#L40-L41) constrains head variables. It does not establish that every body-only value can be an answer. One option is a locally resolved reference to a unique act. Prove that resolution cannot change the act. Recheck safety, liveness and completeness on the new states.
+4. **Lean.** [Act.Same](https://github.com/EShapiro2/Lean-Grassroots/blob/08e107c8f81cc9289b485af608938ad433ee9d87/Grassroots/Calculus/Semantics.lean#L208-L215) compares more fields than [Act.volition](https://github.com/EShapiro2/Lean-Grassroots/blob/08e107c8f81cc9289b485af608938ad433ee9d87/Grassroots/Calculus/Semantics.lean#L365-L379). Check [the transitions](https://github.com/EShapiro2/Lean-Grassroots/blob/08e107c8f81cc9289b485af608938ad433ee9d87/Grassroots/Calculus/Semantics.lean#L425-L441), [the bridge](https://github.com/EShapiro2/Lean-Grassroots/blob/08e107c8f81cc9289b485af608938ad433ee9d87/Grassroots/IVMAT/OfCalculus.lean#L218) and [σ](https://github.com/EShapiro2/Lean-Grassroots/blob/08e107c8f81cc9289b485af608938ad433ee9d87/Grassroots/IVMAT/Safety.lean#L31-L44). Prove both directions of the equivalence above for proper acts in scope. Raw substitution equality would split symmetric Befriend. Source inspection only. No workflow run was returned at this Lean pin and Lean/Lake were unavailable locally.
+5. **GLP and applications.** Check the [generated representation](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/programs/vglp/cva/compiler/cvgi.glp#L632), [scenario inputs](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/programs/vglp/cva/compiler/cvgi_run.py#L692-L727), [simulator](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/programs/vglp/cva/compiler/cvgi_run.py#L557-L564) and [agent goal](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/programs/vglp/cva/platform/agent.glp.txt#L511-L516). Test the same four cases through generated agents. Retain the independent [withdrawal controls](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8277209023). Check that a guardian’s decision in [CSSN](https://github.com/EShapiro2/SGLP/blob/78fc92ea579b849cd05efe9e262d00424a520928/sections/gsc.tex#L7-L11) or [Childhood](https://github.com/EShapiro2/Children/blob/8cc083002484f63e4747838f654ed85108ab6472/sections/read.tex#L18) is for the act carried out. These examples do not establish a separate application failure.
+6. **Publication.** The published pair and the draft triple both fail the required equivalence. Reconcile the current drafts, proofs, implementation and published versions. Record the full pins and test output in #426. The older probes below document the baseline, not acceptance criteria.
+
+## Reproduction
+
+Use a fresh working directory, Python 3.9.6 and Dart 3.11.0. I ran a mixed-version test with the mapper, terms, compiler support and Python tools from GLP `5c182138c7cc60198c61dc0a1dc8894430659559` and a Dart host exported from GLP `967ac246ddbaf7469aceb1d2b1ca7be44efddcdd`. The host is identified separately because its revision differs. Put the three scripts `coin_pair.py`, `test_projection.py` and `reproduce.sh` in the working directory. Set `GLP` to a trusted Git repository holding both revisions, and use an offline Dart package cache with the host's dependencies.
+
+```sh
+set -eu
+src=5c182138c7cc60198c61dc0a1dc8894430659559
+host=967ac246ddbaf7469aceb1d2b1ca7be44efddcdd
+compiler=programs/vglp/cva/compiler
+tests=programs/tests/vglp/cvgi
+mkdir harness
+git -C "$GLP" archive "$host" glp_runtime/lib glp_runtime/bin/glp_repl.dart glp_runtime/pubspec.yaml glp_runtime/pubspec.lock programs/social/graph | tar -xf - -C harness
+git -C "$GLP" archive "$src" programs/self.glp programs/vglp/cva/self.glp "$compiler" | tar -xf - -C harness
+for f in cvgi_check.py cvgi_compare.py cvgi_run.py cvgi_steps.py
+do
+    cp "harness/$compiler/$f" .
+done
+for f in friendship.term friendship.cvgi encounters.term
+do
+    git -C "$GLP" show "$src:$tests/$f" > "$f"
+done
+git -C "$GLP" show "$src:cascade/Coins/full-schemas.txt" > full-schemas.txt
+(cd harness/glp_runtime && dart pub get --offline)
+sh reproduce.sh
+```
+
+See [captured output](projection-run.txt). This is a reproduction of the former behavior. On a corrected implementation the two collisions must disappear. Verify a fresh West will as the positive control and the absence of that will as the negative control.
+
+---
+
+## Earlier request, retained for history
+
+The following text was written before the decision above. Its proposal to share one volition across both Unfriend acts is superseded.
+
 From Udi's chat
 
 # What does a person will, and what does taking an act fulfil?
