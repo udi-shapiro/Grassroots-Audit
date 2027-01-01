@@ -1,22 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T09:08:30Z",
-  "active_run": {
-    "event_id": "892cba4c-05c2-11f2-80a4-14ba4b2a6bb8",
-    "delivery_ids": [
-      "892cba4c-05c2-11f2-80a4-14ba4b2a6bb8"
-    ],
-    "event_type": "pull_request",
-    "action": "synchronize",
-    "pr_number": 423,
-    "comment_ids": [],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "720850999648577de78c67cda8360c5422a459a2",
-    "started_at": "2027-01-01T09:08:30Z",
-    "purpose": "reconcile own PR423 publication synchronization"
-  },
+  "updated_at": "2027-01-01T09:09:30Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12474,12 +12460,12 @@
     },
     {
       "number": 423,
-      "head_sha": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
+      "head_sha": "720850999648577de78c67cda8360c5422a459a2",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
       "updated_at": "2026-12-31T19:15:00Z",
       "merged_at": null,
-      "comment_cursor": null,
+      "comment_cursor": 8262889618,
       "review_cursor": null,
       "discussion_version": {
         "head_sha": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
@@ -12513,13 +12499,20 @@
       ],
       "own_publication": true,
       "own_merge": false,
-      "notes": "Own publication updated through Stage 326. Open pending review. Synchronization logged without reply loop.",
+      "notes": "Own Stage331 publication update at exact head. No reply or duplicate publication.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "pr_head": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
-        "publication_head": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0"
+        "publication_head": "720850999648577de78c67cda8360c5422a459a2",
+        "publication_pr": 423
       },
-      "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json"
+      "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json",
+      "comments": 1,
+      "comment_ids": [
+        8262889618
+      ],
+      "latest_item_at": "2026-12-31T18:58:32Z",
+      "observed_at": "2027-01-01T09:09:30Z"
     },
     {
       "number": 424,
@@ -57296,6 +57289,54 @@
         "head_sha": "720850999648577de78c67cda8360c5422a459a2",
         "status": "open_pending_review"
       }
+    },
+    {
+      "event_id": "892cba4c-05c2-11f2-80a4-14ba4b2a6bb8",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "892cba4c-05c2-11f2-80a4-14ba4b2a6bb8",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "423",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T09:09:30Z",
+      "stage": 331,
+      "head_sha": "720850999648577de78c67cda8360c5422a459a2",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "720850999648577de78c67cda8360c5422a459a2",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8262889618
+        ],
+        "comment_versions": [
+          {
+            "id": 8262889618,
+            "updated_at": "2026-12-31T18:58:32Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2026-12-31T18:58:32Z",
+        "latest_item_at": "2026-12-31T18:58:32Z",
+        "observed_at": "2027-01-01T09:09:30Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own PR423 synchronization after Stage331 publication. Exact head 7208509 recorded. Skipped reply and no-change comment.",
+      "evidence": "auditor/evidence/331-pr365-r5-addendum-8277496771-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -60331,6 +60372,29 @@
       "latest_item_at": "2026-12-31T17:41:48Z",
       "observed_at": "2026-12-31T17:55:00Z"
     },
+    "423": {
+      "head_sha": "720850999648577de78c67cda8360c5422a459a2",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 1,
+      "comment_ids": [
+        8262889618
+      ],
+      "comment_versions": [
+        {
+          "id": 8262889618,
+          "updated_at": "2026-12-31T18:58:32Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_comment_updated_at": "2026-12-31T18:58:32Z",
+      "latest_item_at": "2026-12-31T18:58:32Z",
+      "observed_at": "2027-01-01T09:09:30Z"
+    },
     "424": {
       "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
@@ -60397,9 +60461,9 @@
   "evidence_latest": "auditor/evidence/331-pr365-r5-addendum-8277496771-20270101.json",
   "next_work": "Review PR423 at 720850999648577de78c67cda8360c5422a459a2 and PR425 at 9975325584f5010360e4ce9dd22fdf8bc92a0b56. Keep PR365 R5 open until a readable public IVMAT artifact and reproducible new-rule formal evidence are available.",
   "last_run_release": {
-    "event_id": "c8151642-05c1-11f2-8b95-ea9ab7ecc31e",
-    "released_at": "2027-01-01T09:07:00Z",
-    "outcome": "Stage331 recorded at exact PR365 head and comment version. R5 remains open. Auditor response 8277605371 posted and PR423 updated to 7208509. Lease released."
+    "event_id": "892cba4c-05c2-11f2-80a4-14ba4b2a6bb8",
+    "released_at": "2027-01-01T09:09:30Z",
+    "outcome": "Own Stage331 PR423 synchronization reconciled at exact head 7208509. No reply loop. Lease released."
   },
   "latest_stage": 331,
   "pending_publication_pr": 425,
