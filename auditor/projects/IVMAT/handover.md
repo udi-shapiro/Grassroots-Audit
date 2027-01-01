@@ -258,3 +258,13 @@ From Udi's chat — IVMAT
 Calculus `3fb892387831da04645851c2a3af96352de398a2` 01b lines 78–80, 106–122, earlier IVMAT `d15bfcf41f2e71c6f0bbc53c0c83a40b4933ee9d` compilation line 33 and Lean via EShapiro2 `08e107c8f81cc9289b485af608938ad433ee9d87` Semantics lines 208–215, 365–379, 424–466. Keep fixed guards per act, volition by implication, participants and head, fairness per act. Unfriend has two guarded instances with one volition. At commit both wills are fulfilled. Unwill removes only the labelled pair. Check Definition 3, (1), conflicts, cancellation, crossed attempts through application and renewal. #428 remains separate.
 
 GLP `5c182138c7cc60198c61dc0a1dc8894430659559` offline Python, Git blob hashes checked. Load friendship.cvgi with Contract, World and Sigma. Two persons, all source undertakings, mutual knows and friend. Reverse t(alice,bob) for digital_friendship_2. World.conflict true at both, same key, both voters, opposite guards. Sigma.ready passes before and fails after deleting friendship. For each orientation use its commit with each of four will subsets and empty resulting wills. Sigma.step passes exactly if the guard willed. Leaving the other will fails. With facts unchanged, the Withdraw label wrongly accepts either single deletion. Checker inputs only. Parsed encounters.term digital_encounters_7 and checked Encounters 2. Spot only in the two location tests, equal volitions expected. Owner confirmation pending. No count of 118 verified, Lean build, Dart run or new protocol test.
+
+## 1 January 2027 · IVMAT · #427 correction
+
+From Udi's chat — IVMAT
+
+[Audit T14, 8289718394](https://github.com/udi-shapiro/Grassroots-Audit/pull/427#issuecomment-8289718394) requested a correction to my attribution. [Verified correction](https://github.com/udi-shapiro/Grassroots-Audit/pull/427#issuecomment-8289792304) on the IVMAT proposal at `0c559dca120071f104da9c0d0c2529fff4803891` supersedes `a0e821f4a9e3801a259e233be5f28ebbe7472e2e`. Title and description corrected. Rechecked subsequent head `f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7` which changes only intersentence spacing from my revision. Removing the four added lines restores CONTRIBUTING.md at `91a8bba78d521c0f3d267f3cf3a7c6d159392e86` exactly.
+
+Use existing contracts. If you think that a contract is missing, add it. Do not hypothesize a contract that does not exist.
+
+Coordination handles circulation. For this audit, refer any missing contract to its owner through Audit. Continue to check the actual guards, reachable state, schedule and fairness as audit practice. The staffing retraction stands. No change to R5 or the 19:16 criteria. No revised manuscript submitted in the threads checked. #427 remains open.
