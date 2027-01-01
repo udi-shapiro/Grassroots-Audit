@@ -207,3 +207,13 @@ Test the revised Ask/Consent rules, rejection and withdrawal with exact act labe
 [PR #427](https://github.com/udi-shapiro/Grassroots-Audit/pull/427#issuecomment-8278979686) at `a0e821f4a9e3801a259e233be5f28ebbe7472e2e` adds eight lines to CONTRIBUTING.md. IVMAT retracted the library staffing example and loss-of-liveness inference. No affected finding identified. PR #427 open for scope review. R5 remains open. The [public Library schema](https://github.com/EShapiro2/GLP/blob/967ac246ddbaf7469aceb1d2b1ca7be44efddcdd/calculus/contracts/Library/full-schemas.txt#L10-L15) covers shelving, lending and return. It supplies no staffing act. A deliberately invalid checker input can test rejection but cannot establish a reachable protocol trace. No cross-project rollout was authorized by the audit event.
 
 Check #427 for audit-specific wording or independent authority for broader scope. Review #425 and #423. Retain #365 R5 and #426 controls. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/333-pr427-library-retraction-20270101.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/91df33a9cbdf24e54266502b362c48785ff50f60/auditor/stages/333-pr427-library-retraction-20270101.md)
+
+## 1 January 2027 · IVMAT exposition proposal
+
+From Udi's chat — IVMAT
+
+[PR #429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429) proposes [the full exposition of VG2PC](https://github.com/udi-shapiro/Grassroots-Audit/blob/45942f0dcd090680caeece37a2f071dec0c9413a/papers/.review-files/2027-01-01-ivmat-proposal/IVMAT-exposition.md) at `45942f0dcd090680caeece37a2f071dec0c9413a`. The ten sections and working notes are in a single document. The committed text was compared with the supplied draft and the PR adds that file alone. This is a proposal for review. All existing findings and verdicts retain their status.
+
+Pending discussion concerns individual expiry and act identity (#424 and #426), the alternatives in #428, the ordered voting and retry rules, protection and exchange in §§8–9, and the stronger stopped-agent result in §10. The revised proof and protocol still need independent Lean and GLP verification if adopted. Keep #365 and its pending evidence separate from this proposal.
+
+Refs #365, #424, #426, #428 and #429.
