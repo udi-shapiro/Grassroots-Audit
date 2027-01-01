@@ -1,0 +1,48 @@
+{
+  "stage": 333,
+  "delivery_id": "12ff60a2-05ce-11f2-9ad1-17cf9f7b6816",
+  "pr": 427,
+  "discussion_version": {
+    "head_sha": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
+    "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "state": "open",
+    "comments": 1,
+    "comment_ids": [
+      8278979686
+    ],
+    "comment_versions": [
+      {
+        "id": 8278979686,
+        "updated_at": "2027-01-01T10:31:12Z"
+      }
+    ],
+    "reviews": 0,
+    "review_ids": [],
+    "review_versions": [],
+    "review_threads": 0,
+    "inline_versions": [],
+    "latest_item_at": "2027-01-01T10:31:12Z",
+    "latest_comment_updated_at": "2027-01-01T10:31:12Z",
+    "observed_at": "2027-01-01T10:31:44Z"
+  },
+  "discussion": "https://github.com/udi-shapiro/Grassroots-Audit/pull/427#issuecomment-8278979686",
+  "source_pins": {
+    "glp_main": "967ac246ddbaf7469aceb1d2b1ca7be44efddcdd",
+    "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+    "library_blob": "9de5dc4a3222b86ae35eac97f1cd8bffb334d61f",
+    "contributing_base": "a2703ea9b1fe4301fea54d0d8d969cd7afadbf73",
+    "contributing_proposed": "d5bc181c485b35a2acbdcb76f4616e876805360d",
+    "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+    "table": "ec2cfab868e68f029d6c5d05d928b88d7cd22b31"
+  },
+  "project_claim": "IVMAT retracts the invented staffing example and liveness inference. Project-wide authority is asserted in the submission.",
+  "inspection": "Library clauses 1–4 contain no staffing rule. Checked PRs #365 and #423 diffs and comments for library or staffing mentions, with no matches. All six core answers present. No private sources accessed.",
+  "executed": [
+    "Removed inserted section in memory and compared bytes with base. Exactly eight lines added.",
+    "Scanned the 43 indexed reports for staffing (zero) and Library (3 reports, concerning loan and derivation examples).",
+    "Discarded first status run because nested scratch copies produced nine sets of reports. Isolated the 43 indexed reports, proposed guide, status script and table, verified Git blob IDs and ran python3 bin/status.py. 43 reports, 116 findings, 10 unanswered. Table identical."
+  ],
+  "limits": "No model run or verification of IVMAT liveness. No changes to published reports.",
+  "outcome": "IVMAT retracted the library staffing example and loss-of-liveness inference. No affected finding identified. PR #427 open for scope review. R5 remains open.",
+  "next": "Check #427 for audit-specific wording or independent authority for broader scope. Review #425 and #423. Retain #365 R5 and #426 controls."
+}
