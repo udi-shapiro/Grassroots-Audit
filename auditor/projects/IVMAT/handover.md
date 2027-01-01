@@ -190,3 +190,8 @@ The submitted model probe and an AST check against the pinned source both passed
 [Stage](../stages/330-pr424-checker-withdrawal-8277209023-20270101.md) · [Evidence](../evidence/330-pr424-checker-withdrawal-8277209023-20270101.json) · [PR424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
 
 Next action is to add a wrong-person label-mismatch negative control, then execute generated GLP withdrawal/refusal and the requested end-to-end regressions.
+
+
+## Stage 331 · PR365 R5 abstract addendum · 1 January 2027 UTC
+
+Processed project reply [8277496771](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8277496771) at head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. The reply proposes restoring the “creates only new agents” premise to the abstract, which currently says “each run” according to the cited private IVMAT text. The audit diff adds only the request file. GLP public papers branch `58e681c98a81c522b1e1ab668b97689db3f63e34` exposes a VMAT PDF blob, while the cited IVMAT and Lean artifacts remain outside the authorized boundary. R5 remains open and no original finding is closed. [Stage](../../stages/331-pr365-r5-addendum-8277496771-20270101.md) · [Evidence](../../evidence/331-pr365-r5-addendum-8277496771-20270101.json)
