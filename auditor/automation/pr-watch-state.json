@@ -2,21 +2,7 @@
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
   "updated_at": "2027-01-01T08:57:30Z",
-  "active_run": {
-    "event_id": "2068775e-05c1-11f2-855a-016a8b468f95",
-    "delivery_ids": [
-      "2068775e-05c1-11f2-855a-016a8b468f95"
-    ],
-    "event_type": "pull_request",
-    "action": "synchronize",
-    "pr_number": 425,
-    "comment_ids": [],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
-    "started_at": "2027-01-01T08:57:30Z",
-    "purpose": "record own PR425 synchronization after Stage330 publication"
-  },
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12601,10 +12587,10 @@
     },
     {
       "number": 425,
-      "head_sha": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
+      "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2027-01-01T08:42:11Z",
+      "updated_at": "2027-01-01T08:57:30Z",
       "merged_at": null,
       "discussion_version": {
         "head_sha": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
@@ -12626,12 +12612,13 @@
       "review_cursor": null,
       "delivery_ids": [
         "467b24a8-05be-11f2-8230-989b85953772",
-        "3c9012a4-05bf-11f2-9d64-b5eacd6a1493"
+        "3c9012a4-05bf-11f2-9d64-b5eacd6a1493",
+        "2068775e-05c1-11f2-855a-016a8b468f95"
       ],
       "own_publication": true,
       "own_merge": false,
       "own_comment_ids": [],
-      "notes": "Stage328 publication update. Open pending review. Own synchronization logged without reply loop.",
+      "notes": "Stage330 publication update. Open pending independent review. Own synchronization logged without reply loop.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "pr424": "d66e7cb356865319b81370c753060a7ac6a42594",
@@ -12639,9 +12626,10 @@
         "glp": "5c182138c7cc60198c61dc0a1dc8894430659559",
         "papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
         "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596",
-        "publication_head": "bb53d7450b2be8babcda4bcaf9b367057e3977a5"
+        "publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56"
       },
-      "evidence": "auditor/evidence/328-pr424-specialist-verdict-8277174429-20270101.json"
+      "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json",
+      "observed_at": "2027-01-01T08:57:30Z"
     }
   ],
   "source_observed_after_tests": {
@@ -56984,6 +56972,31 @@
       "own_merge": false,
       "outcome": "Checker omission independently confirmed from pinned public source and model/AST checks. Publication PR425 updated. No numbered finding closed; checker fix remains pending.",
       "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json"
+    },
+    {
+      "event_id": "2068775e-05c1-11f2-855a-016a8b468f95",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "2068775e-05c1-11f2-855a-016a8b468f95",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "425",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T08:57:30Z",
+      "stage": 330,
+      "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
+      "comment_id": null,
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own PR425 synchronization after Stage330 publication. Skipped reply and no-change comment.",
+      "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -60057,7 +60070,7 @@
       "observed_at": "2027-01-01T08:56:19Z"
     },
     "425": {
-      "head_sha": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
+      "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
       "comments": 0,
@@ -60069,8 +60082,8 @@
       "review_threads": 0,
       "inline_versions": [],
       "latest_comment_updated_at": null,
-      "latest_item_at": "2027-01-01T08:42:11Z",
-      "observed_at": "2027-01-01T08:43:30Z"
+      "latest_item_at": "2027-01-01T08:57:30Z",
+      "observed_at": "2027-01-01T08:57:30Z"
     }
   },
   "publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
@@ -60079,9 +60092,9 @@
   "evidence_latest": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json",
   "next_work": "Review PR425 at 9975325584f5010360e4ce9dd22fdf8bc92a0b56. Add a wrong-person label-mismatch negative control, execute generated GLP withdrawal/refusal and the requested four regressions, and obtain pinned Lean evidence.",
   "last_run_release": {
-    "event_id": "3e6430ce-05bf-11f2-951d-a60751687357",
-    "released_at": "2027-01-01T08:56:19Z",
-    "outcome": "Recorded PR424 addendum 8277209023, independently confirmed the checker omission with pinned-source inspection and local model/AST checks, updated PR425 to 9975325584f5010360e4ce9dd22fdf8bc92a0b56, posted auditor comment 8277432251, and released the lease."
+    "event_id": "2068775e-05c1-11f2-855a-016a8b468f95",
+    "released_at": "2027-01-01T08:57:30Z",
+    "outcome": "Own PR425 synchronization at Stage330 head 9975325584f5010360e4ce9dd22fdf8bc92a0b56 reconciled. No reply or no-change comment. Lease released."
   },
   "latest_stage": 330,
   "pending_publication_pr": 425,
@@ -60265,7 +60278,7 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T08:56:19Z",
+    "at": "2027-01-01T08:57:30Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
