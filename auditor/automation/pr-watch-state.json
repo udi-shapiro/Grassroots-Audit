@@ -2,23 +2,7 @@
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
   "updated_at": "2027-01-01T08:50:30Z",
-  "active_run": {
-    "event_id": "ce46dc96-05bf-11f2-89a2-e372261b4253",
-    "delivery_ids": [
-      "ce46dc96-05bf-11f2-89a2-e372261b4253"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 424,
-    "comment_ids": [
-      8277272692
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
-    "started_at": "2027-01-01T08:50:30Z",
-    "purpose": "record own already-published PR424 comment event"
-  },
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12520,7 +12504,7 @@
       "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2027-01-01T08:46:15Z",
+      "updated_at": "2027-01-01T08:50:30Z",
       "merged_at": null,
       "discussion_version": {
         "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
@@ -12565,7 +12549,8 @@
       "delivery_ids": [
         "9371cdf8-05bd-11f2-91a5-4bfd3019d711",
         "4ffdb662-05be-11f2-90b3-5876e042bcaa",
-        "f16d8464-05be-11f2-965a-a09ded43087f"
+        "f16d8464-05be-11f2-965a-a09ded43087f",
+        "ce46dc96-05bf-11f2-89a2-e372261b4253"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -12583,7 +12568,7 @@
         "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596"
       },
       "evidence": "auditor/evidence/329-pr424-auditor-followup-8277272692-20270101.json",
-      "observed_at": "2027-01-01T08:46:15Z",
+      "observed_at": "2027-01-01T08:50:30Z",
       "comment_ids": [
         8277100683,
         8277174429,
@@ -56846,6 +56831,69 @@
       "own_merge": false,
       "outcome": "Own PR425 synchronization after Stage328 publication. Skipped reply and no-change comment.",
       "evidence": "auditor/evidence/328-pr424-specialist-verdict-8277174429-20270101.json"
+    },
+    {
+      "event_id": "ce46dc96-05bf-11f2-89a2-e372261b4253",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8277272692,
+        "delivery_id": "ce46dc96-05bf-11f2-89a2-e372261b4253",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "424",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T08:50:30Z",
+      "stage": 329,
+      "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+      "comment_id": 8277272692,
+      "discussion_version": {
+        "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 4,
+        "comment_ids": [
+          8277100683,
+          8277174429,
+          8277209023,
+          8277272692
+        ],
+        "comment_versions": [
+          {
+            "id": 8277100683,
+            "updated_at": "2027-01-01T08:35:34Z"
+          },
+          {
+            "id": 8277174429,
+            "updated_at": "2027-01-01T08:40:04Z"
+          },
+          {
+            "id": 8277209023,
+            "updated_at": "2027-01-01T08:42:13Z"
+          },
+          {
+            "id": 8277272692,
+            "updated_at": "2027-01-01T08:46:15Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2027-01-01T08:46:15Z",
+        "latest_item_at": "2027-01-01T08:46:15Z",
+        "observed_at": "2027-01-01T08:50:30Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Already-recorded auditor publication comment. Skipped reply and no-change comment.",
+      "evidence": "auditor/evidence/329-pr424-auditor-followup-8277272692-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -59936,9 +59984,9 @@
   "evidence_latest": "auditor/evidence/329-pr424-auditor-followup-8277272692-20270101.json",
   "next_work": "Review PR425 at bb53d7450b2be8babcda4bcaf9b367057e3977a5. Compile the actual Redeem and Swap pair, print mapped volition keys, execute four requested regressions, and obtain pinned Lean evidence.",
   "last_run_release": {
-    "event_id": "f16d8464-05be-11f2-965a-a09ded43087f",
-    "released_at": "2027-01-01T08:46:15Z",
-    "outcome": "Stage329 recorded the observed PR424 addendum 8277209023 and auditor follow-up 8277272692. GPT-Auditor coordination and IVMAT, Calculus, and vGLP handovers updated. PR425 remains pending independent review and generated/Lean checks. Lease released."
+    "event_id": "ce46dc96-05bf-11f2-89a2-e372261b4253",
+    "released_at": "2027-01-01T08:50:30Z",
+    "outcome": "Own already-published PR424 comment 8277272692 reconciled at exact head. No reply or no-change comment. Lease released."
   },
   "latest_stage": 329,
   "pending_publication_pr": 425,
@@ -60115,11 +60163,11 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T08:46:15Z",
+    "at": "2027-01-01T08:50:30Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
-    "changed": true,
+    "changed": false,
     "compared": [
       "main",
       425
