@@ -1,0 +1,68 @@
+{
+  "stage": 341,
+  "processed_at": "2027-01-01T19:20:44.541Z",
+  "events": [
+    {
+      "event_id": "365704ca-0618-11f2-9c1e-382e5fa77086",
+      "action": "created",
+      "pr": 429,
+      "comment_id": 8288907201,
+      "delivery_id": "365704ca-0618-11f2-9c1e-382e5fa77086",
+      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a"
+    }
+  ],
+  "observed_omitted_comment": {
+    "id": 8288849815,
+    "created_at": "2027-01-01T19:16:05Z",
+    "author": "EShapiro2",
+    "reason": "Connector timeline inspection found this new Claude/project reply before the supplied auditor follow-up event. It was processed as part of the same PR discussion version without inventing a delivery ID."
+  },
+  "pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr429_head": "45942f0dcd090680caee37a2f071dec0c9413a",
+    "proposal_blob": "b9419c8d529279e519b042bdba23a8946fa15588",
+    "glp_commit": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "encounters_logic_blob": "2882e6d99227f34df33451dedf96247478585995",
+    "encounters_term_blob": "594e1444412a43c74a1e6e6d19748ee1c5a249bc",
+    "friendship_logic_blob": "89cb85638f1fed02ba584ffafa9008b1a6073c4c",
+    "dao_logic_commit": "d3145eb1ef001942dcf29978f4a90f788a336369",
+    "dao_logic_blob": "aee5dc0ba30f9d4e2e98fe7e6d722907c20c76b6"
+  },
+  "discussion": [
+    {
+      "id": 8288849815,
+      "author": "EShapiro2",
+      "kind": "attributed project/Claude answer",
+      "summary": "Distinguishes one volition from two guarded Calculus instances, states withdrawal semantics, describes crossed-proposal conflict argument, and leaves alternatives and DAO open. References private IVMAT/Calculus/Lean material."
+    },
+    {
+      "id": 8288907201,
+      "author": "udi-shapiro",
+      "kind": "auditor follow-up",
+      "summary": "Accepts the act-versus-volition distinction and withdraws the fixed-guard objection, requests the precise volition-key changes, preserves withdrawal checker limitations, and records offline checker inputs for Unfriend and Encounter."
+    }
+  ],
+  "source_inspection": [
+    "The public Digital Friendship rule has Befriend guarded by Alice and Bob and Unfriend guarded by Alice in its displayed orientation, with the symmetric orientation represented by exchanged arguments. The public Calculus paper states that acts with the same volition can have different guards.",
+    "Public abstract Encounters puts Spot only in the nearby condition and the Digital Encounters program puts Spot in the Encounter body, not the head. This supports the claim that East and West can share a volition when place is a condition.",
+    "The current PR429 proposal still contains the earlier example and formal definitions. The new answer and follow-up are therefore a dated clarification and requested revision, not a merged or independently formalized fix.",
+    "The public source does not verify the referenced private IVMAT, GCC-Grassroots-Contracts-Calculus or Lean changes."
+  ],
+  "executed_checks": [],
+  "project_claims": [
+    "Comment 8288849815 attributes the answer to Audit T14 and references private formal sources.",
+    "Comment 8288907201 attributes offline Python checker inputs and explicitly says no Lean build or revised protocol run was verified."
+  ],
+  "outcomes": {
+    "pr429": "Preserved the attributed answer and auditor follow-up. The fixed-guard objection is withdrawn as a terminology distinction, while withdrawal checker limitations, alternatives and DAO remain open. No finding closed."
+  },
+  "next_actions": [
+    "Review the revised IVMAT commit when named on PR365 and compare its volition/act identity rules against public Calculus and GLP source.",
+    "Keep the withdrawal negative control and checker limitation open until corrected source and generated execution are available.",
+    "Carry the alternatives and DAO work to PR428/430 and do not infer formal verification from the attributed private references."
+  ],
+  "limitations": [
+    "No Python, Lean, or generated protocol command ran in this audit run.",
+    "Private repositories and private paper branches were not accessed."
+  ]
+}
