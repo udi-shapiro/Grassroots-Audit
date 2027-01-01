@@ -1,0 +1,27 @@
+{
+  "stage": 336,
+  "event_id": "5d4bf3a0-0614-11f2-9a84-e769c53c5019",
+  "pr": 404,
+  "head_sha": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
+  "comment_id": 8288377721,
+  "comment_updated_at": "2027-01-01T18:51:32Z",
+  "source_pins": {
+    "glp_main": "10685bb147de1fc064065df96b833e8a672b6540",
+    "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+    "tglp_report_blob": "6990db1133486663b8080deb5f0c19d8ad295235"
+  },
+  "inspection": [
+    "Read PR404 body, diff and comment. Its requested paper, Lean and code sources are private and outside the authorized boundary.",
+    "Fetched public GLP main and papers refs. The papers branch has no papers/TGLP.pdf at the observed ref.",
+    "Read the current public audit report papers/TGLP.pdf.md. It is the older partial 2026-11-12 review tied to GLP-Spec Finding 1.",
+    "No new project answer or numbered finding was established."
+  ],
+  "response_comment": 8288409111,
+  "limits": [
+    "No private repository access.",
+    "No current TGLP PDF, private Lean files or private project-thread code read.",
+    "No Lean, Dart or generated execution claimed."
+  ],
+  "outcome": "Preserved the request as an open verification task. The report remains open and no finding status changed.",
+  "recorded_at": "2027-01-01T18:56:00Z"
+}
