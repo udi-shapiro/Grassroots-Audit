@@ -1886,3 +1886,14 @@ The actual generated Redeem/Swap fixture and generated execution remain pending.
 [Stage](stages/328-pr424-specialist-verdict-8277174429-20270101.json) · [Evidence](evidence/328-pr424-specialist-verdict-8277174429-20270101.json) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
 
 Next action is to compile the actual Redeem and Swap pair, print mapped volition keys, execute the four requested regressions, and obtain a successful pinned Lean check. Keep withdrawal/refusal isolation and wording alignment open.
+
+
+## Stage 329 · PR424 auditor follow-up 8277272692 · 1 January 2027 UTC
+
+The specialist verdict's observed addendum 8277209023 and auditor follow-up 8277272692 are now recorded. The follow-up independently checks public GLP Coins at `5c182138c7cc60198c61dc0a1dc8894430659559`: Redeem and Swap have distinct source heads, bodies, and guards, with parsed SHA-256 prefixes `806786a9e5ea5952` and `cd349345c2b73574`. This confirms source-level separation under the published `cvgi.py` representative rule. No numbered finding was closed or duplicated.
+
+The generated Redeem/Swap fixture, four regressions, generated runtime, and Lean build remain pending. Lean/Lake was unavailable, so no Lean execution is claimed. PR425 remains open at `bb53d7450b2be8babcda4bcaf9b367057e3977a5` pending independent review.
+
+[Stage](../stages/329-pr424-auditor-followup-8277272692-20270101.md) · [Evidence](../evidence/329-pr424-auditor-followup-8277272692-20270101.json) · [PR424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
+
+Next action is to compile the actual Redeem/Swap pair, print mapped volition keys, execute the four requested regressions, and obtain pinned Lean evidence.
