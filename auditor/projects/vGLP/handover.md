@@ -427,3 +427,9 @@ Next action is to add a wrong-person label-mismatch negative control, then execu
 ## Stage 331 · PR365 R5 abstract addendum · 1 January 2027 UTC
 
 The project reply proposes a qualification to the IVMAT compilation claim. It is preserved as an attributed cross-project dependency. No vGLP source or generated run was changed or executed in this stage. R5 remains open. [Stage](../../stages/331-pr365-r5-addendum-8277496771-20270101.md) · [Evidence](../../evidence/331-pr365-r5-addendum-8277496771-20270101.json)
+
+## Stage 332 · Encounter and act identity · 1 January 2027
+
+PR #424 at `77613e2bb1b2143c72e6a17f907d04f6e8d8d63b` replaces the shared-Unfriend recommendation. [Decision #426](https://github.com/udi-shapiro/Grassroots-Audit/issues/426) requires exact act identity, with cancellation separate. Python 3.12.16 replay at public GLP `5c182138c7cc60198c61dc0a1dc8894430659559` reproduced West commit after East-only wills at rule 76. No wills blocked proposal. Fresh West succeeded. The Friends checker accepted two fabricated post-states at calls 179 and 268. Actual transitions were correct. PR #425 at `52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0` awaits review. [Discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8278352225) · [Publication](https://github.com/udi-shapiro/Grassroots-Audit/pull/425) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/539846e35c696cb99993c5c2dd95d5a385de5ddf/auditor/evidence/332-pr424-act-identity-20270101.json)
+
+Run the generated agent cases, including no will, East only and fresh West, and check wrong-person rejection. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/5f5c30a3d62f40d4186393a29f37b6e4204ce739/auditor/stages/332-pr424-act-identity-20270101.md)
