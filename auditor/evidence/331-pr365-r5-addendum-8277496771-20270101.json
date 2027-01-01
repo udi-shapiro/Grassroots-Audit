@@ -1,0 +1,54 @@
+{
+  "stage": 331,
+  "date": "2027-01-01T09:05:00Z",
+  "event_id": "c8151642-05c1-11f2-8b95-ea9ab7ecc31e",
+  "delivery_id": "c8151642-05c1-11f2-8b95-ea9ab7ecc31e",
+  "event_type": "issue_comment",
+  "action": "created",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "pr_number": 365,
+  "comment_id": 8277496771,
+  "comment_updated_at": "2027-01-01T09:00:52Z",
+  "pr_head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+  "normalized_actor_login": "udi-shapiro",
+  "normalized_author_login": "eshapiro2",
+  "attribution": "Project reply is preserved as an eshapiro2/Claude contribution even though the GitHub API login is udi-shapiro.",
+  "source_pins": {
+    "audit_pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "public_glp_repository": "EShapiro2/GLP",
+    "public_glp_papers_branch_commit": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+    "public_glp_vmat_pdf_blob": "f8a04f011a33d6de6ae13124aeafe10711ec75d3",
+    "cited_private_ivmat_commit": "d15bfcf41f2e71c6f0bbc53c0c83a40b4933ee9d",
+    "cited_private_main_uive_blob": "a2cf65e0cf7681708f203aba2c4eaadbd4c3622f",
+    "cited_private_compilation_blob": "1811b077033ca32260942c313718431bba732031"
+  },
+  "project_claim": {
+    "contribution": "R5 addendum says the IVMAT abstract now states that each run of the compiled program induces a protocol run, while the detailed theorem keeps the premise that the run creates only new agents. It proposes restoring that premise to the abstract.",
+    "cited_lines": "Abstract line 92, theorem lines 70-75, and the definition of creates new agents at lines 29-32.",
+    "proposed_text": "We compile the protocol into a program of volition-guarded GLP, with one goal for each agent. If a run creates only new agents, it induces a run of the protocol; if it is also correct and finds each act, the induced run is correct."
+  },
+  "source_inspection": {
+    "audit_diff": "PR365 at the pinned head adds only papers/.requests/2026-12-30-IVMAT.md.",
+    "public_glp": "The public papers branch ref resolves to 58e681c... and its directory contains papers/VMAT.pdf. The PDF blob was not text-executed or independently compared in this run.",
+    "private_material": "The cited IVMAT blobs and Lean/generated-program artifacts were not accessed. Their contents remain project-attributed."
+  },
+  "execution": {
+    "checks_executed": [],
+    "unavailable_or_out_of_scope": [
+      "Private IVMAT and Lean repositories are outside the authorized source boundary.",
+      "No Lean/Lake or generated-program run was available or claimed."
+    ]
+  },
+  "outcome": {
+    "finding_status": "R5 remains open.",
+    "original_findings_changed": false,
+    "new_finding_opened": false,
+    "publication_required": true,
+    "disposition": "Preserved the dated project response and recorded the abstract/theorem qualification as an attributed revision requirement. No fix is independently verified."
+  },
+  "next_work": [
+    "Review the main-based PR publication at its exact head.",
+    "Obtain a readable, publicly pinned IVMAT artifact or a public source mirror before independently checking the abstract and theorem text.",
+    "Keep R5 open until the qualification is present in the authoritative artifact and the new-rule formal evidence is publicly reproducible."
+  ]
+}
