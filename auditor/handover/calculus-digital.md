@@ -13,3 +13,8 @@ Public GLP revisions corroborate the named-act fixtures, possible-one pair check
 ## Stage 354 · 1 January 2027 UTC
 
 PR436 records a partial Calculus and Digital specialist review of PR363. Public GLP Reach at commit `5c182138c7cc60198c61dc0a1dc8894430659559` lacks a premise that the permission giver is unretired. The generated `rendezvous_35` term has the same omission. Keep the retirement-before-Reach item open pending a matched source change and both-order regression. Named-act controls and private Lean/Python claims remain attributed and unverified. See [Stage 354](../stages/354-pr436-calculus-digital-review-20270101.md) and [Evidence 354](../evidence/354-pr436-calculus-digital-review-20270101.json).
+
+
+## Stage 355 · 1 January 2027 UTC
+
+PR363's partial specialist verdict keeps C3 named-act identity and W5 retirement timing open while closing Encounters and fairness at the stated scope. Public GLP named-act output and `possibly.py` corroborate the cited source structures. Private papers, Lean and execution remain unverified. See [Stage 355](../stages/355-pr363-specialist-verdict-20270101.md) and [Evidence 355](../evidence/355-pr363-specialist-verdict-20270101.json).
