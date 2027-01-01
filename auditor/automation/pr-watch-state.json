@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T09:00:30Z",
-  "active_run": {
-    "event_id": "c8151642-05c1-11f2-8b95-ea9ab7ecc31e",
-    "delivery_ids": [
-      "c8151642-05c1-11f2-8b95-ea9ab7ecc31e"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 365,
-    "comment_ids": [
-      8277496771
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "eshapiro2",
-    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
-    "started_at": "2027-01-01T09:00:30Z",
-    "purpose": "process new PR365 project reply"
-  },
+  "updated_at": "2027-01-01T09:07:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12246,7 +12230,7 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 26,
+      "comments": 32,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -12273,17 +12257,25 @@
         8255835460,
         8255966996,
         8259317943,
-        8260254204
+        8260254204,
+        8261648865,
+        8261825145,
+        8262858735,
+        8263032534,
+        8263160993,
+        8277496771
       ],
-      "comment_cursor": 8260254204,
-      "latest_item_at": "2026-12-31T16:57:35Z",
-      "observed_at": "2026-12-31T17:01:00Z",
+      "comment_cursor": 8277496771,
+      "latest_item_at": "2027-01-01T09:00:52Z",
+      "observed_at": "2027-01-01T09:07:00Z",
       "source_pins": {
         "glp_commit": "d0dcacd8c5c4ef6827afe4308ad66569e0d055b4",
-        "publication_pr": 416,
-        "publication_head": "bdeedcafd1a87211aa70a5af8591f5793b6c5425"
+        "publication_pr": 423,
+        "publication_head": "720850999648577de78c67cda8360c5422a459a2",
+        "glp_papers_branch_commit": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "public_vmat_pdf_blob": "f8a04f011a33d6de6ae13124aeafe10711ec75d3"
       },
-      "notes": "Recorded PR365 request for a verdict on private IVMAT revision d4b5239. Public-only source boundary retained. No reply or publication."
+      "notes": "Preserved PR365 R5 abstract addendum 8277496771 as an attributed project response. Public GLP papers branch pinned at 58e681c. Private IVMAT/Lean artifacts remain outside the authorized boundary. R5 remains open; no finding closed or duplicated."
     },
     null,
     null,
@@ -57082,6 +57074,214 @@
       "own_merge": false,
       "outcome": "Already-recorded auditor publication comment. Skipped reply and no-change comment.",
       "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json"
+    },
+    {
+      "event_id": "c8151642-05c1-11f2-8b95-ea9ab7ecc31e",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8277496771,
+        "delivery_id": "c8151642-05c1-11f2-8b95-ea9ab7ecc31e",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "365",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T09:07:00Z",
+      "stage": 331,
+      "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "comment_id": 8277496771,
+      "discussion_version": {
+        "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+        "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
+        "state": "open",
+        "comments": 32,
+        "comment_ids": [
+          8221773342,
+          8222389803,
+          8223005968,
+          8223164021,
+          8223838859,
+          8223944374,
+          8225298690,
+          8225701960,
+          8230155689,
+          8230306333,
+          8231302340,
+          8231501231,
+          8231681558,
+          8231759143,
+          8232574764,
+          8233007347,
+          8247452860,
+          8247568603,
+          8248023838,
+          8253507071,
+          8253621102,
+          8254714889,
+          8255835460,
+          8255966996,
+          8259317943,
+          8260254204,
+          8261648865,
+          8261825145,
+          8262858735,
+          8263032534,
+          8263160993,
+          8277496771
+        ],
+        "comment_versions": [
+          {
+            "id": 8221773342,
+            "updated_at": "2026-12-30T13:03:57Z"
+          },
+          {
+            "id": 8222389803,
+            "updated_at": "2026-12-30T13:27:31Z"
+          },
+          {
+            "id": 8223005968,
+            "updated_at": "2026-12-30T13:51:13Z"
+          },
+          {
+            "id": 8223164021,
+            "updated_at": "2026-12-30T13:57:11Z"
+          },
+          {
+            "id": 8223838859,
+            "updated_at": "2026-12-30T14:21:55Z"
+          },
+          {
+            "id": 8223944374,
+            "updated_at": "2026-12-30T14:25:36Z"
+          },
+          {
+            "id": 8225298690,
+            "updated_at": "2026-12-30T15:13:30Z"
+          },
+          {
+            "id": 8225701960,
+            "updated_at": "2026-12-30T15:27:56Z"
+          },
+          {
+            "id": 8230155689,
+            "updated_at": "2026-12-30T18:11:21Z"
+          },
+          {
+            "id": 8230306333,
+            "updated_at": "2026-12-30T18:17:01Z"
+          },
+          {
+            "id": 8231302340,
+            "updated_at": "2026-12-30T18:53:51Z"
+          },
+          {
+            "id": 8231501231,
+            "updated_at": "2026-12-30T19:01:30Z"
+          },
+          {
+            "id": 8231681558,
+            "updated_at": "2026-12-30T19:08:30Z"
+          },
+          {
+            "id": 8231759143,
+            "updated_at": "2026-12-30T19:11:31Z"
+          },
+          {
+            "id": 8232574764,
+            "updated_at": "2026-12-31T00:39:01Z"
+          },
+          {
+            "id": 8233007347,
+            "updated_at": "2026-12-30T20:01:04Z"
+          },
+          {
+            "id": 8247452860,
+            "updated_at": "2026-12-31T07:19:56Z"
+          },
+          {
+            "id": 8247568603,
+            "updated_at": "2026-12-31T07:25:47Z"
+          },
+          {
+            "id": 8248023838,
+            "updated_at": "2026-12-31T07:48:48Z"
+          },
+          {
+            "id": 8253507071,
+            "updated_at": "2026-12-31T12:45:40Z"
+          },
+          {
+            "id": 8253621102,
+            "updated_at": "2026-12-31T12:11:45Z"
+          },
+          {
+            "id": 8254714889,
+            "updated_at": "2026-12-31T13:02:34Z"
+          },
+          {
+            "id": 8255835460,
+            "updated_at": "2026-12-31T13:53:20Z"
+          },
+          {
+            "id": 8255966996,
+            "updated_at": "2026-12-31T13:59:18Z"
+          },
+          {
+            "id": 8259317943,
+            "updated_at": "2026-12-31T16:17:54Z"
+          },
+          {
+            "id": 8260254204,
+            "updated_at": "2026-12-31T16:57:35Z"
+          },
+          {
+            "id": 8261648865,
+            "updated_at": "2026-12-31T18:00:30Z"
+          },
+          {
+            "id": 8261825145,
+            "updated_at": "2026-12-31T18:08:16Z"
+          },
+          {
+            "id": 8262858735,
+            "updated_at": "2026-12-31T18:57:04Z"
+          },
+          {
+            "id": 8263032534,
+            "updated_at": "2026-12-31T19:05:16Z"
+          },
+          {
+            "id": 8263160993,
+            "updated_at": "2026-12-31T19:11:25Z"
+          },
+          {
+            "id": 8277496771,
+            "updated_at": "2027-01-01T09:00:52Z"
+          }
+        ],
+        "reviews": 0,
+        "review_threads": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "latest_comment_updated_at": "2027-01-01T09:00:52Z",
+        "latest_item_at": "2027-01-01T09:00:52Z",
+        "observed_at": "2027-01-01T09:07:00Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Preserved the project-attributed R5 abstract/theorem qualification. Public GLP papers branch was pinned, but private IVMAT and Lean artifacts were not accessed. R5 remains open. Posted auditor response 8277605371 and updated PR423.",
+      "evidence": "auditor/evidence/331-pr365-r5-addendum-8277496771-20270101.json",
+      "publication": {
+        "pr": 423,
+        "head_sha": "720850999648577de78c67cda8360c5422a459a2",
+        "status": "open_pending_review"
+      }
     }
   ],
   "source_observed_after_event": {
@@ -57109,7 +57309,7 @@
   "latest_source_observed": {
     "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
     "glp_main": "2f8d162a0860f49204530b022d1f7e5015fd203a",
-    "glp_papers": "b8ebd7ebbf84fd5f70e3085e670dc12169e3155b",
+    "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
     "childhood_app": "e63c3f1604169ebc44880ac3ea2ccd701451e665",
     "sphere_app": "b23c0e2f2ae7e515ed206d4c01e44dfb973c7508",
     "digital_tree": "4d0fc9d1781cb213dc39649b6390b5e384cdf64e",
@@ -57117,9 +57317,9 @@
     "glp_runtime": "6ce651adf4acf81edf1955b7ef9439afe6fdf69",
     "workflow": "c445167cb78e177b0c39fbfab5a49a50073a33c9",
     "cssn_tag": "c08f3ede7c29741339d18922d1cda1bd31832175",
-    "observed_at": "2026-12-31T16:11:10.467Z",
-    "publication_pr": 411,
-    "publication_head": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
+    "observed_at": "2027-01-01T09:07:00Z",
+    "publication_pr": 423,
+    "publication_head": "720850999648577de78c67cda8360c5422a459a2",
     "review_prs": [
       {
         "number": 412
@@ -57130,7 +57330,8 @@
     ],
     "pr411_head": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
     "at": "2026-12-31T16:24:30.000Z",
-    "glp_compiler": "502ef907bd67c9bae885465c119632e20fe96d48"
+    "glp_compiler": "502ef907bd67c9bae885465c119632e20fe96d48",
+    "public_vmat_pdf_blob": "f8a04f011a33d6de6ae13124aeafe10711ec75d3"
   },
   "discussion_versions": {
     "27": {
@@ -58848,7 +59049,7 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 31,
+      "comments": 32,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -58880,7 +59081,8 @@
         8261825145,
         8262858735,
         8263032534,
-        8263160993
+        8263160993,
+        8277496771
       ],
       "comment_versions": [
         {
@@ -58989,7 +59191,7 @@
         },
         {
           "id": 8261648865,
-          "updated_at": "2026-12-31T18:05:41Z"
+          "updated_at": "2026-12-31T18:00:30Z"
         },
         {
           "id": 8261825145,
@@ -59006,6 +59208,10 @@
         {
           "id": 8263160993,
           "updated_at": "2026-12-31T19:11:25Z"
+        },
+        {
+          "id": 8277496771,
+          "updated_at": "2027-01-01T09:00:52Z"
         }
       ],
       "reviews": 0,
@@ -59013,9 +59219,9 @@
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-31T19:11:25Z",
-      "latest_item_at": "2026-12-31T19:11:25Z",
-      "observed_at": "2026-12-31T19:14:00Z"
+      "latest_comment_updated_at": "2027-01-01T09:00:52Z",
+      "latest_item_at": "2027-01-01T09:00:52Z",
+      "observed_at": "2027-01-01T09:07:00Z"
     },
     "366": {
       "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
@@ -60171,17 +60377,17 @@
       "observed_at": "2027-01-01T08:57:30Z"
     }
   },
-  "publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
-  "latest_publication_pr": 425,
-  "latest_publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
-  "evidence_latest": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json",
-  "next_work": "Review PR425 at 9975325584f5010360e4ce9dd22fdf8bc92a0b56. Add a wrong-person label-mismatch negative control, execute generated GLP withdrawal/refusal and the requested four regressions, and obtain pinned Lean evidence.",
+  "publication_head": "720850999648577de78c67cda8360c5422a459a2",
+  "latest_publication_pr": 423,
+  "latest_publication_head": "720850999648577de78c67cda8360c5422a459a2",
+  "evidence_latest": "auditor/evidence/331-pr365-r5-addendum-8277496771-20270101.json",
+  "next_work": "Review PR423 at 720850999648577de78c67cda8360c5422a459a2 and PR425 at 9975325584f5010360e4ce9dd22fdf8bc92a0b56. Keep PR365 R5 open until a readable public IVMAT artifact and reproducible new-rule formal evidence are available.",
   "last_run_release": {
-    "event_id": "363480fa-05c1-11f2-8db1-bd9a2fb176dd",
-    "released_at": "2027-01-01T08:59:30Z",
-    "outcome": "Own Stage330 PR424 comment 8277432251 reconciled at exact head. No reply or no-change comment. Lease released."
+    "event_id": "c8151642-05c1-11f2-8b95-ea9ab7ecc31e",
+    "released_at": "2027-01-01T09:07:00Z",
+    "outcome": "Stage331 recorded at exact PR365 head and comment version. R5 remains open. Auditor response 8277605371 posted and PR423 updated to 7208509. Lease released."
   },
-  "latest_stage": 330,
+  "latest_stage": 331,
   "pending_publication_pr": 425,
   "pending_publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
   "pending_publication_status": "open_pending_review",
@@ -60360,17 +60566,28 @@
       "status": "open_pending_review",
       "updated_at": "2027-01-01T08:56:19Z",
       "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json"
+    },
+    {
+      "pr": 423,
+      "head_sha": "720850999648577de78c67cda8360c5422a459a2",
+      "status": "open_pending_review",
+      "updated_at": "2027-01-01T09:07:00Z",
+      "evidence": "auditor/evidence/331-pr365-r5-addendum-8277496771-20270101.json"
     }
   ],
   "status": {
-    "at": "2027-01-01T08:59:30Z",
+    "at": "2027-01-01T09:07:00Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
-    "changed": false,
+    "changed": true,
     "compared": [
       "main",
-      425
+      365,
+      423
     ]
-  }
+  },
+  "own_comment_ids": [
+    8277605371
+  ]
 }
