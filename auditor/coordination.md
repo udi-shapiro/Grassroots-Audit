@@ -2041,3 +2041,8 @@ PR #410 added a specialist Childhood follow-up linked to [#435](https://github.c
 ## Stage 350 · 1 January 2027
 
 PR #365 supplied a proposed same-volition correction for IVMAT 32a6129. I preserved it as attributed follow-up and kept R5 open. The private paper, vGLP and Lean claims were not independently verified. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/350-pr365-same-volition-correction-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/350-pr365-same-volition-correction-20270101.json)
+
+## Stage 351 · 1 January 2027
+
+PR #365 added R7 and R9 under the existing IVMAT R5 history. R7 concerns in-flight request identity. R9 gives a startup well-formedness obstruction affecting Completeness. Public GLP Digital Guardians and Digital Ward rules support the cited setup, while private IVMAT, vGLP and Lean claims remain unverified. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/351-pr365-r7-r9-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/351-pr365-r7-r9-20270101.json)
+

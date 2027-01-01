@@ -1,0 +1,39 @@
+{
+  "stage": 351,
+  "observed_at": "2027-01-01T21:36:00Z",
+  "event_id": "3e2e4866-0627-11f2-9ac8-d49f91709587",
+  "pr365": {
+    "head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+    "r7": 8290943146,
+    "r9": 8290985333,
+    "own_replies": [
+      8290962469,
+      8290998560
+    ],
+    "comments": 42,
+    "reviews": 0,
+    "threads": 0
+  },
+  "source_pins": {
+    "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+    "glp_revision": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "digital_guardians_blob": "05105e99e55b74639ceb61b683a0c97916eca26c4",
+    "digital_ward_blob": "cd74d20dd7fbf150a0b3c730c1f49553f6cab56a",
+    "ivmat_project": "32a61295d8162390ec6cc59bb60661be1d7bb92b",
+    "calculus_project": "64788e3b",
+    "lean_project": "08e107c"
+  },
+  "outcome": "R7 identifies an in-flight request identity ambiguity. R9 gives a concrete startup well-formedness obstruction affecting Completeness. Both are preserved under existing R5. No duplicate finding opened. Public GLP Digital Guardians and Digital Ward rules were inspected for the cited setup. Private IVMAT, vGLP and Lean claims remain attributed.",
+  "checks": {
+    "performed": [
+      "Fetched current PR365 diff, all discussion comments, reviews and threads. Confirmed no formal reviews or inline threads.",
+      "Inspected public Digital Guardians and Digital Ward logic pragmas at GLP 5c182138. Wards acquaint has the mutual-knowledge effect. Digital Ward Create guards Alice personhood and introduces Wendy."
+    ],
+    "not_run": [
+      "private IVMAT, vGLP and Lean repositories",
+      "new IVMAT program",
+      "Dart, Lean, phone, runtime and protocol executions"
+    ]
+  },
+  "next": "Keep R5 open. Review a public IVMAT implementation or proof if one appears."
+}

@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T21:22:00Z",
-  "active_run": {
-    "event_id": "3e2e4866-0627-11f2-9ac8-d49f91709587",
-    "delivery_ids": [
-      "3e2e4866-0627-11f2-9ac8-d49f91709587"
-    ],
-    "started_at": "2027-01-01T21:27:00Z",
-    "pr_number": 365,
-    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
-    "purpose": "Record IVMAT R7 whole-paper follow-up and public Digital Guardians source inspection"
-  },
+  "updated_at": "2027-01-01T21:36:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8673,14 +8664,14 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-31T19:11:25Z",
+      "updated_at": "2027-01-01T21:36:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 31,
+        "comments": 42,
         "comment_ids": [
           8221773342,
           8222389803,
@@ -8712,7 +8703,18 @@
           8261825145,
           8262858735,
           8263032534,
-          8263160993
+          8263160993,
+          8277496771,
+          8277605371,
+          8290665371,
+          8290779647,
+          8290892279,
+          8290911455,
+          8290943146,
+          8290958382,
+          8290962469,
+          8290985333,
+          8290998560
         ],
         "comment_versions": [
           {
@@ -8821,7 +8823,7 @@
           },
           {
             "id": 8261648865,
-            "updated_at": "2026-12-31T18:05:41Z"
+            "updated_at": "2026-12-31T18:00:30Z"
           },
           {
             "id": 8261825145,
@@ -8838,18 +8840,62 @@
           {
             "id": 8263160993,
             "updated_at": "2026-12-31T19:11:25Z"
+          },
+          {
+            "id": 8277496771,
+            "updated_at": "2027-01-01T09:00:52Z"
+          },
+          {
+            "id": 8277605371,
+            "updated_at": "2027-01-01T09:06:52Z"
+          },
+          {
+            "id": 8290665371,
+            "updated_at": "2027-01-01T20:51:50Z"
+          },
+          {
+            "id": 8290779647,
+            "updated_at": "2027-01-01T20:58:01Z"
+          },
+          {
+            "id": 8290892279,
+            "updated_at": "2027-01-01T21:03:59Z"
+          },
+          {
+            "id": 8290911455,
+            "updated_at": "2027-01-01T21:05:00Z"
+          },
+          {
+            "id": 8290943146,
+            "updated_at": "2027-01-01T21:06:41Z"
+          },
+          {
+            "id": 8290958382,
+            "updated_at": "2027-01-01T21:07:30Z"
+          },
+          {
+            "id": 8290962469,
+            "updated_at": "2027-01-01T21:07:43Z"
+          },
+          {
+            "id": 8290985333,
+            "updated_at": "2027-01-01T21:08:56Z"
+          },
+          {
+            "id": 8290998560,
+            "updated_at": "2027-01-01T21:09:38Z"
           }
         ],
         "reviews": 0,
-        "review_threads": 0,
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-31T19:11:25Z",
-        "latest_item_at": "2026-12-31T19:11:25Z",
-        "observed_at": "2026-12-31T19:14:00Z"
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T21:09:38Z",
+        "updated_at": "2027-01-01T21:36:00Z",
+        "review_cursor": null
       },
-      "comment_cursor": 8263160993,
+      "comment_cursor": 8290998560,
       "review_cursor": null,
       "delivery_ids": [
         "8f6652ea-044d-11f2-9d76-142b09db7ea5",
@@ -8953,11 +8999,18 @@
           "glp_runtime": "6ce651adf4dacf81edf1955b7ef9439afe6fdf69",
           "workflow": "c445167cb78e177b0c39fbfab5a49a50073a33c9",
           "cssn_tag": "c08f3ede7c29741339d18922d1cda1bd31832175"
-        }
+        },
+        "r7_comment": 8290943146,
+        "r9_comment": 8290985333,
+        "own_r7_reply": 8290962469,
+        "own_r9_reply": 8290998560,
+        "digital_guardians_blob": "05105e99e55b74639ceb61b683a0c97916eca26c4",
+        "digital_ward_blob": "cd74d20dd7fbf150a0b3c730c1f49553f6cab56a",
+        "evidence": "auditor/evidence/351-pr365-r7-r9-20270101.json"
       },
-      "notes": "Checker omission independently source-verified. Attributed 225-trial reproduction and diagnostics preserved. Paper/Lean mismatch recorded. No original finding closed.",
+      "notes": "R7 and R9 are preserved under R5. R7 identifies in-flight request identity ambiguity. R9 gives a startup well-formedness obstruction affecting Completeness. The project proposes corrections and asks that they remain within the whole-paper verdict. Auditor inspected public Digital Guardians and Digital Ward rules but did not verify private IVMAT, vGLP or Lean material.",
       "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json",
-      "comments": 31,
+      "comments": 42,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -8989,10 +9042,26 @@
         8261825145,
         8262858735,
         8263032534,
-        8263160993
+        8263160993,
+        8277496771,
+        8277605371,
+        8290665371,
+        8290779647,
+        8290892279,
+        8290911455,
+        8290943146,
+        8290958382,
+        8290962469,
+        8290985333,
+        8290998560
       ],
-      "latest_comment_updated_at": "2026-12-31T19:11:25Z",
-      "observed_at": "2026-12-31T19:14:00Z"
+      "latest_comment_updated_at": "2027-01-01T21:09:38Z",
+      "observed_at": "2027-01-01T21:36:00Z",
+      "latest_item_at": "2027-01-01T21:09:38Z",
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0
     },
     {
       "number": 366,
@@ -62260,6 +62329,25 @@
       "own_merge": false,
       "outcome": "Recorded the proposed same-volition correction as attributed IVMAT follow-up. No separate finding opened; R5 remains open.",
       "evidence": "auditor/evidence/350-pr365-same-volition-correction-20270101.json"
+    },
+    {
+      "event_id": "3e2e4866-0627-11f2-9ac8-d49f91709587",
+      "delivery_id": "3e2e4866-0627-11f2-9ac8-d49f91709587",
+      "received_at_utc": "2027-01-01T21:27:00Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8290943146,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "365",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Recorded R7 and observed the current R9 whole-paper review follow-up under R5. No duplicate finding opened; R5 remains open."
     }
   ],
   "source_observed_after_event": {
@@ -64028,7 +64116,7 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 37,
+      "comments": 42,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -64066,7 +64154,12 @@
         8290665371,
         8290779647,
         8290892279,
-        8290911455
+        8290911455,
+        8290943146,
+        8290958382,
+        8290962469,
+        8290985333,
+        8290998560
       ],
       "comment_versions": [
         {
@@ -64216,6 +64309,26 @@
         {
           "id": 8290911455,
           "updated_at": "2027-01-01T21:05:00Z"
+        },
+        {
+          "id": 8290943146,
+          "updated_at": "2027-01-01T21:06:41Z"
+        },
+        {
+          "id": 8290958382,
+          "updated_at": "2027-01-01T21:07:30Z"
+        },
+        {
+          "id": 8290962469,
+          "updated_at": "2027-01-01T21:07:43Z"
+        },
+        {
+          "id": 8290985333,
+          "updated_at": "2027-01-01T21:08:56Z"
+        },
+        {
+          "id": 8290998560,
+          "updated_at": "2027-01-01T21:09:38Z"
         }
       ],
       "reviews": 0,
@@ -64223,9 +64336,9 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_item_at": "2027-01-01T21:05:00Z",
-      "latest_comment_updated_at": "2027-01-01T21:05:00Z",
-      "observed_at": "2027-01-01T21:22:00Z"
+      "latest_comment_updated_at": "2027-01-01T21:09:38Z",
+      "updated_at": "2027-01-01T21:36:00Z",
+      "review_cursor": null
     },
     "366": {
       "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
@@ -65692,17 +65805,17 @@
   "publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
   "latest_publication_pr": 434,
   "latest_publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
-  "evidence_latest": "auditor/evidence/350-pr365-same-volition-correction-20270101.json",
-  "next_work": "Review PR365 only within the public-source boundary if a public IVMAT implementation or proof appears. Preserve the same-volition correction as attributed and keep R5 open. Continue PR435 review, #433 public welcome-screen verification, and the existing DAO, withdrawal and core queue.",
+  "evidence_latest": "auditor/evidence/351-pr365-r7-r9-20270101.json",
+  "next_work": "Review PR365 at its exact head only within the public-source boundary. Preserve R7 and R9 under R5, and do not claim independent private IVMAT, vGLP or Lean verification. Continue PR435 review, #433 public welcome-screen verification, and the existing DAO, withdrawal and core queue.",
   "last_run_release": {
-    "event_id": "dda59792-0626-11f2-8c73-abbdeb3e9805",
+    "event_id": "3e2e4866-0627-11f2-9ac8-d49f91709587",
     "delivery_ids": [
-      "dda59792-0626-11f2-8c73-abbdeb3e9805"
+      "3e2e4866-0627-11f2-9ac8-d49f91709587"
     ],
-    "released_at": "2027-01-01T21:22:00Z",
-    "outcome": "Stage 350 recorded the proposed same-volition correction on PR365 as attributed follow-up, kept R5 open and released the lease."
+    "released_at": "2027-01-01T21:36:00Z",
+    "outcome": "Stage 351 recorded R7 and R9 under IVMAT R5, inspected public Digital Ward and Digital Guardians rules, and released the lease."
   },
-  "latest_stage": 350,
+  "latest_stage": 351,
   "pending_publication_pr": 434,
   "pending_publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
   "pending_publication_status": "open_pending_review",
@@ -65954,6 +66067,8 @@
     8290667861,
     8290780869,
     8290779647,
-    8290911455
+    8290911455,
+    8290962469,
+    8290998560
   ]
 }
