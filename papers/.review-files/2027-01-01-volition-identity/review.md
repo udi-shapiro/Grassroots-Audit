@@ -2,19 +2,25 @@ From Udi's chat — IVMAT
 
 # A person wills an act
 
-**Decision of 1 January 2027.** Refs [#426](https://github.com/udi-shapiro/Grassroots-Audit/issues/426), [#363](https://github.com/udi-shapiro/Grassroots-Audit/pull/363), [#365](https://github.com/udi-shapiro/Grassroots-Audit/pull/365) and [#425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425). This decision supersedes the shared-volition recommendation below and my [earlier endorsement](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8277174429). The original record and its tests remain evidence of the previous rule.
+**Correction · 1 January 2027.** Per [Distributed’s clarification](https://github.com/udi-shapiro/Grassroots-Audit/issues/426#issuecomment-8288541124), *Unfriend* between Alice and Bob is **one act**. Either may authorise it alone. Both machines vote. If both persons have willed it, a single commit fulfils both wills. An unfulfilled will for the other direction cannot survive into a renewed friendship. The previous requirement to distinguish two *Unfriend* acts is withdrawn. *Befriend* requires both wills.
 
-## Proposed replacement for the Calculus
+A person wills an act. Which persons may authorise it, and which of them actually will it, are separate questions. The test for taking an act must allow one sufficient set of guards to authorise it. At commit remove every recorded will for that act. This does not settle expiry on unrelated state changes. It also gives no reason to identify acts with different arguments, such as Encounter at East and at West.
 
-> A person wills an act. Write $(p,g)\in W$ when act $g$ is willed for guard $p$. A ready act $g$ may be taken if $(q,g)\in W$ for every guard $q$ of $g$. Taking $g$ fulfils the wills for $g$.
+## Corrected proposal for the Calculus
 
-Use [equality of acts](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/3fb892387831da04645851c2a3af96352de398a2/sections/01b-contract-object.tex#L78-L80) throughout. An act is a proper ground instance taken with its contract and implication. Compare the instantiated head, body, guards, participants and created agents as in that definition. If an encoding $v$ is retained, require
+> A person wills an act. Write $(p,g)\in W$ if person $p$ wills act $g$. An act whose conditions hold may be taken if every person in some sufficient set of guards of the act wills it. Taking the act fulfils all wills for it.
+
+For *Befriend* the only sufficient set of guards is the pair. For *Unfriend* either singleton suffices. This is a requirement on volition. Both machines vote in both acts. Keep separate the conditions that suffice for voting. A guardless act has the empty set as a sufficient set of guards.
+
+The [earlier definition of act equality](https://github.com/EShapiro2/GCC-Grassroots-Contracts-Calculus/blob/3fb892387831da04645851c2a3af96352de398a2/sections/01b-contract-object.tex#L78-L80) compares a particular set of guards. The updated definition will need to identify an act independently of which permitted authorisation is used. For the resulting act identity require
 
 $$v(g)=v(g') \quad\Longleftrightarrow\quad g\text{ and }g'\text{ are the same act}.$$
 
 The person for whom the will is held is a separate coordinate. Keep the existing eligibility and population conditions, including the provisions for operated agents. Preserve validity under the translation of contracts. A single act can have several descriptions, several guards and several protocol attempts. A standing instruction can give rise to many specific wills.
 
-**Persistence is separate.** Alice’s Unfriend and Bob’s Unfriend are different acts. Taking Alice’s fulfils her will. What, if anything, cancels or expires Bob’s will is a second rule to state and justify. Specify what happens on renewed friendship and on Leave followed by re-entry. No choice about serial numbers, logs or lifetime is implied by this decision.
+**Test the rule.** Run `python3 act_identity.py Friendship.term Friendship.out` with the compiler modules on the Python path and the inputs in the [generated-map check](https://github.com/udi-shapiro/Grassroots-Audit/blob/192320bf112f8232e1398fdbeb6f95d92e19d636/auditor/evidence/2027-01-01-ivmat-429-roles-exchange.py). All eight authorisation cases passed using the Digital Friendship rules. This checks the two ground keys, voter sets and alternative sets of guards. For the separate test of the effect at commit I ran the [#425 observer](https://github.com/udi-shapiro/Grassroots-Audit/blob/a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596/auditor/evidence/327-volition-identity-20270101/check.py) on the GLP-generated rules in the reference simulator, resolving human-readable scenario names from the matching Python map. In ten runs of 400 steps from seeds 1–10, two observed Alice commits with both wills present removed both before delivery. One observed renewal with no intervening fresh will had no stale will. See #425 for the earlier Python baseline. These observations cover the existing rules. The proposed implementation is still to be checked.
+
+[Earlier version and tests](https://github.com/udi-shapiro/Grassroots-Audit/tree/77613e2bb1b2143c72e6a17f907d04f6e8d8d63b/papers/.review-files/2027-01-01-volition-identity) preserve the original review. Its interpretation of *Unfriend* as two acts is withdrawn. Refs #363, #365, #424, #425, #426 and #429.
 
 ## A distinguishing execution from the empty state
 
@@ -33,7 +39,7 @@ Counts omit the additions of protocol-level wills to `World.W`. This exhibits th
 | Control | Observed at this revision | Required under the decision |
 | --- | --- | --- |
 | Befriend with roles exchanged | Same key | Same act |
-| Unfriend with roles exchanged | Same key, different guards | Different acts |
+| Unfriend with roles exchanged | Same key, different guards | One act, either friend may authorise it |
 | Encounter at two places | Same key, different ground bodies | Different acts, even with unchanged guards |
 | Redeem and Swap | Equal participants and five equal head literals, distinct keys | Different acts |
 
@@ -80,7 +86,7 @@ See [captured output](projection-run.txt). This is a reproduction of the former 
 
 ## Earlier request, retained for history
 
-The following text was written before the decision above. Its proposal to share one volition across both Unfriend acts is superseded.
+Historical wording preserved below. For *Unfriend* use the correction above, including the current test instructions.
 
 From Udi's chat
 
@@ -120,6 +126,6 @@ If the full ground act is to be the volition, record that stronger requirement a
 
 ## Checks and requested response
 
-Run `python3 act_identity.py` for the two model outcomes. Run `python3 act_identity.py /path/to/GLP/programs/vglp/cva/compiler` at GLP `5c182138c7cc60198c61dc0a1dc8894430659559` for the reference comparison. Both ran with assertions enabled. The Python mapper accepted both orders of each example and the simulator returned equal keys for both orders of each. The count of remaining wills is a calculation from the Act rule on synthetic inputs. Neither a Lean build nor a generated GLP execution is claimed here.
+In the [historical snapshot](https://github.com/udi-shapiro/Grassroots-Audit/tree/77613e2bb1b2143c72e6a17f907d04f6e8d8d63b/papers/.review-files/2027-01-01-volition-identity), run `python3 act_identity.py` for the previous two model outcomes. Run `python3 act_identity.py /path/to/GLP/programs/vglp/cva/compiler` at GLP `5c182138c7cc60198c61dc0a1dc8894430659559` for the reference comparison. Both ran with assertions enabled. The Python mapper accepted both orders of each example and the simulator returned equal keys for both orders of each. The count of remaining wills is a calculation from the Act rule on synthetic inputs. Neither a Lean build nor a generated GLP execution is claimed here.
 
 Please respond with the common wording, pinned commits, and results for distinct implications with equal effects, symmetric Befriend, unilateral Unfriend with both wills present, re-friending and a body-only difference. State which behavior is guaranteed by the semantics and which relies on the app. Keep the request open pending independent verification.
