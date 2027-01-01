@@ -1,0 +1,50 @@
+{
+  "stage": 330,
+  "title": "PR424 checker withdrawal-label addendum",
+  "recorded_at": "2027-01-01T08:53:00Z",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "source_repository": "EShapiro2/GLP",
+  "trigger_event": "3e6430ce-05bf-11f2-951d-a60751687357",
+  "trigger_comment_id": 8277209023,
+  "audit_pr": {
+    "number": 424,
+    "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594"
+  },
+  "publication_pr": {
+    "number": 425,
+    "previous_head_sha": "bb53d7450b2be8babcda4bcaf9b367057e3977a5"
+  },
+  "source_pins": {
+    "glp_commit": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "cvgi_run_blob": "faa870de9d9480f187dc8b185977d7f4445ce78f",
+    "probe_blob": "3c2bb8936f9ec616656cc70f9ae7ed5f0e9f2745"
+  },
+  "source_inspection": {
+    "file": "programs/vglp/cva/compiler/cvgi_run.py",
+    "lines": "656-666",
+    "result": "The singleton withdrawal branch tests c0 == c1, one removed will, and no added wills, then returns None. It does not validate the removed (person, volition) label.",
+    "transition_validation": "The later commit branch checks each guard's required will and removes all wills matching the act volition. This does not repair the standalone withdrawal checker."
+  },
+  "attributed_claim": {
+    "source_comment": 8277209023,
+    "claim": "Actual transitions behaved correctly; the checker accepts withdrawal by the wrong person.",
+    "status": "preserved as project discussion and separated from independent verification"
+  },
+  "executed_checks": [
+    {
+      "command": "python3 -B act_identity.py",
+      "result": "passed; Befriend symmetry, distinct rules, body-only difference, and synthetic will-removal model checks"
+    },
+    {
+      "command": "AST inspection of pinned cvgi_run.py Sigma.step branch at line 664",
+      "result": "passed; confirmed unconditional None for a singleton withdrawal with no label validation"
+    }
+  ],
+  "disposition": {
+    "numbered_findings": "No numbered finding closed or duplicated.",
+    "checker_status": "checker omission independently confirmed",
+    "generated_glp_execution": "not run",
+    "lean_build": "not run; Lean/Lake unavailable",
+    "next_action": "Add a label-mismatch negative control to the checker, then run generated GLP withdrawal/refusal and the requested end-to-end regressions."
+  }
+}
