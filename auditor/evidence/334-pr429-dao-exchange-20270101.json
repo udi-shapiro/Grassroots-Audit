@@ -1,0 +1,71 @@
+{
+  "stage": 334,
+  "deliveries": {
+    "429": "d9b7c878-0610-11f2-9a6a-a7ab207badd5",
+    "430": "7c321040-0611-11f2-8687-278f129ee696"
+  },
+  "discussion_versions": {
+    "429": {
+      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 1,
+      "comment_ids": [
+        8287986969
+      ],
+      "comment_versions": [
+        {
+          "id": 8287986969,
+          "updated_at": "2027-01-01T18:31:15Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_item_at": "2027-01-01T18:31:15Z",
+      "latest_comment_updated_at": "2027-01-01T18:31:15Z",
+      "observed_at": "2027-01-01T18:31:37Z"
+    },
+    "430": {
+      "head_sha": "7d55ae91fa84246556b326221c31866eac3017be",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_item_at": "2027-01-01T18:30:55Z",
+      "latest_comment_updated_at": null,
+      "observed_at": "2027-01-01T18:31:37Z"
+    }
+  },
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "proposal": "45942f0dcd090680caeece37a2f071dec0c9413a",
+    "proposal_blob": "b9419c8d529279e519b042bdba23a8946fa15588",
+    "glp": "d3145eb1ef001942dcf29978f4a90f788a336369",
+    "glp_main_observed": "967ac246ddbaf7469aceb1d2b1ca7be44efddcdd",
+    "glp_papers_observed": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+    "publication": "7d55ae91fa84246556b326221c31866eac3017be"
+  },
+  "project": "IVMAT draft line 575 raises the DAO question. The proposal reports its own earlier checks, with formalization and generated verification pending.",
+  "inspection": "Digital DAO 1–6, Acquaintance 1, DAO expanded schema and VG2PC §§8–9. Carol can commit first and Alice can apply Join before receiving her decision under direct conflicts. No full protocol simulation. No liveness refutation. All six original core answers present.",
+  "executed": {
+    "command": "python3 334-pr429-dao-exchange-20270101.py /path/to/GLP",
+    "python": "3.12.16",
+    "script": "https://github.com/udi-shapiro/Grassroots-Audit/blob/603468c69fc0e2b176732075921db2cb9e6dab8b/auditor/evidence/334-pr429-dao-exchange-20270101.py",
+    "exit": 0,
+    "stdout": "('vote', 'join') [(3, 3, True, True), (3, 4, True, True)]\n('join', 'vote') [(2, 4, False, False), (3, 4, True, False)]\nE failures (members, support) [(3, 2), (5, 3), (7, 4), (9, 5), (11, 6), (13, 7), (15, 8), (17, 9), (19, 10)]\n",
+    "status": "Checked git blob IDs for 43 indexed reports, status.py and published table, regenerated identical base table then added DAO report and regenerated. 44 reports, 116 findings, 10 unanswered. Verified publication contents and diff."
+  },
+  "discussion": "https://github.com/udi-shapiro/Grassroots-Audit/pull/429#issuecomment-8287986969",
+  "publication": "https://github.com/udi-shapiro/Grassroots-Audit/pull/430",
+  "outcome": "Vote and Join violate (E) for Pass when exchangeable at the DAO steward. The order changes will expiry. #429 is a design proposal. #430 awaits review.",
+  "next": "Review #430. Require ordering of DAO admissions against outstanding ballots through application and test Reject. Check compiler dependencies and generated execution, then formalize the restricted hypothesis. Keep #365 R5, #426, #428 and #427 separate. Review #423 and #425."
+}
