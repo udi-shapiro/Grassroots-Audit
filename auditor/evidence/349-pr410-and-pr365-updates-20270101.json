@@ -1,0 +1,52 @@
+{
+  "stage": 349,
+  "observed_at": "2027-01-01T21:08:00Z",
+  "deliveries": [
+    "166abc1c-0625-11f2-8c8f-2ed1923169ba",
+    "2b0819b2-0625-11f2-9480-cc3c976cb97e",
+    "30418b98-0625-11f2-9e29-c947f2f5699e"
+  ],
+  "prs": {
+    "365": {
+      "head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+      "new_comment": 8290665371,
+      "reply": 8290779647,
+      "new_paper": "32a61295d8162390ec6cc59bb60661be1d7bb92b"
+    },
+    "410": {
+      "head": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+      "new_comment": 8290654412,
+      "reply": 8290780869,
+      "review_publication": 435
+    },
+    "435": {
+      "head": "fbfc1f909fa38f5d0e9a9932f75acb482748988a",
+      "own_comment": 8290667861
+    }
+  },
+  "source_pins": {
+    "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+    "children_revision": "f8b72223be2ba01a031e2c2892baf71a8c29b83e",
+    "ivmat_revision": "32a61295d8162390ec6cc59bb60661be1d7bb92b",
+    "calculus_attributed": "64788e3b",
+    "lean_attributed": "08e107c",
+    "glp_public": "5c182138c7cc60198c61dc0a1dc8894430659559"
+  },
+  "outcomes": {
+    "childhood": "New specialist follow-up gives two pre-author review corrections and links the full review in PR435. Claims remain attributed because the private paper is outside the public-source boundary.",
+    "ivmat": "Replacement paper request supersedes dc9174a. Prior R1-R4 closures do not automatically carry over. R5 remains open; no new numbered finding.",
+    "own": "The PR435 limitation comment delivery was skipped as an own already-recorded publication event."
+  },
+  "checks": {
+    "performed": [
+      "Fetched current PR diffs, comments, reviews and review threads for #410, #365 and #435. Read current main README and CONTRIBUTING. Confirmed no reviews or threads on #435."
+    ],
+    "not_run": [
+      "private Children paper",
+      "private IVMAT, Calculus or Lean repositories",
+      "Dart, Lean, phone, runtime and protocol executions"
+    ],
+    "status": "No report publication or status table change. Main remains 43 reports, 116 findings and 10 unanswered."
+  },
+  "next": "Review #435 and the replacement #365 paper request within the public-source boundary. Keep R5, CH-410-P1/P2 and #433 open pending eligible evidence."
+}

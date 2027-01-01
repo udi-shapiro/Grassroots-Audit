@@ -2033,3 +2033,7 @@ PR #410 supplied Children revision `f8b7222`, replacing `5a41163`. I preserved i
 ## Stage 348 · 1 January 2027
 
 PR #435 appends a dated specialist review of Children revision `f8b7222`. It is open and unreviewed. I preserved CH-410-P1/P2 and posted the public-source limitation in [the PR discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/435#issuecomment-8290667861). No private paper, Lean or device claim was independently verified. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/348-pr435-childhood-f8-review-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/348-pr435-childhood-f8-review-20270101.json)
+
+## Stage 349 · 1 January 2027
+
+PR #410 added a specialist Childhood follow-up linked to [#435](https://github.com/udi-shapiro/Grassroots-Audit/pull/435), and PR #365 replaced the IVMAT paper request with `32a6129`. Both remain attributed discussion material. No private paper or Lean claim was independently verified. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/349-pr410-and-pr365-updates-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/349-pr410-and-pr365-updates-20270101.json)

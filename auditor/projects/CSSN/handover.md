@@ -247,3 +247,9 @@ PR #410 now cites private Children revision `f8b7222`, replacing `5a41163`. The 
 PR #435 appends the specialist review of Children revision `f8b7222` and keeps CH-410-P1/P2 under the existing identifiers. The review is preserved as attributed evidence. No private paper, Lean, phone or composition claim was independently verified. PR #435 has no review and remains open. The public welcome-screen finding #433 remains answered and open.
 
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/348-pr435-childhood-f8-review-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/348-pr435-childhood-f8-review-20270101.json)
+
+## Stage 349 · 1 January 2027
+
+PR #410’s specialist follow-up adds two proposed pre-author corrections for Children `f8b7222` and links the full review in #435. The private paper remains unverified. CH-410-P1/P2 and the welcome-screen finding #433 stay open pending eligible evidence.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/349-pr410-and-pr365-updates-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/349-pr410-and-pr365-updates-20270101.json)

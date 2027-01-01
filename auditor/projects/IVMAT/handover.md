@@ -288,3 +288,9 @@ Rechecked #365, #424–426 and #428–430. No revised manuscript or new answer s
 [The edited answer on #424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8288540690) refers to [#429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429#issuecomment-8288849815). The project distinguishes a volition from instances. Spot occurs only in location conditions. Equal keys alone do not show unauthorised consent. Keep withdrawal and alternative instances pending. Inspected digital_encounters_7 at 5c182138c7cc60198c61dc0a1dc8894430659559. The wrong-person withdrawal check, Digital DAO exchange and IVMAT R5 remain open.
 
 [Stage 346](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/346-pr432-childhood-consent-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/346-pr432-childhood-consent-20270101.json)
+
+## Stage 349 · 1 January 2027
+
+PR #365 now requests review of replacement IVMAT paper `32a6129`, replacing `dc9174a`. Prior R1–R4 closures do not automatically carry over. R5 remains open. The private IVMAT, Calculus and Lean repositories were not independently read in this public-source run.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/349-pr410-and-pr365-updates-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/349-pr410-and-pr365-updates-20270101.json)
