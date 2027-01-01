@@ -1,23 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T20:04:52.735Z",
-  "active_run": {
-    "event_id": "318e5820-061e-11f2-9956-952e0a0c237b",
-    "delivery_ids": [
-      "318e5820-061e-11f2-9956-952e0a0c237b"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 427,
-    "comment_ids": [
-      8289718394
-    ],
-    "actor_login": "EShapiro2",
-    "author_login": "udi-shapiro",
-    "started_at": "2027-01-01T20:04:52.735Z",
-    "purpose": "Apply requested Use existing contracts wording to PR427 and record response"
-  },
+  "updated_at": "2027-01-01T20:08:27.214Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -13053,60 +13038,85 @@
     null,
     {
       "number": 427,
-      "head_sha": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
+      "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
-      "state": "open",
-      "comments": 1,
+      "state": "closed",
+      "comments": 3,
       "comment_ids": [
-        8278979686
+        8278979686,
+        8289718394,
+        8289792304
       ],
       "comment_versions": [
         {
           "id": 8278979686,
           "updated_at": "2027-01-01T10:31:12Z"
+        },
+        {
+          "id": 8289718394,
+          "updated_at": "2027-01-01T20:01:54Z"
+        },
+        {
+          "id": 8289792304,
+          "updated_at": "2027-01-01T20:05:41Z"
         }
       ],
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
-      "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T10:31:12Z",
-      "latest_comment_updated_at": "2027-01-01T10:31:12Z",
-      "observed_at": "2027-01-01T10:33:20Z",
-      "updated_at": "2027-01-01T10:31:12Z",
-      "comment_cursor": 8278979686,
+      "review_threads": 0,
+      "latest_comment_updated_at": "2027-01-01T20:05:41Z",
+      "latest_item_at": "2027-01-01T20:05:41Z",
+      "observed_at": "2027-01-01T20:08:27.214Z",
+      "merged": true,
+      "merge_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "merged_at": "2027-01-01T20:08:27.214Z",
+      "head_branch": "audit/actual-contracts-20270101",
+      "comment_cursor": 8289792304,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
+        "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
-        "state": "open",
-        "comments": 1,
+        "state": "closed",
+        "comments": 3,
         "comment_ids": [
-          8278979686
+          8278979686,
+          8289718394,
+          8289792304
         ],
         "comment_versions": [
           {
             "id": 8278979686,
             "updated_at": "2027-01-01T10:31:12Z"
+          },
+          {
+            "id": 8289718394,
+            "updated_at": "2027-01-01T20:01:54Z"
+          },
+          {
+            "id": 8289792304,
+            "updated_at": "2027-01-01T20:05:41Z"
           }
         ],
         "reviews": 0,
         "review_ids": [],
         "review_versions": [],
-        "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2027-01-01T10:31:12Z",
-        "latest_comment_updated_at": "2027-01-01T10:31:12Z",
-        "observed_at": "2027-01-01T10:33:20Z"
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T20:05:41Z",
+        "latest_item_at": "2027-01-01T20:05:41Z",
+        "observed_at": "2027-01-01T20:08:27.214Z"
       },
       "own_comment_ids": [
         8278979686
       ],
       "delivery_ids": [
-        "7814376a-05ce-11f2-9a85-da8fb65b7874"
+        "7814376a-05ce-11f2-9a85-da8fb65b7874",
+        "318e5820-061e-11f2-9956-952e0a0c237b",
+        "a6438668-061e-11f2-9e20-8883890fe437"
       ],
-      "notes": "IVMAT retracted the library staffing example and loss-of-liveness inference. No affected finding identified. PR #427 open for scope review. R5 remains open.",
+      "notes": "Correction accepted and merged with expected head. CONTRIBUTING.md now states only the existing-contracts rule. Staffing retraction stands. No finding or report changed. R5 remains open.",
       "source_pins": {
         "glp_main": "967ac246ddbaf7469aceb1d2b1ca7be44efddcdd",
         "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
@@ -13114,9 +13124,19 @@
         "contributing_base": "a2703ea9b1fe4301fea54d0d8d969cd7afadbf73",
         "contributing_proposed": "d5bc181c485b35a2acbdcb76f4616e876805360d",
         "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
-        "table": "ec2cfab868e68f029d6c5d05d928b88d7cd22b31"
+        "table": "ec2cfab868e68f029d6c5d05d928b88d7cd22b31",
+        "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "pr_head": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+        "merge_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "contributing_merged": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7"
       },
-      "evidence": "auditor/evidence/333-pr427-library-retraction-20270101.json"
+      "evidence": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json",
+      "own_publication": false,
+      "own_merge": false,
+      "observed_comment_ids": [
+        8289718394,
+        8289792304
+      ]
     },
     null,
     {
@@ -59499,6 +59519,122 @@
       "own_merge": false,
       "outcome": "Open for editorial discussion only. The proposal separates Children from Childhood and adds no answer or verdict. Stage 342 overstated the five historical issues as open. Their 30 December verified scope stands.",
       "evidence": "auditor/evidence/343-pr431-childhood-exposition-20270101.json"
+    },
+    {
+      "event_id": "318e5820-061e-11f2-9956-952e0a0c237b",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "udi-shapiro",
+        "comment_id": 8289718394,
+        "delivery_id": "318e5820-061e-11f2-9956-952e0a0c237b",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "427",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:08:27.214Z",
+      "stage": 344,
+      "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+      "comment_id": 8289718394,
+      "discussion_version": {
+        "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "closed",
+        "comments": 3,
+        "comment_ids": [
+          8278979686,
+          8289718394,
+          8289792304
+        ],
+        "comment_versions": [
+          {
+            "id": 8278979686,
+            "updated_at": "2027-01-01T10:31:12Z"
+          },
+          {
+            "id": 8289718394,
+            "updated_at": "2027-01-01T20:01:54Z"
+          },
+          {
+            "id": 8289792304,
+            "updated_at": "2027-01-01T20:05:41Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T20:05:41Z",
+        "latest_item_at": "2027-01-01T20:05:41Z",
+        "observed_at": "2027-01-01T20:08:27.214Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Applied the requested exact existing-contracts wording and corrected PR title and description. No finding changed.",
+      "evidence": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json"
+    },
+    {
+      "event_id": "a6438668-061e-11f2-9e20-8883890fe437",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "a6438668-061e-11f2-9e20-8883890fe437",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "427",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:08:27.214Z",
+      "stage": 344,
+      "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "closed",
+        "comments": 3,
+        "comment_ids": [
+          8278979686,
+          8289718394,
+          8289792304
+        ],
+        "comment_versions": [
+          {
+            "id": 8278979686,
+            "updated_at": "2027-01-01T10:31:12Z"
+          },
+          {
+            "id": 8289718394,
+            "updated_at": "2027-01-01T20:01:54Z"
+          },
+          {
+            "id": 8289792304,
+            "updated_at": "2027-01-01T20:05:41Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T20:05:41Z",
+        "latest_item_at": "2027-01-01T20:05:41Z",
+        "observed_at": "2027-01-01T20:08:27.214Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Processed synchronized corrected head and merged PR427 after expected-head review. No finding or report changed.",
+      "evidence": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -62679,27 +62815,37 @@
       "observed_at": "2027-01-01T19:18:13.744Z"
     },
     "427": {
-      "head_sha": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
+      "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
-      "state": "open",
-      "comments": 1,
+      "state": "closed",
+      "comments": 3,
       "comment_ids": [
-        8278979686
+        8278979686,
+        8289718394,
+        8289792304
       ],
       "comment_versions": [
         {
           "id": 8278979686,
           "updated_at": "2027-01-01T10:31:12Z"
+        },
+        {
+          "id": 8289718394,
+          "updated_at": "2027-01-01T20:01:54Z"
+        },
+        {
+          "id": 8289792304,
+          "updated_at": "2027-01-01T20:05:41Z"
         }
       ],
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
-      "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T10:31:12Z",
-      "latest_comment_updated_at": "2027-01-01T10:31:12Z",
-      "observed_at": "2027-01-01T10:33:20Z"
+      "review_threads": 0,
+      "latest_comment_updated_at": "2027-01-01T20:05:41Z",
+      "latest_item_at": "2027-01-01T20:05:41Z",
+      "observed_at": "2027-01-01T20:08:27.214Z"
     },
     "429": {
       "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
@@ -62797,17 +62943,18 @@
   "publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "latest_publication_pr": 430,
   "latest_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-  "evidence_latest": "auditor/evidence/343-pr431-childhood-exposition-20270101.json",
-  "next_work": "Recheck the replacement screens and captions against a matched public contract and app when available. Preserve CH-410-L1/L2, G1/G2 and T1/T2 as pending. Continue the existing core queue with all six original answers present. Obtain a public matching Childhood artifact or code update, pin its exact public commit, reconcile d47d713 Create names with public GLP Enter copies, and independently run Children term, scene, voter and step checks.",
+  "evidence_latest": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json",
+  "next_work": "Continue coordination circulation for the existing-contracts rule. Keep IVMAT R5 open and resume the recorded core queue. No report or status-table regeneration was needed for PR427.",
   "last_run_release": {
-    "event_id": "e9e1d7d6-061d-11f2-9997-a68371659c2e",
+    "event_id": "318e5820-061e-11f2-9956-952e0a0c237b",
     "delivery_ids": [
-      "e9e1d7d6-061d-11f2-9997-a68371659c2e"
+      "318e5820-061e-11f2-9956-952e0a0c237b",
+      "a6438668-061e-11f2-9e20-8883890fe437"
     ],
-    "released_at": "2027-01-01T20:02:28.287Z",
-    "outcome": "Open for editorial discussion only. The proposal separates Children from Childhood and adds no answer or verdict. Stage 342 overstated the five historical issues as open. Their 30 December verified scope stands."
+    "released_at": "2027-01-01T20:08:27.214Z",
+    "outcome": "Stage344 recorded the correction and expected-head merge of PR427. No finding or report changed. Lease released."
   },
-  "latest_stage": 343,
+  "latest_stage": 344,
   "pending_publication_pr": 430,
   "pending_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "pending_publication_status": "open_pending_review",
@@ -63017,14 +63164,14 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T19:51:33.167Z",
+    "at": "2027-01-01T20:08:27.214Z",
     "reports": 44,
     "findings": 116,
     "unanswered": 10,
     "changed": false,
     "compared": [
       "main",
-      410
+      427
     ]
   },
   "own_comment_ids": [
