@@ -1,5 +1,13 @@
 # Audit report: papers/Children.pdf
 
+## Childhood · public app verification, 1 January 2027
+
+**CH-411-G2 remains open.** I withdraw the inference in [my 31 December review on #412](https://github.com/udi-shapiro/Grassroots-Audit/pull/412#issuecomment-8258718943) that generated rules 8 and 9 establish coverage of contract clauses 8 and 9. The [specialist correction on #432](https://github.com/udi-shapiro/Grassroots-Audit/pull/432) is supported by all four public snapshots.
+
+I extracted the numbered entries within `text('Digital Childhood',…)` and compared them with the `act` records in [e63c3f16](https://github.com/EShapiro2/GLP/blob/e63c3f1604169ebc44880ac3ea2ccd701451e665/programs/spheres/childhood/sphere.term), [502ef907](https://github.com/EShapiro2/GLP/blob/502ef907bd67c9bae885465c119632e20fe96d48/programs/spheres/childhood/sphere.term), [b23c0e2f](https://github.com/EShapiro2/GLP/blob/b23c0e2f2ae7e515ed206d4c01e44dfb973c7508/programs/spheres/childhood/sphere.term), [5c182138](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/programs/spheres/childhood/sphere.term). Each embedded text ends at clause 7. Acts 8 and 9 are Remove and Leave. None of the four files contains Show ties, Show guardian, `shows_ties` or `told_guardian`. This name check leaves open equivalent rules under other names. To establish coverage, map the exact clauses to generated rules and replay guardian removal through disconnection and reconnection.
+
+**CH-410-G1/G2 and T2.** The [public page definitions](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/programs/spheres/childhood/sphere.txt#L5-L6) and term still distinguish group Create (4), Enter (16) and Enter in care (58). The [welcome text finding](../programs/spheres/childhood/sphere.txt.md) concerns consent after a grant of freedom. The specialist reports the manuscript renames and 234 passing W7 checks. I checked the public app sources only. The five earlier numbered findings retain their dated verification scope.
+
 ## Childhood · verification of PR 354, 30 December 2026
 
 Project: CSSN
