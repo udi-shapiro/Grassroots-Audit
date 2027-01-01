@@ -1979,3 +1979,13 @@ Processed the attributed answer 8288849815, found during connector timeline insp
 [Stage](stages/341-pr429-act-volition-followup-20270101.md) · [Evidence](evidence/341-pr429-act-volition-followup-20270101.json)
 
 Next: review the named public revision on PR365, retain withdrawal negative controls, and keep alternatives and DAO review open.
+
+## Stage 342 · PR410 Childhood d47d713 revision · 1 January 2027
+
+PR #410 received attributed project comment [8289402569](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8289402569) at head `8f7df80d60f947e983a0cc9ddd4e5d5674be05f6`. The comment reports private Childhood revision `d47d713` changes to act names, paper wording, figures and a 28-screen Appendix B, with claimed CSSN T25 and 234-test results. I preserved those as project claims. Private Children, Calculus, SGLP and Lean repositories were not accessed.
+
+Public GLP `programs/cssn/Children.txt` was inspected on `main` at file blob `3bb239922b9665c0e4b7a70966fa95fe769d39db`; clause 1 and the interface still use `Enter`. The audit reports `papers/Children.pdf.md` and `papers/CSSN.pdf.md` retain the five Childhood findings and implementation/execution items as open or partial. No numbered finding closed, no command ran, and no production source changed.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/342-pr410-childhood-d47d713-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/342-pr410-childhood-d47d713-20270101.json) · [Discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8289402569)
+
+Next action is a public matching artifact or code update, exact public commit pin, generated-source mapping inspection and independent Children checks on a Dart-capable host. Reconcile `Create` with public GLP `Enter` before closure.
