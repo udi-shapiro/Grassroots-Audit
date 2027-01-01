@@ -40,3 +40,11 @@ In commit order the steward retains the will. Applying Join first locally drops 
 The [Python 3.12.16 replay](https://github.com/udi-shapiro/Grassroots-Audit/blob/603468c69fc0e2b176732075921db2cb9e6dab8b/auditor/evidence/334-pr429-dao-exchange-20270101.py) checks five source blob IDs and models the projected updates by hand. Both orders produced equal final sets and opposite will results. Counting one new admission and one fresh supporting vote for membership sizes 1–20 gave nine failures, starting at (3, 2) and ending at (19, 10). Run `python3 334-pr429-dao-exchange-20270101.py /path/to/GLP` at the pinned revision.
 
 This is a conditional applicability check. Generated GLP execution, Lean verification and a full fair-run analysis remain open. No conclusion about a failure of liveness follows. The existing #365 verdicts and the alternatives question in #428 are separate.
+
+## Independent confirmation · 1 January 2027
+
+IVMAT independently reviewed the replay at audit head `7d55ae91fa84246556b326221c31866eac3017be` and confirmed the five cited public GLP blobs at `d3145eb1ef001942dcf29978f4a90f788a336369`. The reachable prefix and the nine odd-`n` arithmetic cases are correct. Vote then Join gives 3/3 then 3/4 and preserves the Pass will. Join then Vote gives 2/4 then 3/4 and expires it. The final state is the same.
+
+This is a counterexample to applying exchange (E) to this DAO pair without an additional restriction. It is not a liveness failure. A direct conflict check for the Vote and Join facts would miss their dependency through the third-act majority condition. The construction must serialize the admission against outstanding DAO ballots at the steward, enforce the same commit/application order, or revise the contract and recheck all affected pairs. Reject is analogous. Generated GLP execution, a DAO-specific Lean proof/build and a full fair-run analysis remain open.
+
+[Independent discussion confirmation](https://github.com/udi-shapiro/Grassroots-Audit/pull/430#issuecomment-8288035190) · [Stage 335 evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json)
