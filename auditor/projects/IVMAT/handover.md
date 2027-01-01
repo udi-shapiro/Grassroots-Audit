@@ -282,3 +282,9 @@ From Udi's chat — IVMAT
 [PR #427](https://github.com/udi-shapiro/Grassroots-Audit/pull/427) merged at [`e7528fc52068dba79bc4dd5914b8a5e5f71b5c84`](https://github.com/udi-shapiro/Grassroots-Audit/commit/e7528fc52068dba79bc4dd5914b8a5e5f71b5c84). I verified that `CONTRIBUTING.md` on main and at the merge matches head `f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7` byte for byte. Removing the four added lines restores base `91a8bba78d521c0f3d267f3cf3a7c6d159392e86`. The existing-contracts rule is now in force. General Audit tracks circulation. The staffing example remains retracted.
 
 Rechecked #365, #424–426 and #428–430. No revised manuscript or new answer since the recorded verdicts. R5 remains open.
+
+## Stage 346 · 1 January 2027
+
+[The edited answer on #424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8288540690) refers to [#429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429#issuecomment-8288849815). The project distinguishes a volition from instances. Spot occurs only in location conditions. Equal keys alone do not show unauthorised consent. Keep withdrawal and alternative instances pending. Inspected digital_encounters_7 at 5c182138c7cc60198c61dc0a1dc8894430659559. The wrong-person withdrawal check, Digital DAO exchange and IVMAT R5 remain open.
+
+[Stage 346](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/346-pr432-childhood-consent-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/346-pr432-childhood-consent-20270101.json)

@@ -443,3 +443,9 @@ Test the compiler’s conflict calculation for two writers affecting a third act
 ## Stage 335 · Independent DAO exchange confirmation · 1 January 2027
 
 PR #430's independent IVMAT review confirms the five public GLP blobs and the Stage334 replay. Vote then Join preserves Pass through 3/3 to 3/4. Join then Vote expires Pass at 2/4 before the same 3/4 endpoint. This is a counterexample to applying (E) to the pair, not a liveness failure. A direct Vote/Join conflict misses the third-act majority dependency. The report was updated at publication head `3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c`. [Stage 335](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/335-pr430-independent-dao-confirmation-8288035190-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json)
+
+## Stage 346 · 1 January 2027
+
+[The edited answer on #424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8288540690) refers to [#429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429#issuecomment-8288849815). The project distinguishes a volition from instances. Spot occurs only in location conditions. Equal keys alone do not show unauthorised consent. Keep withdrawal and alternative instances pending. Inspected digital_encounters_7 at 5c182138c7cc60198c61dc0a1dc8894430659559. The wrong-person withdrawal check, Digital DAO exchange and IVMAT R5 remain open.
+
+[Stage 346](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/346-pr432-childhood-consent-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/346-pr432-childhood-consent-20270101.json)

@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T20:29:04.375Z",
-  "active_run": {
-    "event_id": "87376660-0621-11f2-9945-756ef1cfffc1",
-    "delivery_ids": [
-      "87376660-0621-11f2-9945-756ef1cfffc1"
-    ],
-    "started_at": "2027-01-01T20:29:04.375Z",
-    "pr_number": 432,
-    "head_sha": "4ffbd6d8d3822cd53bd51b8b83ab44a1e715e249",
-    "purpose": "Review Childhood supplement, publish consent screen evidence and correct CH-411-G2"
-  },
+  "updated_at": "2027-01-01T20:37:06Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -46,7 +37,7 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 430,
+  "publication_pr": 434,
   "publication_merge_sha": null,
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
@@ -12489,7 +12480,7 @@
       "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 9,
+      "comments": 12,
       "comment_ids": [
         8258236765,
         8258508196,
@@ -12499,7 +12490,10 @@
         8259655259,
         8260776958,
         8261249714,
-        8289402569
+        8289402569,
+        8290193316,
+        8290304658,
+        8290332981
       ],
       "comment_versions": [
         {
@@ -12537,6 +12531,18 @@
         {
           "id": 8289402569,
           "updated_at": "2027-01-01T19:45:16Z"
+        },
+        {
+          "id": 8290193316,
+          "updated_at": "2027-01-01T20:26:42Z"
+        },
+        {
+          "id": 8290304658,
+          "updated_at": "2027-01-01T20:32:35Z"
+        },
+        {
+          "id": 8290332981,
+          "updated_at": "2027-01-01T20:34:04Z"
         }
       ],
       "reviews": 0,
@@ -12544,17 +12550,17 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T19:45:16Z",
-      "latest_comment_updated_at": "2027-01-01T19:45:16Z",
-      "observed_at": "2027-01-01T19:51:33.167Z",
-      "updated_at": "2027-01-01T19:51:33.167Z",
-      "comment_cursor": 8289402569,
+      "latest_item_at": "2027-01-01T20:34:05Z",
+      "latest_comment_updated_at": "2027-01-01T20:34:04Z",
+      "observed_at": "2027-01-01T20:37:06Z",
+      "updated_at": "2027-01-01T20:37:06Z",
+      "comment_cursor": 8290332981,
       "review_cursor": null,
       "discussion_version": {
         "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 9,
+        "comments": 12,
         "comment_ids": [
           8258236765,
           8258508196,
@@ -12564,7 +12570,10 @@
           8259655259,
           8260776958,
           8261249714,
-          8289402569
+          8289402569,
+          8290193316,
+          8290304658,
+          8290332981
         ],
         "comment_versions": [
           {
@@ -12602,6 +12611,18 @@
           {
             "id": 8289402569,
             "updated_at": "2027-01-01T19:45:16Z"
+          },
+          {
+            "id": 8290193316,
+            "updated_at": "2027-01-01T20:26:42Z"
+          },
+          {
+            "id": 8290304658,
+            "updated_at": "2027-01-01T20:32:35Z"
+          },
+          {
+            "id": 8290332981,
+            "updated_at": "2027-01-01T20:34:04Z"
           }
         ],
         "reviews": 0,
@@ -12609,33 +12630,146 @@
         "review_versions": [],
         "inline_versions": [],
         "review_threads": 0,
-        "latest_comment_updated_at": "2027-01-01T19:45:16Z",
-        "latest_item_at": "2027-01-01T19:45:16Z",
-        "observed_at": "2027-01-01T19:51:33.167Z"
+        "latest_item_at": "2027-01-01T20:34:05Z",
+        "latest_comment_updated_at": "2027-01-01T20:34:04Z",
+        "observed_at": "2027-01-01T20:37:06Z"
       },
       "own_comment_ids": [],
       "delivery_ids": [
         "de9ff74c-061b-11f2-9d84-b21db85cebba"
       ],
-      "notes": "Preserved attributed d47d713 Childhood plain-text and contract rename claim. Private source claims remain unverified. Public GLP copies still use old names, so provenance and generated-app alignment remain open. No finding closed; no execution.",
+      "notes": "Specialist 8290193316 and project replies 8290304658, 8290332981 preserved in #434. Welcome text accepted for change, current proposal awaiting approval. Paper 5a41163 attributed only.",
       "source_pins": {
-        "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
         "pr_head": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
         "glp_main_reported": "0ed5d5e20d8770e5549c62e84bceb65b334d7ccd",
         "glp_papers_reported": "ffdc27387029274c326656c46b7331c897341cf5",
         "glp_children_file_blob": "3bb239922b9665c0e4b7a70966fa95fe769d39db",
         "audit_children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
-        "audit_cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a"
+        "audit_cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
+        "glp": "456137df267052465ee9a9aff5dedc1ddb4fbd05",
+        "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "glp_sphere_app": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "screen_blob": "dde530ffd9c609f5ba45e12db190c8c44b065442",
+        "children_copy": "f9ae6bff07ec353c6116c247cd7bcbb2f7671bb7",
+        "generated_term": "c79606a6270cd274e5c55da93c6253b1e22316c4",
+        "children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
+        "cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
+        "review_blob": "95f6216744f1f66af7eeb2ca2d4119ec022078f6",
+        "proposal_blob": "6e871d234be0aacfaf3434e4b701e329a2b8fb38",
+        "encounters_pragmas": "2882e6d99227f34df33451dedf96247478585995",
+        "encounters_term": "594e1444412a43c74a1e6e6d19748ee1c5a249bc",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13"
       },
-      "evidence": "auditor/evidence/342-pr410-childhood-d47d713-20270101.json",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json",
       "own_publication": false,
       "own_merge": false,
       "observed_comment_ids": [
-        8289402569
+        8258236765,
+        8258508196,
+        8258536784,
+        8258723257,
+        8259346282,
+        8259655259,
+        8260776958,
+        8261249714,
+        8289402569,
+        8290193316,
+        8290304658,
+        8290332981
       ]
     },
     null,
-    null,
+    {
+      "number": 412,
+      "head_sha": "a570361f0fc03d3bdf5eaa87913234ad7a1ebba5",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 2,
+      "comment_ids": [
+        8258718943,
+        8290311085
+      ],
+      "comment_versions": [
+        {
+          "id": 8258718943,
+          "updated_at": "2026-12-31T15:50:55Z"
+        },
+        {
+          "id": 8290311085,
+          "updated_at": "2027-01-01T20:32:55Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_item_at": "2027-01-01T20:32:55Z",
+      "latest_comment_updated_at": "2027-01-01T20:32:55Z",
+      "observed_at": "2027-01-01T20:37:06Z",
+      "updated_at": "2027-01-01T20:37:06Z",
+      "comment_cursor": 8290311085,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "a570361f0fc03d3bdf5eaa87913234ad7a1ebba5",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8258718943,
+          8290311085
+        ],
+        "comment_versions": [
+          {
+            "id": 8258718943,
+            "updated_at": "2026-12-31T15:50:55Z"
+          },
+          {
+            "id": 8290311085,
+            "updated_at": "2027-01-01T20:32:55Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T20:32:55Z",
+        "latest_comment_updated_at": "2027-01-01T20:32:55Z",
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_comment_ids": [
+        8258718943,
+        8290311085
+      ],
+      "delivery_ids": [],
+      "notes": "Withdrew the generated-act inference in 8290311085. CH-411-G2 stays open.",
+      "source_pins": {
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "glp": "456137df267052465ee9a9aff5dedc1ddb4fbd05",
+        "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "glp_sphere_app": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "screen_blob": "dde530ffd9c609f5ba45e12db190c8c44b065442",
+        "children_copy": "f9ae6bff07ec353c6116c247cd7bcbb2f7671bb7",
+        "generated_term": "c79606a6270cd274e5c55da93c6253b1e22316c4",
+        "children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
+        "cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
+        "review_blob": "95f6216744f1f66af7eeb2ca2d4119ec022078f6",
+        "proposal_blob": "6e871d234be0aacfaf3434e4b701e329a2b8fb38",
+        "encounters_pragmas": "2882e6d99227f34df33451dedf96247478585995",
+        "encounters_term": "594e1444412a43c74a1e6e6d19748ee1c5a249bc",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "pr_head": "a570361f0fc03d3bdf5eaa87913234ad7a1ebba5"
+      },
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json",
+      "own_publication": false,
+      "own_merge": false,
+      "observed_comment_ids": [
+        8258718943,
+        8290311085
+      ]
+    },
     null,
     null,
     null,
@@ -12831,7 +12965,7 @@
       "head_sha": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2027-01-01T19:12:24.443Z",
+      "updated_at": "2027-01-01T20:37:06Z",
       "comments": 8,
       "comment_ids": [
         8277100683,
@@ -12871,7 +13005,7 @@
         },
         {
           "id": 8288540690,
-          "updated_at": "2027-01-01T19:00:06Z"
+          "updated_at": "2027-01-01T19:16:06Z"
         },
         {
           "id": 8288673968,
@@ -12884,9 +13018,9 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T19:06:59Z",
-      "latest_comment_updated_at": "2027-01-01T19:06:59Z",
-      "observed_at": "2027-01-01T19:12:24.443Z",
+      "latest_item_at": "2027-01-01T19:16:06Z",
+      "latest_comment_updated_at": "2027-01-01T19:16:06Z",
+      "observed_at": "2027-01-01T20:37:06Z",
       "delivery_ids": [
         "9371cdf8-05bd-11f2-91a5-4bfd3019d711",
         "4ffdb662-05be-11f2-90b3-5876e042bcaa",
@@ -12895,20 +13029,34 @@
         "3e6430ce-05bf-11f2-951d-a60751687357",
         "363480fa-05c1-11f2-8db1-bd9a2fb176dd",
         "685c4eb2-05c8-11f2-8267-59e8acbefdfd",
-        "6f307364-0616-11f2-8a52-02c1f0d6fcb5"
+        "6f307364-0616-11f2-8a52-02c1f0d6fcb5",
+        "8fd912de-0615-11f2-9ea4-6cb04c5755bc",
+        "859165d2-0616-11f2-9e6e-386b4cec3f7d"
       ],
-      "notes": "Corrected Unfriend answer preserved. East/West output equal keys remains open. No new numbered finding and no execution in run.",
+      "notes": "Edited 8288540690 refers to 8288849815 on #429. The project distinguishes a volition from instances. Spot occurs only in location conditions. Equal keys alone do not show unauthorised consent. Keep withdrawal and alternative instances pending.",
       "source_pins": {
-        "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
         "pr_head": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
-        "review_blob": "f9a50130c8b9ef3e08536e95cfc461918f8aed73",
+        "review_blob": "95f6216744f1f66af7eeb2ca2d4119ec022078f6",
         "act_identity": "8224bac4e836e0bf78e63ab53babe3f561ebc3ba",
         "test_projection": "2646b96c09461feda81352c724f3d38479f969b1",
         "projection_output": "0bb7f314da473230b5d9fb696d4240d7f715274b",
         "glp_source": "d3145eb1ef001942dcf29978f4a90f788a336369",
-        "digital_friendship_logic": "89cb85638f1fed02ba584ffafa9008b1a6073c4c"
+        "digital_friendship_logic": "89cb85638f1fed02ba584ffafa9008b1a6073c4c",
+        "glp": "456137df267052465ee9a9aff5dedc1ddb4fbd05",
+        "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "glp_sphere_app": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "screen_blob": "dde530ffd9c609f5ba45e12db190c8c44b065442",
+        "children_copy": "f9ae6bff07ec353c6116c247cd7bcbb2f7671bb7",
+        "generated_term": "c79606a6270cd274e5c55da93c6253b1e22316c4",
+        "children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
+        "cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
+        "proposal_blob": "6e871d234be0aacfaf3434e4b701e329a2b8fb38",
+        "encounters_pragmas": "2882e6d99227f34df33451dedf96247478585995",
+        "encounters_term": "594e1444412a43c74a1e6e6d19748ee1c5a249bc",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13"
       },
-      "evidence": "auditor/evidence/339-pr424-corrected-volition-identity-6f307364-20270101.json",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json",
       "own_publication": false,
       "discussion_version": {
         "head_sha": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
@@ -12952,7 +13100,7 @@
           },
           {
             "id": 8288540690,
-            "updated_at": "2027-01-01T19:00:06Z"
+            "updated_at": "2027-01-01T19:16:06Z"
           },
           {
             "id": 8288673968,
@@ -12962,12 +13110,24 @@
         "reviews": 0,
         "review_ids": [],
         "review_versions": [],
-        "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2027-01-01T19:06:59Z",
-        "latest_comment_updated_at": "2027-01-01T19:06:59Z",
-        "observed_at": "2027-01-01T19:12:24.443Z"
-      }
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T19:16:06Z",
+        "latest_comment_updated_at": "2027-01-01T19:16:06Z",
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_comment_ids": [],
+      "own_merge": false,
+      "observed_comment_ids": [
+        8277100683,
+        8277174429,
+        8277209023,
+        8277272692,
+        8277432251,
+        8278352225,
+        8288540690,
+        8288673968
+      ]
     },
     {
       "number": 425,
@@ -13357,7 +13517,7 @@
     },
     {
       "number": 431,
-      "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
+      "head_sha": "24d247d6847046735e4770d302ee719ab658b659",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
       "comments": 0,
@@ -13368,14 +13528,14 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_item_at": "2027-01-01T20:05:41Z",
+      "latest_item_at": "2027-01-01T20:32:54Z",
       "latest_comment_updated_at": null,
-      "observed_at": "2027-01-01T20:14:39.829Z",
-      "updated_at": "2027-01-01T20:14:39.829Z",
+      "observed_at": "2027-01-01T20:37:06Z",
+      "updated_at": "2027-01-01T20:37:06Z",
       "comment_cursor": null,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
+        "head_sha": "24d247d6847046735e4770d302ee719ab658b659",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
         "comments": 0,
@@ -13386,30 +13546,182 @@
         "review_versions": [],
         "inline_versions": [],
         "review_threads": 0,
-        "latest_item_at": "2027-01-01T20:05:41Z",
+        "latest_item_at": "2027-01-01T20:32:54Z",
         "latest_comment_updated_at": null,
-        "observed_at": "2027-01-01T20:14:39.829Z"
+        "observed_at": "2027-01-01T20:37:06Z"
       },
       "own_comment_ids": [],
       "delivery_ids": [
         "e9e1d7d6-061d-11f2-9997-a68371659c2e",
         "af9d4654-061e-11f2-958f-b362290bd2f5"
       ],
-      "notes": "Editorial proposal synchronized by one line that removes an overbroad claim that proofs were unchanged. No finding, answer or verdict changed. PR remains open.",
+      "notes": "Revised editorial proposal for a general readership with cases placed beside the corresponding contracts. No independent manuscript verdict.",
       "source_pins": {
-        "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
-        "glp": "df477363adb2b964ccf13e8ceafab2706738c713",
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "glp": "456137df267052465ee9a9aff5dedc1ddb4fbd05",
         "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
-        "proposal_blob": "4e5c921abdf4f434f3fc0869940ec9d103d275ee",
+        "proposal_blob": "6e871d234be0aacfaf3434e4b701e329a2b8fb38",
         "children_schema": "8ff386735766bd5daf138bb309de1c23b6a59b72",
         "children_text": "3bb239922b9665c0e4b7a70966fa95fe769d39db",
         "children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
         "cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
         "dec30_review": "6a8ce3b817a6814cf2629f409d696f5d6cb95c04",
-        "pr_head": "5eea7cda0b90249b018c2d0dd03f208172d3e979"
+        "pr_head": "24d247d6847046735e4770d302ee719ab658b659",
+        "glp_sphere_app": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "screen_blob": "dde530ffd9c609f5ba45e12db190c8c44b065442",
+        "children_copy": "f9ae6bff07ec353c6116c247cd7bcbb2f7671bb7",
+        "generated_term": "c79606a6270cd274e5c55da93c6253b1e22316c4",
+        "review_blob": "95f6216744f1f66af7eeb2ca2d4119ec022078f6",
+        "encounters_pragmas": "2882e6d99227f34df33451dedf96247478585995",
+        "encounters_term": "594e1444412a43c74a1e6e6d19748ee1c5a249bc",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13"
       },
-      "evidence": "auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json",
       "own_publication": false,
+      "own_merge": false,
+      "observed_comment_ids": []
+    },
+    {
+      "number": 432,
+      "head_sha": "4ffbd6d8d3822cd53bd51b8b83ab44a1e715e249",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "comments": 1,
+      "comment_ids": [
+        8290316465
+      ],
+      "comment_versions": [
+        {
+          "id": 8290316465,
+          "updated_at": "2027-01-01T20:33:12Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_item_at": "2027-01-01T20:33:12Z",
+      "latest_comment_updated_at": "2027-01-01T20:33:12Z",
+      "observed_at": "2027-01-01T20:37:06Z",
+      "updated_at": "2027-01-01T20:37:06Z",
+      "comment_cursor": 8290316465,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "4ffbd6d8d3822cd53bd51b8b83ab44a1e715e249",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8290316465
+        ],
+        "comment_versions": [
+          {
+            "id": 8290316465,
+            "updated_at": "2027-01-01T20:33:12Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T20:33:12Z",
+        "latest_comment_updated_at": "2027-01-01T20:33:12Z",
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_comment_ids": [
+        8290316465
+      ],
+      "delivery_ids": [
+        "87376660-0621-11f2-9945-756ef1cfffc1"
+      ],
+      "notes": "Confirmed consent discrepancy and Digital Childhood clauses 1–7. Requested citation correction in 8290316465. Await eligible review.",
+      "source_pins": {
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "glp": "456137df267052465ee9a9aff5dedc1ddb4fbd05",
+        "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "glp_sphere_app": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "screen_blob": "dde530ffd9c609f5ba45e12db190c8c44b065442",
+        "children_copy": "f9ae6bff07ec353c6116c247cd7bcbb2f7671bb7",
+        "generated_term": "c79606a6270cd274e5c55da93c6253b1e22316c4",
+        "children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
+        "cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
+        "review_blob": "95f6216744f1f66af7eeb2ca2d4119ec022078f6",
+        "proposal_blob": "6e871d234be0aacfaf3434e4b701e329a2b8fb38",
+        "encounters_pragmas": "2882e6d99227f34df33451dedf96247478585995",
+        "encounters_term": "594e1444412a43c74a1e6e6d19748ee1c5a249bc",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "pr_head": "4ffbd6d8d3822cd53bd51b8b83ab44a1e715e249"
+      },
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json",
+      "own_publication": false,
+      "own_merge": false,
+      "observed_comment_ids": [
+        8290316465
+      ]
+    },
+    null,
+    {
+      "number": 434,
+      "head_sha": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_item_at": "2027-01-01T20:35:25Z",
+      "latest_comment_updated_at": null,
+      "observed_at": "2027-01-01T20:37:06Z",
+      "updated_at": "2027-01-01T20:37:06Z",
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T20:35:25Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_comment_ids": [],
+      "delivery_ids": [
+        "7a209e00-0622-11f2-935f-00f3e05141e7",
+        "da47e7d4-0622-11f2-8564-48c87db3bd2b"
+      ],
+      "notes": "Own publication and synchronization. Answered, open #433 and correction of CH-411-G2. Await review at 342c7ce7. Suppress self-triggered replies.",
+      "source_pins": {
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "glp": "456137df267052465ee9a9aff5dedc1ddb4fbd05",
+        "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "glp_sphere_app": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "screen_blob": "dde530ffd9c609f5ba45e12db190c8c44b065442",
+        "children_copy": "f9ae6bff07ec353c6116c247cd7bcbb2f7671bb7",
+        "generated_term": "c79606a6270cd274e5c55da93c6253b1e22316c4",
+        "children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
+        "cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
+        "review_blob": "95f6216744f1f66af7eeb2ca2d4119ec022078f6",
+        "proposal_blob": "6e871d234be0aacfaf3434e4b701e329a2b8fb38",
+        "encounters_pragmas": "2882e6d99227f34df33451dedf96247478585995",
+        "encounters_term": "594e1444412a43c74a1e6e6d19748ee1c5a249bc",
+        "status_script": "bef86dfa4b6cdafc9635eed88247c0b17c4d5e13",
+        "pr_head": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb"
+      },
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json",
+      "own_publication": true,
       "own_merge": false,
       "observed_comment_ids": []
     }
@@ -59868,6 +60180,421 @@
       "own_merge": false,
       "outcome": "Skipped duplicate synchronized head for already merged PR427 at f9d7a46. No reply or merge repeated.",
       "evidence": "auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json"
+    },
+    {
+      "event_id": "87376660-0621-11f2-9945-756ef1cfffc1",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "87376660-0621-11f2-9945-756ef1cfffc1",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "432",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:37:06Z",
+      "stage": 346,
+      "head_sha": "4ffbd6d8d3822cd53bd51b8b83ab44a1e715e249",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "4ffbd6d8d3822cd53bd51b8b83ab44a1e715e249",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T20:25:46Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Confirmed consent discrepancy and Digital Childhood clauses 1–7. Requested citation correction in 8290316465. Await eligible review.",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
+    },
+    {
+      "event_id": "7a209e00-0622-11f2-935f-00f3e05141e7",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "7a209e00-0622-11f2-935f-00f3e05141e7",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "434",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:37:06Z",
+      "stage": 346,
+      "head_sha": "2f60d5b87fb47a6344a8908547eeb158a906f9e9",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "2f60d5b87fb47a6344a8908547eeb158a906f9e9",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T20:32:33Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Self publication event skipped, both heads recorded",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
+    },
+    {
+      "event_id": "da47e7d4-0622-11f2-8564-48c87db3bd2b",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "da47e7d4-0622-11f2-8564-48c87db3bd2b",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "434",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:37:06Z",
+      "stage": 346,
+      "head_sha": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T20:35:25Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Self publication event skipped, both heads recorded",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
+    },
+    {
+      "event_id": "8fd912de-0615-11f2-9ea4-6cb04c5755bc",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "udi-shapiro",
+        "comment_id": 8288540690,
+        "delivery_id": "8fd912de-0615-11f2-9ea4-6cb04c5755bc",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "424",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:37:06Z",
+      "stage": 346,
+      "head_sha": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
+      "comment_id": 8288540690,
+      "discussion_version": {
+        "head_sha": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 8,
+        "comment_ids": [
+          8277100683,
+          8277174429,
+          8277209023,
+          8277272692,
+          8277432251,
+          8278352225,
+          8288540690,
+          8288673968
+        ],
+        "comment_versions": [
+          {
+            "id": 8277100683,
+            "updated_at": "2027-01-01T08:35:34Z"
+          },
+          {
+            "id": 8277174429,
+            "updated_at": "2027-01-01T08:40:04Z"
+          },
+          {
+            "id": 8277209023,
+            "updated_at": "2027-01-01T08:42:13Z"
+          },
+          {
+            "id": 8277272692,
+            "updated_at": "2027-01-01T08:46:15Z"
+          },
+          {
+            "id": 8277432251,
+            "updated_at": "2027-01-01T08:56:19Z"
+          },
+          {
+            "id": 8278352225,
+            "updated_at": "2027-01-01T09:52:39Z"
+          },
+          {
+            "id": 8288540690,
+            "updated_at": "2027-01-01T19:16:06Z"
+          },
+          {
+            "id": 8288673968,
+            "updated_at": "2027-01-01T19:06:59Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T19:16:06Z",
+        "latest_comment_updated_at": "2027-01-01T19:16:06Z",
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Edited 8288540690 refers to 8288849815 on #429. The project distinguishes a volition from instances. Spot occurs only in location conditions. Equal keys alone do not show unauthorised consent. Keep withdrawal and alternative instances pending.",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
+    },
+    {
+      "event_id": "9009e634-0615-11f2-9b52-184cc1618f89",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "udi-shapiro",
+        "comment_id": 8288540920,
+        "delivery_id": "9009e634-0615-11f2-9b52-184cc1618f89",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "430",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:37:06Z",
+      "stage": 346,
+      "head_sha": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
+      "comment_id": 8288540920,
+      "discussion_version": {
+        "head_sha": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 4,
+        "comment_ids": [
+          8288035190,
+          8288126306,
+          8288540920,
+          8288623377
+        ],
+        "comment_versions": [
+          {
+            "id": 8288035190,
+            "updated_at": "2027-01-01T18:33:45Z"
+          },
+          {
+            "id": 8288126306,
+            "updated_at": "2027-01-01T18:38:32Z"
+          },
+          {
+            "id": 8288540920,
+            "updated_at": "2027-01-01T19:00:07Z"
+          },
+          {
+            "id": 8288623377,
+            "updated_at": "2027-01-01T19:04:22Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T19:04:22Z",
+        "latest_comment_updated_at": "2027-01-01T19:04:22Z",
+        "observed_at": "2027-01-01T19:20:00Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Discussion version already processed, no repeat action",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
+    },
+    {
+      "event_id": "cb14a49c-0617-11f2-959f-2ac0c4c0d30b",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "udi-shapiro",
+        "comment_id": 8288849815,
+        "delivery_id": "cb14a49c-0617-11f2-959f-2ac0c4c0d30b",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "429",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:37:06Z",
+      "stage": 346,
+      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+      "comment_id": 8288849815,
+      "discussion_version": {
+        "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 4,
+        "comment_ids": [
+          8287986969,
+          8288682509,
+          8288849815,
+          8288907201
+        ],
+        "comment_versions": [
+          {
+            "id": 8287986969,
+            "updated_at": "2027-01-01T18:31:15Z"
+          },
+          {
+            "id": 8288682509,
+            "updated_at": "2027-01-01T19:07:26Z"
+          },
+          {
+            "id": 8288849815,
+            "updated_at": "2027-01-01T19:16:05Z"
+          },
+          {
+            "id": 8288907201,
+            "updated_at": "2027-01-01T19:19:05Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T19:19:05Z",
+        "latest_comment_updated_at": "2027-01-01T19:19:05Z",
+        "observed_at": "2027-01-01T19:21:48.034Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Discussion version already processed, no repeat action",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
+    },
+    {
+      "event_id": "859165d2-0616-11f2-9e6e-386b4cec3f7d",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8288673968,
+        "delivery_id": "859165d2-0616-11f2-9e6e-386b4cec3f7d",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "424",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:37:06Z",
+      "stage": 346,
+      "head_sha": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
+      "comment_id": 8288673968,
+      "discussion_version": {
+        "head_sha": "762dbe4c298cb0f23a9960c0b49a346fd65e6bf6",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 8,
+        "comment_ids": [
+          8277100683,
+          8277174429,
+          8277209023,
+          8277272692,
+          8277432251,
+          8278352225,
+          8288540690,
+          8288673968
+        ],
+        "comment_versions": [
+          {
+            "id": 8277100683,
+            "updated_at": "2027-01-01T08:35:34Z"
+          },
+          {
+            "id": 8277174429,
+            "updated_at": "2027-01-01T08:40:04Z"
+          },
+          {
+            "id": 8277209023,
+            "updated_at": "2027-01-01T08:42:13Z"
+          },
+          {
+            "id": 8277272692,
+            "updated_at": "2027-01-01T08:46:15Z"
+          },
+          {
+            "id": 8277432251,
+            "updated_at": "2027-01-01T08:56:19Z"
+          },
+          {
+            "id": 8278352225,
+            "updated_at": "2027-01-01T09:52:39Z"
+          },
+          {
+            "id": 8288540690,
+            "updated_at": "2027-01-01T19:16:06Z"
+          },
+          {
+            "id": 8288673968,
+            "updated_at": "2027-01-01T19:06:59Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T19:16:06Z",
+        "latest_comment_updated_at": "2027-01-01T19:16:06Z",
+        "observed_at": "2027-01-01T20:37:06Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Discussion version already processed, no repeat action",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -62698,7 +63425,7 @@
       "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 9,
+      "comments": 12,
       "comment_ids": [
         8258236765,
         8258508196,
@@ -62708,7 +63435,10 @@
         8259655259,
         8260776958,
         8261249714,
-        8289402569
+        8289402569,
+        8290193316,
+        8290304658,
+        8290332981
       ],
       "comment_versions": [
         {
@@ -62746,6 +63476,18 @@
         {
           "id": 8289402569,
           "updated_at": "2027-01-01T19:45:16Z"
+        },
+        {
+          "id": 8290193316,
+          "updated_at": "2027-01-01T20:26:42Z"
+        },
+        {
+          "id": 8290304658,
+          "updated_at": "2027-01-01T20:32:35Z"
+        },
+        {
+          "id": 8290332981,
+          "updated_at": "2027-01-01T20:34:04Z"
         }
       ],
       "reviews": 0,
@@ -62753,9 +63495,9 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_comment_updated_at": "2027-01-01T19:45:16Z",
-      "latest_item_at": "2027-01-01T19:45:16Z",
-      "observed_at": "2027-01-01T19:51:33.167Z"
+      "latest_item_at": "2027-01-01T20:34:05Z",
+      "latest_comment_updated_at": "2027-01-01T20:34:04Z",
+      "observed_at": "2027-01-01T20:37:06Z"
     },
     "411": {
       "head_sha": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
@@ -62774,25 +63516,32 @@
       "observed_at": "2026-12-31T15:44:10.823Z"
     },
     "412": {
+      "head_sha": "a570361f0fc03d3bdf5eaa87913234ad7a1ebba5",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 1,
+      "comments": 2,
       "comment_ids": [
-        8258718943
+        8258718943,
+        8290311085
       ],
       "comment_versions": [
         {
           "id": 8258718943,
           "updated_at": "2026-12-31T15:50:55Z"
+        },
+        {
+          "id": 8290311085,
+          "updated_at": "2027-01-01T20:32:55Z"
         }
       ],
       "reviews": 0,
-      "review_threads": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-31T15:50:55Z",
-      "latest_item_at": "2026-12-31T15:50:55Z",
-      "observed_at": "2026-12-31T15:54:39.740Z"
+      "review_threads": 0,
+      "latest_item_at": "2027-01-01T20:32:55Z",
+      "latest_comment_updated_at": "2027-01-01T20:32:55Z",
+      "observed_at": "2027-01-01T20:37:06Z"
     },
     "413": {
       "state": "open",
@@ -63008,7 +63757,7 @@
         },
         {
           "id": 8288540690,
-          "updated_at": "2027-01-01T19:00:06Z"
+          "updated_at": "2027-01-01T19:16:06Z"
         },
         {
           "id": 8288673968,
@@ -63018,11 +63767,11 @@
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
-      "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T19:06:59Z",
-      "latest_comment_updated_at": "2027-01-01T19:06:59Z",
-      "observed_at": "2027-01-01T19:12:24.443Z"
+      "review_threads": 0,
+      "latest_item_at": "2027-01-01T19:16:06Z",
+      "latest_comment_updated_at": "2027-01-01T19:16:06Z",
+      "observed_at": "2027-01-01T20:37:06Z"
     },
     "425": {
       "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
@@ -63157,7 +63906,7 @@
       "observed_at": "2027-01-01T19:20:00Z"
     },
     "431": {
-      "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
+      "head_sha": "24d247d6847046735e4770d302ee719ab658b659",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
       "comments": 0,
@@ -63168,34 +63917,77 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_item_at": "2027-01-01T20:05:41Z",
+      "latest_item_at": "2027-01-01T20:32:54Z",
       "latest_comment_updated_at": null,
-      "observed_at": "2027-01-01T20:14:39.829Z"
+      "observed_at": "2027-01-01T20:37:06Z"
+    },
+    "432": {
+      "head_sha": "4ffbd6d8d3822cd53bd51b8b83ab44a1e715e249",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "comments": 1,
+      "comment_ids": [
+        8290316465
+      ],
+      "comment_versions": [
+        {
+          "id": 8290316465,
+          "updated_at": "2027-01-01T20:33:12Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_item_at": "2027-01-01T20:33:12Z",
+      "latest_comment_updated_at": "2027-01-01T20:33:12Z",
+      "observed_at": "2027-01-01T20:37:06Z"
+    },
+    "434": {
+      "head_sha": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_item_at": "2027-01-01T20:35:25Z",
+      "latest_comment_updated_at": null,
+      "observed_at": "2027-01-01T20:37:06Z"
     }
   },
-  "publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-  "latest_publication_pr": 430,
-  "latest_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-  "evidence_latest": "auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json",
-  "next_work": "Review any substantive PR431 discussion against public Children/CSSN reports and public GLP pins. Do not treat its exposition proposal as manuscript, contract, proof or implementation verification. Keep IVMAT R5 open and continue the recorded core queue.",
+  "publication_head": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+  "latest_publication_pr": 434,
+  "latest_publication_head": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+  "evidence_latest": "auditor/evidence/346-pr432-childhood-consent-20270101.json",
+  "next_work": "Review #434 at its exact head and the corrected #432 citation. Check #433 against the revised public welcome text and screen, then trace guardian removal and reconnect. Keep the existing IVMAT, DAO, withdrawal and core queue.",
   "last_run_release": {
-    "event_id": "af9d4654-061e-11f2-958f-b362290bd2f5",
+    "event_id": "87376660-0621-11f2-9945-756ef1cfffc1",
     "delivery_ids": [
-      "af9d4654-061e-11f2-958f-b362290bd2f5",
-      "b900de18-061e-11f2-957e-ec9869d83548",
-      "ba5c36e0-061e-11f2-9394-39a8fbb96032"
+      "87376660-0621-11f2-9945-756ef1cfffc1",
+      "7a209e00-0622-11f2-935f-00f3e05141e7",
+      "da47e7d4-0622-11f2-8564-48c87db3bd2b",
+      "8fd912de-0615-11f2-9ea4-6cb04c5755bc",
+      "9009e634-0615-11f2-9b52-184cc1618f89",
+      "cb14a49c-0617-11f2-959f-2ac0c4c0d30b",
+      "859165d2-0616-11f2-9e6e-386b4cec3f7d"
     ],
-    "released_at": "2027-01-01T20:14:39.829Z",
-    "outcome": "Stage345 recorded PR431 synchronization and skipped duplicate PR427 versions. No finding or report changed. Lease released."
+    "released_at": "2027-01-01T20:37:06Z",
+    "outcome": "Stage 346 recorded the #432 correction, #433 answer and both #434 publication heads. Lease released."
   },
-  "latest_stage": 345,
-  "pending_publication_pr": 430,
-  "pending_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
+  "latest_stage": 346,
+  "pending_publication_pr": 434,
+  "pending_publication_head": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
-    "pr": 430,
-    "head_sha": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-    "reason": "No review on current head",
+    "pr": 434,
+    "head_sha": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+    "reason": "Awaiting review on current head",
     "required_next_action": "Review before expected-head merge"
   },
   "status_table_regenerated": true,
@@ -63395,18 +64187,36 @@
       "status": "open_pending_review",
       "updated_at": "2027-01-01T18:40:00Z",
       "evidence": "auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json"
+    },
+    {
+      "pr": 434,
+      "head_sha": "2f60d5b87fb47a6344a8908547eeb158a906f9e9",
+      "status": "superseded_by_project_answer",
+      "updated_at": "2027-01-01T20:32:33Z",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
+    },
+    {
+      "pr": 434,
+      "head_sha": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+      "status": "open_pending_review",
+      "updated_at": "2027-01-01T20:37:06Z",
+      "evidence": "auditor/evidence/346-pr432-childhood-consent-20270101.json"
     }
   ],
   "status": {
-    "at": "2027-01-01T20:14:39.829Z",
-    "reports": 44,
+    "at": "2027-01-01T20:37:06Z",
+    "reports": 43,
     "findings": 116,
     "unanswered": 10,
     "changed": false,
-    "compared": [
-      "main",
-      431
-    ]
+    "main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+    "proposed": {
+      "pr": 434,
+      "head_sha": "342c7ce7c7afac2e88a62557db2e55e9cc1dbedb",
+      "reports": 44,
+      "findings": 117,
+      "unanswered": 10
+    }
   },
   "own_comment_ids": [
     8277605371,
@@ -63415,6 +64225,8 @@
     8287986969,
     8288126306,
     8288409111,
-    8288529199
+    8288529199,
+    8290311085,
+    8290316465
   ]
 }

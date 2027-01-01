@@ -2017,3 +2017,11 @@ PR #431 advanced to `5eea7cda0b90249b018c2d0dd03f208172d3e979` with one editoria
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/345-pr431-synchronized-and-427-duplicates-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json) · [PR #431](https://github.com/udi-shapiro/Grassroots-Audit/pull/431)
 
 Next action is to review any substantive PR431 discussion against public Children/CSSN reports and public GLP pins. Do not treat this exposition proposal as manuscript, contract, proof or implementation verification.
+
+## Stage 346 · 1 January 2027
+
+[PR #434](https://github.com/udi-shapiro/Grassroots-Audit/pull/434) at 342c7ce7c7afac2e88a62557db2e55e9cc1dbedb records the [answer](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8290304658) to [#433](https://github.com/udi-shapiro/Grassroots-Audit/issues/433). Consent wording awaits approval. The proposed table counts 44 reports, 117 findings and 10 unanswered. Four public terms confirm clauses 1–7 and acts 8 Remove and 9 Leave. The earlier inference on #412 is withdrawn. CH-411-G2 stays open. Check the revised screen against the grants and withdrawals at GLP 5c182138c7cc60198c61dc0a1dc8894430659559 and request the clause mapping and reconnect trace. #432 needs a permalink correction. Keep the paper and W7 claims attributed.
+
+[The edited answer on #424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8288540690) refers to [#429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429#issuecomment-8288849815). The project distinguishes a volition from instances. Spot occurs only in location conditions. Equal keys alone do not show unauthorised consent. Keep withdrawal and alternative instances pending. Inspected digital_encounters_7 at 5c182138c7cc60198c61dc0a1dc8894430659559. The wrong-person withdrawal check, Digital DAO exchange and IVMAT R5 remain open.
+
+[Stage 346](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/346-pr432-childhood-consent-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/346-pr432-childhood-consent-20270101.json)
