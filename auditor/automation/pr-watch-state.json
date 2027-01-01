@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T10:00:00Z",
-  "active_run": {
-    "event_id": "152ba94e-05c9-11f2-9608-34201912a4fc",
-    "delivery_ids": [
-      "152ba94e-05c9-11f2-9608-34201912a4fc"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 424,
-    "comment_ids": [
-      8278352225
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
-    "started_at": "2027-01-01T10:00:00Z",
-    "purpose": "reconcile own Stage332 PR424 response"
-  },
+  "updated_at": "2027-01-01T10:01:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -57735,6 +57719,79 @@
       "own_merge": false,
       "outcome": "Own Stage 332 publication or reply verified. No repeat action.",
       "evidence": "auditor/evidence/332-pr424-act-identity-20270101.json"
+    },
+    {
+      "event_id": "152ba94e-05c9-11f2-9608-34201912a4fc",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8278352225,
+        "delivery_id": "152ba94e-05c9-11f2-9608-34201912a4fc",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "424",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T10:01:00Z",
+      "stage": 332,
+      "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
+      "comment_id": 8278352225,
+      "discussion_version": {
+        "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 6,
+        "comment_ids": [
+          8277100683,
+          8277174429,
+          8277209023,
+          8277272692,
+          8277432251,
+          8278352225
+        ],
+        "comment_versions": [
+          {
+            "id": 8277100683,
+            "updated_at": "2027-01-01T08:35:34Z"
+          },
+          {
+            "id": 8277174429,
+            "updated_at": "2027-01-01T08:40:04Z"
+          },
+          {
+            "id": 8277209023,
+            "updated_at": "2027-01-01T08:42:13Z"
+          },
+          {
+            "id": 8277272692,
+            "updated_at": "2027-01-01T08:46:15Z"
+          },
+          {
+            "id": 8277432251,
+            "updated_at": "2027-01-01T08:56:19Z"
+          },
+          {
+            "id": 8278352225,
+            "updated_at": "2027-01-01T09:52:39Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2027-01-01T09:52:39Z",
+        "latest_item_at": "2027-01-01T09:52:39Z",
+        "observed_at": "2027-01-01T09:53:49Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own Stage332 auditor response 8278352225 reconciled at exact PR424 head. No reply or no-change comment.",
+      "evidence": "auditor/evidence/332-pr424-act-identity-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -60869,13 +60926,12 @@
   "evidence_latest": "auditor/evidence/332-pr424-act-identity-20270101.json",
   "next_work": "Review #425 and #423. #426 requires act-specific keys, separate cancellation policy, generated agent and revised protocol controls, formal evidence and paper updates. Retain #365 R5.",
   "last_run_release": {
-    "event_id": "685c4eb2-05c8-11f2-8267-59e8acbefdfd",
+    "event_id": "152ba94e-05c9-11f2-9608-34201912a4fc",
     "delivery_ids": [
-      "685c4eb2-05c8-11f2-8267-59e8acbefdfd",
-      "0bc40612-05c9-11f2-85f1-b4b827a82592"
+      "152ba94e-05c9-11f2-9608-34201912a4fc"
     ],
-    "released_at": "2027-01-01T09:53:49Z",
-    "outcome": "Stage 332 published for review. Own events suppressed."
+    "released_at": "2027-01-01T10:01:00Z",
+    "outcome": "Own Stage332 PR424 response event reconciled at exact head. No reply loop or duplicate publication."
   },
   "latest_stage": 332,
   "pending_publication_pr": 425,
