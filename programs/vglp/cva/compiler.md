@@ -55,3 +55,14 @@ The actual generated Redeem/Swap fixture and generated execution remain pending.
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/328-pr424-specialist-verdict-8277174429-20270101.json) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/328-pr424-specialist-verdict-8277174429-20270101.json) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
 
 Next action is to compile the actual Redeem and Swap pair, print their mapped volition keys, execute the four requested regressions, and obtain a successful pinned Lean check. Keep withdrawal/refusal isolation and source wording alignment open.
+
+
+## Stage 330 · PR424 checker withdrawal-label addendum · 1 January 2027 UTC
+
+The PR424 addendum reports that the actual transitions behave correctly while the Python checker accepts withdrawal by the wrong person. I independently inspected public GLP commit `5c182138c7cc60198c61dc0a1dc8894430659559`. In `programs/vglp/cva/compiler/cvgi_run.py` lines 656–666, the singleton-withdrawal branch returns `None` after checking only that one will was removed and none was added. It does not validate the removed person and volition label. The later commit branch separately checks guard wills and removes the act volition.
+
+The submitted model probe passed locally. An AST check against the pinned `cvgi_run.py` also passed and confirmed the unconditional checker branch. These checks verify the checker omission. They do not verify generated GLP execution or a Lean build. No numbered finding was closed or duplicated.
+
+The checker limitation remains open. Add a wrong-person label-mismatch negative control, then run generated GLP withdrawal/refusal and the requested end-to-end regressions. PR425 remains open at the resulting publication head pending independent review.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/330-pr424-checker-withdrawal-8277209023-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json) · [PR424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424)
