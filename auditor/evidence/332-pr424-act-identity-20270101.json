@@ -1,0 +1,61 @@
+{
+  "stage": 332,
+  "pr": 424,
+  "head": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
+  "base": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+  "discussion": [
+    {
+      "id": 8277100683,
+      "updated_at": "2027-01-01T08:35:34Z"
+    },
+    {
+      "id": 8277174429,
+      "updated_at": "2027-01-01T08:40:04Z"
+    },
+    {
+      "id": 8277209023,
+      "updated_at": "2027-01-01T08:42:13Z"
+    },
+    {
+      "id": 8277272692,
+      "updated_at": "2027-01-01T08:46:15Z"
+    },
+    {
+      "id": 8277432251,
+      "updated_at": "2027-01-01T08:56:19Z"
+    }
+  ],
+  "reviews": [],
+  "source": "5c182138c7cc60198c61dc0a1dc8894430659559",
+  "public_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+  "glp_main_observed": "967ac246ddbaf7469aceb1d2b1ca7be44efddcdd",
+  "source_blobs": {
+    "cvgi.py": "0f0a675c2afde6c729cdfeb85ae447934da980a8",
+    "cvgi_run.py": "faa870de9d9480f187dc8b185977d7f4445ce78f",
+    "cvgi_steps.py": "b8ff9c4f3f2dbc901d356f18ce6341f33627fc23",
+    "cvgi_check.py": "b41f403a1af61828373091683e6ee25237cb386f",
+    "cvgi_compare.py": "a253dd4f4f21aa9ec03b409f68348f369db42b3c",
+    "cvgi.glp": "c1d80d4465046fdde83a4b8db1e0b816f4eeeabe",
+    "friendship.term": "903f820c70714282988ea7020511c862300e2151",
+    "encounters.term": "594e1444412a43c74a1e6e6d19748ee1c5a249bc",
+    "full-schemas.txt": "6235220899d7cc8e92f9d43730a722e2ef09aeef",
+    "friendship.cvgi": "3ea62fc4f76f1e987585b9f9c7fb51cf04a9c426"
+  },
+  "inspection": "cvgi.glp:632 and cvgi.py:prepare use implication, participants and head. Sigma.act returns that triple. Public Calculus.txt:475 uses participants and head, Digital.txt:104 maps the head. All six original core answers present. No private-source verification.",
+  "attributed": "PR #424 reports typed GLP mapper execution with host 967ac246ddbaf7469aceb1d2b1ca7be44efddcdd and 949 reduced coin implications. That host main lacks these CVGI compiler files. The replay targets the submission pin only.",
+  "reproduction": "Use an empty directory with the listed Python files from programs/vglp/cva/compiler, terms and friendship.cvgi from programs/tests/vglp/cvgi, cascade/Coins/full-schemas.txt and the two scripts from papers/.review-files/2027-01-01-volition-identity at the audit head. Save the two script strings below as replay.py and negative.py. Run python3 coin_pair.py then PYTHONHASHSEED=0 python3 replay.py and PYTHONHASHSEED=0 python3 negative.py. Python 3.12.16 with assertions enabled.",
+  "scope": "Primitive fixture adapter supplies metadata directly, assumes guards as initiators and distinct source implication names. Uses Mapping.run for Friendship and Encounters. Pair uses declarations and Sigma.act only. No Dart, Lean, phone, generated agent or Ask/Consent run.",
+  "scripts": {
+    "replay.py": "\"\"\"Focused adapter for public, primitive-only terms. No Dart or source-tree front end.\"\"\"\nfrom pathlib import Path\nfrom cvgi_compare import parse\nfrom cvgi import Mapping, line\nfrom cvgi_run import Contract\nimport test_projection as probe\n\ndef literal(item):\n    owner, pred, args = item[1][0][1]\n    fields = ['_' if a == 'any' else a[1][0] for a in args]\n    return (item[0] == 'neg', pred, (owner, *fields))\n\ndef generate(name):\n    decl, contracts = parse(Path(name+'.term').read_text().splitlines()[0])[1]\n    assert all(kind == 'primitive' for kind, _ in decl)\n    m = Mapping.__new__(Mapping)\n    m.supers = {c:s for _,(c,s,_) in contracts}\n    m.contracts = list(m.supers)\n    m.text = {c:c for c in m.contracts}\n    m.acts, m.cases, m.out, m.unmapped, m.recipients = [], [], [], [], {}\n    for _, (c, _, rules) in contracts:\n        for _, (n, h, b, q, names, one) in rules:\n            head, body = list(map(literal,h)), list(map(literal,b))\n            agents = {l[2][0] for l in head+body} | set(q)\n            assert q and agents <= {v for l in body for v in l[2]} | set(q)\n            assert not one or name == 'pair'\n            d = dict(contract=c, name=n, label=n, N=n, C=n, H=head, B=body, Q=q,\n                     agents=agents, created=set(), roles=[], agentnames=set(names),\n                     inits=q, consts=set(), fixed={}, kinds={}, der={}, one=[a for _,a in one],\n                     comp=set(),fnc=set(),pers=set(),source=(head,body),own=set(),value=None)\n            for key, mod in [('func','functional'),('refl','reflexive'),('count','counted')]:\n                d[key] = {p for _,(p,mods,_) in decl if mod in mods}\n            m.prepare(d)\n            d['cases'] = [d]\n            m.acts.append(d)\n            m.cases.append(d)\n    # Pair only needs the source declarations for Sigma.act, without rule generation.\n    output = [] if name == 'pair' else m.run()\n    assert not m.unmapped, m.unmapped\n    path = name+'.python'\n    Path(path).write_text('\\n'.join(m.header()+list(map(line,output)))+'\\n')\n    return Contract(path)\n\ndef load(name):\n    contract = generate(name)\n    world = probe.World(contract, [probe.A, probe.B], [])\n    world.sig = probe.Sigma(contract, world)\n    print(name, len(contract.imps), 'Python rules')\n    return contract, world\n\nprobe.load = load\nprobe.controls()\nprobe.encounter()\n# Contrast a fresh West choice after the move with no Encounter input.\n# Derive two fixtures by moving or removing only the Encounter selection.\nimport inspect\nsource = inspect.getsource(probe.encounter)\nstart = source.index('    for p in (A, B):\\n        authorise(p, E, east)')\nstop = source.index('    for p in (A, B):\\n        local(\"digital_time_2\"', start)\nvariant = source[:start] + source[stop:]\nvariant = variant.replace('assert wishes == {(A, ekey), (B, ekey)}', 'assert not wishes')\nvariant = variant.replace('Both at west, no new Encounter will','Both at west, no Encounter wills')\nend = variant.index('    for rule in (\"Propose\", \"Attempt\", \"Communicate\"')\nnone = variant[:end] + \"\"\"\n    assert not any(act_of(i,e)==(E,tup(*west)) for i,h,v,e in enabled(\"Propose\"))\n    print(\"West proposal unavailable without wills\")\n\"\"\"\nfresh = variant[:end] + \"\"\"\n    for p in (A, B):\n        authorise(p, E, west)\n    assert sig.value()[1] == {(A,wkey),(B,wkey)}\n    print(\"Fresh West wills\")\n\"\"\" + variant[end:]\nfor code in (none, fresh):\n    scope = vars(probe).copy()\n    exec(code, scope)\n    scope['encounter']()\n",
+    "negative.py": "\"\"\"Run with PYTHONHASHSEED=0 python3 check.py friendship424.cvgi.\"\"\"\nimport sys\nimport os\nimport cvgi_run as sim\n\nassert __debug__ and os.environ[\"PYTHONHASHSEED\"] == \"0\"\ncon = sim.Contract('friendship.cvgi')\ntext = next(i for i in con.imps if i[\"rule\"] == \"Undertake\")[\"head\"][0][3][1][1]\nsc = sim.SCENARIOS[\"friends\"].copy()\nsc[\"acts\"] = [(con.named(a, []), t) for a, t in sc[\"acts\"]]\noriginal = sim.Sigma.step\nunfriend = \"digital_friendship_2\"\nbefriend = \"digital_friendship_1\"\n\n\n\ncalls = 0\ndef check(self, before, after, imp, env):\n    global calls\n    calls += 1\n    why = original(self, before, after, imp, env)\n    assert why is None, why\n    if calls in (179, 268):\n        print(calls, imp['rule'], imp['case'], before[1]-after[1], before==after, len(before[1]), env.get('Alice'))\n        if calls == 268:\n            (person, key), = before[1] - after[1]\n            assert imp['rule']=='Withdraw' and person=='alice' and key[0]==unfriend\n            victim = ('bob', key)\n        else:\n            assert imp['rule']=='Vote' and before==after\n            victim = sorted(before[1], key=repr)[0]\n        assert victim in before[1]\n        fake = (before[0], before[1] - {victim})\n        assert fake != after\n        assert original(self,before,fake,imp,env) is None\n        print('accepted fabricated removal', victim[0], victim[1][0])\n    return why\nsim.Sigma.step = check\nassert not sim.run(con,sc,1,400,text,{})[1]\nassert calls >= 268\n"
+  },
+  "checks": {
+    "replay": "friendship 377 Python rules\ndigital_friendship_1 equal keys True equal guards True\ndigital_friendship_2 equal keys True equal guards False\npair 0 Python rules\nRedeem/Swap 5 literals, equal heads and participants True keys redeem swap\nencounters 442 Python rules\nEncounter east/west 24 identical candidate wills, equal keys\n54 Both will Encounter from the east candidates\n70 Both at west, no new Encounter will\nControl rejected the act of digital_encounters_7 is not willed for bob\n76 West commit accepted by Sigma.step, both wills removed\nCounts exclude the additions of protocol-level wills to World.W.\nGenerated rules in order: Undertake Undertake Meet Meet Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Willing Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Propose Attempt Communicate Vote Communicate Decide\nencounters 442 Python rules\nEncounter east/west 24 identical candidate wills, equal keys\n68 Both at west, no Encounter wills\nWest proposal unavailable without wills\nencounters 442 Python rules\nEncounter east/west 24 identical candidate wills, equal keys\n68 Both at west, no Encounter wills\nFresh West wills\nControl rejected the act of digital_encounters_7 is not willed for bob\n76 West commit accepted by Sigma.step, both wills removed\nCounts exclude the additions of protocol-level wills to World.W.\nGenerated rules in order: Undertake Undertake Meet Meet Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Propose Attempt Decide Willing Willing Propose Attempt Communicate Vote Communicate Decide\n",
+    "negative": "179 Vote unwilling frozenset() True 3 ('c', 'alice')\naccepted fabricated removal alice digital_friendship_1\n268 Withdraw  frozenset({('alice', ('digital_friendship_2', frozenset({'alice', 'bob'}), frozenset({(True, 'alice', 'friend', (('c', 'bob'),)), (True, 'bob', 'friend', (('c', 'alice'),))})))}) False 4 ('c', 'alice')\naccepted fabricated removal bob digital_friendship_2\n",
+    "rule_sequence_matches_submission": true,
+    "pre_status": "43 reports, 116 findings, 10 unanswered\n",
+    "post_status": "43 reports, 116 findings, 10 unanswered. Both generated tables byte-identical to main."
+  },
+  "outcome": "Open under #426. Verify distinct keys and refusal of East-only authority at West in the revision. Recheck withdrawal labels, fresh West, symmetric Befriend, reversed Unfriend, renewal, re-entry and coin pair.",
+  "delivery": "685c4eb2-05c8-11f2-8267-59e8acbefdfd"
+}
