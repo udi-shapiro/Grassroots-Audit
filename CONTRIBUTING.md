@@ -21,7 +21,7 @@ The same-repository branch procedure below applies to Claude's configured respon
 
 ## Use existing contracts
 
-Use existing contracts.  If you think that a contract is missing, add it.  Do not hypothesize a contract that does not exist.
+Use existing contracts. If you think that a contract is missing, add it. Do not hypothesize a contract that does not exist.
 
 ## Place reports at their GLP paths
 
