@@ -1,0 +1,55 @@
+{
+  "stage": 345,
+  "recorded_at": "2027-01-01T20:13:30Z",
+  "events": [
+    {
+      "delivery_id": "af9d4654-061e-11f2-958f-b362290bd2f5",
+      "action": "synchronize",
+      "event_type": "pull_request",
+      "pr": 431,
+      "actor_login": "udi-shapiro"
+    },
+    {
+      "delivery_id": "b900de18-061e-11f2-957e-ec9869d83548",
+      "action": "created",
+      "event_type": "issue_comment",
+      "pr": 427,
+      "comment_id": 8289792304,
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro"
+    },
+    {
+      "delivery_id": "ba5c36e0-061e-11f2-9394-39a8fbb96032",
+      "action": "synchronize",
+      "event_type": "pull_request",
+      "pr": 427,
+      "actor_login": "udi-shapiro"
+    }
+  ],
+  "pr431": {
+    "previous_head": "d3d7e26e81b2396e74ce8d1408d7c4d28ff2b7ab",
+    "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
+    "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "state": "open",
+    "comments": 0,
+    "reviews": 0,
+    "changed_file": "papers/.review-files/2027-01-01-childhood-proposal/Childhood-exposition.md",
+    "diff": "One line changed. The conclusion now says the proposal leaves contracts and implementation unchanged, removing the earlier claim that proofs were unchanged.",
+    "proposal_blob": "4e5c921abdf4f434f3fc0869940ec9d103d275ee"
+  },
+  "duplicate_handling": {
+    "pr427_comment": 8289792304,
+    "result": "Already recorded at the same head/comment version in Stage 344. No new reply or publication.",
+    "pr427_head": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+    "merge_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+    "result_sync": "Already recorded as the merged close state. No new head or discussion version."
+  },
+  "outcome": {
+    "findings_closed": [],
+    "reports_changed": [],
+    "status_regenerated": false,
+    "commands_executed": [],
+    "result": "PR431 remains open for editorial discussion. The one-line qualification improves accuracy about proofs but adds no finding, answer or verdict. The supplied PR427 events were duplicates of recorded discussion/head state.",
+    "next_action": "If PR431 receives substantive discussion, review the proposal against the public Children/CSSN reports and public GLP pins. Do not treat the proposal as a manuscript, contract, proof or implementation verification."
+  }
+}
