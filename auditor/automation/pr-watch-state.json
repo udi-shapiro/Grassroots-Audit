@@ -1,25 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T20:13:04.931Z",
-  "active_run": {
-    "event_id": "af9d4654-061e-11f2-958f-b362290bd2f5",
-    "delivery_ids": [
-      "af9d4654-061e-11f2-958f-b362290bd2f5",
-      "b900de18-061e-11f2-957e-ec9869d83548",
-      "ba5c36e0-061e-11f2-9394-39a8fbb96032"
-    ],
-    "event_type": "github/pull_request",
-    "action": "synchronize",
-    "pr_number": 431,
-    "comment_ids": [
-      8289792304
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "started_at": "2027-01-01T20:13:04.931Z",
-    "purpose": "Record PR431 synchronized proposal head and duplicate PR427 events"
-  },
+  "updated_at": "2027-01-01T20:14:39.829Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -13365,7 +13348,7 @@
     },
     {
       "number": 431,
-      "head_sha": "d3d7e26e81b2396e74ce8d1408d7c4d28ff2b7ab",
+      "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
       "comments": 0,
@@ -13376,11 +13359,14 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_item_at": "2027-01-01T19:59:53Z",
+      "latest_item_at": "2027-01-01T20:05:41Z",
       "latest_comment_updated_at": null,
-      "observed_at": "2027-01-01T20:02:28.287Z",
+      "observed_at": "2027-01-01T20:14:39.829Z",
+      "updated_at": "2027-01-01T20:14:39.829Z",
+      "comment_cursor": null,
+      "review_cursor": null,
       "discussion_version": {
-        "head_sha": "d3d7e26e81b2396e74ce8d1408d7c4d28ff2b7ab",
+        "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
         "comments": 0,
@@ -13391,29 +13377,32 @@
         "review_versions": [],
         "inline_versions": [],
         "review_threads": 0,
-        "latest_item_at": "2027-01-01T19:59:53Z",
+        "latest_item_at": "2027-01-01T20:05:41Z",
         "latest_comment_updated_at": null,
-        "observed_at": "2027-01-01T20:02:28.287Z"
+        "observed_at": "2027-01-01T20:14:39.829Z"
       },
-      "delivery_ids": [
-        "e9e1d7d6-061d-11f2-9997-a68371659c2e"
-      ],
-      "comment_cursor": null,
-      "review_cursor": null,
       "own_comment_ids": [],
+      "delivery_ids": [
+        "e9e1d7d6-061d-11f2-9997-a68371659c2e",
+        "af9d4654-061e-11f2-958f-b362290bd2f5"
+      ],
+      "notes": "Editorial proposal synchronized by one line that removes an overbroad claim that proofs were unchanged. No finding, answer or verdict changed. PR remains open.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "glp": "df477363adb2b964ccf13e8ceafab2706738c713",
         "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
-        "proposal_blob": "06aa7529ed8e5fe9ea431ae0480065e780876d5d",
+        "proposal_blob": "4e5c921abdf4f434f3fc0869940ec9d103d275ee",
         "children_schema": "8ff386735766bd5daf138bb309de1c23b6a59b72",
         "children_text": "3bb239922b9665c0e4b7a70966fa95fe769d39db",
         "children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
         "cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
-        "dec30_review": "6a8ce3b817a6814cf2629f409d696f5d6cb95c04"
+        "dec30_review": "6a8ce3b817a6814cf2629f409d696f5d6cb95c04",
+        "pr_head": "5eea7cda0b90249b018c2d0dd03f208172d3e979"
       },
-      "notes": "Open for editorial discussion only. The proposal separates Children from Childhood and adds no answer or verdict. Stage 342 overstated the five historical issues as open. Their 30 December verified scope stands.",
-      "evidence": "auditor/evidence/343-pr431-childhood-exposition-20270101.json"
+      "evidence": "auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json",
+      "own_publication": false,
+      "own_merge": false,
+      "observed_comment_ids": []
     }
   ],
   "source_observed_after_tests": {
@@ -59713,6 +59702,163 @@
       "own_merge": false,
       "outcome": "Recorded the merged close event for PR427. The requested rule is on main. No finding or report changed.",
       "evidence": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json"
+    },
+    {
+      "event_id": "af9d4654-061e-11f2-958f-b362290bd2f5",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "af9d4654-061e-11f2-958f-b362290bd2f5",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "431",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:14:39.829Z",
+      "stage": 345,
+      "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_item_at": "2027-01-01T20:05:41Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2027-01-01T20:14:39.829Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Recorded PR431 head 5eea7cda. One editorial line removed an overbroad proof-unchanged claim. No finding changed.",
+      "evidence": "auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json"
+    },
+    {
+      "event_id": "b900de18-061e-11f2-957e-ec9869d83548",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8289792304,
+        "delivery_id": "b900de18-061e-11f2-957e-ec9869d83548",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "427",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:14:39.829Z",
+      "stage": 345,
+      "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+      "comment_id": 8289792304,
+      "discussion_version": {
+        "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "closed",
+        "comments": 3,
+        "comment_ids": [
+          8278979686,
+          8289718394,
+          8289792304
+        ],
+        "comment_versions": [
+          {
+            "id": 8278979686,
+            "updated_at": "2027-01-01T10:31:12Z"
+          },
+          {
+            "id": 8289718394,
+            "updated_at": "2027-01-01T20:01:54Z"
+          },
+          {
+            "id": 8289792304,
+            "updated_at": "2027-01-01T20:05:41Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T20:05:41Z",
+        "latest_item_at": "2027-01-01T20:05:41Z",
+        "observed_at": "2027-01-01T20:08:47.200Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Skipped duplicate discussion version 8289792304 already recorded at PR427 head f9d7a46. No reply created.",
+      "evidence": "auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json"
+    },
+    {
+      "event_id": "ba5c36e0-061e-11f2-9394-39a8fbb96032",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "ba5c36e0-061e-11f2-9394-39a8fbb96032",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "427",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:14:39.829Z",
+      "stage": 345,
+      "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "closed",
+        "comments": 3,
+        "comment_ids": [
+          8278979686,
+          8289718394,
+          8289792304
+        ],
+        "comment_versions": [
+          {
+            "id": 8278979686,
+            "updated_at": "2027-01-01T10:31:12Z"
+          },
+          {
+            "id": 8289718394,
+            "updated_at": "2027-01-01T20:01:54Z"
+          },
+          {
+            "id": 8289792304,
+            "updated_at": "2027-01-01T20:05:41Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T20:05:41Z",
+        "latest_item_at": "2027-01-01T20:05:41Z",
+        "observed_at": "2027-01-01T20:08:47.200Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Skipped duplicate synchronized head for already merged PR427 at f9d7a46. No reply or merge repeated.",
+      "evidence": "auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -63002,7 +63148,7 @@
       "observed_at": "2027-01-01T19:20:00Z"
     },
     "431": {
-      "head_sha": "d3d7e26e81b2396e74ce8d1408d7c4d28ff2b7ab",
+      "head_sha": "5eea7cda0b90249b018c2d0dd03f208172d3e979",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
       "comments": 0,
@@ -63013,27 +63159,27 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_item_at": "2027-01-01T19:59:53Z",
+      "latest_item_at": "2027-01-01T20:05:41Z",
       "latest_comment_updated_at": null,
-      "observed_at": "2027-01-01T20:02:28.287Z"
+      "observed_at": "2027-01-01T20:14:39.829Z"
     }
   },
   "publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "latest_publication_pr": 430,
   "latest_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-  "evidence_latest": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json",
-  "next_work": "Continue coordination circulation for the existing-contracts rule. Keep IVMAT R5 open and resume the recorded core queue. No report or status-table regeneration was needed for PR427.",
+  "evidence_latest": "auditor/evidence/345-pr431-synchronized-and-427-duplicates-20270101.json",
+  "next_work": "Review any substantive PR431 discussion against public Children/CSSN reports and public GLP pins. Do not treat its exposition proposal as manuscript, contract, proof or implementation verification. Keep IVMAT R5 open and continue the recorded core queue.",
   "last_run_release": {
-    "event_id": "066a26c8-061f-11f2-96e6-fdd9c7060fa0",
+    "event_id": "af9d4654-061e-11f2-958f-b362290bd2f5",
     "delivery_ids": [
-      "318e5820-061e-11f2-9956-952e0a0c237b",
-      "a6438668-061e-11f2-9e20-8883890fe437",
-      "066a26c8-061f-11f2-96e6-fdd9c7060fa0"
+      "af9d4654-061e-11f2-958f-b362290bd2f5",
+      "b900de18-061e-11f2-957e-ec9869d83548",
+      "ba5c36e0-061e-11f2-9394-39a8fbb96032"
     ],
-    "released_at": "2027-01-01T20:10:04.435Z",
-    "outcome": "Stage344 recorded PR427 correction and expected-head merge. No finding or report changed. Lease released."
+    "released_at": "2027-01-01T20:14:39.829Z",
+    "outcome": "Stage345 recorded PR431 synchronization and skipped duplicate PR427 versions. No finding or report changed. Lease released."
   },
-  "latest_stage": 344,
+  "latest_stage": 345,
   "pending_publication_pr": 430,
   "pending_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "pending_publication_status": "open_pending_review",
@@ -63243,14 +63389,14 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T20:10:04.435Z",
+    "at": "2027-01-01T20:14:39.829Z",
     "reports": 44,
     "findings": 116,
     "unanswered": 10,
     "changed": false,
     "compared": [
       "main",
-      427
+      431
     ]
   },
   "own_comment_ids": [
