@@ -1971,3 +1971,11 @@ Processed comment 8288682509 on PR #429 at head `45942f0dcd090680caee37a2f071dec
 [Stage](stages/340-pr429-pr425-comments-20270101.md) · [Evidence](evidence/340-pr429-pr425-comments-20270101.json)
 
 Next: revise the proposal and inspect affected contracts, independently reproduce the finite checks with negative controls, and obtain generated and Lean evidence.
+
+## Stage 341 · PR429 act-versus-volition follow-up · 1 January 2027 UTC
+
+Processed the attributed answer 8288849815, found during connector timeline inspection, and auditor follow-up 8288907201 at PR429 head `45942f0dcd090680caee37a2f071dec0c9413a`. The distinction between one volition and two guarded Calculus instances is accepted. The fixed-guard objection is withdrawn, while the withdrawal checker limitation, alternative effects and DAO exchange remain open. Public Encounters puts Spot in the condition and generated body rather than the head, so the East/West point remains a volition-versus-condition question. Private formal references were not accessed and no command ran.
+
+[Stage](stages/341-pr429-act-volition-followup-20270101.md) · [Evidence](evidence/341-pr429-act-volition-followup-20270101.json)
+
+Next: review the named public revision on PR365, retain withdrawal negative controls, and keep alternatives and DAO review open.
