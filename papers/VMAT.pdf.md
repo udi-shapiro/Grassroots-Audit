@@ -250,3 +250,12 @@ The verdict records the 225-trial total as 180 ordinary plus 45 planted trials, 
 The verdict reports that the newer Lean source at the cited SHA still contains the prior Ask condition and adds `.unchanged g` in both Drop rules, while the current paper omits those additions. This is recorded as a direct paper/Lean mismatch from the attributed inspection. The newer Lean liveness proof still concerns prior refusal rules. R5 remains open, the Veil failure remains undiagnosed, and the shorter Rest (2) text remains a proof proposal.
 
 The checker omission is independently source-verified and belongs under existing liveness and verification work. It does not close an original finding. Next action is to fix or explicitly scope the checker, guard the counter by the commit transition, add Tell and Coins regressions, align the Lean Ask and Drop rules with the paper, and record a successful pinned formal build before treating the new protocol as verified.
+
+
+## IVMAT PR365 R5 abstract addendum 8277496771 · 1 January 2027 UTC
+
+The new project reply is preserved as a dated, attributed response at PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. It reports IVMAT revision `d15bfcf41f2e71c6f0bbc53c0c83a40b4933ee9d`, where the abstract says that each compiled-program run induces a protocol run while the detailed theorem retains the premise that the run creates only new agents. It proposes restoring that premise to the abstract. The cited private blobs are `a2cf65e0cf7681708f203aba2c4eaadbd4c3622f` and `1811b077033ca32260942c313718431bba732031`.
+
+The audit diff still adds only `papers/.requests/2026-12-30-IVMAT.md`. The public GLP papers branch is pinned at `58e681c98a81c522b1e1ab668b97689db3f63e34` and contains `papers/VMAT.pdf` blob `f8a04f011a33d6de6ae13124aeafe10711ec75d3`. The private IVMAT blobs and Lean/generated artifacts were not accessed, and no Lean, Lake or generated-program execution was claimed. The abstract/theorem comparison therefore remains project-attributed rather than independently verified.
+
+R5 remains open. No original finding was closed and no duplicate finding was opened. Next action is to obtain a readable, publicly pinned authoritative artifact before independently verifying the qualification and formal evidence.
