@@ -132,4 +132,4 @@ Retain the proposed trials with families, schools and communities and the longer
 
 Keep *Contracts for Everyone* in Appendix A. Place selected screens beside the acts they illustrate, particularly a friendship request, a class post and a report of harm. Keep the complete collection in Appendix B. Check the replacement screens against the current contract and app before circulation, as recorded in the [outstanding work](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/docs/not-yet-true.md).
 
-The proposed revision changes the exposition. It leaves the contracts, proofs and implementation unchanged.
+The proposed revision changes the exposition and organisation of the paper. It leaves the contracts and their implementation unchanged.
