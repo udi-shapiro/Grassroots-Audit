@@ -170,3 +170,7 @@ PR #410 preserves attributed project comment [8289402569](https://github.com/udi
 [Stage](../stages/342-pr410-childhood-d47d713-20270101.md) · [Evidence](../evidence/342-pr410-childhood-d47d713-20270101.json) · [PR #410](https://github.com/udi-shapiro/Grassroots-Audit/pull/410)
 
 Next action is public source reconciliation and independent Children execution.
+
+## Stage 343 · 1 January 2027
+
+[CSSN handover](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/343-pr431-childhood-exposition-20270101.md) corrects Stage 342. Keep #349–353 verified within their dated contract and generated-term scope. GLP `df477363adb2b964ccf13e8ceafab2706738c713` supports the #431 consent example at schema level. Recheck the replacement screens and captions against a matched public contract and app when available. Preserve CH-410-L1/L2, G1/G2 and T1/T2 as pending. Continue the existing core queue with all six original answers present.

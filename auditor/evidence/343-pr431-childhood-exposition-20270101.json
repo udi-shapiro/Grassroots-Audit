@@ -1,0 +1,107 @@
+{
+  "event": {
+    "event_id": "e9e1d7d6-061d-11f2-9997-a68371659c2e",
+    "family": "github/pull_request",
+    "normalized_event": {
+      "action": "opened",
+      "actor_is_bot": false,
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro",
+      "comment_id": null,
+      "delivery_id": "e9e1d7d6-061d-11f2-9997-a68371659c2e",
+      "event_type": "pull_request",
+      "merged": false,
+      "pull_request_number": "431",
+      "repository": "udi-shapiro/Grassroots-Audit",
+      "repository_id": 1455123694
+    },
+    "processed_at": "2027-01-01T20:02:28.287Z",
+    "stage": 343,
+    "head_sha": "d3d7e26e81b2396e74ce8d1408d7c4d28ff2b7ab",
+    "discussion_version": {
+      "head_sha": "d3d7e26e81b2396e74ce8d1408d7c4d28ff2b7ab",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "latest_item_at": "2027-01-01T19:59:53Z",
+      "latest_comment_updated_at": null,
+      "observed_at": "2027-01-01T20:02:28.287Z"
+    },
+    "own_publication": false,
+    "own_merge": false,
+    "outcome": "Open for editorial discussion only. The proposal separates Children from Childhood and adds no answer or verdict. Stage 342 overstated the five historical issues as open. Their 30 December verified scope stands.",
+    "evidence": "auditor/evidence/343-pr431-childhood-exposition-20270101.json"
+  },
+  "pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "glp": "df477363adb2b964ccf13e8ceafab2706738c713",
+    "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+    "proposal_blob": "06aa7529ed8e5fe9ea431ae0480065e780876d5d",
+    "children_schema": "8ff386735766bd5daf138bb309de1c23b6a59b72",
+    "children_text": "3bb239922b9665c0e4b7a70966fa95fe769d39db",
+    "children_report": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
+    "cssn_report": "e638bcd9a0f191908996897e6cdb89279493845a",
+    "dec30_review": "6a8ce3b817a6814cf2629f409d696f5d6cb95c04"
+  },
+  "proposal": "papers/.review-files/2027-01-01-childhood-proposal/Childhood-exposition.md",
+  "project_reference_only": "d47d71336f696927074265eedd7eb3ddc556b7cc",
+  "executed_js_text_checks": {
+    "added_lines_match": true,
+    "structure": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "three_consents": true,
+    "active": true,
+    "end_excludes_parent": true,
+    "end_consent": true,
+    "core_answers": [
+      [
+        "GLP-Spec",
+        [
+          true
+        ]
+      ],
+      [
+        "IGLP",
+        [
+          true,
+          true
+        ]
+      ],
+      [
+        "vGLP",
+        [
+          true
+        ]
+      ],
+      [
+        "sGLP",
+        [
+          true,
+          true
+        ]
+      ]
+    ]
+  },
+  "inspection": "Compared added lines with the head file, numbered structure and literal guard lists in Children.glp. The status walker skips hidden directories. No report change or status regeneration. papers/Children.pdf returned 404 at the observed papers pin.",
+  "runtime_tests": [],
+  "next": "Recheck the replacement screens and captions against a matched public contract and app when available. Preserve CH-410-L1/L2, G1/G2 and T1/T2 as pending. Continue the existing core queue with all six original answers present."
+}
