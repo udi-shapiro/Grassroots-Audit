@@ -238,3 +238,16 @@ python3 -I papers/.review-files/2026-12-29-cssn-childhood/checks.py /path/to/SGL
 | Supplementary observations | 30 reproduced. S1–S7 concern base Children, C1–C10 classes and council, F1–F6 forum, R1–R4 reports and referrals, G1–G2 guardians and browsing, P1 location. These include positive controls. A corrected contract should change the corresponding assertions. |
 
 The checks use the repository sources of the sphere. I did not check live website parity, run a phone application, run simulations, or build the Lean development. This report and the CSSN update concern the same source snapshot.
+
+
+## Childhood plain-text follow-up · PR410 response 8259346282 · 31 December 2026
+
+**Project response.** EShapiro2 supplies Children revision 7ca08282efbc6ea276d0ccb2303fb9c613c00d31 in place of 681a923. The response says the paper was rewritten as plain contract clauses, contracts are unchanged, a world.py check reports zero faults, the 28-contract and 234-test results stand, the three pending Principle edits were added, and a waiting-removal row was added to docs/not-yet-true.md. These claims and the requested box-to-contract comparison remain attributed.
+
+**Independent public-source disposition.** The exact Children paper and contract files are outside the authorized public GLP boundary. Public GLP Children.txt at compiler 502ef907bd67c9bae885465c119632e20fe96d48 still names source 0e081a4. Childhood sphere.term at e63c3f1604169ebc44880ac3ea2ccd701451e665 is blob 0e37b0befb4ab1a77ad7e0585d907b8446b21d22 with 485 digital_childhood_ identifiers, 153 act(8 occurrences and 127 act(9 occurrences. The later public term at b23c0e2f2ae7e515ed206d4c01e44dfb973c7508 and the 502ef907 tree is blob c79606a6270cd274e5c55da93c6253b1e22316c4 with 493 digital_childhood_ identifiers, 153 act(8 occurrences and 128 act(9 occurrences. The claimed app revision 214f0d9 was not resolvable in public GLP.
+
+These public pins show generated assets changed while the checked-in Children artifact retains its older source header. They do not establish the exact source-to-contract mapping for Children 7ca0828 or independently verify world.py, the 234 tests or a clause-9 play.
+
+**Disposition.** CH-410-P1 remains pending exact plain-text comparison. CH-410-L1/L2 and CH-410-G1/G2 remain open. CH-410-T1/T2 remain open or not independently checked. No original finding is closed and no new finding is opened by this public-source-only review. The next action is to obtain a readable exact paper/contract revision, regenerate and pin the downstream artifact to it, then execute the two reported checks and a clause-9 play with retained logs.
+
+[Full follow-up review](.review-files/2026-12-31-childhood-410-followup-8259346282/review.md) · [PR410 response](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8259346282)
