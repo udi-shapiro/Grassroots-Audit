@@ -1908,3 +1908,8 @@ The submitted model probe and an AST check against the pinned source both passed
 [Stage](../stages/330-pr424-checker-withdrawal-8277209023-20270101.md) · [Evidence](../evidence/330-pr424-checker-withdrawal-8277209023-20270101.json) · [PR424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
 
 Next action is to add a wrong-person label-mismatch negative control, then execute generated GLP withdrawal/refusal and the requested end-to-end regressions.
+
+
+## Stage 331 · PR365 R5 abstract addendum 8277496771 · 1 January 2027 UTC
+
+Preserved the new attributed project reply at PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. It reports that the IVMAT abstract now says each compiled-program run induces a protocol run, while the detailed theorem retains the premise that the run creates only new agents. The proposed replacement restores that premise. The PR diff still adds only the review request. Public GLP papers branch commit `58e681c98a81c522b1e1ab668b97689db3f63e34` contains `papers/VMAT.pdf`, but the private IVMAT blobs and Lean artifacts were not accessed and no formal or generated execution ran. R5 remains open, with no finding closed or duplicated. [Stage](stages/331-pr365-r5-addendum-8277496771-20270101.md) · [Evidence](evidence/331-pr365-r5-addendum-8277496771-20270101.json)
