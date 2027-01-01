@@ -223,3 +223,9 @@ The project response attributes Children revision `8cc083002484f63e4747838f654ed
 Recheck the replacement screens and captions against a matched public contract and app when available. Preserve CH-410-L1/L2, G1/G2 and T1/T2 as pending. Continue the existing core queue with all six original answers present.
 
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/343-pr431-childhood-exposition-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/343-pr431-childhood-exposition-20270101.json)
+
+## Stage 345 · PR431 synchronized proposal · 1 January 2027
+
+PR431’s one-line qualification removes the claim that proofs were unchanged. The proposal remains editorial and open. No Childhood finding, answer or verdict changed. Keep CH-410-L1/L2, G1/G2 and T1/T2 pending.
+
+[Stage](../stages/345-pr431-synchronized-and-427-duplicates-20270101.md) · [Evidence](../evidence/345-pr431-synchronized-and-427-duplicates-20270101.json) · [PR #431](https://github.com/udi-shapiro/Grassroots-Audit/pull/431)
