@@ -2037,3 +2037,7 @@ PR #435 appends a dated specialist review of Children revision `f8b7222`. It is 
 ## Stage 349 · 1 January 2027
 
 PR #410 added a specialist Childhood follow-up linked to [#435](https://github.com/udi-shapiro/Grassroots-Audit/pull/435), and PR #365 replaced the IVMAT paper request with `32a6129`. Both remain attributed discussion material. No private paper or Lean claim was independently verified. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/349-pr410-and-pr365-updates-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/349-pr410-and-pr365-updates-20270101.json)
+
+## Stage 350 · 1 January 2027
+
+PR #365 supplied a proposed same-volition correction for IVMAT 32a6129. I preserved it as attributed follow-up and kept R5 open. The private paper, vGLP and Lean claims were not independently verified. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/350-pr365-same-volition-correction-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/350-pr365-same-volition-correction-20270101.json)
