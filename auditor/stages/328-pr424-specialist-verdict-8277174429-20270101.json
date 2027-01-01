@@ -1,0 +1,57 @@
+{
+  "stage": 328,
+  "date": "2027-01-01",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "source_repository": "EShapiro2/GLP",
+  "trigger": {
+    "delivery_id": "f16d8464-05be-11f2-965a-a09ded43087f",
+    "event_type": "issue_comment",
+    "action": "created",
+    "pr": 424,
+    "comment_id": 8277174429,
+    "actor": "udi-shapiro",
+    "author": "udi-shapiro"
+  },
+  "source_pins": {
+    "audit_pr424_head": "d66e7cb356865319b81370c753060a7ac6a42594",
+    "publication_pr425_previous_head": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+    "publication_pr425_current_head": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
+    "glp_public": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "glp_cvgi_py": "0f0a675c2afde6c729cdfeb85ae447934da980a8",
+    "glp_cvgi_glp": "c1d80d4465046fdde83a4b8db1e0b816f4eeeabe",
+    "glp_cvgi_run": "faa870de9d9480f187dc8b185977d7f4445ce78f",
+    "glp_coins_schemas": "6235220899d7cc8e92f9d43730a722e2ef09aeef",
+    "calculus_claim": "3fb892387831da04645851c2a3af96352de398a2",
+    "digital_claim": "3840a48e35725b383b2c300da6a02c835bb42581",
+    "lean_claim": "08e107c8f81cc9289b485af608938ad433ee9d87"
+  },
+  "source_access": "Public GLP source was inspected through the EShapiro2 connection. Private project repositories were not accessed.",
+  "execution": {
+    "auditor_executed_checks": [
+      {
+        "command": "python3 verify_redeem_swap.py",
+        "result": "Passed. Parsed pinned full-schemas.txt and found two distinct signatures, with Redeem and Swap SHA-256 prefixes recorded above."
+      }
+    ],
+    "source_inspection": [
+      "Inspected pinned cvgi.py canonicalization block and Coins schemas."
+    ],
+    "project_attributed_only": [
+      "Calculus, Digital Realisation, IVMAT and Lean correspondence described in comment 8277174429"
+    ],
+    "claim_status": "No generated GLP execution or Lean build claimed."
+  },
+  "outcome": "Updated PR425 with Stage328. No existing numbered IVMAT finding closed or duplicated.",
+  "publication": {
+    "pr": 425,
+    "head": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
+    "path": "programs/vglp/cva/compiler.md"
+  },
+  "next_work": [
+    "Compile actual Redeem and Swap pair",
+    "Print mapped volition keys",
+    "Execute four requested regressions",
+    "Obtain successful pinned Lean check",
+    "Keep withdrawal/refusal isolation and wording alignment open"
+  ]
+}
