@@ -1,0 +1,55 @@
+{
+  "stage": 353,
+  "run_id": "08347060-0626-11f2-914d-72ae14548add",
+  "date": "2027-01-01",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "pr_number": 365,
+  "pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+  "pr_base": "161cbf399f8322df626cb669503b769739f9ab47",
+  "supplied_event": {
+    "delivery_id": "08347060-0626-11f2-914d-72ae14548add",
+    "comment_id": 8290779647,
+    "outcome": "duplicate at recorded head"
+  },
+  "fresh_discussion": {
+    "comment_id": 8291389290,
+    "updated_at": "2027-01-01T21:30:22Z",
+    "classification": "attributed R7 follow-up under existing R5"
+  },
+  "auditor_reply": {
+    "comment_id": 8291596592,
+    "updated_at": "2027-01-01T21:41:20Z"
+  },
+  "discussion_observation": {
+    "comments": 44,
+    "reviews": 0,
+    "review_threads": 0,
+    "latest_comment_id": 8291596592,
+    "latest_comment_updated_at": "2027-01-01T21:41:20Z"
+  },
+  "source_pins": {
+    "glp_commit": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "digital_acquaintance_logic_blob": "b49f99adb7279df0a174d32f0f6bb6874d295fe4",
+    "friendship_term_blob": "903f820c70714282988ea7020511c862300e2151"
+  },
+  "observations": [
+    "Digital Acquaintance:1 adds mutual knowledge for two persons and has no explicit absence test.",
+    "The public friendship fixture instantiates two distinct persons, mutual knowledge and negative friend atoms.",
+    "The proposed equality at question and dispatch is an app-level condition. The Close-after-dispatch case remains the local counterexample described by the project.",
+    "No project IVMAT source, replacement manuscript, Lean proof or offline Python run was executed or independently verified."
+  ],
+  "checks": {
+    "executed": [
+      "Fetched PR365 head, current discussion and reviews.",
+      "Fetched and inspected the two cited public GLP files at the pinned commit."
+    ],
+    "not_executed": [
+      "Private IVMAT program and paper.",
+      "Lean build.",
+      "Dart or phone runtime.",
+      "Offline Python model claim."
+    ]
+  },
+  "outcome": "Preserved R7 under R5. No separate finding was opened. R5 remains open pending a public implementation or reproducible public fixture for the equality and Close-order condition.",
+  "next_action": "Check a readable public implementation or fixture that enforces the current uncancelled generation and equal act count at question and dispatch, including Close ordering."
+}

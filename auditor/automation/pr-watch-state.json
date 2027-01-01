@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T21:40:00Z",
-  "active_run": {
-    "run_id": "08347060-0626-11f2-914d-72ae14548add",
-    "delivery_id": "08347060-0626-11f2-914d-72ae14548add",
-    "started_at": "2027-01-01T21:40:00Z",
-    "purpose": "Process supplied PR365 comment 8290779647 and inspect newer PR365 R7 discussion 8291389290",
-    "pr_number": 365,
-    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
-    "expected_branch_head": "9da1fff7f623eeac1df6641935ea040849e45764"
-  },
+  "updated_at": "2027-01-01T21:42:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8672,14 +8664,14 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2027-01-01T21:36:00Z",
+      "updated_at": "2027-01-01T21:41:20Z",
       "merged_at": null,
-      "merge_commit_sha": null,
+      "merge_commit_sha": "cd6e8121bdb1c1b42641793cfd76813151adbe43",
       "discussion_version": {
         "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 42,
+        "comments": 44,
         "comment_ids": [
           8221773342,
           8222389803,
@@ -8722,7 +8714,9 @@
           8290958382,
           8290962469,
           8290985333,
-          8290998560
+          8290998560,
+          8291389290,
+          8291596592
         ],
         "comment_versions": [
           {
@@ -8867,7 +8861,7 @@
           },
           {
             "id": 8290892279,
-            "updated_at": "2027-01-01T21:03:59Z"
+            "updated_at": "2027-01-01T21:12:45Z"
           },
           {
             "id": 8290911455,
@@ -8892,6 +8886,14 @@
           {
             "id": 8290998560,
             "updated_at": "2027-01-01T21:09:38Z"
+          },
+          {
+            "id": 8291389290,
+            "updated_at": "2027-01-01T21:30:22Z"
+          },
+          {
+            "id": 8291596592,
+            "updated_at": "2027-01-01T21:41:20Z"
           }
         ],
         "reviews": 0,
@@ -8899,11 +8901,11 @@
         "review_versions": [],
         "inline_versions": [],
         "review_threads": 0,
-        "latest_comment_updated_at": "2027-01-01T21:09:38Z",
-        "updated_at": "2027-01-01T21:36:00Z",
+        "latest_comment_updated_at": "2027-01-01T21:41:20Z",
+        "updated_at": "2027-01-01T21:41:20Z",
         "review_cursor": null
       },
-      "comment_cursor": 8290998560,
+      "comment_cursor": 8291596592,
       "review_cursor": null,
       "delivery_ids": [
         "8f6652ea-044d-11f2-9d76-142b09db7ea5",
@@ -8950,7 +8952,8 @@
         8253621102,
         8261648865,
         8290962469,
-        8290998560
+        8290998560,
+        8291596592
       ],
       "own_review_ids": [],
       "source_pins": {
@@ -9022,11 +9025,15 @@
         "own_r9_reply": 8290998560,
         "digital_guardians_blob": "05105e99e55b74639ceb61b683a0c97916eca26c4",
         "digital_ward_blob": "cd74d20dd7fbf150a0b3c730c1f49553f6cab56a",
-        "evidence": "auditor/evidence/351-pr365-r7-r9-20270101.json"
+        "evidence": "auditor/evidence/353-pr365-r7-followup-20270101.json",
+        "r7_followup_comment": 8291389290,
+        "own_r7_followup_reply": 8291596592,
+        "digital_acquaintance_logic": "b49f99adb7279df0a174d32f0f6bb6874d295fe4",
+        "friendship_term": "903f820c70714282988ea7020511c862300e2151"
       },
-      "notes": "R7 and R9 are preserved under R5. R7 identifies in-flight request identity ambiguity. R9 gives a startup well-formedness obstruction affecting Completeness. The project proposes corrections and asks that they remain within the whole-paper verdict. Auditor inspected public Digital Guardians and Digital Ward rules but did not verify private IVMAT, vGLP or Lean material.",
+      "notes": "R7 follow-up 8291389290 is preserved under existing R5. The proposed equality at question and dispatch is an app-level condition, with the Close-after-dispatch case retained as the local counterexample. Public Digital Acquaintance and friendship source at GLP 5c182138 support the cited setup at source-inspection scope. Private IVMAT, replacement paper, Lean and offline execution claims remain unverified.",
       "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json",
-      "comments": 42,
+      "comments": 44,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -9069,11 +9076,13 @@
         8290958382,
         8290962469,
         8290985333,
-        8290998560
+        8290998560,
+        8291389290,
+        8291596592
       ],
-      "latest_comment_updated_at": "2027-01-01T21:09:38Z",
-      "observed_at": "2027-01-01T21:36:00Z",
-      "latest_item_at": "2027-01-01T21:09:38Z",
+      "latest_comment_updated_at": "2027-01-01T21:41:20Z",
+      "observed_at": "2027-01-01T21:42:00Z",
+      "latest_item_at": "2027-01-01T21:41:20Z",
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
@@ -62506,6 +62515,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Preserved the replacement Calculus and Digital project submission and its dated answers. Public GLP revisions corroborate cited source edits at source-inspection scope. No finding was closed because the manuscripts, Lean build and claimed executions remain unverified."
+    },
+    {
+      "event_id": "08347060-0626-11f2-914d-72ae14548add",
+      "delivery_id": "08347060-0626-11f2-914d-72ae14548add",
+      "received_at_utc": "2027-01-01T21:40:00Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8290779647,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 365,
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped the supplied duplicate comment at the same PR365 head and discussion version. Comment 8290779647 was already recorded. The newer R7 comment 8291389290 was separately inspected and preserved under R5."
     }
   ],
   "source_observed_after_event": {
@@ -65976,14 +66004,12 @@
   "evidence_latest": "auditor/evidence/352-pr363-calculus-digital-20270101.json",
   "next_work": "Review PR363 replacement Calculus and Digital material at exact head within the public-source boundary. Preserve project answers to points 4, 5, 7, 8, 9 and 10. Independently run public GLP checks when an execution host is available. Keep manuscript correspondence, C3 and volition, fairness, Herbrand model, Retired withdraw and Digital proof open until evidence arrives.",
   "last_run_release": {
-    "event_id": "30ec411e-062a-11f2-99b2-7cc3c265ba15",
-    "delivery_ids": [
-      "30ec411e-062a-11f2-99b2-7cc3c265ba15"
-    ],
-    "released_at": "2027-01-01T21:40:00Z",
-    "outcome": "Stage 352 recorded the PR363 replacement Calculus and Digital submission, pinned public GLP revisions and preserved project answers without closing findings."
+    "run_id": "08347060-0626-11f2-914d-72ae14548add",
+    "delivery_id": "08347060-0626-11f2-914d-72ae14548add",
+    "released_at": "2027-01-01T21:42:00Z",
+    "outcome": "Processed supplied duplicate PR365 comment 8290779647 and preserved newer R7 comment 8291389290 under R5. Posted one substantive auditor reply 8291596592. No duplicate finding opened."
   },
-  "latest_stage": 352,
+  "latest_stage": 353,
   "pending_publication_pr": 434,
   "pending_publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
   "pending_publication_status": "open_pending_review",

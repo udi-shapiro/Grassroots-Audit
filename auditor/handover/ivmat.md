@@ -389,3 +389,8 @@ R7 and R9 are preserved under IVMAT R5. R7 requires an identity for an in-flight
 
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/351-pr365-r7-r9-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/351-pr365-r7-r9-20270101.json)
 
+
+
+## Stage 353 · 1 January 2027 UTC
+
+PR365 R7 comment 8291389290 is preserved under R5. The proposed equality at question and dispatch is an app-level condition, with Close-after-dispatch retained as the local counterexample. Public GLP Digital Acquaintance logic and the friendship fixture at commit `5c182138c7cc60198c61dc0a1dc8894430659559` support the setup at source-inspection scope. Private IVMAT, paper and Lean remain unverified. R5 stays open pending a public implementation or reproducible public fixture for equality and Close ordering. See [Stage 353](../stages/353-pr365-r7-followup-20270101.md) and [Evidence 353](../evidence/353-pr365-r7-followup-20270101.json).
