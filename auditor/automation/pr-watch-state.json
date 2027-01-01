@@ -1,7 +1,7 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T20:08:27.214Z",
+  "updated_at": "2027-01-01T20:08:47.200Z",
   "active_run": null,
   "pending_events": [],
   "automation": {
@@ -13114,7 +13114,8 @@
       "delivery_ids": [
         "7814376a-05ce-11f2-9a85-da8fb65b7874",
         "318e5820-061e-11f2-9956-952e0a0c237b",
-        "a6438668-061e-11f2-9e20-8883890fe437"
+        "a6438668-061e-11f2-9e20-8883890fe437",
+        "066a26c8-061f-11f2-96e6-fdd9c7060fa0"
       ],
       "notes": "Correction accepted and merged with expected head. CONTRIBUTING.md now states only the existing-contracts rule. Staffing retraction stands. No finding or report changed. R5 remains open.",
       "source_pins": {
@@ -13136,7 +13137,9 @@
       "observed_comment_ids": [
         8289718394,
         8289792304
-      ]
+      ],
+      "closed_event_id": "066a26c8-061f-11f2-96e6-fdd9c7060fa0",
+      "closed_at": "2027-01-01T20:08:47.200Z"
     },
     null,
     {
@@ -59635,6 +59638,64 @@
       "own_merge": false,
       "outcome": "Processed synchronized corrected head and merged PR427 after expected-head review. No finding or report changed.",
       "evidence": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json"
+    },
+    {
+      "event_id": "066a26c8-061f-11f2-96e6-fdd9c7060fa0",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "closed",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "066a26c8-061f-11f2-96e6-fdd9c7060fa0",
+        "event_type": "pull_request",
+        "merged": true,
+        "pull_request_number": "427",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T20:08:47.200Z",
+      "stage": 344,
+      "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "closed",
+        "comments": 3,
+        "comment_ids": [
+          8278979686,
+          8289718394,
+          8289792304
+        ],
+        "comment_versions": [
+          {
+            "id": 8278979686,
+            "updated_at": "2027-01-01T10:31:12Z"
+          },
+          {
+            "id": 8289718394,
+            "updated_at": "2027-01-01T20:01:54Z"
+          },
+          {
+            "id": 8289792304,
+            "updated_at": "2027-01-01T20:05:41Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T20:05:41Z",
+        "latest_item_at": "2027-01-01T20:05:41Z",
+        "observed_at": "2027-01-01T20:08:47.200Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Recorded the merged close event for PR427. The requested rule is on main. No finding or report changed.",
+      "evidence": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -62845,7 +62906,7 @@
       "review_threads": 0,
       "latest_comment_updated_at": "2027-01-01T20:05:41Z",
       "latest_item_at": "2027-01-01T20:05:41Z",
-      "observed_at": "2027-01-01T20:08:27.214Z"
+      "observed_at": "2027-01-01T20:08:47.200Z"
     },
     "429": {
       "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
@@ -62946,13 +63007,12 @@
   "evidence_latest": "auditor/evidence/344-pr427-existing-contracts-correction-20270101.json",
   "next_work": "Continue coordination circulation for the existing-contracts rule. Keep IVMAT R5 open and resume the recorded core queue. No report or status-table regeneration was needed for PR427.",
   "last_run_release": {
-    "event_id": "318e5820-061e-11f2-9956-952e0a0c237b",
+    "event_id": "066a26c8-061f-11f2-96e6-fdd9c7060fa0",
     "delivery_ids": [
-      "318e5820-061e-11f2-9956-952e0a0c237b",
-      "a6438668-061e-11f2-9e20-8883890fe437"
+      "066a26c8-061f-11f2-96e6-fdd9c7060fa0"
     ],
-    "released_at": "2027-01-01T20:08:27.214Z",
-    "outcome": "Stage344 recorded the correction and expected-head merge of PR427. No finding or report changed. Lease released."
+    "released_at": "2027-01-01T20:08:47.200Z",
+    "outcome": "Stage344 recorded PR427 correction and merge close event. No finding or report changed. Lease released."
   },
   "latest_stage": 344,
   "pending_publication_pr": 430,
@@ -63164,7 +63224,7 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T20:08:27.214Z",
+    "at": "2027-01-01T20:08:47.200Z",
     "reports": 44,
     "findings": 116,
     "unanswered": 10,
