@@ -1,0 +1,78 @@
+{
+  "stage": 340,
+  "processed_at": "2027-01-01T19:16:59.562Z",
+  "events": [
+    {
+      "event_id": "95d805fe-0616-11f2-8f50-1902b91806a4",
+      "action": "created",
+      "pr": 429,
+      "comment_id": 8288682509,
+      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+      "delivery_id": "95d805fe-0616-11f2-8f50-1902b91806a4"
+    },
+    {
+      "event_id": "bd4eb63c-0616-11f2-9cdf-548ee6676232",
+      "action": "created",
+      "pr": 425,
+      "comment_id": 8288703819,
+      "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+      "delivery_id": "bd4eb63c-0616-11f2-9cdf-548ee6676232"
+    }
+  ],
+  "audit_repository": {
+    "main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr429_head": "45942f0dcd090680caeece37a2f071dec0c9413a",
+    "pr429_proposal_blob": "b9419c8d529279e519b042bdba23a8946fa15588",
+    "pr425_head": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+    "pr425_compiler_report_blob": "f6d0302e04e4c2599d746b7e959d98a77f544435"
+  },
+  "public_glp": {
+    "logic_dao_commit": "d3145eb1ef001942dcf29978f4a90f788a336369",
+    "logic_dao_blob": "aee5dc0ba30f9d4e2e98fe7e6d722907c20c76b6",
+    "calculus_papers_commit": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+    "calculus_blob": "32fcf90b04e4c2599d746b7e959d98a77f544435",
+    "digital_blob": "3222212562c8f5f3d55d916de5ed2727e92af3a1",
+    "friendship_program_commit": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "friendship_program_blob": "3ea62fc4f76f1e987585b9f9c7fb51cf04a9c426",
+    "runner_blob": "faa870de9d9480f187dc8b185977d7f4445ce78f"
+  },
+  "comments": [
+    {
+      "pr": 429,
+      "id": 8288682509,
+      "kind": "Udi-authored revision request",
+      "created_at": "2027-01-01T19:07:26Z",
+      "claim": "Clarifies that Unfriend can be authorized by either friend as the same act, asks that the VG2PC exposition revise fixed guard-set language and crossed-request handling, and confirms the DAO exchange objection for both Pass and Reject without claiming a liveness failure."
+    },
+    {
+      "pr": 425,
+      "id": 8288703819,
+      "kind": "Udi-authored execution report",
+      "created_at": "2027-01-01T19:08:33Z",
+      "claim": "Reports Python 3.9.6 reproduction of five renewals and generated Digital Friendship mapping checks, while explicitly retaining the general identity question and phone/Lean work as open."
+    }
+  ],
+  "source_inspection": [
+    "The PR429 proposal still says Alice alone wills Unfriend, defines guards as the persons who must will an act, and uses fixed guards for alternatives. The new comment therefore identifies a required manuscript revision rather than a completed correction.",
+    "Public Digital DAO clauses make Join, Vote, Pass and Reject distinct implications. Pass and Reject depend on majority predicates, so the recorded DAO exchange concern remains a contract/protocol hypothesis requiring affected-contract review.",
+    "The PR425 audit report records the submitted finite observer and generated-map evidence. Public friendship source defines separate Befriend and Unfriend implications and the runner's interpreted act removes a matching volition key. This supports the scope of the reported finite checks, not the general identity, withdrawal-label, generated-agent or Lean obligations."
+  ],
+  "executed_checks": [],
+  "project_claims": [
+    "PR429 comment 8288682509 attributes the revision and DAO confirmation to Udi's chat.",
+    "PR425 comment 8288703819 attributes the Python and generated-map runs to Udi and records their versions and limits."
+  ],
+  "outcomes": {
+    "pr429": "Preserved the new revision request and DAO confirmation. No finding closed. Keep PR429 as an open design proposal pending manuscript and contract updates.",
+    "pr425": "Preserved the attributed renewal and mapper evidence. No finding closed. Keep broader act-identity, withdrawal/refusal, generated execution and Lean verification open."
+  },
+  "next_actions": [
+    "Revise the PR429 exposition for alternative singleton guards, crossed proposals and the Ask terminology, then inspect affected contracts.",
+    "Check Pass and Reject exchange dependencies against generated public GLP and formal evidence.",
+    "Independently run or reproduce the PR425 finite and generated checks when the required public tools are available, then add negative controls for wrong-person withdrawal and complete Redeem/Swap, generated-agent and Lean checks."
+  ],
+  "limitations": [
+    "No Python, Dart, generated GLP, phone or Lean command was executed by this auditor in this run.",
+    "The IVMAT manuscript and private Lean/IVMAT repositories remain outside the authorized public source boundary."
+  ]
+}
