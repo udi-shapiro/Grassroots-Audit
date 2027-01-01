@@ -422,3 +422,8 @@ The submitted model probe and an AST check against the pinned source both passed
 [Stage](../stages/330-pr424-checker-withdrawal-8277209023-20270101.md) · [Evidence](../evidence/330-pr424-checker-withdrawal-8277209023-20270101.json) · [PR424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
 
 Next action is to add a wrong-person label-mismatch negative control, then execute generated GLP withdrawal/refusal and the requested end-to-end regressions.
+
+
+## Stage 331 · PR365 R5 abstract addendum · 1 January 2027 UTC
+
+The project reply proposes a qualification to the IVMAT compilation claim. It is preserved as an attributed cross-project dependency. No vGLP source or generated run was changed or executed in this stage. R5 remains open. [Stage](../../stages/331-pr365-r5-addendum-8277496771-20270101.md) · [Evidence](../../evidence/331-pr365-r5-addendum-8277496771-20270101.json)
