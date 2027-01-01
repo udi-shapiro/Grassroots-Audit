@@ -1,0 +1,41 @@
+{
+  "stage": 347,
+  "observed_at": "2027-01-01T20:48:00Z",
+  "delivery_ids": [
+    "1a840d68-0624-11f2-95c2-63d40baa955d",
+    "8b792184-0624-11f2-8ef4-4b06999c63f1"
+  ],
+  "source_pins": {
+    "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+    "publication_pr": 434,
+    "publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
+    "pr410_head": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+    "glp_main": "456137df267052465ee9a9aff5dedc1ddb4fbd05",
+    "glp_sphere_app": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "paper_project_revision": "f8b72223be2ba01a031e2c2892baf71a8c29b83e",
+    "paper_previous_revision": "5a4116346ad99cbc6082d4b2e019d41ccc5ca753"
+  },
+  "discussion": {
+    "pr410_new_comment": 8290523504,
+    "auditor_response": 8290554751,
+    "pr410_comment_count": 14,
+    "reviews": 0,
+    "threads": 0,
+    "pr434_head": "590265582b741f2f28c0358f87d887d3a8fc2baa"
+  },
+  "outcome": "The project supplied a newer private Children paper revision and asks for a full paper verdict. I preserved the update and explicitly kept it attributed. No private-paper verification was performed. The app consent finding remains answered and open. The publication branch was synchronized to record the update.",
+  "executed_checks": {
+    "public": "Read the new PR410 discussion and verified the pending public publication branch head and changed files against main.",
+    "status": "No new status regeneration was needed. Existing publication table remains 44 reports, 117 findings, 10 unanswered.",
+    "not_run": [
+      "private Children paper",
+      "private source pragmas",
+      "Lean",
+      "phone",
+      "W7",
+      "runtime",
+      "protocol replay"
+    ]
+  },
+  "next": "Review PR434 at head 5902655. Independently check the revised public welcome text and screen when a public GLP commit is available. Do not issue a verdict on f8b7222 from this public-source run."
+}

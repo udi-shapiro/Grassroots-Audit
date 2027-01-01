@@ -2025,3 +2025,7 @@ Next action is to review any substantive PR431 discussion against public Childre
 [The edited answer on #424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8288540690) refers to [#429](https://github.com/udi-shapiro/Grassroots-Audit/pull/429#issuecomment-8288849815). The project distinguishes a volition from instances. Spot occurs only in location conditions. Equal keys alone do not show unauthorised consent. Keep withdrawal and alternative instances pending. Inspected digital_encounters_7 at 5c182138c7cc60198c61dc0a1dc8894430659559. The wrong-person withdrawal check, Digital DAO exchange and IVMAT R5 remain open.
 
 [Stage 346](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/346-pr432-childhood-consent-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/346-pr432-childhood-consent-20270101.json)
+
+## Stage 347 · 1 January 2027
+
+PR #410 supplied Children revision `f8b7222`, replacing `5a41163`. I preserved it as attributed project evidence in [PR #434](https://github.com/udi-shapiro/Grassroots-Audit/pull/434). The private paper was not independently verified. The app consent finding remains answered and open. [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/347-pr410-childhood-paper-f872-20270101.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/347-pr410-childhood-paper-f872-20270101.md)

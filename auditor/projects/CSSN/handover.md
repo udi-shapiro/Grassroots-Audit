@@ -235,3 +235,9 @@ PR431’s one-line qualification removes the claim that proofs were unchanged. T
 [PR #434](https://github.com/udi-shapiro/Grassroots-Audit/pull/434) at 342c7ce7c7afac2e88a62557db2e55e9cc1dbedb records the [answer](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8290304658) to [#433](https://github.com/udi-shapiro/Grassroots-Audit/issues/433). Consent wording awaits approval. The proposed table counts 44 reports, 117 findings and 10 unanswered. Four public terms confirm clauses 1–7 and acts 8 Remove and 9 Leave. The earlier inference on #412 is withdrawn. CH-411-G2 stays open. Check the revised screen against the grants and withdrawals at GLP 5c182138c7cc60198c61dc0a1dc8894430659559 and request the clause mapping and reconnect trace. #432 needs a permalink correction. Keep the paper and W7 claims attributed. Keep CH-410-L1/L2, G1/G2 and T1/T2 pending. All six original core responses are present.
 
 [Stage 346](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/346-pr432-childhood-consent-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/346-pr432-childhood-consent-20270101.json)
+
+## Stage 347 · 1 January 2027
+
+PR #410 now cites private Children revision `f8b7222`, replacing `5a41163`. The project reports exposition, creation-in-care and caption changes, and says the welcome-screen change remains outside that paper revision. This is attributed evidence only. No private-paper verdict was issued. PR #434 records the update and remains open at `5902655`. Finding #433 remains answered and open pending a public app update and independent replay.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/347-pr410-childhood-paper-f872-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/347-pr410-childhood-paper-f872-20270101.json)
