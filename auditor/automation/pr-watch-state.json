@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T19:20:10.002Z",
-  "active_run": {
-    "event_id": "365704ca-0618-11f2-9c1e-382e5fa77086",
-    "delivery_ids": [
-      "365704ca-0618-11f2-9c1e-382e5fa77086"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 429,
-    "comment_ids": [
-      8288849815,
-      8288907201
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "started_at": "2027-01-01T19:20:10.002Z",
-    "purpose": "Process PR429 Claude answer and auditor follow-up on act versus volition, withdrawal and encounters"
-  },
+  "updated_at": "2027-01-01T19:21:48.034Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12973,13 +12957,15 @@
     null,
     {
       "number": 429,
-      "head_sha": "45942f0dcd090680caee37a2f071dec0c9413a",
+      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 2,
+      "comments": 4,
       "comment_ids": [
         8287986969,
-        8288682509
+        8288682509,
+        8288849815,
+        8288907201
       ],
       "comment_versions": [
         {
@@ -12989,6 +12975,14 @@
         {
           "id": 8288682509,
           "updated_at": "2027-01-01T19:07:26Z"
+        },
+        {
+          "id": 8288849815,
+          "updated_at": "2027-01-01T19:16:05Z"
+        },
+        {
+          "id": 8288907201,
+          "updated_at": "2027-01-01T19:19:05Z"
         }
       ],
       "reviews": 0,
@@ -12996,20 +12990,22 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T19:07:26Z",
-      "latest_comment_updated_at": "2027-01-01T19:07:26Z",
-      "observed_at": "2027-01-01T19:18:13.744Z",
-      "updated_at": "2027-01-01T19:18:13.744Z",
-      "comment_cursor": 8288682509,
+      "latest_item_at": "2027-01-01T19:19:05Z",
+      "latest_comment_updated_at": "2027-01-01T19:19:05Z",
+      "observed_at": "2027-01-01T19:21:48.034Z",
+      "updated_at": "2027-01-01T19:21:48.034Z",
+      "comment_cursor": 8288907201,
       "review_cursor": null,
       "discussion_version": {
-        "head_sha": "45942f0dcd090680caee37a2f071dec0c9413a",
+        "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 2,
+        "comments": 4,
         "comment_ids": [
           8287986969,
-          8288682509
+          8288682509,
+          8288849815,
+          8288907201
         ],
         "comment_versions": [
           {
@@ -13019,6 +13015,14 @@
           {
             "id": 8288682509,
             "updated_at": "2027-01-01T19:07:26Z"
+          },
+          {
+            "id": 8288849815,
+            "updated_at": "2027-01-01T19:16:05Z"
+          },
+          {
+            "id": 8288907201,
+            "updated_at": "2027-01-01T19:19:05Z"
           }
         ],
         "reviews": 0,
@@ -13026,18 +13030,19 @@
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2027-01-01T19:07:26Z",
-        "latest_comment_updated_at": "2027-01-01T19:07:26Z",
-        "observed_at": "2027-01-01T19:18:13.744Z"
+        "latest_item_at": "2027-01-01T19:19:05Z",
+        "latest_comment_updated_at": "2027-01-01T19:19:05Z",
+        "observed_at": "2027-01-01T19:21:48.034Z"
       },
       "own_comment_ids": [
         8287986969
       ],
       "delivery_ids": [
         "880e8286-0611-11f2-8b5c-ca65a77b614b",
-        "95d805fe-0616-11f2-8f50-1902b91806a4"
+        "95d805fe-0616-11f2-8f50-1902b91806a4",
+        "365704ca-0618-11f2-9c1e-382e5fa77086"
       ],
-      "notes": "Preserved the DAO exchange revision and Unfriend singleton-guard request. Proposal remains open design work; no finding closed.",
+      "notes": "Preserved the act-versus-volition answer and follow-up. Fixed-guard objection withdrawn. Withdrawal checker, alternatives and DAO remain open.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "proposal": "45942f0dcd090680caeece37a2f071dec0c9413a",
@@ -13047,8 +13052,11 @@
         "glp_papers_observed": "58e681c98a81c522b1e1ab668b97689db3f63e34",
         "publication": "7d55ae91fa84246556b326221c31866eac3017be"
       },
-      "evidence": "auditor/evidence/340-pr429-pr425-comments-20270101.json",
-      "own_publication": false
+      "evidence": "auditor/evidence/341-pr429-act-volition-followup-20270101.json",
+      "own_publication": false,
+      "observed_comment_ids": [
+        8288849815
+      ]
     },
     {
       "number": 430,
@@ -59084,6 +59092,69 @@
       "own_merge": false,
       "outcome": "Preserved attributed renewal and generated-map evidence. No finding closed; broader act identity and generated/formal verification remain pending.",
       "evidence": "auditor/evidence/340-pr429-pr425-comments-20270101.json"
+    },
+    {
+      "event_id": "365704ca-0618-11f2-9c1e-382e5fa77086",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8288907201,
+        "delivery_id": "365704ca-0618-11f2-9c1e-382e5fa77086",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "429",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T19:21:48.034Z",
+      "stage": 341,
+      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+      "comment_id": 8288907201,
+      "discussion_version": {
+        "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 4,
+        "comment_ids": [
+          8287986969,
+          8288682509,
+          8288849815,
+          8288907201
+        ],
+        "comment_versions": [
+          {
+            "id": 8287986969,
+            "updated_at": "2027-01-01T18:31:15Z"
+          },
+          {
+            "id": 8288682509,
+            "updated_at": "2027-01-01T19:07:26Z"
+          },
+          {
+            "id": 8288849815,
+            "updated_at": "2027-01-01T19:16:05Z"
+          },
+          {
+            "id": 8288907201,
+            "updated_at": "2027-01-01T19:19:05Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T19:19:05Z",
+        "latest_comment_updated_at": "2027-01-01T19:19:05Z",
+        "observed_at": "2027-01-01T19:21:48.034Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Preserved the attributed act-versus-volition answer and follow-up. The fixed-guard objection was withdrawn. Withdrawal checker, alternatives and DAO remain open. No numbered finding closed and no execution ran.",
+      "evidence": "auditor/evidence/341-pr429-act-volition-followup-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -62277,13 +62348,15 @@
       "observed_at": "2027-01-01T10:33:20Z"
     },
     "429": {
-      "head_sha": "45942f0dcd090680caee37a2f071dec0c9413a",
+      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 2,
+      "comments": 4,
       "comment_ids": [
         8287986969,
-        8288682509
+        8288682509,
+        8288849815,
+        8288907201
       ],
       "comment_versions": [
         {
@@ -62293,6 +62366,14 @@
         {
           "id": 8288682509,
           "updated_at": "2027-01-01T19:07:26Z"
+        },
+        {
+          "id": 8288849815,
+          "updated_at": "2027-01-01T19:16:05Z"
+        },
+        {
+          "id": 8288907201,
+          "updated_at": "2027-01-01T19:19:05Z"
         }
       ],
       "reviews": 0,
@@ -62300,9 +62381,9 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T19:07:26Z",
-      "latest_comment_updated_at": "2027-01-01T19:07:26Z",
-      "observed_at": "2027-01-01T19:18:13.744Z"
+      "latest_item_at": "2027-01-01T19:19:05Z",
+      "latest_comment_updated_at": "2027-01-01T19:19:05Z",
+      "observed_at": "2027-01-01T19:21:48.034Z"
     },
     "430": {
       "head_sha": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
@@ -62346,18 +62427,17 @@
   "publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "latest_publication_pr": 430,
   "latest_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-  "evidence_latest": "auditor/evidence/340-pr429-pr425-comments-20270101.json",
-  "next_work": "Revise PR429 for alternative singleton guards, crossed requests and Ask terminology. Inspect affected DAO contracts and independently reproduce PR425 finite checks with negative controls, generated execution and Lean evidence.",
+  "evidence_latest": "auditor/evidence/341-pr429-act-volition-followup-20270101.json",
+  "next_work": "Review the named public revision on PR365 against public Calculus and GLP. Retain withdrawal negative controls and keep alternatives and DAO review open. Do not infer formal verification from private references.",
   "last_run_release": {
-    "event_id": "95d805fe-0616-11f2-8f50-1902b91806a4",
+    "event_id": "365704ca-0618-11f2-9c1e-382e5fa77086",
     "delivery_ids": [
-      "95d805fe-0616-11f2-8f50-1902b91806a4",
-      "bd4eb63c-0616-11f2-9cdf-548ee6676232"
+      "365704ca-0618-11f2-9c1e-382e5fa77086"
     ],
-    "released_at": "2027-01-01T19:18:13.744Z",
-    "outcome": "Stage340 recorded new PR429 and PR425 discussion. No merge or source change. Lease released."
+    "released_at": "2027-01-01T19:21:48.034Z",
+    "outcome": "Stage341 recorded the PR429 act-versus-volition answer and auditor follow-up. No merge or source change. Lease released."
   },
-  "latest_stage": 340,
+  "latest_stage": 341,
   "pending_publication_pr": 430,
   "pending_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "pending_publication_status": "open_pending_review",
@@ -62567,15 +62647,14 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T19:18:13.744Z",
+    "at": "2027-01-01T19:21:48.034Z",
     "reports": 44,
     "findings": 116,
     "unanswered": 10,
     "changed": false,
     "compared": [
       "main",
-      429,
-      425
+      429
     ]
   },
   "own_comment_ids": [
