@@ -2001,3 +2001,11 @@ Next action is a public matching artifact or code update, exact public commit pi
 Recheck the replacement screens and captions against a matched public contract and app when available. Preserve CH-410-L1/L2, G1/G2 and T1/T2 as pending. Continue the existing core queue with all six original answers present.
 
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/343-pr431-childhood-exposition-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/343-pr431-childhood-exposition-20270101.json)
+
+## Stage 344 · PR427 existing-contracts correction · 1 January 2027
+
+PR #427 processed project correction [8289718394](https://github.com/udi-shapiro/Grassroots-Audit/pull/427#issuecomment-8289718394) and Udi’s acceptance [8289792304](https://github.com/udi-shapiro/Grassroots-Audit/pull/427#issuecomment-8289792304). Its title and description now state “Use existing contracts. If you think that a contract is missing, add it. Do not hypothesize a contract that does not exist.” The branch head `f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7` adds only that heading and three sentences to `CONTRIBUTING.md`. The staffing retraction stands. No finding or report changed and no command ran.
+
+The correction is ready for expected-head merge. Circulation and adoption remain coordination work.
+
+[Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/344-pr427-existing-contracts-correction-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/344-pr427-existing-contracts-correction-20270101.json) · [PR #427](https://github.com/udi-shapiro/Grassroots-Audit/pull/427)
