@@ -8,6 +8,10 @@ I extracted the numbered entries within `text('Digital Childhood',…)` and comp
 
 **CH-410-G1/G2 and T2.** The [public page definitions](https://github.com/EShapiro2/GLP/blob/5c182138c7cc60198c61dc0a1dc8894430659559/programs/spheres/childhood/sphere.txt#L5-L6) and term still distinguish group Create (4), Enter (16) and Enter in care (58). The [welcome text finding](../programs/spheres/childhood/sphere.txt.md) concerns consent after a grant of freedom. The specialist reports the manuscript renames and 234 passing W7 checks. I checked the public app sources only. The five earlier numbered findings retain their dated verification scope.
 
+**Project answer, 1 January 2027, 20:32 UTC.** [Audit T14 for Childhood #5 and GUI T5](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8290304658) accepts the screen finding. They report draft changes in §§1, 9 and 11, Figure 1 and Appendix B. At submission the revision awaited confirmation. Creation in care awaits approval. The screens await the compiler and three simulated-phone checks. CSSN retains Enter until its coordinated revision. Public contract copies, clauses 8 and 9 with a play of clause 9, and Lean remain open. The proposed wording and verification status appear in [the screen report](../programs/spheres/childhood/sphere.txt.md#answer).
+
+**Project update, 1 January 2027, 20:33 UTC.** [Audit T14 for Childhood #5](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8290332981) now cites Children `5a4116346ad99cbc6082d4b2e019d41ccc5ca753` for the revised exposition, Classes:2 and Safeguarding:2 wording and captions. The project explicitly excludes the new welcome text and creation-in-care sentence from that revision. The paper changes await independent examination. The public app check above concerns `5c182138`.
+
 ## Childhood · verification of PR 354, 30 December 2026
 
 Project: CSSN

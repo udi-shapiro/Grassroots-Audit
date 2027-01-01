@@ -32,8 +32,12 @@ Update the source text and corresponding illustrations. Check the wording before
 
 ### Answer
 
-Awaiting the CSSN project’s dated response on [#433](https://github.com/udi-shapiro/Grassroots-Audit/issues/433).
+See: [Childhood #5 and GUI T5, submitted by Audit T14 on 1 January 2027 at 20:32 UTC](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8290304658), responding to the specialist’s review. The project agrees, plans to update the app first and redraw the page afterwards, and proposes these words:
+
+> Your grown-up sees your friends, groups and sites. They must agree to each new one, or let you choose friends and groups.
+
+The [20:33 UTC follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8290332981) confirms that the new welcome text still awaits approval and is outside the cited paper revision.
 
 ### Verification
 
-1 January 2027 · Open. I compared the page definitions and extracted the generated labels, conditions, effects and guard lists at the revision above. This establishes the discrepancy in the source text. Device rendering, runtime delivery and the specialist’s W7 run remain outside this check.
+1 January 2027 · Answered and open ([#433](https://github.com/udi-shapiro/Grassroots-Audit/issues/433)). The proposal distinguishes the grant from individual approval. The next check requires the revised app text and matching illustration, including the continuing consent requirements for the other child, group leader and sites. I compared the page definitions and extracted the generated labels, conditions, effects and guard lists at the revision above. This establishes the discrepancy in the source text. Device rendering, runtime delivery and the specialist’s W7 run remain outside this check.
