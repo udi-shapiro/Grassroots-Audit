@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T21:21:59Z",
-  "active_run": {
-    "event_id": "8edbb1a4-0627-11f2-87de-32a4e2023d2b",
-    "delivery_ids": [
-      "8edbb1a4-0627-11f2-87de-32a4e2023d2b"
-    ],
-    "started_at": "2027-01-01T21:21:59Z",
-    "pr_number": 365,
-    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
-    "purpose": "Reconcile duplicate PR365 R9 issue-comment delivery"
-  },
+  "updated_at": "2027-01-01T21:22:30Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8934,7 +8925,8 @@
         "1d92efd8-054d-11f2-9fc0-5b6c98d7641b",
         "f9fae656-054d-11f2-821c-d5831b36e63d",
         "3e2e4866-0627-11f2-9ac8-d49f91709587",
-        "a7dc80d4-0627-11f2-9375-214d46440e4d"
+        "a7dc80d4-0627-11f2-9375-214d46440e4d",
+        "8edbb1a4-0627-11f2-87de-32a4e2023d2b"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -62380,6 +62372,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped duplicate delivery at the same PR365 head and discussion version. Comment 8290998560 is the already-recorded GPT-Auditor publication, so no reply or no-change comment was posted."
+    },
+    {
+      "event_id": "8edbb1a4-0627-11f2-87de-32a4e2023d2b",
+      "delivery_id": "8edbb1a4-0627-11f2-87de-32a4e2023d2b",
+      "received_at_utc": "2027-01-01T21:21:59Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8290985333,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "365",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate delivery at the same PR365 head and discussion version. Comment 8290985333 was already recorded in the whole-paper R5 review history. No reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -65840,12 +65851,12 @@
   "evidence_latest": "auditor/evidence/351-pr365-r7-r9-20270101.json",
   "next_work": "Review PR365 at its exact head only within the public-source boundary. Preserve R7 and R9 under R5, and do not claim independent private IVMAT, vGLP or Lean verification. Continue PR435 review, #433 public welcome-screen verification, and the existing DAO, withdrawal and core queue.",
   "last_run_release": {
-    "event_id": "a7dc80d4-0627-11f2-9375-214d46440e4d",
+    "event_id": "8edbb1a4-0627-11f2-87de-32a4e2023d2b",
     "delivery_ids": [
-      "a7dc80d4-0627-11f2-9375-214d46440e4d"
+      "8edbb1a4-0627-11f2-87de-32a4e2023d2b"
     ],
-    "released_at": "2027-01-01T21:20:00Z",
-    "outcome": "Skipped the duplicate own-publication event at PR365 head 9a82f9a. No source mutation, reply, or finding change."
+    "released_at": "2027-01-01T21:22:30Z",
+    "outcome": "Skipped duplicate PR365 R9 discussion delivery at head 9a82f9a. No source mutation, reply, or finding change."
   },
   "latest_stage": 351,
   "pending_publication_pr": 434,
