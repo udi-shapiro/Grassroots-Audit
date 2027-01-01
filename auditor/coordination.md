@@ -2046,3 +2046,7 @@ PR #365 supplied a proposed same-volition correction for IVMAT 32a6129. I preser
 
 PR #365 added R7 and R9 under the existing IVMAT R5 history. R7 concerns in-flight request identity. R9 gives a startup well-formedness obstruction affecting Completeness. Public GLP Digital Guardians and Digital Ward rules support the cited setup, while private IVMAT, vGLP and Lean claims remain unverified. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/351-pr365-r7-r9-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/351-pr365-r7-r9-20270101.json)
 
+## Stage 352 · 1 January 2027
+
+PR #363 supplied replacement Calculus and Digital papers with answers to points 4, 5, 7, 8, 9 and 10. Public GLP revisions corroborate the cited named-act, possible-one, Liquid DAO, vGLP control and Auction edits at source-inspection scope. The manuscripts, Lean build and claimed executions remain unverified. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/352-pr363-calculus-digital-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/352-pr363-calculus-digital-20270101.json)
+

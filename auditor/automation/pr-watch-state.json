@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T21:29:20Z",
-  "active_run": {
-    "event_id": "30ec411e-062a-11f2-99b2-7cc3c265ba15",
-    "delivery_ids": [
-      "30ec411e-062a-11f2-99b2-7cc3c265ba15"
-    ],
-    "started_at": "2027-01-01T21:29:20Z",
-    "pr_number": 363,
-    "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
-    "purpose": "Record PR363 replacement Calculus and Digital review with public GLP source pins"
-  },
+  "updated_at": "2027-01-01T21:40:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9127,14 +9118,14 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2026-12-31T12:36:42Z",
+      "updated_at": "2027-01-01T21:40:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 24,
+        "comments": 26,
         "comment_ids": [
           8221518244,
           8221555094,
@@ -9159,7 +9150,9 @@
           8249795848,
           8253795773,
           8253903190,
-          8254159358
+          8254159358,
+          8291341015,
+          8291431427
         ],
         "comment_versions": [
           {
@@ -9257,18 +9250,26 @@
           {
             "id": 8254159358,
             "updated_at": "2026-12-31T12:36:42Z"
+          },
+          {
+            "id": 8291341015,
+            "updated_at": "2027-01-01T21:27:47Z"
+          },
+          {
+            "id": 8291431427,
+            "updated_at": "2027-01-01T21:32:34Z"
           }
         ],
         "reviews": 0,
-        "review_threads": 0,
         "review_ids": [],
         "review_versions": [],
         "inline_versions": [],
-        "latest_comment_updated_at": "2026-12-31T12:36:42Z",
-        "latest_item_at": "2026-12-31T12:36:42Z",
-        "observed_at": "2026-12-31T15:44:10.823Z"
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T21:32:34Z",
+        "updated_at": "2027-01-01T21:40:00Z",
+        "review_cursor": null
       },
-      "comment_cursor": 8254159358,
+      "comment_cursor": 8291431427,
       "review_cursor": null,
       "delivery_ids": [
         "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
@@ -9372,9 +9373,19 @@
           "glp_runtime": "6ce651adf4dacf81edf1955b7ef9439afe6fdf69",
           "workflow": "c445167cb78e177b0c39fbfab5a49a50073a33c9",
           "cssn_tag": "c08f3ede7c29741339d18922d1cda1bd31832175"
-        }
+        },
+        "project_comment_8291341015": 8291341015,
+        "own_reply_8291431427": 8291431427,
+        "glp_namedact": "5e181e98b1b37e9ae681a76fd2a164c71f2e55e5",
+        "glp_possible_pairs": "70baa8327b7c95b7481bec6a298d5bcfd05d41a3",
+        "glp_liquid_dao": "43a13457ac62c2f26d30154bfdc2ab3775aeb13a",
+        "glp_vglp_controls": "c3b2176194e4a0750265711a3c01cbfb99cb426e",
+        "glp_auction": "c2c10db95c417ed497f3706fd1af980cbdb197f2",
+        "glp_papers_branch": "ffe8f81050c03c9b3beac4974e6c6d86cbbc57e4",
+        "public_calculus_pdf_blob": "98f54b4b0c85f88ca720b2f00913834d376061b0",
+        "evidence": "auditor/evidence/352-pr363-calculus-digital-20270101.json"
       },
-      "notes": "Specialist 8254159358 extends the earlier 8249795848 review. Preserve both #402 and #409 for integration. Liquid DAO self-delegation and Auction #15 undertaking need decisions.",
+      "notes": "The project submitted replacement Calculus and Digital papers and answers to points 4, 5, 7, 8, 9 and 10. Public GLP source revisions corroborate the cited named-act, possible-one, Liquid DAO, vGLP control and Auction edits at source-inspection scope. Paper correspondence, Lean claims and execution remain unverified within the public boundary.",
       "evidence": "auditor/evidence/309-childhood-and-recovery-20261231.json",
       "specialist_comment_ids": [
         8227911815
@@ -9406,11 +9417,19 @@
         8249795848,
         8253795773,
         8253903190,
-        8254159358
+        8254159358,
+        8291341015,
+        8291431427
       ],
-      "comments": 24,
-      "latest_comment_updated_at": "2026-12-31T12:36:42Z",
-      "observed_at": "2026-12-31T15:44:10.823Z"
+      "comments": 26,
+      "latest_comment_updated_at": "2027-01-01T21:32:34Z",
+      "observed_at": "2027-01-01T21:40:00Z",
+      "latest_item_at": "2027-01-01T21:32:34Z",
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0
     },
     {
       "number": 367,
@@ -62460,6 +62479,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped duplicate delivery at the same PR365 head and discussion version. Comment 8290962469 is the already-recorded GPT-Auditor publication, so no reply or no-change comment was posted."
+    },
+    {
+      "event_id": "30ec411e-062a-11f2-99b2-7cc3c265ba15",
+      "delivery_id": "30ec411e-062a-11f2-99b2-7cc3c265ba15",
+      "received_at_utc": "2027-01-01T21:27:47.000Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "eshapiro2",
+        "comment_id": 8291341015,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "363",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Preserved the replacement Calculus and Digital project submission and its dated answers. Public GLP revisions corroborate cited source edits at source-inspection scope. No finding was closed because the manuscripts, Lean build and claimed executions remain unverified."
     }
   ],
   "source_observed_after_event": {
@@ -64023,7 +64061,7 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 24,
+      "comments": 26,
       "comment_ids": [
         8221518244,
         8221555094,
@@ -64048,7 +64086,9 @@
         8249795848,
         8253795773,
         8253903190,
-        8254159358
+        8254159358,
+        8291341015,
+        8291431427
       ],
       "comment_versions": [
         {
@@ -64146,16 +64186,24 @@
         {
           "id": 8254159358,
           "updated_at": "2026-12-31T12:36:42Z"
+        },
+        {
+          "id": 8291341015,
+          "updated_at": "2027-01-01T21:27:47Z"
+        },
+        {
+          "id": 8291431427,
+          "updated_at": "2027-01-01T21:32:34Z"
         }
       ],
       "reviews": 0,
-      "review_threads": 0,
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
-      "latest_comment_updated_at": "2026-12-31T12:36:42Z",
-      "latest_item_at": "2026-12-31T12:36:42Z",
-      "observed_at": "2026-12-31T15:44:10.823Z"
+      "review_threads": 0,
+      "latest_comment_updated_at": "2027-01-01T21:32:34Z",
+      "updated_at": "2027-01-01T21:40:00Z",
+      "review_cursor": null
     },
     "364": {
       "head_sha": "9b71efc2de2ffd3ffca75f2050d874b0225a6cb8",
@@ -65917,18 +65965,17 @@
   "publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
   "latest_publication_pr": 434,
   "latest_publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
-  "evidence_latest": "auditor/evidence/351-pr365-r7-r9-20270101.json",
-  "next_work": "Review PR365 at its exact head only within the public-source boundary. Preserve R7 and R9 under R5, and do not claim independent private IVMAT, vGLP or Lean verification. Continue PR435 review, #433 public welcome-screen verification, and the existing DAO, withdrawal and core queue.",
+  "evidence_latest": "auditor/evidence/352-pr363-calculus-digital-20270101.json",
+  "next_work": "Review PR363 replacement Calculus and Digital material at exact head within the public-source boundary. Preserve project answers to points 4, 5, 7, 8, 9 and 10. Independently run public GLP checks when an execution host is available. Keep manuscript correspondence, C3 and volition, fairness, Herbrand model, Retired withdraw and Digital proof open until evidence arrives.",
   "last_run_release": {
-    "event_id": "5bd9c278-0627-11f2-8f15-2da873fc125a",
+    "event_id": "30ec411e-062a-11f2-99b2-7cc3c265ba15",
     "delivery_ids": [
-      "5bd9c278-0627-11f2-8f15-2da873fc125a",
-      "63b785f2-0627-11f2-8847-8ec5bdae3a71"
+      "30ec411e-062a-11f2-99b2-7cc3c265ba15"
     ],
-    "released_at": "2027-01-01T21:28:30Z",
-    "outcome": "Skipped two duplicate PR365 whole-paper review deliveries at head 9a82f9a. No source mutation, reply, or finding change."
+    "released_at": "2027-01-01T21:40:00Z",
+    "outcome": "Stage 352 recorded the PR363 replacement Calculus and Digital submission, pinned public GLP revisions and preserved project answers without closing findings."
   },
-  "latest_stage": 351,
+  "latest_stage": 352,
   "pending_publication_pr": 434,
   "pending_publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
   "pending_publication_status": "open_pending_review",
@@ -66182,6 +66229,7 @@
     8290779647,
     8290911455,
     8290962469,
-    8290998560
+    8290998560,
+    8291431427
   ]
 }

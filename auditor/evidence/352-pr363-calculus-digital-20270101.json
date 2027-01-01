@@ -1,0 +1,52 @@
+{
+  "stage": 352,
+  "observed_at": "2027-01-01T21:40:00Z",
+  "event_id": "30ec411e-062a-11f2-99b2-7cc3c265ba15",
+  "pr363": {
+    "head": "37afa041f22582bfa0164517d8635155d6164f3c",
+    "comment": 8291341015,
+    "own_reply": 8291431427,
+    "comments": 26,
+    "reviews": 0,
+    "threads": 0
+  },
+  "source_pins": {
+    "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+    "glp_papers_branch": "ffe8f81050c03c9b3beac4974e6c6d86cbbc57e4",
+    "public_calculus_pdf_blob": "98f54b4b0c85f88ca720b2f00913834d376061b0",
+    "glp_namedact": "5e181e98b1b37e9ae681a76fd2a164c71f2e55e5",
+    "glp_possible_pairs": "70baa8327b7c95b7481bec6a298d5bcfd05d41a3",
+    "glp_liquid_dao": "43a13457ac62c2f26d30154bfdc2ab3775aeb13a",
+    "glp_vglp_controls": "c3b2176194e4a0750265711a3c01cbfb99cb426e",
+    "glp_auction": "c2c10db95c417ed497f3706fd1af980cbdb197f2"
+  },
+  "project_claims": {
+    "paper_calculus": "0e9d0e8420632ea7f395d13a05faee884b9105f7",
+    "paper_digital": "a03d7d7a8206581ad91a365f6b7f7eb056307afb",
+    "lean": "cb5763c1cbabd1d6d648c8eb633abf690b0c17a7",
+    "lean_log": "47860b0",
+    "code_note": "70baa8327"
+  },
+  "outcome": "Preserved the replacement Calculus and Digital submission and dated answers to points 4, 5, 7, 8, 9 and 10. Public GLP source revisions corroborate the cited edits at source-inspection scope. No numbered finding was closed.",
+  "checks": {
+    "performed": [
+      "Fetched PR363 current diff, comments and reviews at exact head 37afa041. Confirmed 26 discussion comments and no formal reviews or inline threads.",
+      "Inspected public GLP named-act fixtures, possible-one checker, Liquid DAO pragmas, vGLP app controls and Auction pragmas at the cited public commits.",
+      "Pinned the public papers branch and Calculus PDF blob for comparison."
+    ],
+    "not_run": [
+      "private Calculus and Digital paper repositories",
+      "Lean-Grassroots and its claimed build",
+      "GLP Python, shell, Dart and generated-app executions",
+      "phone or protocol execution"
+    ],
+    "open_points": [
+      "C3 and volition correctness",
+      "fairness over alternatives and guard sets",
+      "Herbrand model correspondence",
+      "Retired withdraw guard",
+      "Digital proof carrying alternatives and guard sets"
+    ]
+  },
+  "next": "Run the public GLP checks independently when a suitable host is available, then compare a readable public Calculus artifact against the replacement claims. Keep all manuscript and Lean claims attributed."
+}
