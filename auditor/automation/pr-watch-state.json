@@ -1,18 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T09:49:02Z",
-  "active_run": {
-    "event_id": "685c4eb2-05c8-11f2-8267-59e8acbefdfd",
-    "delivery_ids": [
-      "685c4eb2-05c8-11f2-8267-59e8acbefdfd"
-    ],
-    "pr_number": 424,
-    "action": "synchronize",
-    "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
-    "started_at": "2027-01-01T09:49:02Z",
-    "purpose": "Verify Encounter and the revised act identity controls"
-  },
+  "updated_at": "2027-01-01T09:53:49Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12527,22 +12517,23 @@
     },
     {
       "number": 424,
-      "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+      "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2027-01-01T08:59:30Z",
+      "updated_at": "2027-01-01T09:52:39Z",
       "merged_at": null,
       "discussion_version": {
-        "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+        "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 5,
+        "comments": 6,
         "comment_ids": [
           8277100683,
           8277174429,
           8277209023,
           8277272692,
-          8277432251
+          8277432251,
+          8278352225
         ],
         "comment_versions": [
           {
@@ -12564,6 +12555,10 @@
           {
             "id": 8277432251,
             "updated_at": "2027-01-01T08:56:19Z"
+          },
+          {
+            "id": 8278352225,
+            "updated_at": "2027-01-01T09:52:39Z"
           }
         ],
         "reviews": 0,
@@ -12571,11 +12566,11 @@
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_comment_updated_at": "2027-01-01T08:56:19Z",
-        "latest_item_at": "2027-01-01T08:56:19Z",
-        "observed_at": "2027-01-01T08:56:19Z"
+        "latest_comment_updated_at": "2027-01-01T09:52:39Z",
+        "latest_item_at": "2027-01-01T09:52:39Z",
+        "observed_at": "2027-01-01T09:53:49Z"
       },
-      "comment_cursor": 8277432251,
+      "comment_cursor": 8278352225,
       "review_cursor": null,
       "delivery_ids": [
         "9371cdf8-05bd-11f2-91a5-4bfd3019d711",
@@ -12583,44 +12578,84 @@
         "f16d8464-05be-11f2-965a-a09ded43087f",
         "ce46dc96-05bf-11f2-89a2-e372261b4253",
         "3e6430ce-05bf-11f2-951d-a60751687357",
-        "363480fa-05c1-11f2-8db1-bd9a2fb176dd"
+        "363480fa-05c1-11f2-8db1-bd9a2fb176dd",
+        "685c4eb2-05c8-11f2-8267-59e8acbefdfd"
       ],
       "own_publication": false,
       "own_merge": false,
       "own_comment_ids": [
         8277100683,
         8277272692,
-        8277432251
+        8277432251,
+        8278352225
       ],
-      "notes": "Stage330 confirms the public checker accepts a wrong-person singleton withdrawal because label validation is absent. Model and AST checks passed. Generated GLP and Lean remain pending.",
+      "notes": "Reproduced East-only authorization at West and two false acceptances of fabricated removals. #426 open. Auditor comment 8278352225 and publication #425.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "pr424": "d66e7cb356865319b81370c753060a7ac6a42594",
         "pr425": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
         "glp": "5c182138c7cc60198c61dc0a1dc8894430659559",
         "papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
-        "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596"
+        "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596",
+        "glp_commit": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "publication_pr": 425,
+        "publication_head": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0"
       },
-      "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json",
-      "observed_at": "2027-01-01T08:59:30Z",
+      "evidence": "auditor/evidence/332-pr424-act-identity-20270101.json",
+      "observed_at": "2027-01-01T09:53:49Z",
       "comment_ids": [
         8277100683,
         8277174429,
         8277209023,
         8277272692,
-        8277432251
+        8277432251,
+        8278352225
       ],
-      "comments": 5
+      "comments": 6,
+      "comment_versions": [
+        {
+          "id": 8277100683,
+          "updated_at": "2027-01-01T08:35:34Z"
+        },
+        {
+          "id": 8277174429,
+          "updated_at": "2027-01-01T08:40:04Z"
+        },
+        {
+          "id": 8277209023,
+          "updated_at": "2027-01-01T08:42:13Z"
+        },
+        {
+          "id": 8277272692,
+          "updated_at": "2027-01-01T08:46:15Z"
+        },
+        {
+          "id": 8277432251,
+          "updated_at": "2027-01-01T08:56:19Z"
+        },
+        {
+          "id": 8278352225,
+          "updated_at": "2027-01-01T09:52:39Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_comment_updated_at": "2027-01-01T09:52:39Z",
+      "latest_item_at": "2027-01-01T09:52:39Z"
     },
     {
       "number": 425,
-      "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
+      "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2027-01-01T08:57:30Z",
+      "updated_at": "2027-01-01T09:52:24Z",
       "merged_at": null,
       "discussion_version": {
-        "head_sha": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
+        "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
         "comments": 0,
@@ -12632,20 +12667,21 @@
         "review_threads": 0,
         "inline_versions": [],
         "latest_comment_updated_at": null,
-        "latest_item_at": "2027-01-01T08:42:11Z",
-        "observed_at": "2027-01-01T08:43:30Z"
+        "latest_item_at": "2027-01-01T09:52:24Z",
+        "observed_at": "2027-01-01T09:53:49Z"
       },
       "comment_cursor": null,
       "review_cursor": null,
       "delivery_ids": [
         "467b24a8-05be-11f2-8230-989b85953772",
         "3c9012a4-05bf-11f2-9d64-b5eacd6a1493",
-        "2068775e-05c1-11f2-855a-016a8b468f95"
+        "2068775e-05c1-11f2-855a-016a8b468f95",
+        "0bc40612-05c9-11f2-85f1-b4b827a82592"
       ],
       "own_publication": true,
       "own_merge": false,
       "own_comment_ids": [],
-      "notes": "Stage330 publication update. Open pending independent review. Own synchronization logged without reply loop.",
+      "notes": "Own Stage 332 publication or reply verified. No repeat action.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "pr424": "d66e7cb356865319b81370c753060a7ac6a42594",
@@ -12653,10 +12689,23 @@
         "glp": "5c182138c7cc60198c61dc0a1dc8894430659559",
         "papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
         "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596",
-        "publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56"
+        "publication_head": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+        "glp_commit": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "publication_pr": 425
       },
-      "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json",
-      "observed_at": "2027-01-01T08:57:30Z"
+      "evidence": "auditor/evidence/332-pr424-act-identity-20270101.json",
+      "observed_at": "2027-01-01T09:53:49Z",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2027-01-01T09:52:24Z"
     }
   ],
   "source_observed_after_tests": {
@@ -57556,6 +57605,120 @@
       "own_merge": false,
       "outcome": "Own Stage331 auditor response 8277605371 reconciled at exact PR365 head. No reply or no-change comment.",
       "evidence": "auditor/evidence/331-pr365-r5-addendum-8277496771-20270101.json"
+    },
+    {
+      "event_id": "685c4eb2-05c8-11f2-8267-59e8acbefdfd",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "685c4eb2-05c8-11f2-8267-59e8acbefdfd",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "424",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T09:53:49Z",
+      "stage": 332,
+      "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 6,
+        "comment_ids": [
+          8277100683,
+          8277174429,
+          8277209023,
+          8277272692,
+          8277432251,
+          8278352225
+        ],
+        "comment_versions": [
+          {
+            "id": 8277100683,
+            "updated_at": "2027-01-01T08:35:34Z"
+          },
+          {
+            "id": 8277174429,
+            "updated_at": "2027-01-01T08:40:04Z"
+          },
+          {
+            "id": 8277209023,
+            "updated_at": "2027-01-01T08:42:13Z"
+          },
+          {
+            "id": 8277272692,
+            "updated_at": "2027-01-01T08:46:15Z"
+          },
+          {
+            "id": 8277432251,
+            "updated_at": "2027-01-01T08:56:19Z"
+          },
+          {
+            "id": 8278352225,
+            "updated_at": "2027-01-01T09:52:39Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2027-01-01T09:52:39Z",
+        "latest_item_at": "2027-01-01T09:52:39Z",
+        "observed_at": "2027-01-01T09:53:49Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Reproduced East-only authorization at West and two false acceptances of fabricated removals. #426 open. Auditor comment 8278352225 and publication #425.",
+      "evidence": "auditor/evidence/332-pr424-act-identity-20270101.json"
+    },
+    {
+      "event_id": "0bc40612-05c9-11f2-85f1-b4b827a82592",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "synchronize",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "0bc40612-05c9-11f2-85f1-b4b827a82592",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "425",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T09:53:49Z",
+      "stage": 332,
+      "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2027-01-01T09:52:24Z",
+        "observed_at": "2027-01-01T09:53:49Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own Stage 332 publication or reply verified. No repeat action.",
+      "evidence": "auditor/evidence/332-pr424-act-identity-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -60620,16 +60783,17 @@
       "observed_at": "2027-01-01T09:09:30Z"
     },
     "424": {
-      "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+      "head_sha": "77613e2bb1b2143c72e6a17f907d04f6e8d8d63b",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 5,
+      "comments": 6,
       "comment_ids": [
         8277100683,
         8277174429,
         8277209023,
         8277272692,
-        8277432251
+        8277432251,
+        8278352225
       ],
       "comment_versions": [
         {
@@ -60651,6 +60815,10 @@
         {
           "id": 8277432251,
           "updated_at": "2027-01-01T08:56:19Z"
+        },
+        {
+          "id": 8278352225,
+          "updated_at": "2027-01-01T09:52:39Z"
         }
       ],
       "reviews": 0,
@@ -60658,12 +60826,12 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_comment_updated_at": "2027-01-01T08:56:19Z",
-      "latest_item_at": "2027-01-01T08:56:19Z",
-      "observed_at": "2027-01-01T08:56:19Z"
+      "latest_comment_updated_at": "2027-01-01T09:52:39Z",
+      "latest_item_at": "2027-01-01T09:52:39Z",
+      "observed_at": "2027-01-01T09:53:49Z"
     },
     "425": {
-      "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
+      "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
       "comments": 0,
@@ -60675,29 +60843,33 @@
       "review_threads": 0,
       "inline_versions": [],
       "latest_comment_updated_at": null,
-      "latest_item_at": "2027-01-01T08:57:30Z",
-      "observed_at": "2027-01-01T08:57:30Z"
+      "latest_item_at": "2027-01-01T09:52:24Z",
+      "observed_at": "2027-01-01T09:53:49Z"
     }
   },
-  "publication_head": "720850999648577de78c67cda8360c5422a459a2",
-  "latest_publication_pr": 423,
-  "latest_publication_head": "720850999648577de78c67cda8360c5422a459a2",
-  "evidence_latest": "auditor/evidence/331-pr365-r5-addendum-8277496771-20270101.json",
-  "next_work": "Review PR423 at 720850999648577de78c67cda8360c5422a459a2 and PR425 at 9975325584f5010360e4ce9dd22fdf8bc92a0b56. Keep PR365 R5 open until a readable public IVMAT artifact and reproducible new-rule formal evidence are available.",
+  "publication_head": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+  "latest_publication_pr": 425,
+  "latest_publication_head": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+  "evidence_latest": "auditor/evidence/332-pr424-act-identity-20270101.json",
+  "next_work": "Review #425 and #423. #426 requires act-specific keys, separate cancellation policy, generated agent and revised protocol controls, formal evidence and paper updates. Retain #365 R5.",
   "last_run_release": {
-    "event_id": "afb208ca-05c2-11f2-9cf4-acc0436560db",
-    "released_at": "2027-01-01T09:13:00Z",
-    "outcome": "Own Stage331 response comment reconciled at exact PR365 discussion version. No reply loop. Lease released."
+    "event_id": "685c4eb2-05c8-11f2-8267-59e8acbefdfd",
+    "delivery_ids": [
+      "685c4eb2-05c8-11f2-8267-59e8acbefdfd",
+      "0bc40612-05c9-11f2-85f1-b4b827a82592"
+    ],
+    "released_at": "2027-01-01T09:53:49Z",
+    "outcome": "Stage 332 published for review. Own events suppressed."
   },
-  "latest_stage": 331,
+  "latest_stage": 332,
   "pending_publication_pr": 425,
-  "pending_publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
+  "pending_publication_head": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
     "pr": 425,
-    "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
-    "reason": "No eligible independent review recorded",
-    "required_next_action": "Review current PR425 head before expected-head merge"
+    "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+    "reason": "No review on current head",
+    "required_next_action": "Review before expected-head merge"
   },
   "status_table_regenerated": true,
   "publication_updates": [
@@ -60875,21 +61047,28 @@
       "status": "open_pending_review",
       "updated_at": "2027-01-01T09:07:00Z",
       "evidence": "auditor/evidence/331-pr365-r5-addendum-8277496771-20270101.json"
+    },
+    {
+      "pr": 425,
+      "head_sha": "52e62e8146a2665fd3c166fb8a3a99b4c1a5e8c0",
+      "status": "open_pending_review",
+      "updated_at": "2027-01-01T09:53:49Z",
+      "evidence": "auditor/evidence/332-pr424-act-identity-20270101.json"
     }
   ],
   "status": {
-    "at": "2027-01-01T09:07:00Z",
+    "at": "2027-01-01T09:53:49Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
-    "changed": true,
+    "changed": false,
     "compared": [
       "main",
-      365,
-      423
+      425
     ]
   },
   "own_comment_ids": [
-    8277605371
+    8277605371,
+    8278352225
   ]
 }
