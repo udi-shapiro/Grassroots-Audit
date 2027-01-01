@@ -1,10 +1,10 @@
-# Childhood for the authors of Child Rights by Design
+# Childhood · A grassroots social contract for children’s digital life
 
 Proposal for the exposition · 1 January 2027 · [Childhood, d47d713](https://github.com/EShapiro2/Children/tree/d47d71336f696927074265eedd7eb3ddc556b7cc)
 
 ## Why change the paper?
 
-Sonia Livingstone, Kruakae Pothong and their colleagues ask how those who design digital products and services used by children can give effect to children’s rights. Childhood invites them to consider a prior question.
+[Child Rights by Design](https://cms.childrightsbydesign.5rightsfoundation.com/wp-content/uploads/2023/04/CRbD_singles-web.pdf) asks how those who design digital products and services used by children can give effect to children’s rights. Childhood raises a prior question.
 
 **Who should constitute, operate and govern the digital society in which children grow up?**
 
@@ -12,7 +12,9 @@ The [present introduction](https://github.com/EShapiro2/Children/blob/d47d71336f
 
 Who makes the rules? Who undertakes to keep them, and towards whom? Who gives effect to them? Start with Proudhon. Show how a grassroots contract can be realised digitally. Then face the difficulty peculiar to Childhood. A guardian may have a child undertake a contract. Which decisions under it belong to the child? How does this change as the child grows? What recourse has a child against a guardian?
 
-These are questions the authors of [Child Rights by Design](https://cms.childrightsbydesign.5rightsfoundation.com/wp-content/uploads/2023/04/CRbD_singles-web.pdf) can help us answer. Give them the clauses themselves to criticise and revise with children. Keep the mathematics in the companion papers.
+Write for a general reader. Take the authors of *Child Rights by Design* as a test of the exposition. A reader who knows children’s rights and has never heard of a grassroots contract should be able to say, of a particular clause, who may decide, what the app can enforce and what a child can do if an adult breaks a promise. Keep the mathematics in the companion papers.
+
+The present §2 teaches the reader how to read the clauses before showing why anyone would agree to them. Start instead with a friendship. The same difficulty recurs in the middle of the paper. Five successive sections of contracts can read like a catalogue. Open each with a decision that matters to a child. Let the reader consider it before learning what Childhood provides.
 
 ## Agreed structure
 
@@ -29,7 +31,7 @@ These are questions the authors of [Child Rights by Design](https://cms.childrig
 | 9. Safety | Present §8 and *A report* from §10. |
 | 10. Childhood as a Whole | Present §9. Explain why combining the contracts requires further clauses. |
 | 11. Childhood and Child Rights by Design | Keep §11 in the order of the eleven principles. |
-| 12. Conclusions and Future Work | Revise §12. End with an invitation to collaborate. |
+| 12. Conclusions and Future Work | Return to who makes the rules, including the rules of Childhood itself. |
 | Appendices A and B | Supporting contracts and the complete set of screens. |
 
 This leaves twelve sections. The three cases move to where the reader first needs them.
@@ -52,7 +54,11 @@ The first paragraph draws on [Proudhon’s Sixth Study](https://www.marxists.org
 
 > Any finite group of two or more people can start. Groups with no members in common can act independently under the same contract. However far each has proceeded, a person in one group and a person in the other can still come to interact by mutual consent.
 
-Explain how the participants’ phones constitute the platform. Introduce the eleven principles, the proposed Childhood contract and the limits of our assessment. Say here that we have yet to consult children.
+Explain how the participants’ phones constitute the platform. Then bring the opening question home to the child.
+
+> Suppose that the people who use a social network can agree among themselves on its rules. If some of them are children, who agrees on their behalf? What may the children decide for themselves? What say have they in changing the rules?
+
+Introduce *Child Rights by Design* and the limits of our assessment. Say here that we have yet to consult children.
 
 ### 2. Grassroots Contracts
 
@@ -78,33 +84,49 @@ Summarise [the two CSSN propositions](https://github.com/EShapiro2/SGLP/blob/78f
 
 ### 4. From Child Safety to Child Rights
 
-> Wendy grows up. Must Alice consent separately to each new friendship? Wendy goes to school. Who may read what she writes to her class? What say has she in the rules of her school? If Alice harms her, whom can she tell without asking Alice?
+> Alice’s consent can protect Wendy from an adult who wishes to befriend her. What protects Wendy if the adult she fears is Alice?
 
-Use these questions to introduce the five parts of Childhood. Organise the contracts by the children’s needs. Reserve the systematic assessment against the eleven principles for §11.
+Use this question to explain why *Children* alone is insufficient. The child needs someone to turn to, the freedom to make more decisions as she grows, and a say in the rules under which she lives. Introduce the five parts of Childhood here. Reserve the assessment against the eleven principles for §11.
 
 ### 5–9. Family, Social Life, Learning, Voice and Safety
 
-Keep the short statement of need above each contract. Where the need alone does not explain the new rule, add one question. Keep the clauses and omit any prose that merely repeats them.
+The following openings can replace introductory prose. Keep each short statement of need where it adds something. In §§7–9 use the opening as the start of the [existing case](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/sections/cases.tex) and tell the case only once.
 
-**5. Family.** Begin with who may create a child’s identity. *Children* 1 requires a legal parent. *Carers* 1 allows a carer to do so. The distinction concerns who may act. A child in care may still have a legal parent.
+**5. Family**
 
-> Wendy and Will know each other but are not friends. Each has been granted the freedom of friendships. They may now decide together to become friends.
+> Wendy and Will know each other and wish to be friends. Must their guardians agree to this friendship? Who decides when Wendy and Will are old enough to choose for themselves?
 
-Use [*Growing Up* 1, 3, 5 and 6](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/sections/text-family.tex). All guardians of each child must agree to the grant. A guardian may withdraw it. The child may ask again. Answering the request and giving reasons for a refusal are undertakings. This is a concrete interpretation of evolving capacities that the reader can question.
+Use [*Growing Up* 1, 3, 5 and 6](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/sections/text-family.tex). Without the freedom of friendships, each needs a guardian’s consent under *Children* 2. Granting that freedom to either child requires the agreement of all that child’s guardians. Once both children have it, they can decide together whether to become friends. A single guardian may withdraw the freedom from their child. The child may ask again. The guardians undertake to answer and give reasons for refusal or withdrawal. Is the difference between granting and withdrawing a freedom justified?
 
-**6. Social Life.** Introduce *Roll Call* by asking how the author of a post knows who may receive it. Distinguish taking a post back from retrieving a copy someone made of it.
+Keep *Carers* concise. Under *Children* 1 only a legal parent may create the child’s identity. *Carers* 1 allows a carer to do so. A child in care may still have a legal parent.
 
-**7. Learning.** Move the [class case](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/sections/cases.tex) here. Say that the teacher knows each child and the consenting guardian and has learnt who the guardian is. The teacher admits each child with the consent of the child and that guardian. Keep the decisive ordering.
+**6. Social Life**
 
-> Will has joined the class. Wendy has yet to be shown the change to the roll. She posts to the class. Will does not receive her post.
+> Wendy and Will are friends. They make a comic together and both want to share it with their group. Wendy wants her name on it. Will does not. Who decides whose names appear?
 
-**8. Voice.** Use the science museum outing. The school’s bylaws reserve the choice to the council. More than half of the council supports Wendy’s proposal. The school has undertaken to adopt it. Ask what happens if the school never answers. [*Council* 3–7](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/sections/text-voice.tex) distinguishes the act of answering from the undertaking to answer within thirty days. The same distinction matters when children propose changes to Childhood itself.
+In [*Making Together* 1–3](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/sections/text-social.tex), let Wendy start the work and add Will with his consent. Each maker can ask to be named or withdraw the request. If both agree to include their parts and only Wendy asks for credit, the maker who posts the comic undertakes to name Wendy alone. This separates permission to share from the wish to be identified. Use *Roll Call* to explain who may receive the post and the limits of taking it back.
 
-**9. Safety.** Put the report immediately after *Reports* and *Safeguarding*.
+**7. Learning**
 
-> Alice is Wendy’s only guardian. Wendy’s school has named Carol to Wendy as a safeguarder. Wendy and Carol have agreed to come to know each other. Alice harms Wendy. Wendy can report to Carol without Alice’s consent.
+> Will has joined Wendy’s class. Wendy has yet to be shown the change to the class roll. She posts to the class. Should Will receive her post?
 
-Keep the rest of the case, including withdrawal from school. Before the referral, say that Carol knows Dave, another safeguarder of the school. Distinguish the app’s delivery of the report from Carol’s undertaking to act. Return in §11 to the fact that Alice, while still a guardian, can see Wendy’s location.
+Will is a pupil like the others. Wendy chose to write to the pupils on the roll she saw. *Roll Call* 2 gives effect to Wendy’s choice. Will does not receive this post. Showing Wendy the new roll later does not add him to its audience.
+
+Keep the order of events in *A post to a class*. Before admission the teacher knows each child and the consenting guardian and has learnt who the guardian is. The teacher admits each child with the consent of the child and that guardian. Return to delivery in §10.
+
+**8. Voice**
+
+> Wendy proposes that the school’s next outing be to the science museum. More than half the children on the council support her proposal. Have they decided where to go?
+
+The answer depends on the school’s bylaws. In *A proposal* they assign the choice to the council. The school has undertaken to adopt the proposal. [*Council* 3–7](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/sections/text-voice.tex) also requires an answer within thirty days. The children can see whether an answer came. What recourse have they if it never comes? The contract leaves that question open.
+
+**9. Safety**
+
+> Alice is Wendy’s only guardian. Alice harms Wendy. Can Wendy tell someone without Alice’s consent? Can Alice still see where Wendy is?
+
+Put *A report* beside *Reports* and *Safeguarding*. Wendy’s school has named Carol to Wendy as a safeguarder. Wendy and Carol have agreed to come to know each other. Wendy may report to Carol on her own. Carol undertakes to act and to keep the report from Alice. Before the referral, say that Carol knows Dave, another safeguarder of the school. Keep the withdrawal from school.
+
+Answer the second question here. [*Whereabouts* 2](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/contracts/Whereabouts/contract.txt) still lets Alice see Wendy’s location while the app is open and reachable, and the last place and time otherwise. Reporting harm does not end guardianship. Return to this unresolved conflict between protection and privacy in §11.
 
 ### 10. Childhood as a Whole
 
@@ -118,18 +140,22 @@ Show how [*Childhood* 2](https://github.com/EShapiro2/Children/blob/d47d71336f69
 
 Retain the [present assessment](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/sections/child-rights.tex). For each principle state what it requires, what Childhood provides and what remains unresolved. Give the last part equal prominence. For the third principle I suggest the following wording.
 
-> **Consultation.** Children should have a say in decisions that affect them and be able to see what difference their views made. By *Council* they can propose changes to their school’s rules or contract. The school undertakes to answer, give reasons and report what it did.
+> **Consultation.** Children should have a say in decisions that affect them and be able to see what difference their views made. By *Council* they can propose changes to their school’s rules or contract. The school undertakes to answer within thirty days and to say what it did about each proposal it adopted.
 >
-> **What remains.** We have not yet consulted children on Childhood. We propose that the first matter put to a children’s council be Childhood itself.
+> **What remains.** We have not yet consulted children on Childhood. What would the children change if the first matter put to their council were Childhood itself?
 
 ### 12. Conclusions and Future Work
 
 Retain the proposed trials with families, schools and communities and the longer-term goal of a child-safe smartphone. Keep the outstanding implementation work distinct from what has been tried. Update the AI disclosure if text from this proposal is used.
 
-> We invite the authors of *Child Rights by Design* to join us in reviewing Childhood with children. Which clauses would the children keep, change or remove? What have we left out? We would then return to the children with the revised contract and explain which changes we made and why.
+> We began by asking who makes the rules of a digital society. Childhood would allow families, schools and communities to agree on their own rules. How much say would the children have?
+>
+> Consider one rule. All of Wendy’s guardians must agree to grant her the freedom of friendships. Any one of them may withdraw that freedom. We have given Wendy a way to ask for the freedom again. Have we given her enough say in the decision?
+>
+> We have yet to ask children. A first trial of Childhood should include asking them which rules they would keep, change or remove, revising the contract in the light of their answers, and showing them what changed and why.
 
 ### Appendices and screens
 
-Keep *Contracts for Everyone* in Appendix A. Place selected screens beside the acts they illustrate, particularly a friendship request, a class post and a report of harm. Keep the complete collection in Appendix B. Check the replacement screens against the current contract and app before circulation, as recorded in the [outstanding work](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/docs/not-yet-true.md).
+Keep *Contracts for Everyone* in Appendix A. Place selected screens beside the acts they illustrate, particularly a friendship request, a class post and a report of harm. Keep the complete collection in Appendix B. In particular, the welcome screen should distinguish a grant of freedom from consent to each act, as explained in [the review of the screens](https://github.com/udi-shapiro/Grassroots-Audit/pull/432). Check the replacement screens against the current contract and app before circulation, as recorded in the [outstanding work](https://github.com/EShapiro2/Children/blob/d47d71336f696927074265eedd7eb3ddc556b7cc/docs/not-yet-true.md).
 
 The proposed revision changes the exposition and organisation of the paper. It leaves the contracts and their implementation unchanged.
