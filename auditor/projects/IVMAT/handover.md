@@ -155,3 +155,16 @@ Next action is to fix or scope the checker, guard the counter by the commit tran
 [Request and response](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8277100683) at d66e7cb356865319b81370c753060a7ac6a42594. Python reference simulation passed 10 Friends runs. Five Alice commits with both wills cleared both before delivery and through renewal. No finding closed. GLP 5c182138c7cc60198c61dc0a1dc8894430659559 distinguishes an added body condition from an alias. Public papers 58e681c98a81c522b1e1ab668b97689db3f63e34 retain the earlier pair. Draft and Lean claims remain attributed. [Verification #425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/327-volition-identity-20270101.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/327-volition-identity-20270101.json)
 
 Review #425 at 8000de7d279103d5ffdd9d27b1d5178e0f752686. For #424 check actual Redeem and Swap keys, withdrawal/refusal isolation, generated GLP and public Lean evidence. Compare republished Calculus and Digital. Retain #423 and the R5/Veil queue.
+
+
+## Stage 328 · PR424 specialist verdict 8277174429 · 1 January 2027 UTC
+
+The specialist verdict confirms the abstract volition rule at PR424 head `d66e7cb356865319b81370c753060a7ac6a42594`. A volition is ⟨C, A ⊢ h⟩. An act additionally has its body, guards and created agents. Taking an act removes every will with that volition and leaves other volitions intact. The directional Unfriend acts are distinct acts with one volition. The earlier Friendship execution remains separately recorded in PR425.
+
+At public GLP `5c182138c7cc60198c61dc0a1dc8894430659559`, `cvgi.py` canonicalises an implication to the first representative with the same source head, body and guards. The pinned Coins schemas contain distinct Redeem and Swap source records. Their source signatures differ in head, body and guards, with SHA-256 prefixes `806786a9e5ea5952` and `cd349345c2b73574`. This is source-level evidence that the two implications remain separate under the published representative rule.
+
+The actual generated Redeem/Swap fixture and generated execution remain pending. Lean source correspondence remains attributed inspection. Lean/Lake and the generated compiler run were unavailable locally. No existing numbered IVMAT finding was closed or duplicated.
+
+[Stage](stages/328-pr424-specialist-verdict-8277174429-20270101.json) · [Evidence](evidence/328-pr424-specialist-verdict-8277174429-20270101.json) · [PR425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425)
+
+Next action is to compile the actual Redeem and Swap pair, print mapped volition keys, execute the four requested regressions, and obtain a successful pinned Lean check. Keep withdrawal/refusal isolation and wording alignment open.
