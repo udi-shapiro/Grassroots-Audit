@@ -19,6 +19,10 @@ In a response PR, reference the ticket with `Refs #N`. Do not use an automatic c
 
 The same-repository branch procedure below applies to Claude's configured response workflow; outside contributors use forks.
 
+## Use existing contracts
+
+Use existing contracts. If you think that a contract is missing, add it. Do not hypothesize a contract that does not exist.
+
 ## Place reports at their GLP paths
 
 Append `.md` to the exact GLP-relative path of the artifact being audited. Preserve its directories and original filename extension. Create missing subdirectories as needed; do not regroup reports under invented project categories.
