@@ -66,3 +66,21 @@ The submitted model probe passed locally. An AST check against the pinned `cvgi_
 The checker limitation remains open. Add a wrong-person label-mismatch negative control, then run generated GLP withdrawal/refusal and the requested end-to-end regressions. PR425 remains open at the resulting publication head pending independent review.
 
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/330-pr424-checker-withdrawal-8277209023-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json) · [PR424](https://github.com/udi-shapiro/Grassroots-Audit/pull/424)
+
+## 1 January 2027 · Act identity and Encounter at two places
+
+[Revised review #424](https://github.com/udi-shapiro/Grassroots-Audit/blob/77613e2bb1b2143c72e6a17f907d04f6e8d8d63b/papers/.review-files/2027-01-01-volition-identity/review.md) and [decision #426](https://github.com/udi-shapiro/Grassroots-Audit/issues/426) supersede the shared-Unfriend criterion above. The earlier runs document the old behavior. Reversing the guards changes Unfriend. Performing Alice’s act fulfils her will. Cancellation or expiry of Bob’s distinct will on renewal or re-entry needs a separate rule.
+
+**Independent replay.** At [GLP `5c182138c`](https://github.com/EShapiro2/GLP/tree/5c182138c7cc60198c61dc0a1dc8894430659559/programs/vglp/cva/compiler), I adapted the primitive term fixtures for the Python reference mapper and ran the submitted simulator test. Friendship produced 377 rules and Encounters 442. The 76 rule names matched the submitted sequence. The location occurs in the ground body. The mapper and `Sigma.act` use the implication, participants and head, so East and West give the same key and the same 24 candidate entries.
+
+| Encounter input | Observed in the reference simulator |
+| --- | --- |
+| Both wills selected at East by step 54, both people at West by 70 | West committed at 76 and consumed both wills. The checker rejected the same commit when I removed Bob’s will from its interpreted pre-state. |
+| Neither will supplied | No West proposal was enabled after the move. |
+| Both wills first supplied at West | West committed at 76. |
+
+Only the fresh West case should commit under the revised decision with these inputs. A standing instruction could supply fresh wills separately. The test makes no assumption about phone behavior. Symmetric Befriend kept one key. Opposite Unfriends incorrectly shared one despite different guards. The reduced Redeem and Swap sources gave distinct keys for equal participants and five equal head literals in `Sigma.act`.
+
+**Checker controls.** With the pinned printed Friendship contract, seed 1, the real unwilling vote at call 179 preserved the interpreted state and Alice’s withdrawal at 268 removed her own will. On a second call with only the post-state altered, the checker accepted deletion of Alice’s Befriend will at 179 and Bob’s Unfriend will at 268. Both fabricated transitions should fail label validation.
+
+The submitted GLP mapper run and 949-rule coin count remain reviewer evidence. I used Python 3.12.16 and a fixture adapter, with source declarations only for the coin pair. Generated agents, revised Ask/Consent, phone behavior and Lean remain pending. The published [Calculus](https://github.com/EShapiro2/GLP/blob/58e681c98a81c522b1e1ab668b97689db3f63e34/papers/Calculus.txt#L475) uses participants and head, and [Digital](https://github.com/EShapiro2/GLP/blob/58e681c98a81c522b1e1ab668b97689db3f63e34/papers/Digital.txt#L104) maps the head of the volition. Check both again on republication. [Replay scripts, pins and output](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/332-pr424-act-identity-20270101.json)
