@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T18:55:00Z",
-  "active_run": {
-    "event_id": "5d4bf3a0-0614-11f2-9a84-e769c53c5019",
-    "delivery_ids": [
-      "5d4bf3a0-0614-11f2-9a84-e769c53c5019"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 404,
-    "comment_ids": [
-      8288377721
-    ],
-    "actor_login": "EShapiro2",
-    "author_login": "eshapiro2",
-    "head_sha": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
-    "started_at": "2027-01-01T18:55:00Z",
-    "purpose": "Review public-source boundary for TGLP request"
-  },
+  "updated_at": "2027-01-01T19:00:30Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12332,7 +12316,82 @@
     null,
     null,
     null,
-    null,
+    {
+      "number": 404,
+      "head_sha": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 2,
+      "comment_ids": [
+        8288377721,
+        8288409111
+      ],
+      "comment_versions": [
+        {
+          "id": 8288377721,
+          "updated_at": "2027-01-01T18:51:32Z"
+        },
+        {
+          "id": 8288409111,
+          "updated_at": "2027-01-01T18:53:12Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_item_at": "2027-01-01T18:53:12Z",
+      "latest_comment_updated_at": "2027-01-01T18:53:12Z",
+      "observed_at": "2027-01-01T19:00:30Z",
+      "updated_at": "2027-01-01T19:00:30Z",
+      "comment_cursor": 8288409111,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8288377721,
+          8288409111
+        ],
+        "comment_versions": [
+          {
+            "id": 8288377721,
+            "updated_at": "2027-01-01T18:51:32Z"
+          },
+          {
+            "id": 8288409111,
+            "updated_at": "2027-01-01T18:53:12Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T18:53:12Z",
+        "latest_comment_updated_at": "2027-01-01T18:53:12Z",
+        "observed_at": "2027-01-01T19:00:30Z"
+      },
+      "own_comment_ids": [
+        8288409111
+      ],
+      "delivery_ids": [
+        "5d4bf3a0-0614-11f2-9a84-e769c53c5019"
+      ],
+      "notes": "TGLP request preserved under the authorized public-source boundary. Private Moded-Types, Lean-Grassroots and project-thread GLP sources were not accessed. No current public papers/TGLP.pdf exists at the observed GLP papers ref. No new finding or project answer established.",
+      "source_pins": {
+        "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "pr_head": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
+        "glp_main": "10685bb147de1fc064065df96b833e8a672b6540",
+        "glp_papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "tglp_report_blob": "6990db1133486663b8080deb5f0c19d8ad295235"
+      },
+      "evidence": "auditor/evidence/336-pr404-tglp-public-boundary-8288377721-20270101.json",
+      "own_publication": false
+    },
     null,
     null,
     null,
@@ -58414,6 +58473,59 @@
       "own_merge": false,
       "outcome": "Own Stage335 auditor response 8288126306 reconciled at exact PR430 head. No reply or no-change comment.",
       "evidence": "auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json"
+    },
+    {
+      "event_id": "5d4bf3a0-0614-11f2-9a84-e769c53c5019",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "eshapiro2",
+        "comment_id": 8288377721,
+        "delivery_id": "5d4bf3a0-0614-11f2-9a84-e769c53c5019",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "404",
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T19:00:30Z",
+      "stage": 336,
+      "head_sha": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
+      "comment_id": 8288377721,
+      "discussion_version": {
+        "head_sha": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8288377721,
+          8288409111
+        ],
+        "comment_versions": [
+          {
+            "id": 8288377721,
+            "updated_at": "2027-01-01T18:51:32Z"
+          },
+          {
+            "id": 8288409111,
+            "updated_at": "2027-01-01T18:53:12Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T18:53:12Z",
+        "latest_comment_updated_at": "2027-01-01T18:53:12Z",
+        "observed_at": "2027-01-01T19:00:30Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Preserved the TGLP request under the public-source boundary. Private paper, Lean and code sources were not accessed. No current public TGLP PDF exists at GLP papers ref. No new finding or project answer.",
+      "evidence": "auditor/evidence/336-pr404-tglp-public-boundary-8288377721-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -61111,17 +61223,29 @@
       "head_sha": "e0e66ccfcd80bfafac25465e688f19c3a5616a7b",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 0,
-      "comment_ids": [],
-      "comment_versions": [],
+      "comments": 2,
+      "comment_ids": [
+        8288377721,
+        8288409111
+      ],
+      "comment_versions": [
+        {
+          "id": 8288377721,
+          "updated_at": "2027-01-01T18:51:32Z"
+        },
+        {
+          "id": 8288409111,
+          "updated_at": "2027-01-01T18:53:12Z"
+        }
+      ],
       "reviews": 0,
       "review_ids": [],
       "review_versions": [],
-      "inline_versions": [],
       "review_threads": 0,
-      "latest_item_at": "2026-12-31T10:50:00Z",
-      "latest_comment_updated_at": null,
-      "observed_at": "2026-12-31T10:50:00Z"
+      "inline_versions": [],
+      "latest_item_at": "2027-01-01T18:53:12Z",
+      "latest_comment_updated_at": "2027-01-01T18:53:12Z",
+      "observed_at": "2027-01-01T19:00:30Z"
     },
     "405": {
       "head_sha": "d5261a00c185b2aa368d2d245e07d5de05f675d1",
@@ -61619,17 +61743,17 @@
   "publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "latest_publication_pr": 430,
   "latest_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-  "evidence_latest": "auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json",
-  "next_work": "Review updated PR430. Require ordering of DAO admissions against outstanding ballots through application and test Reject. Check compiler dependencies and generated execution, then formalize the restricted hypothesis. Keep #365 R5, #426, #428 and #427 separate. Review #423 and #425.",
+  "evidence_latest": "auditor/evidence/336-pr404-tglp-public-boundary-8288377721-20270101.json",
+  "next_work": "Obtain a readable public TGLP artifact and public matching implementation evidence. Keep the existing TGLP report and GLP-Spec Finding 1 open. Continue prior review queues and do not access private sources.",
   "last_run_release": {
-    "event_id": "8be56bc6-0612-11f2-9340-192f0ddb97f1",
+    "event_id": "5d4bf3a0-0614-11f2-9a84-e769c53c5019",
     "delivery_ids": [
-      "8be56bc6-0612-11f2-9340-192f0ddb97f1"
+      "5d4bf3a0-0614-11f2-9a84-e769c53c5019"
     ],
-    "released_at": "2027-01-01T18:42:30Z",
-    "outcome": "Own Stage335 PR430 response event reconciled at exact head. No reply loop or duplicate publication."
+    "released_at": "2027-01-01T19:00:30Z",
+    "outcome": "Stage336 recorded the public-source boundary for PR404. Auditor response 8288409111 posted. No new finding, project answer, publication or merge. Lease released."
   },
-  "latest_stage": 335,
+  "latest_stage": 336,
   "pending_publication_pr": 430,
   "pending_publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
   "pending_publication_status": "open_pending_review",
@@ -61839,14 +61963,14 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T18:40:00Z",
+    "at": "2027-01-01T19:00:30Z",
     "reports": 44,
     "findings": 116,
     "unanswered": 10,
-    "changed": true,
+    "changed": false,
     "compared": [
       "main",
-      430
+      404
     ]
   },
   "own_comment_ids": [
@@ -61854,6 +61978,7 @@
     8278352225,
     8278979686,
     8287986969,
-    8288126306
+    8288126306,
+    8288409111
   ]
 }
