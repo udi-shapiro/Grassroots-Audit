@@ -1,0 +1,67 @@
+{
+  "stage": 344,
+  "recorded_at": "2027-01-01T20:06:30Z",
+  "events": [
+    {
+      "delivery_id": "318e5820-061e-11f2-9956-952e0a0c237b",
+      "action": "created",
+      "event_type": "issue_comment",
+      "pr": 427,
+      "comment_id": 8289718394,
+      "actor_login": "EShapiro2",
+      "author_login": "udi-shapiro"
+    },
+    {
+      "delivery_id": "a6438668-061e-11f2-9e20-8883890fe437",
+      "action": "synchronize",
+      "event_type": "pull_request",
+      "pr": 427,
+      "actor_login": "udi-shapiro",
+      "author_login": "udi-shapiro"
+    }
+  ],
+  "pr": {
+    "head_sha": "f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7",
+    "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "state": "open",
+    "title": "[Coordination] Use existing contracts",
+    "changed_files": [
+      "CONTRIBUTING.md"
+    ],
+    "diff_summary": "+4/-0"
+  },
+  "discussion": {
+    "comments": [
+      {
+        "id": 8278979686,
+        "updated_at": "2027-01-01T10:31:12Z"
+      },
+      {
+        "id": 8289718394,
+        "updated_at": "2027-01-01T20:01:54Z"
+      },
+      {
+        "id": 8289792304,
+        "updated_at": "2027-01-01T20:05:41Z"
+      }
+    ],
+    "reviews": 0
+  },
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "contributing_main": "a2703ea9b1fe4301fea54d0d8d969cd7afadbf73",
+    "contributing_branch": "05f52e62458d1c7f28f117180951637615fabb9d",
+    "previous_pr_head": "a0e821f4a9e3801a259e233be5f28ebbe7472e2e",
+    "public_glp_library": "967ac246ddbaf7469aceb1d2b1ca7be44efddcdd"
+  },
+  "inspection": {
+    "result": "The requested rule was applied to the branch. The current diff adds only the heading and three sentences. The title and PR description now state the same rule. Udi's comment 8289792304 accepts the correction.",
+    "findings_changed": [],
+    "reports_changed": [],
+    "status_regenerated": false,
+    "commands_executed": [],
+    "note": "The branch was edited with expected blob SHA checks. No production source changed."
+  },
+  "outcome": "Correction accepted and ready for merge. No numbered finding changed. R5 remains open from the earlier IVMAT scope review.",
+  "next_action": "Merge PR427 at expected head f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7, then record the merge. Keep circulation and adoption of the rule as coordination work."
+}
