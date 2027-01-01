@@ -1,0 +1,30 @@
+{
+  "stage": 335,
+  "event": "e139c794-0611-11f2-94a7-c48d23ade471",
+  "pr": 430,
+  "head_sha": "7d55ae91fa84246556b326221c31866eac3017be",
+  "comment_id": 8288035190,
+  "comment_updated_at": "2027-01-01T18:33:45Z",
+  "source_pins": {
+    "glp_revision": "d3145eb1ef001942dcf29978f4a90f788a336369",
+    "dao_contract_blob": "cd84c419db7282bac0969641747ec069f72cbcf3",
+    "digital_dao_logic_blob": "aee5dc0ba30f9d4e2e98fe7e6d722907c20c76b6",
+    "digital_dao_contract_blob": "6d3f93477b9c5dd4188ef4d0680d66d06f3556dc",
+    "digital_acquaintance_logic_blob": "b49f99adb7279df0a174d32f0f6bb6874d295fe4",
+    "expanded_dao_blob": "75197ffb02cb758f97691b56795a2cc17a09af61",
+    "replay_script": "603468c69fc0e2b176732075921db2cb9e6dab8b",
+    "publication_pr": 430,
+    "publication_head_before_update": "7d55ae91fa84246556b326221c31866eac3017be"
+  },
+  "project_attribution": "IVMAT independent review",
+  "inspection": [
+    "Confirmed the five cited public GLP file blobs at the pinned revision.",
+    "Replayed the DAO Vote-for and Join orders with Python 3.12.16.",
+    "Vote then Join preserves Pass at 3/3 then 3/4. Join then Vote expires Pass at 2/4, despite the final 3/4 state.",
+    "Confirmed this is a failure of exchange (E) for the pair, not a liveness failure.",
+    "A direct Vote/Join conflict rule misses the third-act majority dependency. Candidate restrictions are ordering Join against outstanding DAO ballots or proving commit and application order agree.",
+    "Generated GLP execution, DAO-specific Lean proof/build and full fair-run analysis remain pending."
+  ],
+  "outcome": "Independent confirmation strengthens the Stage334 result. No numbered finding is closed. PR430 remains open pending review and formal/generated verification.",
+  "recorded_at": "2027-01-01T18:39:00Z"
+}
