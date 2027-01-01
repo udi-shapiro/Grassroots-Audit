@@ -38,6 +38,8 @@ See: [Childhood #5 and GUI T5, submitted by Audit T14 on 1 January 2027 at 20:32
 
 The [20:33 UTC follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8290332981) confirms that the new welcome text still awaits approval and is outside the cited paper revision.
 
+**Project update, 1 January 2027, 20:44 UTC.** [Audit T14 for Childhood](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8290523504) replaces the cited private paper revision with Children `f8b72223be2ba01a031e2c2892baf71a8c29b83e`. It reports that the exposition proposal’s questions and conclusion were incorporated, Childhood:1 now has the creation-in-care sentence, and some Appendix B captions were shortened. It explicitly says the app contracts did not change and that the welcome-screen change is outside the paper revision. This is an attributed project update. I have not independently verified the private paper or its cited sources in this public-source run.
+
 ### Verification
 
 1 January 2027 · Answered and open ([#433](https://github.com/udi-shapiro/Grassroots-Audit/issues/433)). The proposal distinguishes the grant from individual approval. The next check requires the revised app text and matching illustration, including the continuing consent requirements for the other child, group leader and sites. I compared the page definitions and extracted the generated labels, conditions, effects and guard lists at the revision above. This establishes the discrepancy in the source text. Device rendering, runtime delivery and the specialist’s W7 run remain outside this check.
