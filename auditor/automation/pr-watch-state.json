@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T18:42:00Z",
-  "active_run": {
-    "event_id": "8be56bc6-0612-11f2-9340-192f0ddb97f1",
-    "delivery_ids": [
-      "8be56bc6-0612-11f2-9340-192f0ddb97f1"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 430,
-    "comment_ids": [
-      8288126306
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
-    "started_at": "2027-01-01T18:42:00Z",
-    "purpose": "reconcile own PR430 follow-up"
-  },
+  "updated_at": "2027-01-01T18:42:30Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12877,7 +12861,7 @@
         },
         {
           "id": 8288126306,
-          "updated_at": "2027-01-01T18:39:20Z"
+          "updated_at": "2027-01-01T18:38:32Z"
         }
       ],
       "reviews": 0,
@@ -12885,10 +12869,10 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T18:39:20Z",
-      "latest_comment_updated_at": "2027-01-01T18:39:20Z",
-      "observed_at": "2027-01-01T18:40:00Z",
-      "updated_at": "2027-01-01T18:40:00Z",
+      "latest_item_at": "2027-01-01T18:38:32Z",
+      "latest_comment_updated_at": "2027-01-01T18:38:32Z",
+      "observed_at": "2027-01-01T18:42:30Z",
+      "updated_at": "2027-01-01T18:38:32Z",
       "comment_cursor": 8288126306,
       "review_cursor": null,
       "discussion_version": {
@@ -12907,7 +12891,7 @@
           },
           {
             "id": 8288126306,
-            "updated_at": "2027-01-01T18:39:20Z"
+            "updated_at": "2027-01-01T18:38:32Z"
           }
         ],
         "reviews": 0,
@@ -12915,16 +12899,17 @@
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2027-01-01T18:39:20Z",
-        "latest_comment_updated_at": "2027-01-01T18:39:20Z",
-        "observed_at": "2027-01-01T18:40:00Z"
+        "latest_item_at": "2027-01-01T18:38:32Z",
+        "latest_comment_updated_at": "2027-01-01T18:38:32Z",
+        "observed_at": "2027-01-01T18:42:30Z"
       },
       "own_comment_ids": [
         8288126306
       ],
       "delivery_ids": [
         "7c321040-0611-11f2-8687-278f129ee696",
-        "64021186-0612-11f2-9539-859fba3db07f"
+        "64021186-0612-11f2-9539-859fba3db07f",
+        "8be56bc6-0612-11f2-9340-192f0ddb97f1"
       ],
       "notes": "Independent IVMAT review confirmed the five public source blobs and the DAO exchange counterexample. PR430 report updated at head 3a1b81a. No numbered finding closed. Generated GLP and Lean remain open.",
       "source_pins": {
@@ -58360,6 +58345,59 @@
       "own_merge": false,
       "outcome": "Own Stage335 publication update for PR430. No additional reply or merge.",
       "evidence": "auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json"
+    },
+    {
+      "event_id": "8be56bc6-0612-11f2-9340-192f0ddb97f1",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8288126306,
+        "delivery_id": "8be56bc6-0612-11f2-9340-192f0ddb97f1",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "430",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T18:42:30Z",
+      "stage": 335,
+      "head_sha": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
+      "comment_id": 8288126306,
+      "discussion_version": {
+        "head_sha": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 2,
+        "comment_ids": [
+          8288035190,
+          8288126306
+        ],
+        "comment_versions": [
+          {
+            "id": 8288035190,
+            "updated_at": "2027-01-01T18:33:45Z"
+          },
+          {
+            "id": 8288126306,
+            "updated_at": "2027-01-01T18:38:32Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T18:38:32Z",
+        "latest_comment_updated_at": "2027-01-01T18:38:32Z",
+        "observed_at": "2027-01-01T18:42:30Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own Stage335 auditor response 8288126306 reconciled at exact PR430 head. No reply or no-change comment.",
+      "evidence": "auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -61549,7 +61587,7 @@
         },
         {
           "id": 8288126306,
-          "updated_at": "2027-01-01T18:39:20Z"
+          "updated_at": "2027-01-01T18:38:32Z"
         }
       ],
       "reviews": 0,
@@ -61557,9 +61595,9 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_item_at": "2027-01-01T18:39:20Z",
-      "latest_comment_updated_at": "2027-01-01T18:39:20Z",
-      "observed_at": "2027-01-01T18:40:00Z"
+      "latest_item_at": "2027-01-01T18:38:32Z",
+      "latest_comment_updated_at": "2027-01-01T18:38:32Z",
+      "observed_at": "2027-01-01T18:42:30Z"
     }
   },
   "publication_head": "3a1b81a1e6c3e3c81a92fcdb1fdfd5b3ff0cb42c",
@@ -61568,13 +61606,12 @@
   "evidence_latest": "auditor/evidence/335-pr430-independent-dao-confirmation-8288035190-20270101.json",
   "next_work": "Review updated PR430. Require ordering of DAO admissions against outstanding ballots through application and test Reject. Check compiler dependencies and generated execution, then formalize the restricted hypothesis. Keep #365 R5, #426, #428 and #427 separate. Review #423 and #425.",
   "last_run_release": {
-    "event_id": "e139c794-0611-11f2-94a7-c48d23ade471",
+    "event_id": "8be56bc6-0612-11f2-9340-192f0ddb97f1",
     "delivery_ids": [
-      "e139c794-0611-11f2-94a7-c48d23ade471",
-      "64021186-0612-11f2-9539-859fba3db07f"
+      "8be56bc6-0612-11f2-9340-192f0ddb97f1"
     ],
-    "released_at": "2027-01-01T18:40:00Z",
-    "outcome": "Stage335 recorded independent confirmation and PR430 update. Own publication synchronization suppressed. Lease released."
+    "released_at": "2027-01-01T18:42:30Z",
+    "outcome": "Own Stage335 PR430 response event reconciled at exact head. No reply loop or duplicate publication."
   },
   "latest_stage": 335,
   "pending_publication_pr": 430,
