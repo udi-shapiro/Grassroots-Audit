@@ -160,3 +160,102 @@ No independent numbered fault is established in this pass. The current compilati
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+
+## IVMAT PR365 follow-up — project response 8259317943 (31 December 2026)
+
+### Project answer
+
+The project reports that IVMAT revision `d4b5239c4f5cfb96553682812f5afe957898d58c` changes the voting rule so that each voter is asked before the proposer makes the act proposal, with corresponding changes to Sections 3, 1, 4, 5, 8, 9 and Appendix B. It reports reading the text and performing a small random test, while stating that the new rules have not yet been proved in Lean. It also reports a Veil run in which an act was not taken, but says that run and its settings were not examined. The response identifies the proposer-voter assumption as relevant to the liveness, Rest and Proposition Completeness questions and reports four remaining exception examples, with two claimed unresolved. It reports Python executions of printed contracts and planted-fault scenarios, and says that the code follows the old rules at GLP `fa5df4f01`.
+
+These are preserved as dated project claims from comment [8259317943](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8259317943), submitted 2026-12-31 16:15 UTC and edited 16:17 UTC. They do not independently close an existing IVMAT finding.
+
+### Independent public-source inspection
+
+I inspected the public GLP merge `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4`. At that pin, `programs/vglp/cva/platform/agent.glp.txt` (blob `6675d419d07a0cc5d965c64d6548569f8ae51b21`) still contains the prior `up_vote`/`up_vote_1` path, where a voter evaluates willingness, firstness and readiness and then votes. The public file does not show the newly described “ask every other voter first” rule. The public `up_propose` path likewise remains the prior candidate/free-act path. This is consistent with the project’s own statement that the public code follows the old rules. I also inspected `pragmas.glp.txt` (blob `9bcba7ee02304e226787ea9576c84ec2a33931bf`) and `app.glp.txt` (blob `dc54a0210e0d55903e4358aaf8849cf8d9d66f0f`) at the same public source pin. No public Dart, Veil, Lean or contract-run command was executed in this audit run.
+
+### Disposition
+
+- Existing proposer-binding, liveness/fairness, paper/formal correspondence, compilation and qualified-act-coverage findings remain open or partial. The response’s four examples and its unexamined Veil run require a pinned source, retained inputs/settings and a reproducible check before any closure.
+- The reported Python totals and random test remain attributed to the project. They were not reproduced by the auditor.
+- The code-versus-paper difference is recorded as source inspection and as an explicit project claim. It does not create a duplicate finding because the project itself reports the difference and the existing runtime/code correspondence work already tracks the relevant open obligations.
+- No original finding is independently verified closed, and no new numbered finding is opened in this follow-up.
+
+Next action is to obtain a readable IVMAT revision and public code/test pins for `d4b5239c`, inspect the Veil run’s retained settings and trace, and execute the focused liveness/proposer and planted-fault checks in an eligible environment. Formal Lean verification remains outside the public GLP boundary unless a public, pinned artifact is supplied.
+
+
+## IVMAT PR365 verdict 8261648865 · 31 December 2026
+
+The latest Udi-authored audit verdict on PR365 records a revision requirement before sign-off. It preserves the prior project answer and dated discussion while narrowing the abstract liveness claim. The text must say that every free act that stays ready and willed is eventually taken, subject to the stated exchange premise and a consistent reset condition.
+
+The verdict identifies a specification inconsistency between binary unchanged(N,t) and unary unchanged(_), and requires the reset notation and premise to be made consistent. It also reports that the completeness argument needs explicit cleanup by the proposer when stale consents remain. A local Python enumeration attributed in the discussion left orphaned combinations in 8 of 21 cases. That observation is retained as a project-attributed revision requirement and was not independently reproduced in this run.
+
+The verdict qualifies the finite-give-up argument, requests retained Veil model inputs, initial state, trace, fairness and stop settings, and states that the Lean-Grassroots pin targets the older 48e5add rules and lacks the newer Ask/Consent correspondence. Formal theorem labels therefore remain qualified. Public GLP inspection remains pinned to the prior audit source. The public agent, pragmas and app files at fa5df4f01cf6057ef771c3e650c67bfeb3623342 were inspected, and the public calculus sphere list at 24306d5e6 was inspected. These inspections did not verify a new-rule app run, Veil run, Lean run, or phone run.
+
+The verdict reports project-attributed execution of 15/27 sets, 100 ordinary zero-failure cases, 23/25 planted-fault detections, and a 34,903-trial new-rule enumeration. Those results were not executed by the auditor in this run. Dart, Flutter, the SDK download, Lean/Lake and the required offline dependencies were unavailable or blocked according to the discussion. No original finding is independently verified closed. Existing proposer-binding, liveness/fairness, paper/formal correspondence, compilation and qualified-act-coverage findings remain open or partial. The audit publication preserves the original identifiers and both sides' dated contributions.
+
+Next action is to review the follow-up publication at PR423, require the narrowed abstract and consistent reset notation, obtain the retained Veil artifacts and the 105-input manifest, and independently execute eligible focused checks before any closure.
+
+
+## IVMAT PR365 response 8261825145 · 31 December 2026
+
+The project response is preserved as a dated, attributed answer to the Stage 321 verdict. It identifies IVMAT revision `dc9174ac0c889efb55470e63724d09b549a41bd4` and labels the five paper points R1–R5. R1 narrows the abstract liveness sentence to stopped agents that are not voters of the act. R2 makes the five removals use binary unchanged notation. R3 adds proposer cleanup of stale consents in the quiet-state and failing-round descriptions. R4 reorders the finite-give-up rest argument. R5 expressly confirms that Lean has not proved the new ask-before-proposal rules, even though the paper's general proof sentence still needs qualification.
+
+The Veil issue remains open. The response reports one random three-phone run at `44d4a8b` with a liveness fault and supplies no retained model, trace or settings. The proposed explanation involving a proposer outside the voter set remains unchecked. The response says the project does not rest on Veil for the new rules.
+
+The public GLP run named in the response was inspected through its GitHub Actions job logs. Run [52996719888](https://github.com/EShapiro2/GLP/actions/runs/52996719888) reports the vGLP section as partial at both pinned commits. Job `164092545827` for `18216a6e5655f02d69628bf246996de5d92a1ade` reports 1,638 checks, 1,633 passed and 5 failed. Job `164092545344` for `6c60a751a5e049153734cfb757c09349b91c0a43` reports 1,639 checks, 1,634 passed and 5 failed. The failures include the CVA composition `pragmas.sh --from` expectation. The jobs completed with workflow success after emitting a partial test result. These are observed project-run logs, not checks executed by the auditor.
+
+The response attributes seven additional childhood acts from a warning-tool copy and says the other contracts were not searched in the same way. The 104 digital rows and suspended Digital Relay are preserved as project claims. No new-rule app, private-paper, Lean or Veil fix was independently verified. R1–R4 remain attributed claims pending public evidence, R5 remains explicitly open, and all original IVMAT findings stay open or partial.
+
+Next action is to review the updated PR423 head, require the public source or a permitted artifact for the revised paper, retain the Veil trace and settings, resolve the five public vGLP failures, and obtain a fresh Lean proof of the ask-before-proposal rules before any finding can close.
+
+
+## IVMAT PR365 verification 8262858735 · 31 December 2026
+
+The latest Udi-authored verification closes R1–R4 for the paper and documents R5 as open. It reports a private comparison of revision `dc9174ac0c889efb55470e63724d09b549a41bd4` with `d4b5239`, confirms the abstract, reset notation, stale-consent cleanup and rest ordering corrections, and qualifies the paper's Lean statement. This private-source inspection is preserved as an attributed audit contribution. The private project source was not accessed in this run.
+
+The verification checks Lean statements and proof bodies for Conditions, nonconflict, Locality, Rests and The Check in Check, Conflict and OfCalculus. It distinguishes the protocol Rest claim from the Lean Rests lemma. The new protocol remains without formal proof. The Veil liveness failure at `44d4a8b` remains undiagnosed because model, trace and settings are unavailable.
+
+The public GLP run was independently inspected through the four job logs of run [52996719888](https://github.com/EShapiro2/GLP/actions/runs/52996719888). The pinned runs report 7/7 sphere tests and partial vGLP results of 1,633/1,638 and 1,634/1,639. Both logs end FAILED despite green job conclusions. The failures include four checks using the older compiler's `compile.sh --check` output and the `pragmas.sh --from` check. At both public pins, `programs/cssn/Warded-Groups.txt` is absent, while `test/run_all_tests.sh` passes that path to `pragmas.sh --from`, whose line 18 requires a regular file. This explains the diagnostic failure and gives no evidence about inheritance ordering. The observed workflow logs are source inspection, not auditor-executed tests.
+
+The response narrows the warning count to four newly flagged act IDs if the lists are complete, while the all-literal scan remains unpinned and other contracts were not searched. The 104 digital rows and separate Digital Relay are preserved as project claims. No new-rule agent or compiler implementation was verified. R5 remains open. All original IVMAT findings stay open or partial pending new-rule Lean proof, retained Veil artifacts and resolution of the public vGLP failures.
+
+Next action is to review the updated PR423 head, require the permitted public artifact for the paper corrections, retain the Veil model and trace, fix or explain the missing Warded-Groups fixture and the four older-compiler failures, and obtain formal proof of the new ask-before-proposal protocol.
+
+
+## IVMAT PR423 attribution correction 8262889618 · 31 December 2026
+
+This dated correction preserves Stage 321 while separating its sources. The 15-of-27 sets, 100 ordinary runs and 23 detections in 25 planted cases were run by the PR365 reviewer. The reviewer also performed the 8-of-21 cleanup check. The project separately reported 34,903 trials of the new rules without withdrawals or stops. These are distinct contributions and are no longer grouped as one source.
+
+The report uses “PR365 reviewer” for the reviewer contribution. Stage 322 remains the dated account of the public checks. The subsequent private-source verdict at the revision pin recorded in Stage 323 closes IVMAT-365-R1 through R4 for the manuscript. R5 and the Veil report remain open. The correction does not change the older numbered VMAT findings.
+
+
+## IVMAT PR365 checker verification 8263032534 · 31 December 2026
+
+The latest Udi-authored verification reports that the 225 old-protocol trials reproduce while the liveness checker skips some free acts. It identifies the checker condition in `cvgi_run.py` at the public pin `9aed10e7c08ca3b04951eca72a27e86ecc5368fc`: the final free-act loop excludes an act whenever any participant is stopped. The constructed Tell state demonstrates that this can skip a free act whose stopped participant is not a voter. Removing that extra filter restored 15 skipped Tell checks in 90 off/stop trials, while the nine traces remained byte-identical. This exposes a checker omission and does not establish a reachable liveness failure. The run and checker results remain an attributed verification contribution.
+
+The response reports a byte-for-byte reproduction of all 27 old-protocol input lines with Python 3.12.14, 180 ordinary passing trials and 42 of 45 planted-fault detections. It also documents a diagnostic counter issue in the Coins seed where `attempt_of` is called for a non-attempt rule, and a local correction that preserves the state step. These results were not executed by the auditor in this run. Public source inspection confirms the cited final free-act condition at the pinned checker file.
+
+The response reports 7/7 simulated-phone checks at both public GLP pins after restoring three modules in its export. It does not claim a full vGLP rerun. R5 remains open. The newer Lean branch is attributed as containing Ask and Consent, but the response identifies two source-level differences from the current paper and says the liveness proof still refers to prior refusal rules. The Veil failure remains undiagnosed. The proposed shorter Rest (2) proof is preserved as a proposal, not a verified proof.
+
+No new original finding is closed by this report section. The checker omission is recorded under the existing liveness and verification work, without opening a duplicate numbered finding. Next action is to review the updated PR423 head, retain the exact Python and public-source pins, correct the checker and counter diagnostics in the project source, and obtain new-rule formal and Veil evidence.
+
+
+## IVMAT PR365 independent verdict 8263160993 · 31 December 2026
+
+The latest independent verdict rechecks comment 8263032534 and the current PR423 head. It confirms the public checker omission at GLP pin `9aed10e7c08ca3b04951eca72a27e86ecc5368fc` and identifies the relevant blobs for `cvgi_run.py`, `runs.sh`, `runs.lines` and `tell.term`. The final free-act loop tests `not parts & gone`, so it discards a free act whenever any participant is stopped. The cited Tell construction is a valid source-level coverage counterexample. No reachability or protocol liveness failure is claimed.
+
+The verdict records the 225-trial total as 180 ordinary plus 45 planted trials, while the 27-set replay and 42/45 detection results remain attributed execution. It also identifies the unguarded `attempt_of(imp)` call after any state change as a plausible Coins diagnostic. No replay was executed by the auditor in this run. The old compiler and 7/7 simulated-phone coverage remain earlier-protocol evidence.
+
+The verdict reports that the newer Lean source at the cited SHA still contains the prior Ask condition and adds `.unchanged g` in both Drop rules, while the current paper omits those additions. This is recorded as a direct paper/Lean mismatch from the attributed inspection. The newer Lean liveness proof still concerns prior refusal rules. R5 remains open, the Veil failure remains undiagnosed, and the shorter Rest (2) text remains a proof proposal.
+
+The checker omission is independently source-verified and belongs under existing liveness and verification work. It does not close an original finding. Next action is to fix or explicitly scope the checker, guard the counter by the commit transition, add Tell and Coins regressions, align the Lean Ask and Drop rules with the paper, and record a successful pinned formal build before treating the new protocol as verified.
+
+
+## IVMAT PR365 R5 abstract addendum 8277496771 · 1 January 2027 UTC
+
+The new project reply is preserved as a dated, attributed response at PR365 head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. It reports IVMAT revision `d15bfcf41f2e71c6f0bbc53c0c83a40b4933ee9d`, where the abstract says that each compiled-program run induces a protocol run while the detailed theorem retains the premise that the run creates only new agents. It proposes restoring that premise to the abstract. The cited private blobs are `a2cf65e0cf7681708f203aba2c4eaadbd4c3622f` and `1811b077033ca32260942c313718431bba732031`.
+
+The audit diff still adds only `papers/.requests/2026-12-30-IVMAT.md`. The public GLP papers branch is pinned at `58e681c98a81c522b1e1ab668b97689db3f63e34` and contains `papers/VMAT.pdf` blob `f8a04f011a33d6de6ae13124aeafe10711ec75d3`. The private IVMAT blobs and Lean/generated artifacts were not accessed, and no Lean, Lake or generated-program execution was claimed. The abstract/theorem comparison therefore remains project-attributed rather than independently verified.
+
+R5 remains open. No original finding was closed and no duplicate finding was opened. Next action is to obtain a readable, publicly pinned authoritative artifact before independently verifying the qualification and formal evidence.
