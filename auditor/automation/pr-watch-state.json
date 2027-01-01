@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T18:34:00Z",
-  "active_run": {
-    "event_id": "880e8286-0611-11f2-8b5c-ca65a77b614b",
-    "delivery_ids": [
-      "880e8286-0611-11f2-8b5c-ca65a77b614b"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 429,
-    "comment_ids": [
-      8287986969
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
-    "started_at": "2027-01-01T18:34:00Z",
-    "purpose": "reconcile own PR429 auditor response"
-  },
+  "updated_at": "2027-01-01T18:35:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12814,7 +12798,7 @@
       "inline_versions": [],
       "latest_item_at": "2027-01-01T18:31:15Z",
       "latest_comment_updated_at": "2027-01-01T18:31:15Z",
-      "observed_at": "2027-01-01T18:32:33Z",
+      "observed_at": "2027-01-01T18:35:00Z",
       "updated_at": "2027-01-01T18:31:15Z",
       "comment_cursor": 8287986969,
       "review_cursor": null,
@@ -12839,13 +12823,13 @@
         "inline_versions": [],
         "latest_item_at": "2027-01-01T18:31:15Z",
         "latest_comment_updated_at": "2027-01-01T18:31:15Z",
-        "observed_at": "2027-01-01T18:32:33Z"
+        "observed_at": "2027-01-01T18:35:00Z"
       },
       "own_comment_ids": [
         8287986969
       ],
       "delivery_ids": [
-        "d9b7c878-0610-11f2-9a6a-a7ab207badd5"
+        "880e8286-0611-11f2-8b5c-ca65a77b614b"
       ],
       "notes": "Vote and Join violate (E) for Pass when exchangeable at the DAO steward. The order changes will expiry. #429 is a design proposal. #430 awaits review.",
       "source_pins": {
@@ -58179,6 +58163,54 @@
       "own_merge": false,
       "outcome": "Own publication #430 checked at the published head. No independent review yet.",
       "evidence": "auditor/evidence/334-pr429-dao-exchange-20270101.json"
+    },
+    {
+      "event_id": "880e8286-0611-11f2-8b5c-ca65a77b614b",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8287986969,
+        "delivery_id": "880e8286-0611-11f2-8b5c-ca65a77b614b",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "429",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T18:35:00Z",
+      "stage": 334,
+      "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+      "comment_id": 8287986969,
+      "discussion_version": {
+        "head_sha": "45942f0dcd090680caeece37a2f071dec0c9413a",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8287986969
+        ],
+        "comment_versions": [
+          {
+            "id": 8287986969,
+            "updated_at": "2027-01-01T18:31:15Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-01T18:31:15Z",
+        "latest_comment_updated_at": "2027-01-01T18:31:15Z",
+        "observed_at": "2027-01-01T18:35:00Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own Stage334 auditor response 8287986969 reconciled at exact PR429 head. No reply or no-change comment.",
+      "evidence": "auditor/evidence/334-pr429-dao-exchange-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -61350,7 +61382,7 @@
       "inline_versions": [],
       "latest_item_at": "2027-01-01T18:31:15Z",
       "latest_comment_updated_at": "2027-01-01T18:31:15Z",
-      "observed_at": "2027-01-01T18:32:33Z"
+      "observed_at": "2027-01-01T18:35:00Z"
     },
     "430": {
       "head_sha": "7d55ae91fa84246556b326221c31866eac3017be",
@@ -61375,13 +61407,12 @@
   "evidence_latest": "auditor/evidence/334-pr429-dao-exchange-20270101.json",
   "next_work": "Review #430. Require ordering of DAO admissions against outstanding ballots through application and test Reject. Check compiler dependencies and generated execution, then formalize the restricted hypothesis. Keep #365 R5, #426, #428 and #427 separate. Review #423 and #425.",
   "last_run_release": {
-    "event_id": "d9b7c878-0610-11f2-9a6a-a7ab207badd5",
+    "event_id": "880e8286-0611-11f2-8b5c-ca65a77b614b",
     "delivery_ids": [
-      "d9b7c878-0610-11f2-9a6a-a7ab207badd5",
-      "7c321040-0611-11f2-8687-278f129ee696"
+      "880e8286-0611-11f2-8b5c-ca65a77b614b"
     ],
-    "released_at": "2027-01-01T18:32:48Z",
-    "outcome": "Vote and Join violate (E) for Pass when exchangeable at the DAO steward. The order changes will expiry. #429 is a design proposal. #430 awaits review."
+    "released_at": "2027-01-01T18:35:00Z",
+    "outcome": "Own Stage334 PR429 response event reconciled at exact head. No reply loop or duplicate publication."
   },
   "latest_stage": 334,
   "pending_publication_pr": 430,
