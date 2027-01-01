@@ -123,3 +123,10 @@ Public GLP at e63 and b23 contains Childhood generated IDs 8 and 9; Children.txt
 PR #404 requests private paper, Lean and code sources. Under the authorized public boundary, GLP main is `10685bb147de1fc064065df96b833e8a672b6540`, GLP papers is `58e681c98a81c522b1e1ab668b97689db3f63e34`, and no public `papers/TGLP.pdf` exists at that papers ref. The older `papers/TGLP.pdf.md` report remains a partial 2026-11-12 review linked to GLP-Spec Finding 1. No new answer or finding was established. Auditor response 8288409111 records the limit. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/336-pr404-tglp-public-boundary-8288377721-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/336-pr404-tglp-public-boundary-8288377721-20270101.json)
 
 Next action is a readable public TGLP artifact and public matching implementation evidence. Keep TGLP and GLP-Spec Finding 1 open.
+
+
+## Stage 337 · IGLP public-source boundary · 1 January 2027
+
+PR #405 requests private CGLP, Lean-Grassroots and GLP code sources. Under the authorized public boundary, GLP main is `10685bb147de1fc064065df96b833e8a672b6540`, GLP papers is `58e681c98a81c522b1e1ab668b97689db3f63e34`, and public `papers/IGLP.pdf` is blob `ab20bbdd3fa20fc6cc2ad1e9283b8bde8cf5122c`. That public artifact does not establish the requested private revisions. The existing `papers/IGLP.pdf.md` report preserves Findings 1 and 2, the dated answer and deferred verification. No new verdict, finding or project answer was established. Auditor response 8288529199 records the limit. [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/337-pr405-iglp-public-boundary-8288377925-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/337-pr405-iglp-public-boundary-8288377925-20270101.json)
+
+Next action is a readable public IGLP artifact and public matching implementation evidence for the requested revision. Keep Findings 1 and 2 open.
