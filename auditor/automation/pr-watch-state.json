@@ -1,24 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T08:53:00Z",
-  "active_run": {
-    "event_id": "3e6430ce-05bf-11f2-951d-a60751687357",
-    "delivery_ids": [
-      "3e6430ce-05bf-11f2-951d-a60751687357"
-    ],
-    "event_type": "issue_comment",
-    "action": "created",
-    "pr_number": 424,
-    "comment_ids": [
-      8277209023
-    ],
-    "actor_login": "udi-shapiro",
-    "author_login": "udi-shapiro",
-    "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
-    "started_at": "2027-01-01T08:53:00Z",
-    "purpose": "process PR424 addendum on checker withdrawal-label validation"
-  },
+  "updated_at": "2027-01-01T08:56:19Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12520,18 +12504,19 @@
       "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "updated_at": "2027-01-01T08:50:30Z",
+      "updated_at": "2027-01-01T08:56:19Z",
       "merged_at": null,
       "discussion_version": {
         "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 4,
+        "comments": 5,
         "comment_ids": [
           8277100683,
           8277174429,
           8277209023,
-          8277272692
+          8277272692,
+          8277432251
         ],
         "comment_versions": [
           {
@@ -12549,6 +12534,10 @@
           {
             "id": 8277272692,
             "updated_at": "2027-01-01T08:46:15Z"
+          },
+          {
+            "id": 8277432251,
+            "updated_at": "2027-01-01T08:56:19Z"
           }
         ],
         "reviews": 0,
@@ -12556,25 +12545,27 @@
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_comment_updated_at": "2027-01-01T08:46:15Z",
-        "latest_item_at": "2027-01-01T08:46:15Z",
-        "observed_at": "2027-01-01T08:46:15Z"
+        "latest_comment_updated_at": "2027-01-01T08:56:19Z",
+        "latest_item_at": "2027-01-01T08:56:19Z",
+        "observed_at": "2027-01-01T08:56:19Z"
       },
-      "comment_cursor": 8277272692,
+      "comment_cursor": 8277432251,
       "review_cursor": null,
       "delivery_ids": [
         "9371cdf8-05bd-11f2-91a5-4bfd3019d711",
         "4ffdb662-05be-11f2-90b3-5876e042bcaa",
         "f16d8464-05be-11f2-965a-a09ded43087f",
-        "ce46dc96-05bf-11f2-89a2-e372261b4253"
+        "ce46dc96-05bf-11f2-89a2-e372261b4253",
+        "3e6430ce-05bf-11f2-951d-a60751687357"
       ],
       "own_publication": false,
       "own_merge": false,
       "own_comment_ids": [
         8277100683,
-        8277272692
+        8277272692,
+        8277432251
       ],
-      "notes": "Stage329 records specialist verdict, observed addendum 8277209023, and auditor follow-up 8277272692. Public Redeem/Swap distinction checked; generated fixture, four regressions, and Lean build remain pending.",
+      "notes": "Stage330 confirms the public checker accepts a wrong-person singleton withdrawal because label validation is absent. Model and AST checks passed. Generated GLP and Lean remain pending.",
       "source_pins": {
         "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "pr424": "d66e7cb356865319b81370c753060a7ac6a42594",
@@ -12583,15 +12574,16 @@
         "papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
         "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596"
       },
-      "evidence": "auditor/evidence/329-pr424-auditor-followup-8277272692-20270101.json",
-      "observed_at": "2027-01-01T08:50:30Z",
+      "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json",
+      "observed_at": "2027-01-01T08:56:19Z",
       "comment_ids": [
         8277100683,
         8277174429,
         8277209023,
-        8277272692
+        8277272692,
+        8277432251
       ],
-      "comments": 4
+      "comments": 5
     },
     {
       "number": 425,
@@ -56910,6 +56902,74 @@
       "own_merge": false,
       "outcome": "Already-recorded auditor publication comment. Skipped reply and no-change comment.",
       "evidence": "auditor/evidence/329-pr424-auditor-followup-8277272692-20270101.json"
+    },
+    {
+      "event_id": "3e6430ce-05bf-11f2-951d-a60751687357",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": 8277209023,
+        "delivery_id": "3e6430ce-05bf-11f2-951d-a60751687357",
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "424",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T08:56:19Z",
+      "stage": 330,
+      "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+      "comment_id": 8277209023,
+      "discussion_version": {
+        "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 5,
+        "comment_ids": [
+          8277100683,
+          8277174429,
+          8277209023,
+          8277272692,
+          8277432251
+        ],
+        "comment_versions": [
+          {
+            "id": 8277100683,
+            "updated_at": "2027-01-01T08:35:34Z"
+          },
+          {
+            "id": 8277174429,
+            "updated_at": "2027-01-01T08:40:04Z"
+          },
+          {
+            "id": 8277209023,
+            "updated_at": "2027-01-01T08:42:13Z"
+          },
+          {
+            "id": 8277272692,
+            "updated_at": "2027-01-01T08:46:15Z"
+          },
+          {
+            "id": 8277432251,
+            "updated_at": "2027-01-01T08:56:19Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2027-01-01T08:56:19Z",
+        "latest_item_at": "2027-01-01T08:56:19Z",
+        "observed_at": "2027-01-01T08:56:19Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Checker omission independently confirmed from pinned public source and model/AST checks. Publication PR425 updated. No numbered finding closed; checker fix remains pending.",
+      "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -59943,12 +60003,13 @@
       "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
       "state": "open",
-      "comments": 4,
+      "comments": 5,
       "comment_ids": [
         8277100683,
         8277174429,
         8277209023,
-        8277272692
+        8277272692,
+        8277432251
       ],
       "comment_versions": [
         {
@@ -59966,6 +60027,10 @@
         {
           "id": 8277272692,
           "updated_at": "2027-01-01T08:46:15Z"
+        },
+        {
+          "id": 8277432251,
+          "updated_at": "2027-01-01T08:56:19Z"
         }
       ],
       "reviews": 0,
@@ -59973,9 +60038,9 @@
       "review_versions": [],
       "review_threads": 0,
       "inline_versions": [],
-      "latest_comment_updated_at": "2027-01-01T08:46:15Z",
-      "latest_item_at": "2027-01-01T08:46:15Z",
-      "observed_at": "2027-01-01T08:46:15Z"
+      "latest_comment_updated_at": "2027-01-01T08:56:19Z",
+      "latest_item_at": "2027-01-01T08:56:19Z",
+      "observed_at": "2027-01-01T08:56:19Z"
     },
     "425": {
       "head_sha": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
@@ -59994,23 +60059,23 @@
       "observed_at": "2027-01-01T08:43:30Z"
     }
   },
-  "publication_head": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
+  "publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
   "latest_publication_pr": 425,
-  "latest_publication_head": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
-  "evidence_latest": "auditor/evidence/329-pr424-auditor-followup-8277272692-20270101.json",
-  "next_work": "Review PR425 at bb53d7450b2be8babcda4bcaf9b367057e3977a5. Compile the actual Redeem and Swap pair, print mapped volition keys, execute four requested regressions, and obtain pinned Lean evidence.",
+  "latest_publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
+  "evidence_latest": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json",
+  "next_work": "Review PR425 at 9975325584f5010360e4ce9dd22fdf8bc92a0b56. Add a wrong-person label-mismatch negative control, execute generated GLP withdrawal/refusal and the requested four regressions, and obtain pinned Lean evidence.",
   "last_run_release": {
-    "event_id": "ce46dc96-05bf-11f2-89a2-e372261b4253",
-    "released_at": "2027-01-01T08:50:30Z",
-    "outcome": "Own already-published PR424 comment 8277272692 reconciled at exact head. No reply or no-change comment. Lease released."
+    "event_id": "3e6430ce-05bf-11f2-951d-a60751687357",
+    "released_at": "2027-01-01T08:56:19Z",
+    "outcome": "Recorded PR424 addendum 8277209023, independently confirmed the checker omission with pinned-source inspection and local model/AST checks, updated PR425 to 9975325584f5010360e4ce9dd22fdf8bc92a0b56, posted auditor comment 8277432251, and released the lease."
   },
-  "latest_stage": 329,
+  "latest_stage": 330,
   "pending_publication_pr": 425,
-  "pending_publication_head": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
+  "pending_publication_head": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
     "pr": 425,
-    "head_sha": "bb53d7450b2be8babcda4bcaf9b367057e3977a5",
+    "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
     "reason": "No eligible independent review recorded",
     "required_next_action": "Review current PR425 head before expected-head merge"
   },
@@ -60176,14 +60241,21 @@
       "status": "open_pending_review",
       "updated_at": "2027-01-01T08:43:30Z",
       "evidence": "auditor/evidence/328-pr424-specialist-verdict-8277174429-20270101.json"
+    },
+    {
+      "pr": 425,
+      "head_sha": "9975325584f5010360e4ce9dd22fdf8bc92a0b56",
+      "status": "open_pending_review",
+      "updated_at": "2027-01-01T08:56:19Z",
+      "evidence": "auditor/evidence/330-pr424-checker-withdrawal-8277209023-20270101.json"
     }
   ],
   "status": {
-    "at": "2027-01-01T08:50:30Z",
+    "at": "2027-01-01T08:56:19Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
-    "changed": false,
+    "changed": true,
     "compared": [
       "main",
       425
