@@ -2006,6 +2006,6 @@ Recheck the replacement screens and captions against a matched public contract a
 
 PR #427 processed project correction [8289718394](https://github.com/udi-shapiro/Grassroots-Audit/pull/427#issuecomment-8289718394) and Udi’s acceptance [8289792304](https://github.com/udi-shapiro/Grassroots-Audit/pull/427#issuecomment-8289792304). Its title and description now state “Use existing contracts. If you think that a contract is missing, add it. Do not hypothesize a contract that does not exist.” The branch head `f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7` adds only that heading and three sentences to `CONTRIBUTING.md`. The staffing retraction stands. No finding or report changed and no command ran.
 
-The correction is ready for expected-head merge. Circulation and adoption remain coordination work.
+The correction merged at expected head `f9d7a46fc5e1cb2202c32f900ee8cb30c9e367e7` with merge commit `e7528fc52068dba79bc4dd5914b8a5e5f71b5c84`. No numbered finding changed. Circulation and adoption remain coordination work.
 
 [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/344-pr427-existing-contracts-correction-20270101.md) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/344-pr427-existing-contracts-correction-20270101.json) · [PR #427](https://github.com/udi-shapiro/Grassroots-Audit/pull/427)
