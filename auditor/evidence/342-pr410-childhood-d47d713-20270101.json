@@ -1,0 +1,84 @@
+{
+  "stage": 342,
+  "recorded_at": "2027-01-01T19:49:30Z",
+  "event": {
+    "delivery_id": "de9ff74c-061b-11f2-9d84-b21db85cebba",
+    "event_type": "issue_comment",
+    "action": "created",
+    "actor_login": "EShapiro2",
+    "author_login": "eshapiro2",
+    "pr": 410,
+    "comment_id": 8289402569,
+    "comment_url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8289402569",
+    "pr_url": "https://github.com/udi-shapiro/Grassroots-Audit/pull/410"
+  },
+  "pr": {
+    "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+    "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "state": "open",
+    "changed_files": [
+      "papers/.requests/2026-12-31-childhood-b.md"
+    ]
+  },
+  "scope": {
+    "allowed_sources": [
+      "EShapiro2/GLP public main",
+      "EShapiro2/GLP public papers branch"
+    ],
+    "excluded": [
+      "private Children d47d713",
+      "private Calculus repository",
+      "private SGLP repository",
+      "private Lean-Grassroots repository"
+    ],
+    "note": "The event comment attributes its Childhood revision and CSSN T25/234-test results to project work. Private source claims were preserved as claims only."
+  },
+  "observations": {
+    "comment_claims": [
+      "Childhood d47d713 replaces Enter with Create in Children:1 and Create in care in Carers:1",
+      "five paper sentences, Friends and Groups box, Figure 1 and Appendix B were revised",
+      "Appendix B lists 28 screens and known older/unrealized app screens",
+      "CSSN T25 claims 28 contracts and 0 faults, with 234 tests and 0 failures",
+      "Lean was not checked at this commit and public GLP copies remain old names"
+    ],
+    "public_source_inspection": [
+      {
+        "repository": "EShapiro2/GLP",
+        "ref": "main",
+        "path": "programs/cssn/Children.txt",
+        "blob_sha": "3bb239922b9665c0e4b7a70966fa95fe769d39db",
+        "result": "The public copy still names clause 1 Enter and the interface act Enter. This does not verify d47d713's private paper revision."
+      },
+      {
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "ref": "main",
+        "path": "papers/Children.pdf.md",
+        "blob_sha": "fb057f2fc7f3c376e84052ab1a09775e953d797f",
+        "result": "Current report retains five open Childhood findings and its last reviewed public pins, including GLP 0ed5d5e... and GLP papers ffdc2738..."
+      },
+      {
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "ref": "main",
+        "path": "papers/CSSN.pdf.md",
+        "blob_sha": "e638bcd9a0f191908996897e6cdb89279493845a",
+        "result": "CSSN/Childhood code and runtime claims remain partial and call for current public regeneration and execution."
+      }
+    ]
+  },
+  "outcome": {
+    "findings_closed": [],
+    "findings_remaining": [
+      "Childhood report findings 1-5",
+      "CH-410-L1",
+      "CH-410-L2",
+      "CH-410-G1",
+      "CH-410-G2",
+      "CH-410-T1",
+      "CH-410-T2"
+    ],
+    "status": "preserved attributed revision claim; no verification",
+    "commands_executed": [],
+    "source_changed": false,
+    "next_action": "Obtain a public matching Children artifact or code update, pin its exact public commit, inspect generated contract/source mapping, and rerun public Children term, scene, voter and step checks on a Dart-capable host. Reconcile the d47d713 Create names with the public GLP Enter copies before any closure."
+  }
+}
