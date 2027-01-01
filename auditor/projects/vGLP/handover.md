@@ -380,3 +380,10 @@ GSC's GSN leader-delivery issue passes through into the generated platform and i
 ## Stage 229, 29 December 2026: compiler source boundary
 
 The vGLP response was recorded against PR #345. The public compiler template at GLP b20a023e contains the cited request, greeting/approval and meeting-peer logic at lines 423-430, 519-538 and 1287-1300. This source inspection does not establish generated-platform correctness or the adequacy of the voter test. Keep the report's execution limitations explicit.
+
+
+## Stage 327 · 1 January 2027 · Volition identity
+
+[Request and response](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8277100683) at d66e7cb356865319b81370c753060a7ac6a42594. Python reference simulation passed 10 Friends runs. Five Alice commits with both wills cleared both before delivery and through renewal. No finding closed. GLP 5c182138c7cc60198c61dc0a1dc8894430659559 distinguishes an added body condition from an alias. Public papers 58e681c98a81c522b1e1ab668b97689db3f63e34 retain the earlier pair. Draft and Lean claims remain attributed. [Verification #425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/327-volition-identity-20270101.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/327-volition-identity-20270101.json)
+
+Review #425 at 8000de7d279103d5ffdd9d27b1d5178e0f752686. For #424 check actual Redeem and Swap keys, withdrawal/refusal isolation, generated GLP and public Lean evidence. Compare republished Calculus and Digital. Retain #423 and the R5/Veil queue.

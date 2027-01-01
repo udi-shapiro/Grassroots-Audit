@@ -1866,3 +1866,10 @@ The checker omission is independently source-verified under existing liveness an
 [Stage](stages/326-pr365-independent-verdict-8263160993-20261231.json) · [Evidence](evidence/326-pr365-independent-verdict-8263160993-20261231.json) · [PR423](https://github.com/udi-shapiro/Grassroots-Audit/pull/423)
 
 Next action is to fix or scope the checker, guard the counter by the commit transition, add Tell and Coins regressions, align the Lean Ask and Drop rules with the paper, and record a successful pinned formal build. No private repository or local runtime or formal execution was used in this run.
+
+
+## Stage 327 · 1 January 2027 · Volition identity
+
+[Request and response](https://github.com/udi-shapiro/Grassroots-Audit/pull/424#issuecomment-8277100683) at d66e7cb356865319b81370c753060a7ac6a42594. Python reference simulation passed 10 Friends runs. Five Alice commits with both wills cleared both before delivery and through renewal. No finding closed. GLP 5c182138c7cc60198c61dc0a1dc8894430659559 distinguishes an added body condition from an alias. Public papers 58e681c98a81c522b1e1ab668b97689db3f63e34 retain the earlier pair. Draft and Lean claims remain attributed. [Verification #425](https://github.com/udi-shapiro/Grassroots-Audit/pull/425) · [Evidence](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/evidence/327-volition-identity-20270101.json) · [Stage](https://github.com/udi-shapiro/Grassroots-Audit/blob/GPT-Auditor/auditor/stages/327-volition-identity-20270101.json)
+
+Review #425 at 8000de7d279103d5ffdd9d27b1d5178e0f752686. For #424 check actual Redeem and Swap keys, withdrawal/refusal isolation, generated GLP and public Lean evidence. Compare republished Calculus and Digital. Retain #423 and the R5/Veil queue.

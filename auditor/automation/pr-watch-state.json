@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2026-12-31T19:15:00Z",
-  "active_run": {
-    "event_id": "9371cdf8-05bd-11f2-91a5-4bfd3019d711",
-    "delivery_ids": [
-      "9371cdf8-05bd-11f2-91a5-4bfd3019d711"
-    ],
-    "started_at": "2027-01-01T08:34:02.498Z",
-    "pr_number": 424,
-    "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
-    "purpose": "Publish simulator verification of volition removal at commit and renewal"
-  },
+  "updated_at": "2027-01-01T08:36:43.740Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -46,7 +37,7 @@
     "environments": null,
     "created_at": "2026-11-16T10:48:50.881907+00:00"
   },
-  "publication_pr": 423,
+  "publication_pr": 425,
   "publication_merge_sha": null,
   "source_verified": "a7b7cb2988491ea2691faf28aac2574406cd2fef",
   "processed_prs": [
@@ -12507,6 +12498,99 @@
         "publication_head": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0"
       },
       "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json"
+    },
+    {
+      "number": 424,
+      "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "updated_at": "2027-01-01T08:35:34Z",
+      "merged_at": null,
+      "discussion_version": {
+        "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8277100683
+        ],
+        "comment_versions": [
+          {
+            "id": 8277100683,
+            "updated_at": "2027-01-01T08:35:34Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2027-01-01T08:35:34Z",
+        "latest_item_at": "2027-01-01T08:35:34Z",
+        "observed_at": "2027-01-01T08:36:43.740Z"
+      },
+      "comment_cursor": 8277100683,
+      "review_cursor": null,
+      "delivery_ids": [
+        "9371cdf8-05bd-11f2-91a5-4bfd3019d711"
+      ],
+      "own_publication": false,
+      "own_merge": false,
+      "own_comment_ids": [
+        8277100683
+      ],
+      "notes": "Python reference simulation passed 10 Friends runs. Five Alice commits with both wills cleared both before delivery and through renewal. No finding closed.",
+      "source_pins": {
+        "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "pr424": "d66e7cb356865319b81370c753060a7ac6a42594",
+        "pr425": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+        "glp": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596"
+      },
+      "evidence": "auditor/evidence/327-volition-identity-20270101.json"
+    },
+    {
+      "number": 425,
+      "head_sha": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "updated_at": "2027-01-01T08:35:17Z",
+      "merged_at": null,
+      "discussion_version": {
+        "head_sha": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2027-01-01T08:35:17Z",
+        "observed_at": "2027-01-01T08:36:43.740Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "delivery_ids": [
+        "467b24a8-05be-11f2-8230-989b85953772"
+      ],
+      "own_publication": true,
+      "own_merge": false,
+      "own_comment_ids": [],
+      "notes": "Own publication, open pending review. Suppressed duplicate processing.",
+      "source_pins": {
+        "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "pr424": "d66e7cb356865319b81370c753060a7ac6a42594",
+        "pr425": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+        "glp": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+        "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596"
+      },
+      "evidence": "auditor/evidence/327-volition-identity-20270101.json"
     }
   ],
   "source_observed_after_tests": {
@@ -56487,6 +56571,95 @@
       "own_merge": false,
       "outcome": "Own PR423 synchronization after Stage326 publication. Skipped reply and no-change comment.",
       "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json"
+    },
+    {
+      "event_id": "9371cdf8-05bd-11f2-91a5-4bfd3019d711",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "9371cdf8-05bd-11f2-91a5-4bfd3019d711",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "424",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T08:36:43.740Z",
+      "stage": 327,
+      "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8277100683
+        ],
+        "comment_versions": [
+          {
+            "id": 8277100683,
+            "updated_at": "2027-01-01T08:35:34Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": "2027-01-01T08:35:34Z",
+        "latest_item_at": "2027-01-01T08:35:34Z",
+        "observed_at": "2027-01-01T08:36:43.740Z"
+      },
+      "own_publication": false,
+      "own_merge": false,
+      "outcome": "Python reference simulation passed 10 Friends runs. Five Alice commits with both wills cleared both before delivery and through renewal. No finding closed.",
+      "evidence": "auditor/evidence/327-volition-identity-20270101.json"
+    },
+    {
+      "event_id": "467b24a8-05be-11f2-8230-989b85953772",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "delivery_id": "467b24a8-05be-11f2-8230-989b85953772",
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": "425",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "processed_at": "2027-01-01T08:36:43.740Z",
+      "stage": 327,
+      "head_sha": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+      "comment_id": null,
+      "discussion_version": {
+        "head_sha": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+        "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_comment_updated_at": null,
+        "latest_item_at": "2027-01-01T08:35:17Z",
+        "observed_at": "2027-01-01T08:36:43.740Z"
+      },
+      "own_publication": true,
+      "own_merge": false,
+      "outcome": "Own publication, open pending review. Suppressed duplicate processing.",
+      "evidence": "auditor/evidence/327-volition-identity-20270101.json"
     }
   ],
   "source_observed_after_event": {
@@ -59515,27 +59688,65 @@
       "review_threads": 0,
       "latest_item_at": "2026-12-31T17:41:48Z",
       "observed_at": "2026-12-31T17:55:00Z"
+    },
+    "424": {
+      "head_sha": "d66e7cb356865319b81370c753060a7ac6a42594",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 1,
+      "comment_ids": [
+        8277100683
+      ],
+      "comment_versions": [
+        {
+          "id": 8277100683,
+          "updated_at": "2027-01-01T08:35:34Z"
+        }
+      ],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_comment_updated_at": "2027-01-01T08:35:34Z",
+      "latest_item_at": "2027-01-01T08:35:34Z",
+      "observed_at": "2027-01-01T08:36:43.740Z"
+    },
+    "425": {
+      "head_sha": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+      "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_comment_updated_at": null,
+      "latest_item_at": "2027-01-01T08:35:17Z",
+      "observed_at": "2027-01-01T08:36:43.740Z"
     }
   },
-  "publication_head": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
-  "latest_publication_pr": 423,
-  "latest_publication_head": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
-  "evidence_latest": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json",
-  "next_work": "Review PR423 at b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0. Retain the checker omission under existing liveness work, keep R5 and Veil open, and obtain new-rule Lean and Veil evidence.",
+  "publication_head": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+  "latest_publication_pr": 425,
+  "latest_publication_head": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+  "evidence_latest": "auditor/evidence/327-volition-identity-20270101.json",
+  "next_work": "Review #425 at 8000de7d279103d5ffdd9d27b1d5178e0f752686. For #424 check actual Redeem and Swap keys, withdrawal/refusal isolation, generated GLP and public Lean evidence. Compare republished Calculus and Digital. Retain #423 and the R5/Veil queue.",
   "last_run_release": {
-    "event_id": "21ee553a-054e-11f2-82dc-da5ada21e907",
-    "released_at": "2026-12-31T19:15:00Z",
-    "outcome": "Logged own PR423 synchronization at Stage 326 head. No reply loop. Lease released."
+    "event_id": "9371cdf8-05bd-11f2-91a5-4bfd3019d711",
+    "released_at": "2027-01-01T08:36:43.740Z",
+    "outcome": "Python reference simulation passed 10 Friends runs. Five Alice commits with both wills cleared both before delivery and through renewal. No finding closed."
   },
-  "latest_stage": 326,
-  "pending_publication_pr": 423,
-  "pending_publication_head": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
+  "latest_stage": 327,
+  "pending_publication_pr": 425,
+  "pending_publication_head": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
-    "pr": 423,
-    "head_sha": "b2f4e9b8c8128adbddc4a6be3fdce773cf5ae5c0",
-    "reason": "No eligible independent review recorded",
-    "required_next_action": "Review current PR423 head before expected-head merge"
+    "pr": 425,
+    "head_sha": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+    "reason": "Awaiting review"
   },
   "status_table_regenerated": true,
   "publication_updates": [
@@ -59685,17 +59896,24 @@
       "status": "open_pending_review",
       "updated_at": "2026-12-31T19:14:00Z",
       "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json"
+    },
+    {
+      "pr": 425,
+      "head_sha": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+      "status": "open_pending_review",
+      "updated_at": "2027-01-01T08:36:43.740Z",
+      "evidence": "auditor/evidence/327-volition-identity-20270101.json"
     }
   ],
   "status": {
-    "at": "2026-12-31T19:14:00Z",
+    "at": "2027-01-01T08:36:43.740Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
     "changed": false,
     "compared": [
       "main",
-      423
+      425
     ]
   }
 }

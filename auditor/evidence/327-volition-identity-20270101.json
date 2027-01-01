@@ -1,0 +1,67 @@
+{
+  "stage": 327,
+  "source_pins": {
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr424": "d66e7cb356865319b81370c753060a7ac6a42594",
+    "pr425": "8000de7d279103d5ffdd9d27b1d5178e0f752686",
+    "glp": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "papers": "58e681c98a81c522b1e1ab668b97689db3f63e34",
+    "scripts": "a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596"
+  },
+  "blobs": {
+    "cvgi_run.py": "faa870de9d9480f187dc8b185977d7f4445ce78f",
+    "cvgi_check.py": "b41f403a1af61828373091683e6ee25237cb386f",
+    "cvgi.py": "0f0a675c2afde6c729cdfeb85ae447934da980a8",
+    "cvgi.glp": "c1d80d4465046fdde83a4b8db1e0b816f4eeeabe",
+    "friendship": "3ea62fc4f76f1e987585b9f9c7fb51cf04a9c426",
+    "probe": "3c2bb8936f9ec616656cc70f9ae7ed5f0e9f2745",
+    "Calculus": "32fcf90b04fe3c2d3db19c4914cd53d225ba1685",
+    "Digital": "3222212562c8f5f3d55d916de5ed2727e92af3a1"
+  },
+  "scripts": "https://github.com/udi-shapiro/Grassroots-Audit/tree/a49bdd6c5f68d23fe6b0b3a1f1ccb2216e6f5596/auditor/evidence/327-volition-identity-20270101",
+  "environment": "Python 3.12.16 with assertions. Place compiler Python files and scripts together. Copy programs/tests/vglp/cvgi/friendship.cvgi as friendship424.cvgi and the pinned PR 424 probe as act_identity.py.",
+  "executed": {
+    "python3 -B act_identity.py .": "Named 0, exact 1. Both orders matched for Befriend and Unfriend.",
+    "PYTHONHASHSEED=0 python3 -B cvgi_run.py friendship424.cvgi friends --runs 10 --seed 1 --steps 400": "10 runs, 0 failures, 20 Befriend, 14 Unfriend",
+    "PYTHONHASHSEED=0 python3 -B check.py friendship424.cvgi": {
+      "columns": [
+        "seed",
+        "Alice commit with two wills and send queued",
+        "renewal without intervening Unfriend will"
+      ],
+      "unit": "Sigma.step calls within each seed",
+      "witnesses": [
+        [
+          3,
+          138,
+          160
+        ],
+        [
+          3,
+          188,
+          220
+        ],
+        [
+          5,
+          209,
+          225
+        ],
+        [
+          6,
+          277,
+          286
+        ],
+        [
+          7,
+          221,
+          257
+        ]
+      ]
+    },
+    "python3 -B keys.py friendship424.cvgi": "Synthetic parser controls passed. Extra body condition distinguishes keys. Identical source under new ID shares key.",
+    "bin/status.py": "Initial shared scratch scan counted unrelated copies. Isolated 43 main reports from published inventory, regenerated before and after append. Both cmp exit 0."
+  },
+  "inspection": "GLP cvgi.glp compares C. Public Calculus.txt 475 and Digital.txt 104 show prior pair and head mapping.",
+  "attributed": "Draft decisions and Lean comparison from PR 424 only. No private source, Lean build or generated GLP execution.",
+  "next_work": "Review #425 at 8000de7d279103d5ffdd9d27b1d5178e0f752686. For #424 check actual Redeem and Swap keys, withdrawal/refusal isolation, generated GLP and public Lean evidence. Compare republished Calculus and Digital. Retain #423 and the R5/Veil queue."
+}
