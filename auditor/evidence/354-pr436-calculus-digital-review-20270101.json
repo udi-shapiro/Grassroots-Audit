@@ -1,0 +1,78 @@
+{
+  "stage": 354,
+  "run_id": "a25398b4-062c-11f2-8307-49035638a948",
+  "date": "2027-01-01",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "pr_number": 436,
+  "pr_head": "7ec077d057613997378d81e6cf2fa67f41a8202f",
+  "pr_base": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+  "pr_title": "Calculus and Digital #363 · Check named acts and retirement before Reach",
+  "supplied_event": {
+    "event_id": "a25398b4-062c-11f2-8307-49035638a948",
+    "delivery_id": "a25398b4-062c-11f2-8307-49035638a948",
+    "received_at_utc": "2027-01-01T21:47:00Z",
+    "family": "github/pull_request",
+    "normalized_event": {
+      "action": "opened",
+      "actor_is_bot": false,
+      "actor_login": "udi-shapiro",
+      "author_login": "eshapiro2",
+      "comment_id": null,
+      "event_type": "pull_request",
+      "merged": false,
+      "pull_request_number": 436,
+      "repository": "udi-shapiro/Grassroots-Audit",
+      "repository_id": 1455123694
+    },
+    "outcome": "Preserved PR436 as an attributed Calculus and Digital specialist review. Public GLP inspection confirms the retirement-before-Reach omission. No finding was closed and PR436 remains open pending independent review."
+  },
+  "discussion": {
+    "comments": 1,
+    "comment_ids": [
+      8291722284
+    ],
+    "reviews": 0,
+    "review_threads": 0,
+    "auditor_comment": 8291722284
+  },
+  "changed_files": [
+    "papers/.review-files/2027-01-01-calculus-363-alternatives/check.py",
+    "papers/.review-files/2027-01-01-calculus-363-alternatives/control.py",
+    "papers/.review-files/2027-01-01-calculus-363-alternatives/desk.py",
+    "papers/.review-files/2027-01-01-calculus-363-alternatives/oracle.py",
+    "papers/.review-files/2027-01-01-calculus-363-alternatives/review.md",
+    "papers/.review-files/2027-01-01-calculus-363-alternatives/stage.py",
+    "papers/.review-files/2027-01-01-calculus-363-alternatives/trace.py",
+    "papers/Calculus.pdf.md"
+  ],
+  "source_pins": {
+    "glp_commit": "5c182138c7cc60198c61dc0a1dc8894430659559",
+    "rendezvous_logic_blob": "94a24ee9a6952711b8a702210b03709d1fba81b5",
+    "rendezvous_term_blob": "c69ea9472e5f05b6dc7df5544a0b5efb4e3b5763",
+    "digital_rendezvous_blob": "71f2569aaf248a7f1cf08a56baa1e8e7d67b2520",
+    "rendezvous_pragmas_blob": "3f929ea1c96243793a383a766cf6ce64f29d2833",
+    "audit_report_base_blob": "f1e8ab747d0755eab0d4a8c6649e7af481d25364"
+  },
+  "observations": [
+    "PR436 appends an attributed specialist review and finite-control scripts. The review labels the result partial and leaves two issues before author review.",
+    "Public GLP Rendezvous logic requires absence of permission_withdrawn for Reach but does not require the permission giver to be unretired.",
+    "Public generated rendezvous_35 requires Alice not retired but has no Bob-retired premise.",
+    "The public source snapshot supports keeping the retirement-before-Reach item open.",
+    "Named-act overlap controls, private manuscripts, Lean source and the reported Python runs remain attributed claims."
+  ],
+  "checks": {
+    "executed": [
+      "Fetched PR436 metadata, current diff, comments and reviews.",
+      "Inspected README.md, CONTRIBUTING.md and papers/Calculus.pdf.md on Audit main.",
+      "Fetched and inspected four public GLP Rendezvous artifacts at the pinned commit."
+    ],
+    "not_executed": [
+      "Named-act controls requiring the project’s private Calculus working copy.",
+      "Lean elaboration or lake build.",
+      "GLP runtime, Dart and device tests.",
+      "The project-reported Python and generation runs."
+    ]
+  },
+  "outcome": "Preserved PR436 as an attributed specialist review. No finding was closed. Public source confirms the retirement-before-Reach omission. PR436 remains open.",
+  "next_action": "Require a matched source revision adding the giver’s nonretirement premise or disclosing the intended revocation window, then run both Reach-before-retirement and retirement-before-Reach regressions. Independently reproduce the named-act control from a readable public artifact and run Lean when available."
+}

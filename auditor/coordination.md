@@ -2055,3 +2055,8 @@ PR #363 supplied replacement Calculus and Digital papers with answers to points 
 ## Stage 353 · PR365 R7 follow-up under R5 · 1 January 2027
 
 PR #365's fresh R7 response 8291389290 is preserved under existing R5. Public Digital Acquaintance and friendship files at GLP commit `5c182138c7cc60198c61dc0a1dc8894430659559` support the cited setup at source-inspection scope. The equality-at-question-and-dispatch proposal and Close ordering remain app-level claims. Private IVMAT, replacement paper, Lean and offline execution remain unverified. [Stage](stages/353-pr365-r7-followup-20270101.md) · [Evidence](evidence/353-pr365-r7-followup-20270101.json) · [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8291596592)
+
+
+## Stage 354 · PR436 Calculus and Digital specialist review · 1 January 2027
+
+PR436 preserves a partial specialist review for PR363. Public GLP at `5c182138c7cc60198c61dc0a1dc8894430659559` confirms that Reach lacks a permission-giver retirement premise in both the contract rule and generated `rendezvous_35`. The retirement-before-Reach item remains open. Named-act controls, private manuscripts and Lean/Python claims remain unverified. [Stage](stages/354-pr436-calculus-digital-review-20270101.md) · [Evidence](evidence/354-pr436-calculus-digital-review-20270101.json) · [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/436#issuecomment-8291722284)

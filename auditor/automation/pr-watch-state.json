@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T21:47:00Z",
-  "active_run": {
-    "run_id": "a25398b4-062c-11f2-8307-49035638a948",
-    "delivery_id": "a25398b4-062c-11f2-8307-49035638a948",
-    "started_at": "2027-01-01T21:47:00Z",
-    "purpose": "Process opened PR436 Calculus and Digital specialist review",
-    "pr_number": 436,
-    "head_sha": "7ec077d057613997378d81e6cf2fa67f41a8202f",
-    "expected_branch_head": "f9a159324beda5666b861657c4a3ad43901d721e"
-  },
+  "updated_at": "2027-01-01T21:49:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -14416,6 +14408,72 @@
       "observed_comment_ids": [
         8290667861
       ]
+    },
+    {
+      "number": 436,
+      "head_sha": "7ec077d057613997378d81e6cf2fa67f41a8202f",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "updated_at": "2027-01-01T21:48:10Z",
+      "merged_at": null,
+      "merge_commit_sha": "cd524f93c75cb6c31f1e19586b1acff02dcbee7a",
+      "comment_cursor": 8291722284,
+      "review_cursor": null,
+      "comments": 1,
+      "comment_ids": [
+        8291722284
+      ],
+      "latest_comment_updated_at": "2027-01-01T21:48:10Z",
+      "observed_at": "2027-01-01T21:49:00Z",
+      "latest_item_at": "2027-01-01T21:48:10Z",
+      "review_ids": [],
+      "review_versions": [],
+      "inline_versions": [],
+      "review_threads": 0,
+      "discussion_version": {
+        "head_sha": "7ec077d057613997378d81e6cf2fa67f41a8202f",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8291722284
+        ],
+        "comment_versions": [
+          {
+            "id": 8291722284,
+            "updated_at": "2027-01-01T21:48:10Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "inline_versions": [],
+        "review_threads": 0,
+        "latest_comment_updated_at": "2027-01-01T21:48:10Z",
+        "updated_at": "2027-01-01T21:48:10Z",
+        "review_cursor": null
+      },
+      "delivery_ids": [
+        "a25398b4-062c-11f2-8307-49035638a948"
+      ],
+      "own_publication": false,
+      "own_merge": false,
+      "own_comment_ids": [
+        8291722284
+      ],
+      "own_review_ids": [],
+      "source_pins": {
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "pr_head": "7ec077d057613997378d81e6cf2fa67f41a8202f",
+        "glp_public": "5c182138c7cc60198c61dc0a1dc8894430659559",
+        "glp_rendezvous_logic": "94a24ee9a6952711b8a702210b03709d1fba81b5",
+        "glp_rendezvous_term": "c69ea9472e5f05b6dc7df5544a0b5efb4e3b5763",
+        "glp_digital_rendezvous": "71f2569aaf248a7f1cf08a56baa1e8e7d67b2520",
+        "glp_rendezvous_pragmas": "3f929ea1c96243793a383a766cf6ce64f29d2833",
+        "evidence": "auditor/evidence/354-pr436-calculus-digital-review-20270101.json"
+      },
+      "notes": "PR436 is an attributed specialist review of Calculus and Digital. Public GLP inspection confirms that Reach lacks a permission-giver retirement premise in the pinned contract and generated term. Named-act overlap controls and private Lean/Python claims remain unverified. Keep the retirement-before-Reach item open.",
+      "evidence": "auditor/evidence/354-pr436-calculus-digital-review-20270101.json"
     }
   ],
   "source_observed_after_tests": {
@@ -62561,6 +62619,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped duplicate delivery at the same PR365 head and discussion version. Comment 8291389290 and auditor reply 8291596592 were already recorded. No reply or no-change comment was posted."
+    },
+    {
+      "event_id": "a25398b4-062c-11f2-8307-49035638a948",
+      "delivery_id": "a25398b4-062c-11f2-8307-49035638a948",
+      "received_at_utc": "2027-01-01T21:47:00Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": null,
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": 436,
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Preserved PR436 as an attributed Calculus and Digital specialist review. Public GLP inspection confirms the retirement-before-Reach omission. No finding was closed and PR436 remains open pending independent review."
     }
   ],
   "source_observed_after_event": {
@@ -66031,12 +66108,12 @@
   "evidence_latest": "auditor/evidence/352-pr363-calculus-digital-20270101.json",
   "next_work": "Review PR363 replacement Calculus and Digital material at exact head within the public-source boundary. Preserve project answers to points 4, 5, 7, 8, 9 and 10. Independently run public GLP checks when an execution host is available. Keep manuscript correspondence, C3 and volition, fairness, Herbrand model, Retired withdraw and Digital proof open until evidence arrives.",
   "last_run_release": {
-    "run_id": "8da8fc6c-062a-11f2-956d-c33581b6724e",
-    "delivery_id": "8da8fc6c-062a-11f2-956d-c33581b6724e",
-    "released_at": "2027-01-01T21:45:00Z",
-    "outcome": "Duplicate PR365 comment 8291389290 recorded. Existing R7 preservation and auditor reply retained. No additional reply posted."
+    "run_id": "a25398b4-062c-11f2-8307-49035638a948",
+    "delivery_id": "a25398b4-062c-11f2-8307-49035638a948",
+    "released_at": "2027-01-01T21:49:00Z",
+    "outcome": "Processed PR436 opened event. Preserved attributed specialist review, posted one public-source audit response 8291722284, and released the lease."
   },
-  "latest_stage": 353,
+  "latest_stage": 354,
   "pending_publication_pr": 434,
   "pending_publication_head": "590265582b741f2f28c0358f87d887d3a8fc2baa",
   "pending_publication_status": "open_pending_review",
