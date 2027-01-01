@@ -1,18 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-01T21:27:50Z",
-  "active_run": {
-    "event_id": "5bd9c278-0627-11f2-8f15-2da873fc125a",
-    "delivery_ids": [
-      "5bd9c278-0627-11f2-8f15-2da873fc125a",
-      "63b785f2-0627-11f2-8847-8ec5bdae3a71"
-    ],
-    "started_at": "2027-01-01T21:27:50Z",
-    "pr_number": 365,
-    "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
-    "purpose": "Reconcile duplicate PR365 whole-paper review deliveries"
-  },
+  "updated_at": "2027-01-01T21:28:30Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8937,7 +8927,9 @@
         "3e2e4866-0627-11f2-9ac8-d49f91709587",
         "a7dc80d4-0627-11f2-9375-214d46440e4d",
         "8edbb1a4-0627-11f2-87de-32a4e2023d2b",
-        "02b236d0-0627-11f2-9452-0c5171ae039e"
+        "02b236d0-0627-11f2-9452-0c5171ae039e",
+        "5bd9c278-0627-11f2-8f15-2da873fc125a",
+        "63b785f2-0627-11f2-8847-8ec5bdae3a71"
       ],
       "own_publication": false,
       "own_merge": false,
@@ -62421,6 +62413,44 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped duplicate delivery at the same PR365 head and discussion version. Comment 8290911455 was already recorded in the whole-paper R5 review history. No reply or no-change comment was posted."
+    },
+    {
+      "event_id": "5bd9c278-0627-11f2-8f15-2da873fc125a",
+      "delivery_id": "5bd9c278-0627-11f2-8f15-2da873fc125a",
+      "received_at_utc": "2027-01-01T21:07:32.887000+00:00",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8290958382,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "365",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate delivery at the same PR365 head and discussion version. Comment 8290958382 was already recorded in the whole-paper R5 review history. No reply or no-change comment was posted."
+    },
+    {
+      "event_id": "63b785f2-0627-11f2-8847-8ec5bdae3a71",
+      "delivery_id": "63b785f2-0627-11f2-8847-8ec5bdae3a71",
+      "received_at_utc": "2027-01-01T21:07:46.086000+00:00",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8290962469,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": "365",
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate delivery at the same PR365 head and discussion version. Comment 8290962469 is the already-recorded GPT-Auditor publication, so no reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -65881,12 +65911,13 @@
   "evidence_latest": "auditor/evidence/351-pr365-r7-r9-20270101.json",
   "next_work": "Review PR365 at its exact head only within the public-source boundary. Preserve R7 and R9 under R5, and do not claim independent private IVMAT, vGLP or Lean verification. Continue PR435 review, #433 public welcome-screen verification, and the existing DAO, withdrawal and core queue.",
   "last_run_release": {
-    "event_id": "02b236d0-0627-11f2-9452-0c5171ae039e",
+    "event_id": "5bd9c278-0627-11f2-8f15-2da873fc125a",
     "delivery_ids": [
-      "02b236d0-0627-11f2-9452-0c5171ae039e"
+      "5bd9c278-0627-11f2-8f15-2da873fc125a",
+      "63b785f2-0627-11f2-8847-8ec5bdae3a71"
     ],
-    "released_at": "2027-01-01T21:25:00Z",
-    "outcome": "Skipped duplicate PR365 R7 discussion delivery at head 9a82f9a. No source mutation, reply, or finding change."
+    "released_at": "2027-01-01T21:28:30Z",
+    "outcome": "Skipped two duplicate PR365 whole-paper review deliveries at head 9a82f9a. No source mutation, reply, or finding change."
   },
   "latest_stage": 351,
   "pending_publication_pr": 434,
