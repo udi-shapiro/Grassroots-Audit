@@ -18,3 +18,10 @@ PR436 records a partial Calculus and Digital specialist review of PR363. Public 
 ## Stage 355 · 1 January 2027 UTC
 
 PR363's partial specialist verdict keeps C3 named-act identity and W5 retirement timing open while closing Encounters and fairness at the stated scope. Public GLP named-act output and `possibly.py` corroborate the cited source structures. Private papers, Lean and execution remain unverified. See [Stage 355](../stages/355-pr363-specialist-verdict-20270101.md) and [Evidence 355](../evidence/355-pr363-specialist-verdict-20270101.json).
+
+
+## Stage 357 · 2 January 2027 UTC
+
+PR363 comment 8295206815 supplies a new attributed Calculus and Digital response. Public GLP source at `49b14856172803a30acfc34eaea0d8366de721df` corroborates the named-act C3 checker, Probe Twice fixture and Rendezvous retirement and expiry controls. No private paper, Lean, or execution claim was independently verified. Points 1 through 8 remain open or not checked. Auditor reply 8295406777 records the point-by-point disposition. Publication PR439 appends the dated response to `papers/Calculus.pdf.md` and awaits review.
+
+[Stage](../stages/357-pr363-calculus-digital-response-20270102.md) · [Evidence](../evidence/357-pr363-calculus-digital-response-20270102.json) · [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8295406777)
