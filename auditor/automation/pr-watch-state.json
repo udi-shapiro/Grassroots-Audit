@@ -2,16 +2,7 @@
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
   "updated_at": "2027-01-02T01:32:00Z",
-  "active_run": {
-    "run_id": "pr-watch-988ca394-0649-11f2-9423-a21a1048e5f3",
-    "delivery_id": "988ca394-0649-11f2-9423-a21a1048e5f3",
-    "started_at": "2027-01-02T01:32:00Z",
-    "event_type": "pull_request",
-    "pr_numbers": [
-      440
-    ],
-    "lease_head": "89daa939ca1d7ec94fdb1c773ffe1958d19ae27d"
-  },
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -14674,6 +14665,46 @@
       "source_pins": {
         "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
         "publication_head": "02970e8b01d0dd5124b499317a67f9552973f16c"
+      },
+      "observed_at": "2027-01-02T01:32:00Z"
+    },
+    {
+      "number": 440,
+      "head_sha": "2d507f46d01413531cfbe0c6c22bad9daec65345",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "updated_at": "2027-01-02T01:12:35Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "2d507f46d01413531cfbe0c6c22bad9daec65345",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-02T01:12:35Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2027-01-02T01:32:00Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "comments": 0,
+      "comment_ids": [],
+      "own_publication": true,
+      "own_merge": false,
+      "notes": "Audit publication from main for the PR363 Calculus and Digital response. It adds the dated report and replay scripts, preserves pending additions, and leaves Lean and device execution unverified. Event skipped without reply loop.",
+      "evidence": "papers/.review-files/2027-01-02-calculus-363-pairs/review.md",
+      "source_pins": {
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "publication_head": "2d507f46d01413531cfbe0c6c22bad9daec65345",
+        "review_blob": "96f23f6d5b83e465512aff751965e3947031a071",
+        "calculus_report_blob": "28c41127ab673c4180bbc46b46fa254b6ed3e57e"
       },
       "observed_at": "2027-01-02T01:32:00Z"
     }
@@ -63030,6 +63061,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped event produced solely by the already-recorded GPT-Auditor publication PR439 at head 02970e8b01d0dd5124b499317a67f9552973f16c. No reply or no-change comment was posted."
+    },
+    {
+      "event_id": "988ca394-0649-11f2-9423-a21a1048e5f3",
+      "delivery_id": "988ca394-0649-11f2-9423-a21a1048e5f3",
+      "received_at_utc": "2027-01-02T01:32:00Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": 440,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped event produced solely by the already-recorded audit publication PR #440 at head 2d507f46d01413531cfbe0c6c22bad9daec65345. No reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -66561,12 +66611,14 @@
   "latest_publication_pr": 439,
   "latest_publication_head": "02970e8b01d0dd5124b499317a67f9552973f16c",
   "evidence_latest": "auditor/evidence/357-pr363-calculus-digital-response-20270102.json",
-  "next_work": "Review publication PR #439 before any expected-head merge. Continue PR363 Calculus and Digital verification from public GLP and papers-branch material only. Points 1-8 remain open or not checked. Run public checks at pinned GLP commit if execution tools become available.",
+  "next_work": "Review publication PR #440 and existing PR #439 before any expected-head merge. Continue PR363 Calculus and Digital verification from public GLP and papers-branch material only. Lean and device execution remain unverified.",
   "last_run_release": {
-    "run_id": "7c31b02e-0647-11f2-8263-e30b2a092859",
-    "delivery_id": "7c31b02e-0647-11f2-8263-e30b2a092859",
+    "run_id": "pr-watch-988ca394-0649-11f2-9423-a21a1048e5f3",
     "released_at": "2027-01-02T01:32:00Z",
-    "outcome": "Processed PR363 response 8295206815, posted auditor verdict 8295406777, opened publication PR439, skipped own publication event 4076f0f6, and released the lease."
+    "processed_prs": [
+      440
+    ],
+    "outcome": "Recorded own audit publication PR440 and skipped without reply loop."
   },
   "latest_stage": 357,
   "pending_publication_pr": 439,
@@ -66803,6 +66855,13 @@
       "status": "open_pending_review",
       "updated_at": "2027-01-02T01:10:07Z",
       "evidence": "auditor/evidence/357-pr363-calculus-digital-response-20270102.json"
+    },
+    {
+      "pr": 440,
+      "head_sha": "2d507f46d01413531cfbe0c6c22bad9daec65345",
+      "status": "open_pending_review",
+      "updated_at": "2027-01-02T01:12:35Z",
+      "evidence": "papers/.review-files/2027-01-02-calculus-363-pairs/review.md"
     }
   ],
   "status": {
