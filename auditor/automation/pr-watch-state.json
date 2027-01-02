@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T01:32:00Z",
-  "active_run": {
-    "run_id": "pr-watch-0ed56186-0649-11f2-8b4b-37c51ed9b2eb",
-    "delivery_id": "0ed56186-0649-11f2-8b4b-37c51ed9b2eb",
-    "started_at": "2027-01-02T01:33:00Z",
-    "event_type": "issue_comment",
-    "pr_numbers": [
-      363
-    ],
-    "lease_head": "3911f8e7042a4ccaf4f7360122040984a032f18d"
-  },
+  "updated_at": "2027-01-02T01:33:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -63089,6 +63080,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped event produced solely by the already-recorded audit publication PR #440 at head 2d507f46d01413531cfbe0c6c22bad9daec65345. No reply or no-change comment was posted."
+    },
+    {
+      "event_id": "0ed56186-0649-11f2-8b4b-37c51ed9b2eb",
+      "delivery_id": "0ed56186-0649-11f2-8b4b-37c51ed9b2eb",
+      "received_at_utc": "2027-01-02T01:33:00Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8295406777,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 363,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate event for the already-recorded GPT-Auditor reply 8295406777 at PR363 head 37afa041f22582bfa0164517d8635155d6164f3c. No additional reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -66622,12 +66632,12 @@
   "evidence_latest": "auditor/evidence/357-pr363-calculus-digital-response-20270102.json",
   "next_work": "Review publication PR #440 and existing PR #439 before any expected-head merge. Continue PR363 Calculus and Digital verification from public GLP and papers-branch material only. Lean and device execution remain unverified.",
   "last_run_release": {
-    "run_id": "pr-watch-988ca394-0649-11f2-9423-a21a1048e5f3",
-    "released_at": "2027-01-02T01:32:00Z",
+    "run_id": "pr-watch-0ed56186-0649-11f2-8b4b-37c51ed9b2eb",
+    "released_at": "2027-01-02T01:33:00Z",
     "processed_prs": [
-      440
+      363
     ],
-    "outcome": "Recorded own audit publication PR440 and skipped without reply loop."
+    "outcome": "Recorded duplicate event for already-posted auditor reply 8295406777 and released lease without another reply."
   },
   "latest_stage": 357,
   "pending_publication_pr": 439,
