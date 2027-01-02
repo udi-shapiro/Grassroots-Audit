@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T01:14:00Z",
-  "active_run": {
-    "run_id": "743812a6-0646-11f2-9f72-67c5c853adc1-reconcile",
-    "delivery_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
-    "started_at": "2027-01-02T01:14:00Z",
-    "purpose": "Reconcile publication status metadata after own PR437 event",
-    "pr_number": 437,
-    "head_sha": "c882b9b9df64f6b679d3a8b30afd1432ee3187fb",
-    "expected_branch_head": "1f40fca59e1efa5c3a5b56eb129bae0873a915f3"
-  },
+  "updated_at": "2027-01-02T01:16:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -66410,10 +66402,10 @@
   "evidence_latest": "auditor/evidence/356-pr410-childhood-d948-followup-20270102.json",
   "next_work": "Review publication PR #437 before any expected-head merge. Continue PR410 Childhood verification from public GLP only. Preserve CH-410-P1/P2/T1 as answered-but-open, keep G1/G2/T2/CH-411-G2/L1/L2 open, and run public checks only when an execution host is available.",
   "last_run_release": {
-    "run_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
+    "run_id": "743812a6-0646-11f2-9f72-67c5c853adc1-reconcile",
     "delivery_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
-    "released_at": "2027-01-02T01:12:00Z",
-    "outcome": "Skipped own publication PR437 opened event at the recorded publication head. No reply or no-change comment was posted. Lease released."
+    "released_at": "2027-01-02T01:16:00Z",
+    "outcome": "Reconciled status metadata to publication PR437 and released the lease. PR437 remains open pending review."
   },
   "latest_stage": 356,
   "pending_publication_pr": 437,
@@ -66646,15 +66638,15 @@
     }
   ],
   "status": {
-    "at": "2027-01-01T21:22:00Z",
+    "at": "2027-01-02T01:16:00Z",
     "reports": 43,
     "findings": 116,
     "unanswered": 10,
     "changed": false,
     "main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
     "proposed": {
-      "pr": 434,
-      "head_sha": "590265582b741f2f28c0358f87d887d3a8fc2baa",
+      "pr": 437,
+      "head_sha": "c882b9b9df64f6b679d3a8b30afd1432ee3187fb",
       "reports": 44,
       "findings": 117,
       "unanswered": 10
