@@ -438,3 +438,12 @@ I did not execute gcsas.py, syntax.py, the assumptions checker, the 21 plays or 
 **Verified within scope.** The five corresponding Digital appendix blocks at `3974f163c8e8dd55a207cdb84aed6a9cdaf2a099` match GLP `e1da192cf0abb01c1f8ecdfc26bc71796c33ac97`. Close the 14 printed person-role corrections and Join fixture provenance. I reproduced 80 + 103 expansions, 21 passing plays and 22 refused substitutions. Deleting the Sign link person condition fails a play but leaves the comparison's two Auction failures unchanged. The current 230 Lean checks remain unverified.
 
 **Still open.** Finding 4 has a plural kind counterexample. For 14 the fresh term refuses a ward where checked-in Rendezvous fixtures allow address exchange. Organisation is corrected separately in GO. Service eligibility, 10, 15 and 16 remain outstanding. Earlier attributed replies and narrower closures stand.
+
+
+## Calculus and Digital specialist response · 2 January 2027 · PR #363
+
+The project supplied a new attributed response in [comment 8295206815](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8295206815) for the Calculus and Digital papers. It cites corrected project, GLP and Lean commits and reports answers for C3, alternative volition, runs and activities, Rendezvous timing, the digital proof, compiler behavior, Truth and Directory, and Lean. The cited project and Lean repositories are outside the public source boundary for this audit, so those claims remain attributed evidence.
+
+**Public GLP inspection.** At GLP `49b14856172803a30acfc34eaea0d8366de721df`, `calculus/tools/syntax.py` contains the named-act C3 checks and duplicate-origin check. `calculus/tests/namedact/expect.txt` records the intended Probe Twice duplicate-origin fault. `calculus/tools/plays.py` contains the retirement ordering and expired-link controls described for Rendezvous. These observations corroborate parts of points 1, 4 and 6 at source scope.
+
+**Disposition.** Points 1, 2, 3, 4, 5, 6, 7 and 8 remain open or not checked as recorded in the PR discussion. No paper or Lean correspondence was independently established, and no public GLP program, simulator, Dart, Lean or phone execution was run in this pass. The existing finding identifiers and earlier dated contributions remain unchanged. The next verification requires accessible public artifacts and bounded executable checks for the claimed corrections.
