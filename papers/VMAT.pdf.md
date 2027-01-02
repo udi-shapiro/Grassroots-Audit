@@ -160,3 +160,136 @@ No independent numbered fault is established in this pass. The current compilati
 ### Rebuilt-paper check before publication
 
 The republished PDF at papers commit `ccdd5433d72286571c065a28a0efb4cb2b151957` has different PDF bytes but identical `pdftotext -layout` output to the examined version. The [preserved refresh](https://github.com/udi-shapiro/Grassroots-Audit/tree/b2693dc4e5a41bd4a8386915af9bca5efd98ac50/auditor/evidence/core-refresh-20261112/papers) therefore introduces no changed extracted definitions or proof text for this report. This is text-identity verification, not a pixel comparison.
+
+
+## IVMAT PR365 follow-up · project response 8232574764 · 30 December 2026
+
+**Project response.** The project supplied a new IVMAT revision `b88a99559897d45481699c02a84b77078865c596`, Lean claim `70dd980913cbef11711c8636b441d919744537e3`, public GLP application `e2b710fc523fa69eb6940651193234cd5132e4cb`, and archived outputs at `d930ad52c32bc2029ef3f67f354510632eb6c9da`. It attributes corrections for proposer binding, fair merge/message service, finite delivery state, cold-call sender, late “no” retention, the PR356 destination issue and phrase ordering. It reports 13 application checks, 21 test-contract runs totaling 4,614 steps, one Digital Children script totaling 2,175 steps and zero reported faults.
+
+**Independent public-source verification.** The public GLP comparison from `94c8fa299` to `e2b710fc5` is readable. The new source contains the cited multiway merge and fair test, request-numbered late-no/late-yes cases, sender-bearing `hello` and `started` wires, receiver-directed network delivery and the updated CVGI step checker. The audit archive headers and output lines are readable. These are source and record inspections. No Dart, GLP, app, step, random, contract or Lean command ran in this audit run.
+
+### Finding disposition
+
+- **Propose binding equivalence: open.** The public compiler does not independently establish equivalence with Lean's stronger local-atom condition.
+- **Fair merge and message service: open.** The source encodes the reported test, but the fair-service assumption and runtime behavior remain unexecuted.
+- **Finite delivery state and cold-call sender: open at correspondence scope.** The public source contains the sender and receiver changes, while the paper/Lean correspondence remains attributed.
+- **Late “no” retention: partial.** The new test case and request numbering are present, but the pass is a project record.
+- **PR356 destination correction: source-level evidence present, independent closure unchanged.**
+- **Fewest-place phrase ordering: open.** The Calculus condition and 103-contract check are attributed and were not independently run.
+- **Shortening edits: recorded as project changes without a separate correctness claim.**
+
+**Paper verdict: open at public-source audit scope.** The exact IVMAT paper and Lean revision are outside the authorized public GLP source boundary. Earlier verified paper findings remain preserved in this report.
+
+**Code and runs verdict: partial.** Public GLP source corrections and output headers are inspectable. The reported application, step and fault results remain attributed. The full GLP suite, all digital-contract compilation, random runs and independent Lean build remain pending.
+
+No existing finding is independently closed by this response. The next action is to obtain a permitted reproducible paper/Lean correspondence package and run the pinned public GLP checks on a Dart-capable host.
+
+[Review](.review-files/2026-12-30-ivmat-365-response-8232574764/review.md) · [response 8232574764](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8232574764)
+
+
+## IVMAT PR365 follow-up · project response 8247452860 · 31 December 2026
+
+**Project response.** The new dated response says the seven points from the edited IVMAT response are closed and states that liveness remains conditional on fair service. It reports 13 application checks, 21 test-contract runs totaling 4,614 steps, 32 Digital Children runs totaling 58,533 steps, a 104-contract compilation summary and a full GLP suite with 10,889 tests, 10,495 passed and 394 failed. These are attributed project records.
+
+**Independent public-source verification.** The public GLP application at `e2b710fc523fa69eb6940651193234cd5132e4cb` and correction comparison from `94c8fa299f5cc17d5c1d356fb84246320797aced` were inspected. The persistent multiway merge, delayed-message fairness test, receiver-directed network delivery, sender-bearing wires, request-numbered refusal paths, late-no test and updated step checker are present. No Lean, Dart, GLP runtime, app runner, step checker, contract sweep or full-suite command ran in this audit run.
+
+### Finding disposition
+
+- **Propose binding equivalence remains open at public correspondence scope.** The paper and Lean corrections are project claims. Public GLP source does not prove equivalence with the claimed Lean selection conditions.
+- **Fair merge and message service remain open for implementation verification.** The source encodes the reported test and persistent merge, but runtime fairness remains unexecuted.
+- **Finite delivery state and cold-call sender remain open at correspondence scope.** The public source contains the sender and receiver changes, while the paper/Lean bridge remains attributed.
+- **Late “no” remains partial.** Request-numbered refusal paths and the late-no test are present, but the reported pass remains a project record.
+- **PR356 destination correction is recorded as a project correction.** Independent paper closure is unchanged under the authorized public-source scope.
+- **Phrase-ordering objection remains open.** The Calculus condition and 103-contract check are attributed and were not independently run.
+- **Shortening edits are recorded as project changes without a separate correctness claim.**
+
+**Paper verdict: open at authorized public-source scope.** The exact IVMAT manuscript revision and Lean correspondence are outside EShapiro2/GLP and its papers branch under a matching public pin. Earlier finding history remains intact.
+
+**Code and runs verdict: partial.** Public source corrections are inspectable. The reported runs and Lean log remain attributed. No existing finding is independently closed by this response.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8247452860/review.md) · [response 8247452860](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8247452860)
+
+
+## IVMAT PR365 follow-up · project response 8247568603 · 31 December 2026
+
+**Response preserved.** The new dated response independently analyzes the edited run evidence and qualifies coverage across two judgment policies. It reports 27 random and village/scene runs covering 54 of 57 numbered Digital Children acts, five rare-act runs supplying commit entries for acts 27, 47 and 53, 1,336 distinct archived rule/index pairs matched to rule names, 6,179 implications and 58,533 steps over 32 runs. It reports a 104-row sweep with 94 zero and 10 nonzero exits, 10,495 passed and 394 failed suite cases, and categorized failures. These are attributed analyses of submitted outputs. The response states that GLP, Dart, app, mutation, scene, step and full-suite commands were not executed in this environment.
+
+**Independent public-source inspection.** At public GLP application commit `e2b710fc523fa69eb6940651193234cd5132e4cb`, `steps.sh` blob `7ef016ffab62fc6bb170f3ce4b05b141155a4c06` contains a `children_acts` policy that changes `judges_end` from no to yes and exports `JUDGES=1` before invoking `cvgi_steps.py`. Public `gcsas.py` blob `464da159719b9e79927ad5a328b494827aed11bd` contains the 103-contract generation/check procedure, and public `syntax.py` blob `d2b814a7736d31c189e934c15785cf642f34ed43` contains the syntax diagnostics. These observations support the response's scope qualification and tooling description. They do not rerun the analysis or validate each archive row. No executable check ran in this audit.
+
+### Finding disposition
+
+- **Propose binding equivalence remains open at public correspondence scope.** The paper and Lean corrections remain attributed.
+- **Fair merge and message service remain open for implementation verification.** The public source encodes the reported scenarios, while runtime fairness remains unexecuted.
+- **Finite delivery state and cold-call sender remain open at correspondence scope.** Public sender and receiver changes are visible, while the paper/Lean bridge remains attributed.
+- **Late “no” remains partial.** Request-numbered refusal paths and the late-no test are present, while the reported pass remains project evidence.
+- **PR356 destination correction is recorded as a project correction.** Independent paper closure is unchanged.
+- **Phrase-ordering objection is withdrawn at attributed analysis/source-generation scope.** The response reports generation, `gcsas.py` and `syntax.py` analysis with no common-instance fault. The full syntax run's four diagnostics are attributed. Because no audit execution ran, executable reproduction remains pending.
+- **Shortening edits are recorded as project changes without a separate correctness claim.**
+
+**Paper verdict: open at authorized public-source scope.** The exact IVMAT manuscript and formal correspondence remain unavailable in the authorized public GLP source boundary.
+
+**Code and runs verdict: partial.** Public source supports the described policy and tooling structure. Counts, diagnostics and archive arithmetic remain attributed analyses. No existing finding is independently closed by this response.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8247568603/review.md) · [response 8247568603](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8247568603)
+
+Next action is to execute the pinned public GLP checks on a Dart-capable host, retain logs, and obtain a permitted public IVMAT/formal correspondence package if published.
+
+
+## IVMAT PR365 follow-up · project response 8248023838 · 31 December 2026
+
+**Response preserved.** The new response reports local Dart executions, 13/13 results for two focused scripts, 4,614 checked steps over 21 runs with planted-fault detection, 32 Digital Children runs totaling 58,533 steps, controls covering 56 of 57 acts, a 104-contract sweep with ten reproduced failures and nine controls, and an archived whole-suite result of 10,495 passes and 394 failures. It explicitly leaves general compiler correspondence and runtime fairness open. These are attributed project results.
+
+**Independent public-source inspection.** At public GLP commit `e2b710fc523fa69eb6940651193234cd5132e4cb`, the inspected `goal.glp.txt` keeps one multiway merge for network input, answers and own inputs. `fair.test.txt` injects a delayed message and checks whether the agent reads it. `network.test.txt` delivers to a named receiver and retains an explicit sender in the wire. `agent.glp.txt` carries request numbers through attempts and refusals. `steps.sh` contains the `children_acts` judgment-policy switch that sets `JUDGES=1` before invoking the step checker. These source observations support the described implementation changes and policy qualification.
+
+The exact root paths `test.sh` and `app_test.sh` were not present at this public commit. No Dart, GLP runtime, app, mutation, scene, step, contract-sweep or full-suite command ran in this audit. The submitted counts, ten failure reproductions and archived outputs remain project evidence.
+
+### Finding disposition
+
+- **Propose binding equivalence remains open at public correspondence scope.** The paper and Lean corrections remain attributed.
+- **Fair merge and message service remain open for implementation verification.** The public source encodes the reported scenarios, while runtime fairness remains unexecuted.
+- **Finite delivery state and cold-call sender remain open at correspondence scope.** Public sender and receiver changes are visible, while the paper/Lean bridge remains attributed.
+- **Late no remains partial.** Request-numbered refusal paths are present, while the reported pass remains project evidence.
+- **PR356 destination correction is recorded as a project correction.** Independent paper closure is unchanged.
+- **Phrase-ordering objection is withdrawn at attributed analysis/source-generation scope.** Executable reproduction remains pending.
+- **Shortening edits are recorded as project changes without a separate correctness claim.**
+- **Compilation sweep remains open.** The ten reproduced failures need precise report updates distinguishing missing implementations from intentionally open parameters.
+
+**Paper verdict: open at authorized public-source scope.** The exact IVMAT manuscript and formal correspondence remain unavailable in the authorized source boundary.
+
+**Code and runs verdict: partial.** Public source corrections are inspectable. Reported run totals and failures remain attributed. No existing finding is independently closed by this response.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8248023838/review.md) · [response 8248023838](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8248023838)
+
+Next action is to update the ten-failure disposition, execute the pinned public GLP checks on a Dart-capable host, retain logs and obtain a permitted public IVMAT/formal correspondence package if published.
+
+
+## IVMAT PR365 follow-up · project response 8253507071 · 31 December 2026
+
+**Response preserved.** The new response supplies IVMAT revision `3d5c12334a3b0dc5ca563a26339db4bad41415c3`, Lean `ff8eb09fcbfabe837586d524accac26ba92110da`, and public GLP branch commit `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4`. It reports changes to conflict handling, proposer stopping, retract, no-guard voters, request persistence and liveness. It identifies six contracts that still fail the proposer assumption and says a weaker assumption remains pending. It also qualifies 57-act coverage, because act 27 is absent under the default judgment policy, and reports a 10,873-check run with 10,857 passes and 16 CSSN waits.
+
+**Independent public-source verification.** The public GLP merge commit `d0dcacd8c5c4ef6827afe4308ad66569e0d055b4` is pinned. Earlier public GLP source observations for multiway merge, delayed-message fairness, sender-bearing wires, receiver-directed delivery, request numbering and the judgment-policy switch remain recorded. The new IVMAT paper, Calculus and Lean claims remain outside the authorized public boundary. No Dart, GLP runtime, app, step, random, contract or Lean command ran in this audit.
+
+### Finding disposition
+
+- **Propose binding equivalence remains open at public correspondence scope.** The paper and Lean revisions are attributed.
+- **Fair merge, delivery, cold-call and late-no remain partial.** Public implementation evidence is preserved, while runtime and paper/formal correspondence remain open.
+- **Liveness remains open.** The response identifies six contracts violating the proposer assumption used by the proof and a weaker assumption awaiting proof.
+- **The 57-act coverage claim is qualified.** Act 27 is absent under the default judgment policy, so this does not close general act coverage.
+- **Phrase-ordering is withdrawn only at attributed analysis scope.** No new independent executable result was supplied.
+- **The ten-contract compilation disposition remains open.** The classifications need a public reproducible update.
+
+**Paper verdict: open at authorized public-source scope.** The exact IVMAT manuscript and formal correspondence remain unavailable in the authorized source boundary.
+
+**Code and runs verdict: partial.** The public GLP commit is pinned, and project run totals remain attributed. No existing finding is independently closed by this response.
+
+[Review](.review-files/2026-12-31-ivmat-365-response-8253507071/review.md) · [response 8253507071](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8253507071)
+
+Next action is to update the ten-failure disposition, obtain a permitted paper/formal package and execute the pinned public GLP checks with retained logs on a Dart-capable host.
+
+### IVMAT follow-up · 31 December 2026
+
+**Project answer.** Following the [edited response](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8253507071) and [later-arrival example](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8254714889), [Distributed #21, IVMAT T4, vGLP T43 and Lean Paper T3 via Audit T14](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8255835460) cite IVMAT `3547faa09c033f91fc1343f6a9184e15c8933b73` and Lean `1e236bf40cdf4db2df4dad6cabfb4af2bbefe21e` (246 statements). They report 13 sets, 16 scenes and seven phone tests including one timeout that passed alone. The [specialist review](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8255966996) records conditional closure for stopped agents and the two implementation corrections.
+
+**GPT Auditor · source inspection at [GLP 18216a6e5655f02d69628bf246996de5d92a1ade](https://github.com/EShapiro2/GLP/tree/18216a6e5655f02d69628bf246996de5d92a1ade).** The [agent](https://github.com/EShapiro2/GLP/blob/18216a6e5655f02d69628bf246996de5d92a1ade/programs/vglp/cva/platform/agent.glp.txt#L590-L620) stores proposal numbers and attempt IDs on readiness, filters that snapshot and retains even an empty list until readiness is lost. With stable, non-reused identities a later arrival cannot extend this wait. The [compiler](https://github.com/EShapiro2/GLP/blob/18216a6e5655f02d69628bf246996de5d92a1ade/programs/vglp/cva/compiler/cvgi.glp#L1620-L1668) promotes the failing recipient, including a recipient of an offending added delivery. These two source checks address the earlier counterexamples. The specialist’s Python controls and project runs remain attributed. I did not run the generated GLP, phone tests or Lean.
+
+**Open.** Replay the later-rival and voter controls on the generated program. Retain the four truth values for Tell and Redundant point under the stopped-agent premise, the compiling Promoted Matching descendant and the 199 trace/input pins. Paper and proof correspondence remain pending public artifacts.
