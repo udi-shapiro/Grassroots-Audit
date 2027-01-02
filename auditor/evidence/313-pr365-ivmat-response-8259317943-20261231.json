@@ -1,0 +1,58 @@
+{
+  "stage": 313,
+  "event_id": "879f8cdc-0535-11f2-9bc0-aab70f0ecccd",
+  "event_type": "issue_comment",
+  "pr": 365,
+  "comment_id": 8259317943,
+  "observed_at": "2026-12-31T16:50:00Z",
+  "audit_pr_head": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
+  "project_claims": {
+    "paper_commit": "d4b5239c4f5cfb96553682812f5afe957898d58c",
+    "lean_commit": "fe799a049e6f0c160a74133b56d98230afa8ddf7",
+    "glp_code_commit": "fa5df4f01",
+    "claims": [
+      "each voter is asked before the proposer makes an act proposal",
+      "new rules read and small random test performed",
+      "new rules not yet proved in Lean",
+      "Veil run reported an act not taken but run/settings not examined",
+      "four exception examples discussed, two reported remaining",
+      "Python printed-contract scenarios reported 180 no-fault and 45 planted-fault runs"
+    ],
+    "attribution": "Project comment 8259317943, submitted 2026-12-31 16:15 UTC and edited 16:17 UTC"
+  },
+  "source_inspection": {
+    "repository": "EShapiro2/GLP",
+    "commit": "d0dcacd8c5c4ef6827afe4308ad66569e0d055b4",
+    "files": [
+      {
+        "path": "programs/vglp/cva/platform/agent.glp.txt",
+        "blob": "6675d419d07a0cc5d965c64d6548569f8ae51b21",
+        "observation": "up_vote/up_vote_1 evaluates willingness, firstness and readiness before voting, and up_propose uses the prior candidate/free-act path"
+      },
+      {
+        "path": "programs/vglp/cva/platform/pragmas.glp.txt",
+        "blob": "9bcba7ee02304e226787ea9576c84ec2a33931bf",
+        "observation": "public parser/pragmas source inspected"
+      },
+      {
+        "path": "programs/vglp/cva/platform/app.glp.txt",
+        "blob": "dc54a0210e0d55903e4358aaf8849cf8d9d66f0f",
+        "observation": "public app source inspected"
+      }
+    ],
+    "conclusion": "Public code remains the old rule path, consistent with the project statement. No new paper revision or new public test pin was independently inspected."
+  },
+  "executed_checks": [],
+  "disposition": {
+    "original_findings_closed": [],
+    "original_findings_open_or_partial": [
+      "proposer binding",
+      "liveness/fairness",
+      "paper/formal correspondence",
+      "compilation",
+      "qualified act coverage"
+    ],
+    "new_findings": [],
+    "next_action": "Obtain readable d4b5239c paper and public code/test pins, inspect retained Veil settings/trace, and run focused proposer/liveness/planted-fault checks in an eligible environment. Keep Lean claims attributed unless a public pinned artifact is supplied."
+  }
+}
