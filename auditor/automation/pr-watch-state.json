@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T02:50:00Z",
-  "active_run": {
-    "run_id": "pr-watch-30d64710-0652-11f2-8a0d-261333b00312",
-    "started_at_utc": "2027-01-02T02:50:00Z",
-    "expected_head": "a04b0088c488d5e5fdf475706bea0f4a5b8b205e",
-    "owner": "GPT-Auditor",
-    "purpose": "process duplicate PR363 issue-comment webhook"
-  },
+  "updated_at": "2027-01-02T02:50:30Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -63648,6 +63642,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Preserved attributed Childhood answer, inspected public GLP filtering and test paths at 6c2da38d62fa5ec958d2a3a49a999952a69495a7, posted auditor reply 8296648333, and kept findings open or partial."
+    },
+    {
+      "event_id": "30d64710-0652-11f2-8a0d-261333b00312",
+      "delivery_id": "30d64710-0652-11f2-8a0d-261333b00312",
+      "received_at_utc": "2027-01-02T02:50:30Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8296541356,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 363,
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate event for already-recorded auditor reply 8296541356 at PR363. No additional reply or no-change comment posted."
     }
   ],
   "source_observed_after_event": {
@@ -67204,17 +67217,13 @@
   "evidence_latest": "auditor/evidence/365-pr410-childhood-answer-20270102.json",
   "next_work": "Review PR442 and preserve the Childhood answer chain. Independently execute public GLP filtering and screen controls when Dart/Flutter dependencies are available. Keep the Meet limitation and T2, L1 and L2 open, and separate project claims from executed checks.",
   "last_run_release": {
-    "run_id": "pr-watch-fad83fa4-064e-11f2-96fe-b32de3749ad1",
-    "released_at": "2027-01-02T02:43:00Z",
+    "run_id": "pr-watch-30d64710-0652-11f2-8a0d-261333b00312",
+    "released_at": "2027-01-02T02:50:30Z",
     "processed_prs": [
-      410
+      363
     ],
-    "posted_comments": [
-      8296648333
-    ],
-    "publication_pr": 442,
-    "publication_head": "ba6f238abe3c56fa7fc186a16c47b095a57c2d17",
-    "outcome": "Preserved attributed Childhood answer 8296147409, inspected public GLP filtering and test paths, posted auditor reply 8296648333, and kept all findings open or partial."
+    "posted_comments": [],
+    "outcome": "Skipped duplicate event for already-recorded auditor reply 8296541356 at PR363. No additional reply or no-change comment posted."
   },
   "latest_stage": 365,
   "pending_publication_pr": 438,
