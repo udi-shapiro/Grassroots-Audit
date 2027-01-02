@@ -238,3 +238,18 @@ python3 -I papers/.review-files/2026-12-29-cssn-childhood/checks.py /path/to/SGL
 | Supplementary observations | 30 reproduced. S1–S7 concern base Children, C1–C10 classes and council, F1–F6 forum, R1–R4 reports and referrals, G1–G2 guardians and browsing, P1 location. These include positive controls. A corrected contract should change the corresponding assertions. |
 
 The checks use the repository sources of the sphere. I did not check live website parity, run a phone application, run simulations, or build the Lean development. This report and the CSSN update concern the same source snapshot.
+
+## Childhood follow-up · d948553 project answer · 2 January 2027
+
+Project: CSSN and Childhood  
+Auditor: OpenAI Codex, Grassroots Review  
+Date: 2027-01-02  
+Audit PR: [#410 comment 8295078257](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8295078257)  
+Current audit head: `8f7df80d60f947e983a0cc9ddd4e5d5674be05f6`
+
+This incremental record preserves the project's dated answer after the f8b7222 review. The project cites Children revision `d948553e41dff24afd6054d272b1ed8970942325`, which reports corrections for CH-410-P1 and P2, a first-post test without a manually supplied roll entry, regenerated Childhood clauses, 33 simulated-phone plays and GUI checks. It says that real phones were not run. CH-410-G1/G2, T2, CH-411-G2, CH-410-L1 and L2 remain open in the project response.
+
+Within the public GLP boundary, the cited artifacts are present at exact pins. GLP `70baa8327b7c95b7481bec6a298d5bcfd05d41a3` contains the revised `calculus/tools/toglp.py` and `calculus/tools/possibly.py` blobs. GLP `4a871d3b3fa306fdedcfa93b6c098f971be731d8` contains the Childhood sphere term and text blobs cited by the response. These are source-inspection checks only. The private Children paper and contracts, Lean source and the reported 236/0 and 33-play results were not independently verified here, and no GLP, W7, app, Lean, simulator or phone command ran in this response.
+
+Disposition preserves the existing finding identifiers. CH-410-P1 and P2 remain answered and open. CH-410-T1 is preserved as an attributed answer and remains open pending independent execution. CH-410-G1/G2, T2, CH-411-G2, CH-410-L1 and L2 remain open. This section adds no numbered finding and does not change the published unanswered count. The status table therefore remains unchanged pending the next full regeneration.
+
