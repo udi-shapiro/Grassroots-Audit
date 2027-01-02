@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T02:12:00Z",
-  "active_run": {
-    "run_id": "pr-watch-ea9e3600-064b-11f2-89f9-2ff5757601e5",
-    "started_at": "2027-01-02T02:14:00Z",
-    "lease_expires_at": "2027-01-02T02:29:00Z",
-    "event_id": "ea9e3600-064b-11f2-89f9-2ff5757601e5",
-    "expected_head": "8ffe93d07cd996d255ed43cf0e3e3567b088a17d"
-  },
+  "updated_at": "2027-01-02T02:15:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -63509,6 +63503,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Processed opening at head 2c19032870cd639e4749829108fe53505a39aea7, inspected new audit artifacts, posted auditor reply 8296349558, and preserved points 1 and 6 pending independent verification."
+    },
+    {
+      "event_id": "ea9e3600-064b-11f2-89f9-2ff5757601e5",
+      "delivery_id": "ea9e3600-064b-11f2-89f9-2ff5757601e5",
+      "received_at_utc": "2027-01-02T01:29:12Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "eshapiro2",
+        "comment_id": 8295761429,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 365,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate event for already-recorded auditor reply 8295761429 at PR365. No additional reply or no-change comment posted."
     }
   ],
   "source_observed_after_event": {
@@ -67065,22 +67078,13 @@
   "evidence_latest": "auditor/evidence/362-pr442-pr443-openings-20270102.json",
   "next_work": "Execute the PR443 identity control and PR442 harness only when the required public GLP checkout and dependencies are available. Review PR440, PR442 and PR443. Preserve answered-but-open findings and keep private claims separate.",
   "last_run_release": {
-    "run_id": "pr-watch-442-443-205ba9e0-6b9cf328",
-    "released_at": "2027-01-02T02:12:00Z",
+    "run_id": "pr-watch-ea9e3600-064b-11f2-89f9-2ff5757601e5",
+    "released_at": "2027-01-02T02:15:00Z",
     "processed_prs": [
-      442,
-      443
+      365
     ],
-    "posted_comments": [
-      8296348445,
-      8296349558
-    ],
-    "publication_prs": [
-      440,
-      442,
-      443
-    ],
-    "outcome": "Processed PR442 and PR443 openings, inspected current diffs and public GLP source, posted scoped auditor replies, and closed the lease. No finding closed."
+    "posted_comments": [],
+    "outcome": "Skipped duplicate event for already-recorded auditor reply 8295761429 at PR365. No additional reply or no-change comment posted."
   },
   "latest_stage": 362,
   "pending_publication_pr": 438,
