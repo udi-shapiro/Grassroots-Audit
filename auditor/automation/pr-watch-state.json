@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T01:33:00Z",
-  "active_run": {
-    "run_id": "pr-watch-512b4858-0648-11f2-8fdd-b8edcb8f1129",
-    "delivery_id": "512b4858-0648-11f2-8fdd-b8edcb8f1129",
-    "started_at": "2027-01-02T01:34:00Z",
-    "event_type": "issue_comment",
-    "pr_numbers": [
-      365
-    ],
-    "lease_head": "6b6c80d41f43ed51fd91d42df779bcd067a161e8"
-  },
+  "updated_at": "2027-01-02T01:36:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -8673,14 +8664,14 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2027-01-01T21:41:20Z",
+      "updated_at": "2027-01-02T01:03:26Z",
       "merged_at": null,
       "merge_commit_sha": "cd6e8121bdb1c1b42641793cfd76813151adbe43",
       "discussion_version": {
         "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 44,
+        "comments": 46,
         "comment_ids": [
           8221773342,
           8222389803,
@@ -8725,7 +8716,9 @@
           8290985333,
           8290998560,
           8291389290,
-          8291596592
+          8291596592,
+          8295312762,
+          8295761429
         ],
         "comment_versions": [
           {
@@ -8903,6 +8896,14 @@
           {
             "id": 8291596592,
             "updated_at": "2027-01-01T21:41:20Z"
+          },
+          {
+            "id": 8295312762,
+            "updated_at": "2027-01-02T01:03:26Z"
+          },
+          {
+            "id": 8295761429,
+            "updated_at": "2027-01-02T01:34:00Z"
           }
         ],
         "reviews": 0,
@@ -8910,11 +8911,13 @@
         "review_versions": [],
         "inline_versions": [],
         "review_threads": 0,
-        "latest_comment_updated_at": "2027-01-01T21:41:20Z",
-        "updated_at": "2027-01-01T21:41:20Z",
-        "review_cursor": null
+        "latest_comment_updated_at": "2027-01-02T01:34:00Z",
+        "updated_at": "2027-01-02T01:34:00Z",
+        "review_cursor": null,
+        "latest_item_at": "2027-01-02T01:34:00Z",
+        "observed_at": "2027-01-02T01:34:00Z"
       },
-      "comment_cursor": 8291596592,
+      "comment_cursor": 8295761429,
       "review_cursor": null,
       "delivery_ids": [
         "8f6652ea-044d-11f2-9d76-142b09db7ea5",
@@ -9038,11 +9041,20 @@
         "r7_followup_comment": 8291389290,
         "own_r7_followup_reply": 8291596592,
         "digital_acquaintance_logic": "b49f99adb7279df0a174d32f0f6bb6874d295fe4",
-        "friendship_term": "903f820c70714282988ea7020511c862300e2151"
+        "friendship_term": "903f820c70714282988ea7020511c862300e2151",
+        "r6_project_comment": 8295312762,
+        "r6_public_glp": "49b14856172803a30acfc34eaea0d8366de721df",
+        "r6_cvgi_py_blob": "465b90e47acf2830eeafd477aa1d61c996b793eb",
+        "r6_cvgi_glp_blob": "599fab423af1ffa28d5d7046087d3b257a2b0414",
+        "r6_friendship_blob": "4247754e0b9e1c6574bbe01c277c8bb222131001",
+        "r6_auditor_reply": 8295761429,
+        "r6_evidence": "auditor/evidence/358-pr365-ivmat-r6-response-20270102.json",
+        "r6_publication_pr": 441,
+        "r6_publication_head": "119e952e0260afd9b3c28bee22a651730a6f580b"
       },
-      "notes": "R7 follow-up 8291389290 is preserved under existing R5. The proposed equality at question and dispatch is an app-level condition, with the Close-after-dispatch case retained as the local counterexample. Public Digital Acquaintance and friendship source at GLP 5c182138 support the cited setup at source-inspection scope. Private IVMAT, replacement paper, Lean and offline execution claims remain unverified.",
-      "evidence": "auditor/evidence/326-pr365-independent-verdict-8263160993-20261231.json",
-      "comments": 44,
+      "notes": "Processed attributed R6 response 8295312762, inspected public GLP source, posted auditor reply 8295761429 and opened publication PR441. R6 remains pending independent reproduction. R5, R7 and application dispatch remain open.",
+      "evidence": "auditor/evidence/358-pr365-ivmat-r6-response-20270102.json",
+      "comments": 46,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -9087,11 +9099,13 @@
         8290985333,
         8290998560,
         8291389290,
-        8291596592
+        8291596592,
+        8295312762,
+        8295761429
       ],
-      "latest_comment_updated_at": "2027-01-01T21:41:20Z",
+      "latest_comment_updated_at": "2027-01-02T01:34:00Z",
       "observed_at": "2027-01-01T21:42:00Z",
-      "latest_item_at": "2027-01-01T21:41:20Z",
+      "latest_item_at": "2027-01-02T01:34:00Z",
       "review_ids": [],
       "review_versions": [],
       "inline_versions": [],
@@ -14716,6 +14730,45 @@
         "calculus_report_blob": "28c41127ab673c4180bbc46b46fa254b6ed3e57e"
       },
       "observed_at": "2027-01-02T01:32:00Z"
+    },
+    {
+      "number": 441,
+      "head_sha": "119e952e0260afd9b3c28bee22a651730a6f580b",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "updated_at": "2027-01-02T01:31:15Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "discussion_version": {
+        "head_sha": "119e952e0260afd9b3c28bee22a651730a6f580b",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-02T01:31:15Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2027-01-02T01:34:00Z"
+      },
+      "comment_cursor": null,
+      "review_cursor": null,
+      "comments": 0,
+      "comment_ids": [],
+      "own_publication": true,
+      "own_merge": false,
+      "notes": "Own publication PR opened from main at 119e952e. Event skipped without reply loop. Awaiting review.",
+      "evidence": "auditor/evidence/358-pr365-ivmat-r6-response-20270102.json",
+      "source_pins": {
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "publication_head": "119e952e0260afd9b3c28bee22a651730a6f580b",
+        "evidence": "auditor/evidence/358-pr365-ivmat-r6-response-20270102.json"
+      },
+      "observed_at": "2027-01-02T01:34:00Z"
     }
   ],
   "source_observed_after_tests": {
@@ -63108,6 +63161,44 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped duplicate event for the already-recorded GPT-Auditor reply 8295406777 at PR363 head 37afa041f22582bfa0164517d8635155d6164f3c. No additional reply or no-change comment was posted."
+    },
+    {
+      "event_id": "512b4858-0648-11f2-8fdd-b8edcb8f1129",
+      "delivery_id": "512b4858-0648-11f2-8fdd-b8edcb8f1129",
+      "received_at_utc": "2027-01-02T01:03:26Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8295312762,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 365,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Preserved the attributed R6 response, inspected public GLP source, posted auditor reply 8295761429 and opened publication PR441. R6 remains pending independent reproduction. No finding was closed."
+    },
+    {
+      "event_id": "346cd598-064c-11f2-954c-4b044f710c60",
+      "delivery_id": "346cd598-064c-11f2-954c-4b044f710c60",
+      "received_at_utc": "2027-01-02T01:31:15Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": 441,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped event produced solely by the already-recorded GPT-Auditor publication PR441 at head 119e952e0260afd9b3c28bee22a651730a6f580b. No reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -64907,7 +64998,7 @@
       "head_sha": "9a82f9abd2f9303cdc9ad618f73c81cae1d0891c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "comments": 42,
+      "comments": 44,
       "comment_ids": [
         8221773342,
         8222389803,
@@ -64950,7 +65041,9 @@
         8290958382,
         8290962469,
         8290985333,
-        8290998560
+        8290998560,
+        8295312762,
+        8295761429
       ],
       "comment_versions": [
         {
@@ -65120,6 +65213,14 @@
         {
           "id": 8290998560,
           "updated_at": "2027-01-01T21:09:38Z"
+        },
+        {
+          "id": 8295312762,
+          "updated_at": "2027-01-02T01:03:26Z"
+        },
+        {
+          "id": 8295761429,
+          "updated_at": "2027-01-02T01:34:00Z"
         }
       ],
       "reviews": 0,
@@ -65127,9 +65228,11 @@
       "review_versions": [],
       "inline_versions": [],
       "review_threads": 0,
-      "latest_comment_updated_at": "2027-01-01T21:09:38Z",
-      "updated_at": "2027-01-01T21:36:00Z",
-      "review_cursor": null
+      "latest_comment_updated_at": "2027-01-02T01:34:00Z",
+      "updated_at": "2027-01-02T01:34:00Z",
+      "review_cursor": null,
+      "latest_item_at": "2027-01-02T01:34:00Z",
+      "observed_at": "2027-01-02T01:34:00Z"
     },
     "366": {
       "head_sha": "7247fa748f2e61bf4d3be6e1b779f3a712fa4a8c",
@@ -66636,21 +66739,24 @@
     }
   },
   "publication_head": "02970e8b01d0dd5124b499317a67f9552973f16c",
-  "latest_publication_pr": 439,
-  "latest_publication_head": "02970e8b01d0dd5124b499317a67f9552973f16c",
-  "evidence_latest": "auditor/evidence/357-pr363-calculus-digital-response-20270102.json",
-  "next_work": "Review publication PR #440 and existing PR #439 before any expected-head merge. Continue PR363 Calculus and Digital verification from public GLP and papers-branch material only. Lean and device execution remain unverified.",
+  "latest_publication_pr": 441,
+  "latest_publication_head": "119e952e0260afd9b3c28bee22a651730a6f580b",
+  "evidence_latest": "auditor/evidence/358-pr365-ivmat-r6-response-20270102.json",
+  "next_work": "Review publication PR #441 before any expected-head merge. Continue PR365 IVMAT verification from public GLP and papers-branch material only. R6 remains pending independent reproduction; R5, R7 and application dispatch remain open.",
   "last_run_release": {
-    "run_id": "pr-watch-0ed56186-0649-11f2-8b4b-37c51ed9b2eb",
-    "released_at": "2027-01-02T01:33:00Z",
+    "run_id": "pr-watch-512b4858-0648-11f2-8fdd-b8edcb8f1129",
+    "released_at": "2027-01-02T01:36:00Z",
     "processed_prs": [
-      363
+      365,
+      441
     ],
-    "outcome": "Recorded duplicate event for already-posted auditor reply 8295406777 and released lease without another reply."
+    "posted_comment": 8295761429,
+    "publication_pr": 441,
+    "outcome": "Processed PR365 R6 response, posted source-scoped auditor verdict, opened PR441, skipped own PR441 event, and released lease. No finding was closed."
   },
-  "latest_stage": 357,
-  "pending_publication_pr": 439,
-  "pending_publication_head": "02970e8b01d0dd5124b499317a67f9552973f16c",
+  "latest_stage": 358,
+  "pending_publication_pr": 441,
+  "pending_publication_head": "119e952e0260afd9b3c28bee22a651730a6f580b",
   "pending_publication_status": "open_pending_review",
   "merge_blocker": {
     "pr": 439,
@@ -66890,6 +66996,13 @@
       "status": "open_pending_review",
       "updated_at": "2027-01-02T01:12:35Z",
       "evidence": "papers/.review-files/2027-01-02-calculus-363-pairs/review.md"
+    },
+    {
+      "pr": 441,
+      "head_sha": "119e952e0260afd9b3c28bee22a651730a6f580b",
+      "status": "open_pending_review",
+      "updated_at": "2027-01-02T01:31:15Z",
+      "evidence": "auditor/evidence/358-pr365-ivmat-r6-response-20270102.json"
     }
   ],
   "status": {
@@ -66926,6 +67039,7 @@
     8290998560,
     8291431427,
     8295184915,
-    8295406777
+    8295406777,
+    8295761429
   ]
 }
