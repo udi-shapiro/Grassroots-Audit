@@ -1,0 +1,105 @@
+{
+  "stage": 356,
+  "run_id": "743812a6-0646-11f2-9f72-67c5c853adc1",
+  "date": "2027-01-02",
+  "repository": "udi-shapiro/Grassroots-Audit",
+  "pr_number": 410,
+  "pr_head": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
+  "pr_base": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+  "supplied_event": {
+    "event_id": "743812a6-0646-11f2-9f72-67c5c853adc1",
+    "delivery_id": "743812a6-0646-11f2-9f72-67c5c853adc1",
+    "received_at_utc": "2027-01-02T00:50:07Z",
+    "family": "github/pull_request",
+    "normalized_event": {
+      "action": "created",
+      "actor_is_bot": false,
+      "actor_login": "EShapiro2",
+      "author_login": "eshapiro2",
+      "comment_id": 8295078257,
+      "event_type": "issue_comment",
+      "merged": false,
+      "pull_request_number": 410,
+      "repository": "udi-shapiro/grassroots-audit",
+      "repository_id": 1455123694
+    },
+    "outcome": "Preserved the new attributed Childhood answer and prepared a separate main-based report publication. No existing finding was renumbered or closed."
+  },
+  "discussion": {
+    "comments": 17,
+    "comment_ids": [
+      8258236765,
+      8258508196,
+      8258536784,
+      8258723257,
+      8259346282,
+      8259655259,
+      8260776958,
+      8261249714,
+      8289402569,
+      8290193316,
+      8290304658,
+      8290332981,
+      8290523504,
+      8290554751,
+      8290654412,
+      8290780869,
+      8295078257
+    ],
+    "reviews": 0,
+    "auditor_reply": "pending"
+  },
+  "source_pins": {
+    "glp_namedact": "5e181e98b1b37e9ae681a76fd2a164c71f2e55e5",
+    "glp_possible_pairs": "70baa8327b7c95b7481bec6a298d5bcfd05d41a3",
+    "glp_possible_pairs_blob": "3cee324873b59a6317dcfc3dae23ed1d24126530",
+    "glp_toglp_blob": "d2045fd79c687850c63adfdd5e6013f71c3b82b2",
+    "glp_childhood_public": "4a871d3b3fa306fdedcfa93b6c098f971be731d8",
+    "glp_childhood_term_blob": "4d00a04e91bc4b873eccb9cbdaf42d5e835c2a51",
+    "glp_childhood_text_blob": "7a76d3dbfa47e56a4faf8291d0b580ecf6e85e4b",
+    "children_project_claim": "d948553e41dff24afd6054d272b1ed8970942325",
+    "audit_main": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
+    "pr410_head": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6"
+  },
+  "observations": [
+    "The new project comment reports P1/P2 wording corrections, a no-manual-roll-entry T1 test and refreshed public GLP/Children artifacts.",
+    "The public GLP translator and possible-one checker blobs are present at the pinned revisions.",
+    "The public Childhood term and sphere text are present at the cited public GLP revision."
+  ],
+  "claims_vs_checks": {
+    "project_claims": [
+      "Private Children revision d948553, contracts and Lean evidence cited in comment 8295078257.",
+      "Reported 236/0 W7 checks, 33 simulated-phone plays and GUI T5 results."
+    ],
+    "executed_here": [
+      "Fetched and reconciled PR410 current head, complete discussion, comments and current PR diff.",
+      "Read main README.md and CONTRIBUTING.md plus the existing papers/Children.pdf.md report on the publication branch.",
+      "Inspected public GLP toglp.py, possibly.py, Childhood sphere.term and sphere.txt at the exact public pins."
+    ],
+    "not_executed": [
+      "Private Children paper and contracts.",
+      "Private Lean source or Lean build.",
+      "GLP scripts, W7, app, simulator, phone or device checks."
+    ]
+  },
+  "disposition": {
+    "findings_preserved": [
+      "CH-410-P1",
+      "CH-410-P2",
+      "CH-410-T1",
+      "CH-410-G1",
+      "CH-410-G2",
+      "CH-411-G2",
+      "CH-410-L1",
+      "CH-410-L2"
+    ],
+    "closed": [],
+    "answered_but_open": [
+      "CH-410-P1",
+      "CH-410-P2",
+      "CH-410-T1"
+    ],
+    "outcome": "Preserved the project answer under the existing report history. Public source inspection corroborates the cited GLP artifacts, but no private fix or reported execution is independently verified."
+  },
+  "next_action": "Review the separate main-based publication update at its exact head. Keep CH-410-G1/G2, T2, CH-411-G2, L1 and L2 open until public reproducible evidence or an eligible review is available. If the private paper is later made public, verify the cited clauses against the pinned GLP artifacts and run the available checks."
+}

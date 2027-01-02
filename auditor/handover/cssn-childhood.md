@@ -1,0 +1,10 @@
+# CSSN and Childhood handover
+
+
+## Stage 356 · 2 January 2027
+
+PR #410 received the attributed Childhood revision `d948553e41dff24afd6054d272b1ed8970942325` and reports corrections for CH-410-P1/P2 plus a new T1 test path. The current PR head is `8f7df80d60f947e983a0cc9ddd4e5d5674be05f6`. I reconciled all 17 current discussion comments and preserved the earlier dated answers and auditor replies.
+
+Public GLP inspection at `70baa8327b7c95b7481bec6a298d5bcfd05d41a3` and `4a871d3b3fa306fdedcfa93b6c098f971be731d8` finds the cited translator, possible-one checker and Childhood sphere artifacts. I did not execute them or access the private Children or Lean repositories. P1/P2/T1 remain answered but open, while G1/G2, T2, CH-411-G2, L1 and L2 remain open. The publication update is separate and awaits review.
+
+[Stage](../stages/356-pr410-childhood-d948-followup-20270102.md) · [Evidence](../evidence/356-pr410-childhood-d948-followup-20270102.json)
