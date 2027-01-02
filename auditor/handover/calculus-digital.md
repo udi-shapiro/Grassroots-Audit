@@ -25,3 +25,14 @@ PR363's partial specialist verdict keeps C3 named-act identity and W5 retirement
 PR363 comment 8295206815 supplies a new attributed Calculus and Digital response. Public GLP source at `49b14856172803a30acfc34eaea0d8366de721df` corroborates the named-act C3 checker, Probe Twice fixture and Rendezvous retirement and expiry controls. No private paper, Lean, or execution claim was independently verified. Points 1 through 8 remain open or not checked. Auditor reply 8295406777 records the point-by-point disposition. Publication PR439 appends the dated response to `papers/Calculus.pdf.md` and awaits review.
 
 [Stage](../stages/357-pr363-calculus-digital-response-20270102.md) · [Evidence](../evidence/357-pr363-calculus-digital-response-20270102.json) · [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8295406777)
+
+
+## Stage 360 · 2 January 2027 UTC
+
+PR363's joint specialist verdict 8295489398 is preserved under the existing finding history. It is partial and attributes closure of several points to paper, Lean and replay material while retaining the implication-identity question and execution limits. PR440 contains the full report and five probes at head 2d507f46d01413531cfbe0c6c22bad9daec65345.
+
+Public GLP inspection remains limited to source scope at 49b14856172803a30acfc34eaea0d8366de721df. It supports the named-act checker, Probe Twice fixture, mapped volition projection and public play/fixture controls. No Python, GLP REPL, Dart, device or Lean check was executed, and private sources remain outside the permitted boundary. No finding is closed. Auditor reply 8296085070 records the disposition.
+
+[Stage](../stages/360-pr363-joint-verdict-20270102.md) · [Evidence](../evidence/360-pr363-joint-verdict-20270102.json) · [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296085070) · [PR440](https://github.com/udi-shapiro/Grassroots-Audit/pull/440)
+
+Next action is to review PR440 and independently verify the remaining claims from accessible public GLP and papers-branch artifacts.

@@ -2090,3 +2090,14 @@ PR365 comment 8295312762 reports a focused R6 replay with Python executions and 
 PR410 comment 8295323783 reports P1/P2 corrections, T1 verification and a concrete B20 SOS illustration defect. Public GLP inspection at `4a871d3b3fa306fdedcfa93b6c098f971be731d8` corroborates the fixture, Help screenshot path and public UI, but does not independently establish adult-only filtering or delivery. B20 remains open. P1/P2/T1 remain answered but open. Auditor reply 8295961678 records the disposition. PR438 is the separate main-based publication and its opened event is skipped without a reply loop.
 
 [Stage](stages/359-pr410-childhood-response-20270102.md) · [Evidence](evidence/359-pr410-childhood-response-20270102.json)
+
+
+## Stage 360 · PR363 joint specialist verdict · 2 January 2027 UTC
+
+PR363 received attributed joint specialist verdict [8295489398](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8295489398) at audit head 37afa041f22582bfa0164517d8635155d6164f3c. The verdict is partial. It calls C3 overlap, alternatives, runs, delayed withdrawal, digital proof, singleton fixtures, truth, and restricted target/name closed at the specialists' stated scope, while retaining the broader implication-identity question and execution limits. It points to the full report and five probes published in [PR440](https://github.com/udi-shapiro/Grassroots-Audit/pull/440) at head 2d507f46d01413531cfbe0c6c22bad9daec65345.
+
+I preserved the dated project contribution under the existing finding history and posted [auditor reply 8296085070](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296085070). Public GLP inspection at 49b14856172803a30acfc34eaea0d8366de721df corroborates the named-act checker, Probe Twice fixture, mapped volition projection and public play/fixture controls. I did not execute the cited Python, GLP REPL, Dart, device or Lean checks, and private Calculus, Digital and Lean sources remain outside this audit's source boundary. No finding is closed, renumbered or rewritten. The implication-identity question and points 2–8 remain pending independent verification.
+
+[Evidence](../evidence/360-pr363-joint-verdict-20270102.json) · [Discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8295489398) · [Publication](https://github.com/udi-shapiro/Grassroots-Audit/pull/440)
+
+Next action is review of PR440 and independent public-source verification of C3 correspondence and the remaining points when accessible reproducible artifacts are available.
