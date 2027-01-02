@@ -10,6 +10,10 @@
 
 **Open at the paper level.** [Public Calculus PDF](https://github.com/EShapiro2/GLP/blob/8e2f57575d09976766350d9033280e26993ff73d/papers/Calculus.pdf) Definition 14 still forbids every common instance. The proof of Proposition 17 still uses that premise. The checker verifies admissibility of these patterns. Confirm selection of the winning phrase in generated output, the revised proof and Lean `9c16dac` against matching public artifacts. The [IVMAT follow-up](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8221773342) reports that its Appendix B now relies on this rule. Its paper and test results remain project claims.
 
+## Calculus and Digital · Implication identity · 2 January 2027
+
+[Specialist review and reproducible controls](.review-files/2027-01-02-calculus-363-triples/review.md) for [#363, answer 8296157400](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296157400), following [#440](https://github.com/udi-shapiro/Grassroots-Audit/pull/440). Points 1 and 6 are closed for implication identity at the submitted versions. Pair permissions restrict instances. They cannot give the same implication two names in one contract. Point 7 still needs a same-turn scheduling test. The independent Lean build remains unverified.
+
 ## Calculus and Digital review, 29 December 2026
 
 **Recommendation.** Keep the revised operational semantics and the digital correspondence proof. Before submission, fix one missing case in the commutation theorem and say exactly which runs the phone example implements. Both changes can be made locally. I found no reason to redesign the proof of the grassroots theorem.
