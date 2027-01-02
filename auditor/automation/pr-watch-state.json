@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T01:39:00Z",
-  "active_run": {
-    "run_id": "pr-watch-790cad8a-064d-11f2-990e-9fd26ffd15df",
-    "delivery_id": "790cad8a-064d-11f2-990e-9fd26ffd15df",
-    "started_at": "2027-01-02T01:44:00Z",
-    "event_type": "issue_comment",
-    "pr_numbers": [
-      410
-    ],
-    "lease_head": "cd745a860e402ed76dd4647dd7772a4ed20e9d2a"
-  },
+  "updated_at": "2027-01-02T01:44:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -63309,6 +63300,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Preserved the attributed Childhood response, inspected public GLP source, posted auditor reply 8295961678 and recorded publication PR438. B20 remains open. No finding was closed."
+    },
+    {
+      "event_id": "790cad8a-064d-11f2-990e-9fd26ffd15df",
+      "delivery_id": "790cad8a-064d-11f2-990e-9fd26ffd15df",
+      "received_at_utc": "2027-01-02T01:43:55Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8295961678,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 410,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate event for the already-recorded GPT-Auditor reply 8295961678 at PR410 head 8f7df80d60f947e983a0cc9ddd4e5d5674be05f6. No additional reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -66865,15 +66875,12 @@
   "evidence_latest": "auditor/evidence/359-pr410-childhood-response-20270102.json",
   "next_work": "Review publication PR #438 before any expected-head merge. Continue PR410 Childhood verification from public GLP and papers-branch material only. B20 remains open until the illustration is corrected or caveated and selection, dispatch and receipt are checked separately.",
   "last_run_release": {
-    "run_id": "pr-watch-5191d7b2-0648-11f2-91a8-4fca9a80aa29",
-    "released_at": "2027-01-02T01:39:00Z",
+    "run_id": "pr-watch-790cad8a-064d-11f2-990e-9fd26ffd15df",
+    "released_at": "2027-01-02T01:44:00Z",
     "processed_prs": [
-      438,
       410
     ],
-    "posted_comment": 8295961678,
-    "publication_pr": 438,
-    "outcome": "Processed PR410 Childhood response, posted source-scoped auditor verdict, recorded existing publication PR438, skipped own PR438 event, and released lease. B20 remains open. No finding was closed."
+    "outcome": "Recorded duplicate event for already-posted auditor reply 8295961678 and released lease without another reply."
   },
   "latest_stage": 359,
   "pending_publication_pr": 438,
