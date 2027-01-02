@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T01:10:00Z",
-  "active_run": {
-    "run_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
-    "delivery_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
-    "started_at": "2027-01-02T01:10:00Z",
-    "purpose": "Process own publication PR437 opened event without reply loop",
-    "pr_number": 437,
-    "head_sha": "c882b9b9df64f6b679d3a8b30afd1432ee3187fb",
-    "expected_branch_head": "b4dd99f65c5d42d4be6e14030d627aaa07aa557b"
-  },
+  "updated_at": "2027-01-02T01:12:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -14579,6 +14571,44 @@
       },
       "notes": "PR436 is an attributed specialist review of Calculus and Digital. Public GLP inspection confirms that Reach lacks a permission-giver retirement premise in the pinned contract and generated term. Named-act overlap controls and private Lean/Python claims remain unverified. Keep the retirement-before-Reach item open.",
       "evidence": "auditor/evidence/354-pr436-calculus-digital-review-20270101.json"
+    },
+    {
+      "number": 437,
+      "head_sha": "c882b9b9df64f6b679d3a8b30afd1432ee3187fb",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "updated_at": "2027-01-02T00:58:33Z",
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "comment_cursor": null,
+      "review_cursor": null,
+      "discussion_version": {
+        "head_sha": "c882b9b9df64f6b679d3a8b30afd1432ee3187fb",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 0,
+        "comment_ids": [],
+        "comment_versions": [],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-02T00:58:33Z",
+        "latest_comment_updated_at": null,
+        "observed_at": "2027-01-02T01:10:00Z"
+      },
+      "notes": "Own publication PR opened from main at c882b9b9. Event skipped without reply loop. Awaiting review.",
+      "own_publication": true,
+      "own_merge": false,
+      "source_pins": {
+        "audit_main": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "publication_head": "c882b9b9df64f6b679d3a8b30afd1432ee3187fb"
+      },
+      "evidence": "auditor/evidence/356-pr410-childhood-d948-followup-20270102.json",
+      "comments": 0,
+      "comment_ids": [],
+      "observed_at": "2027-01-02T01:10:00Z"
     }
   ],
   "source_observed_after_tests": {
@@ -62857,6 +62887,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Preserved the new attributed Childhood d948553 answer, inspected public GLP pins, posted auditor reply 8295184915, and opened separate publication PR #437. No finding was closed and no private or runtime verification was claimed."
+    },
+    {
+      "event_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
+      "delivery_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
+      "received_at_utc": "2027-01-02T00:58:33Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": 437,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped event produced solely by the already-recorded GPT-Auditor publication PR #437 at head c882b9b9df64f6b679d3a8b30afd1432ee3187fb. No reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -66329,6 +66378,22 @@
       "latest_item_at": "2027-01-01T20:51:58Z",
       "latest_comment_updated_at": "2027-01-01T20:51:58Z",
       "observed_at": "2027-01-01T21:08:00Z"
+    },
+    "437": {
+      "head_sha": "c882b9b9df64f6b679d3a8b30afd1432ee3187fb",
+      "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+      "state": "open",
+      "comments": 0,
+      "comment_ids": [],
+      "comment_versions": [],
+      "reviews": 0,
+      "review_ids": [],
+      "review_versions": [],
+      "review_threads": 0,
+      "inline_versions": [],
+      "latest_item_at": "2027-01-02T00:58:33Z",
+      "latest_comment_updated_at": null,
+      "observed_at": "2027-01-02T01:10:00Z"
     }
   },
   "publication_head": "c882b9b9df64f6b679d3a8b30afd1432ee3187fb",
@@ -66337,10 +66402,10 @@
   "evidence_latest": "auditor/evidence/356-pr410-childhood-d948-followup-20270102.json",
   "next_work": "Review publication PR #437 before any expected-head merge. Continue PR410 Childhood verification from public GLP only. Preserve CH-410-P1/P2/T1 as answered-but-open, keep G1/G2/T2/CH-411-G2/L1/L2 open, and run public checks only when an execution host is available.",
   "last_run_release": {
-    "run_id": "743812a6-0646-11f2-9f72-67c5c853adc1",
-    "delivery_id": "743812a6-0646-11f2-9f72-67c5c853adc1",
-    "released_at": "2027-01-02T01:05:00Z",
-    "outcome": "Processed PR410 Childhood d948553 answer, posted auditor reply 8295184915, opened publication PR437, updated Stage356 and released the lease."
+    "run_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
+    "delivery_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
+    "released_at": "2027-01-02T01:12:00Z",
+    "outcome": "Skipped own publication PR437 opened event at the recorded publication head. No reply or no-change comment was posted. Lease released."
   },
   "latest_stage": 356,
   "pending_publication_pr": 437,
