@@ -2078,3 +2078,9 @@ PR #410 received a new attributed Childhood answer at head `8f7df80d60f947e983a0
 
 PR363 comment 8295206815 is a new attributed project answer. Public GLP inspection at `49b14856172803a30acfc34eaea0d8366de721df` corroborates the named-act C3 checks, Probe Twice fixture and Rendezvous retirement and expiry controls. Points 1 through 8 remain open or not checked because private paper and Lean claims were outside scope and no executable checks ran. Auditor reply 8295406777 and publication PR439 preserve the dated disposition.
 
+
+## Stage 358 · PR365 IVMAT R6 response · 2 January 2027
+
+PR365 comment 8295312762 reports a focused R6 replay with Python executions and planted controls. Public GLP inspection at `49b14856172803a30acfc34eaea0d8366de721df` corroborates the cited volition mapping, absence-of-request conditions, repeated-attempt handling and Friendship fixture at source-inspection scope. The executions were not run by this auditor. R5, R7 and application dispatch remain open. Auditor reply 8295761429 and publication PR441 preserve the dated disposition.
+
+[Stage](stages/358-pr365-ivmat-r6-response-20270102.md) · [Evidence](evidence/358-pr365-ivmat-r6-response-20270102.json)

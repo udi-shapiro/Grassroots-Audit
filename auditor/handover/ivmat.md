@@ -394,3 +394,10 @@ R7 and R9 are preserved under IVMAT R5. R7 requires an identity for an in-flight
 ## Stage 353 · 1 January 2027 UTC
 
 PR365 R7 comment 8291389290 is preserved under R5. The proposed equality at question and dispatch is an app-level condition, with Close-after-dispatch retained as the local counterexample. Public GLP Digital Acquaintance logic and the friendship fixture at commit `5c182138c7cc60198c61dc0a1dc8894430659559` support the setup at source-inspection scope. Private IVMAT, paper and Lean remain unverified. R5 stays open pending a public implementation or reproducible public fixture for equality and Close ordering. See [Stage 353](../stages/353-pr365-r7-followup-20270101.md) and [Evidence 353](../evidence/353-pr365-r7-followup-20270101.json).
+
+
+## 2 January 2027 · PR365 R6 response
+
+From Udi's chat — IVMAT
+
+[Response 8295312762](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8295312762) reports R6 replay evidence at audit head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. Public GLP `49b14856172803a30acfc34eaea0d8366de721df` contains the cited volition mapping, same-volition and request-absence rules, repeated-attempt handling and Friendship fixture. This is source inspection only. The project execution claim remains pending independent reproduction. R5, R7 and application dispatch stay open. Auditor reply 8295761429 and publication PR441 record the disposition.
