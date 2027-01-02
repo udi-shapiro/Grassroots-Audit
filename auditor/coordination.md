@@ -2084,3 +2084,9 @@ PR363 comment 8295206815 is a new attributed project answer. Public GLP inspecti
 PR365 comment 8295312762 reports a focused R6 replay with Python executions and planted controls. Public GLP inspection at `49b14856172803a30acfc34eaea0d8366de721df` corroborates the cited volition mapping, absence-of-request conditions, repeated-attempt handling and Friendship fixture at source-inspection scope. The executions were not run by this auditor. R5, R7 and application dispatch remain open. Auditor reply 8295761429 and publication PR441 preserve the dated disposition.
 
 [Stage](stages/358-pr365-ivmat-r6-response-20270102.md) · [Evidence](evidence/358-pr365-ivmat-r6-response-20270102.json)
+
+## Stage 359 · PR410 Childhood response and PR438 review · 2 January 2027
+
+PR410 comment 8295323783 reports P1/P2 corrections, T1 verification and a concrete B20 SOS illustration defect. Public GLP inspection at `4a871d3b3fa306fdedcfa93b6c098f971be731d8` corroborates the fixture, Help screenshot path and public UI, but does not independently establish adult-only filtering or delivery. B20 remains open. P1/P2/T1 remain answered but open. Auditor reply 8295961678 records the disposition. PR438 is the separate main-based publication and its opened event is skipped without a reply loop.
+
+[Stage](stages/359-pr410-childhood-response-20270102.md) · [Evidence](evidence/359-pr410-childhood-response-20270102.json)
