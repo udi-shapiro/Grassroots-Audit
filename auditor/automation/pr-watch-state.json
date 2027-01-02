@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T02:31:00Z",
-  "active_run": {
-    "run_id": "pr-watch-9b96d2a0-0651-11f2-8d8a-368c4576a40c",
-    "started_at": "2027-01-02T02:33:00Z",
-    "lease_expires_at": "2027-01-02T02:48:00Z",
-    "event_id": "9b96d2a0-0651-11f2-8d8a-368c4576a40c",
-    "expected_head": "545904902883797bf6dea67becae67f9187447ad"
-  },
+  "updated_at": "2027-01-02T02:34:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -63597,6 +63591,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Preserved IVMAT-scoped disposition, inspected public source pins, posted auditor reply 8296541356, and kept independent verification and wider questions open."
+    },
+    {
+      "event_id": "9b96d2a0-0651-11f2-8d8a-368c4576a40c",
+      "delivery_id": "9b96d2a0-0651-11f2-8d8a-368c4576a40c",
+      "received_at_utc": "2027-01-02T02:20:00Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8296469951,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 410,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate event for already-recorded auditor reply 8296469951 at PR410. No additional reply or no-change comment posted."
     }
   ],
   "source_observed_after_event": {
@@ -67153,17 +67166,13 @@
   "evidence_latest": "auditor/evidence/364-pr363-ivmat-scoped-followup-20270102.json",
   "next_work": "Review PR440 and preserve the IVMAT-scoped PR363 disposition. Independently execute public GLP named-act and Friendship controls when the required checkout is available. Keep wider #426, R5 persistence, Directory scheduling, Lean, native GLP, Dart and device checks pending.",
   "last_run_release": {
-    "run_id": "pr-watch-8c5fa746-064f-11f2-9cc0-d4c9fea0d694",
-    "released_at": "2027-01-02T02:31:00Z",
+    "run_id": "pr-watch-9b96d2a0-0651-11f2-8d8a-368c4576a40c",
+    "released_at": "2027-01-02T02:34:00Z",
     "processed_prs": [
-      363
+      410
     ],
-    "posted_comments": [
-      8296541356
-    ],
-    "publication_pr": 440,
-    "publication_head": "2d507f46d01413531cfbe0c6c22bad9daec65345",
-    "outcome": "Preserved IVMAT-scoped disposition 8296215569, recorded public GLP pin 0deb408919ef67abe9e9c2df94e2e454d8cfcdad, posted auditor reply 8296541356, and kept independent verification and wider questions open."
+    "posted_comments": [],
+    "outcome": "Skipped duplicate event for already-recorded auditor reply 8296469951 at PR410. No additional reply or no-change comment posted."
   },
   "latest_stage": 364,
   "pending_publication_pr": 438,
