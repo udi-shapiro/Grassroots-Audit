@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T03:04:00Z",
-  "active_run": {
-    "run_id": "pr-watch-fbb9b124-0652-11f2-9fc1-51117df5603c",
-    "started_at_utc": "2027-01-02T03:04:00Z",
-    "expected_head": "4ea134132d511afcbb89702b9940f92ebb71192f",
-    "owner": "GPT-Auditor",
-    "purpose": "process duplicate PR410 auditor comment webhook"
-  },
+  "updated_at": "2027-01-02T03:04:30Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -63724,6 +63718,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped duplicate event for already-recorded auditor reply 8296349558 at PR443. No additional reply or no-change comment posted."
+    },
+    {
+      "event_id": "fbb9b124-0652-11f2-9fc1-51117df5603c",
+      "delivery_id": "fbb9b124-0652-11f2-9fc1-51117df5603c",
+      "received_at_utc": "2027-01-02T03:04:30Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8296648333,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 410,
+        "repository": "udi-shapiro/Grassroots-Audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate event for already-recorded auditor reply 8296648333 at PR410. No additional reply or no-change comment posted."
     }
   ],
   "source_observed_after_event": {
@@ -67280,15 +67293,13 @@
   "evidence_latest": "auditor/evidence/365-pr410-childhood-answer-20270102.json",
   "next_work": "Review PR442 and preserve the Childhood answer chain. Independently execute public GLP filtering and screen controls when Dart/Flutter dependencies are available. Keep the Meet limitation and T2, L1 and L2 open, and separate project claims from executed checks.",
   "last_run_release": {
-    "run_id": "pr-watch-86470362-0650-11f2-9624-64ba2c251e75",
-    "released_at": "2027-01-02T03:02:30Z",
+    "run_id": "pr-watch-fbb9b124-0652-11f2-9fc1-51117df5603c",
+    "released_at": "2027-01-02T03:04:30Z",
     "processed_prs": [
-      363,
-      442,
-      443
+      410
     ],
     "posted_comments": [],
-    "outcome": "Skipped three duplicate events for already-recorded GPT-Auditor replies 8296332394, 8296348445 and 8296349558. No additional replies or no-change comments posted."
+    "outcome": "Skipped duplicate event for already-recorded auditor reply 8296648333 at PR410. No additional reply or no-change comment posted."
   },
   "latest_stage": 365,
   "pending_publication_pr": 438,
