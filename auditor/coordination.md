@@ -2111,3 +2111,13 @@ I inspected public GLP syntax.py blob 10ec104b9e831e4617c7482e7c91e326013f7157, 
 [Evidence](../evidence/361-pr363-public-followup-20270102.json) [Discussion](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296157400) [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296223722) [PR440](https://github.com/udi-shapiro/Grassroots-Audit/pull/440)
 
 Next action is review of PR440 and independent verification of the corrected implication identity and same-turn Directory ordering from accessible public artifacts.
+
+## Stage 362 - PR442 and PR443 publication openings - 2 January 2027 UTC
+
+PR442 opened at head ba6f238abe3c56fa7fc186a16c47b095a57c2d17 with a Childhood B20 follow-up. Its report claims a corrected illustration, a 236/236 harness and 270 matching kind entries. I preserved those as project claims. Public GLP sphere.term at 6c2da38d62fa5ec958d2a3a49a999952a69495a7 is accessible and contains the cited Childhood app term. I did not execute the harness, reproduce the GUI export, or verify the external Children manuscript. Auditor reply 8296348445 records that limitation.
+
+PR443 opened at head 2c19032870cd639e4749829108fe53505a39aea7 with a Calculus and Digital implication-identity follow-up. The report and identity.py control are new audit artifacts. It claims points 1 and 6 closed for implication identity, while Directory same-turn scheduling and independent build remain open. I preserved the report and inspected its public artifact blobs 19073772f43b6d57b54929b8c13ba789259acea4, 9a61b98beff75d5d45a9d734e6e68a0846a295f5 and 3111285bfaec49dffd8858085c033105161872c5. I did not execute identity.py, the Calculus tools, or Lean. Points 1 and 6 remain pending independent verification from accessible public material. Auditor reply 8296349558 records the limitation.
+
+No finding is closed, renumbered or rewritten. PR440 remains the separate publication for the preceding PR363 report. [Evidence](../evidence/362-pr442-pr443-openings-20270102.json) [PR442](https://github.com/udi-shapiro/Grassroots-Audit/pull/442) [PR443](https://github.com/udi-shapiro/Grassroots-Audit/pull/443)
+
+Next action is independent execution only when the required public GLP checkout and tools are available, plus review of the new audit publication content.

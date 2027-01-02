@@ -44,3 +44,11 @@ PR363 follow-up 8296157400 is preserved under existing finding history. It repor
 [Stage](../stages/361-pr363-public-followup-20270102.md) [Evidence](../evidence/361-pr363-public-followup-20270102.json) [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296223722) [PR440](https://github.com/udi-shapiro/Grassroots-Audit/pull/440)
 
 Next action is to review PR440 and independently verify the corrected implication identity and same-turn Directory ordering from accessible public artifacts.
+
+## Stage 362 - 2 January 2027 UTC
+
+PR442's Childhood B20 follow-up and PR443's Calculus/Digital implication-identity follow-up are preserved as attributed publication material. PR442's cited public GLP sphere term is accessible by source inspection, while its external Children manuscript, harness and phone execution remain unverified. PR443 adds identity.py and a review report. The artifact is present at the PR head, but I ran no script, Calculus tool or Lean build. Points 1 and 6 remain pending independent verification. Auditor replies 8296348445 and 8296349558 record the scoped dispositions.
+
+[Stage](../stages/362-pr442-pr443-openings-20270102.md) [Evidence](../evidence/362-pr442-pr443-openings-20270102.json) [PR442](https://github.com/udi-shapiro/Grassroots-Audit/pull/442) [PR443](https://github.com/udi-shapiro/Grassroots-Audit/pull/443)
+
+Next action is independent execution only when the required public GLP checkout and tools are available.

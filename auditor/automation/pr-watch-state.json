@@ -1,17 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T02:03:00Z",
-  "active_run": {
-    "run_id": "pr-watch-442-443-205ba9e0-6b9cf328",
-    "started_at": "2027-01-02T02:05:00Z",
-    "lease_expires_at": "2027-01-02T02:20:00Z",
-    "event_ids": [
-      "205ba9e0-0650-11f2-8f9c-649a96f061a1",
-      "6b9cf328-0650-11f2-9f66-1c72d2a8d164"
-    ],
-    "expected_head": "9091dd4a58296933a30358c415eacc4e4859e31f"
-  },
+  "updated_at": "2027-01-02T02:12:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -14871,6 +14862,84 @@
         "evidence": "auditor/evidence/359-pr410-childhood-response-20270102.json"
       },
       "observed_at": "2027-01-02T01:39:00Z"
+    },
+    {
+      "number": 442,
+      "head_sha": "ba6f238abe3c56fa7fc186a16c47b095a57c2d17",
+      "state": "open",
+      "updated_at": "2027-01-02T02:10:00Z",
+      "merged_at": null,
+      "comment_cursor": 8296348445,
+      "review_cursor": null,
+      "notes": "Childhood B20 follow-up preserved. Public GLP sphere term inspected, external manuscript and harness unverified.",
+      "discussion_version": {
+        "head_sha": "ba6f238abe3c56fa7fc186a16c47b095a57c2d17",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8296348445
+        ],
+        "comment_versions": [
+          {
+            "id": 8296348445,
+            "updated_at": "2027-01-02T02:10:00Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-02T02:10:00Z",
+        "latest_comment_updated_at": "2027-01-02T02:10:00Z",
+        "updated_at": "2027-01-02T02:10:00Z"
+      },
+      "source_pins": {
+        "pr_head": "ba6f238abe3c56fa7fc186a16c47b095a57c2d17",
+        "auditor_reply": 8296348445,
+        "evidence": "auditor/evidence/362-pr442-pr443-openings-20270102.json"
+      },
+      "evidence": "auditor/evidence/362-pr442-pr443-openings-20270102.json"
+    },
+    {
+      "number": 443,
+      "head_sha": "2c19032870cd639e4749829108fe53505a39aea7",
+      "state": "open",
+      "updated_at": "2027-01-02T02:10:00Z",
+      "merged_at": null,
+      "comment_cursor": 8296349558,
+      "review_cursor": null,
+      "notes": "Calculus/Digital implication-identity follow-up preserved. New identity control inspected but not executed, and private paper/Lean claims remain unverified.",
+      "discussion_version": {
+        "head_sha": "2c19032870cd639e4749829108fe53505a39aea7",
+        "base_sha": "e7528fc52068dba79bc4dd5914b8a5e5f71b5c84",
+        "state": "open",
+        "comments": 1,
+        "comment_ids": [
+          8296349558
+        ],
+        "comment_versions": [
+          {
+            "id": 8296349558,
+            "updated_at": "2027-01-02T02:10:00Z"
+          }
+        ],
+        "reviews": 0,
+        "review_ids": [],
+        "review_versions": [],
+        "review_threads": 0,
+        "inline_versions": [],
+        "latest_item_at": "2027-01-02T02:10:00Z",
+        "latest_comment_updated_at": "2027-01-02T02:10:00Z",
+        "updated_at": "2027-01-02T02:10:00Z"
+      },
+      "source_pins": {
+        "pr_head": "2c19032870cd639e4749829108fe53505a39aea7",
+        "auditor_reply": 8296349558,
+        "evidence": "auditor/evidence/362-pr442-pr443-openings-20270102.json"
+      },
+      "evidence": "auditor/evidence/362-pr442-pr443-openings-20270102.json"
     }
   ],
   "source_observed_after_tests": {
@@ -63396,6 +63465,44 @@
         "repository_id": 1455123694
       },
       "outcome": "Preserved new attributed follow-up, inspected public GLP commit 0deb408919ef67abe9e9c2df94e2e454d8cfcdad and its syntax, plays and rendezvous fixture blobs, posted auditor reply 8296223722, and kept point 1 and same-turn ordering pending. No finding closed."
+    },
+    {
+      "event_id": "205ba9e0-0650-11f2-8f9c-649a96f061a1",
+      "delivery_id": "205ba9e0-0650-11f2-8f9c-649a96f061a1",
+      "received_at_utc": "2027-01-02T02:00:00Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": 442,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Processed opening at head ba6f238abe3c56fa7fc186a16c47b095a57c2d17, inspected current diff and public sphere term, posted auditor reply 8296348445, and preserved all findings open."
+    },
+    {
+      "event_id": "6b9cf328-0650-11f2-9f66-1c72d2a8d164",
+      "delivery_id": "6b9cf328-0650-11f2-9f66-1c72d2a8d164",
+      "received_at_utc": "2027-01-02T02:01:00Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "opened",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "udi-shapiro",
+        "comment_id": null,
+        "event_type": "pull_request",
+        "merged": false,
+        "pull_request_number": 443,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Processed opening at head 2c19032870cd639e4749829108fe53505a39aea7, inspected new audit artifacts, posted auditor reply 8296349558, and preserved points 1 and 6 pending independent verification."
     }
   ],
   "source_observed_after_event": {
@@ -66949,22 +67056,27 @@
   "publication_head": "02970e8b01d0dd5124b499317a67f9552973f16c",
   "latest_publication_pr": 438,
   "latest_publication_head": "7df7db9dcab2905c082d2d7d52e4c245615dfe6f",
-  "evidence_latest": "auditor/evidence/361-pr363-public-followup-20270102.json",
-  "next_work": "Review PR440 and preserve the new PR363 follow-up. Independently verify the corrected implication identity and Directory same-turn ordering only from accessible public GLP and papers-branch material. Point 1 remains pending author approval and accessible paper correspondence. Do not close findings from private Calculus, Digital or Lean claims alone.",
+  "evidence_latest": "auditor/evidence/362-pr442-pr443-openings-20270102.json",
+  "next_work": "Execute the PR443 identity control and PR442 harness only when the required public GLP checkout and dependencies are available. Review PR440, PR442 and PR443. Preserve answered-but-open findings and keep private claims separate.",
   "last_run_release": {
-    "run_id": "pr-watch-0ffca082-064f-11f2-9d80-604fefa6d9fb",
-    "released_at": "2027-01-02T02:03:00Z",
+    "run_id": "pr-watch-442-443-205ba9e0-6b9cf328",
+    "released_at": "2027-01-02T02:12:00Z",
     "processed_prs": [
-      363
+      442,
+      443
     ],
     "posted_comments": [
-      8296223722
+      8296348445,
+      8296349558
     ],
-    "publication_pr": 440,
-    "publication_head": "2d507f46d01413531cfbe0c6c22bad9daec65345",
-    "outcome": "Preserved attributed follow-up 8296157400, recorded public GLP commit 0deb408919ef67abe9e9c2df94e2e454d8cfcdad and posted auditor reply 8296223722. No finding closed."
+    "publication_prs": [
+      440,
+      442,
+      443
+    ],
+    "outcome": "Processed PR442 and PR443 openings, inspected current diffs and public GLP source, posted scoped auditor replies, and closed the lease. No finding closed."
   },
-  "latest_stage": 361,
+  "latest_stage": 362,
   "pending_publication_pr": 438,
   "pending_publication_head": "7df7db9dcab2905c082d2d7d52e4c245615dfe6f",
   "pending_publication_status": "open_pending_review",
@@ -67260,6 +67372,8 @@
     8295761429,
     8295961678,
     8296085070,
-    8296223722
+    8296223722,
+    8296348445,
+    8296349558
   ]
 }
