@@ -401,3 +401,12 @@ GLP `49b14856172803a30acfc34eaea0d8366de721df` (cited merge `c30e776aa2fe058a831
 
 
 **Additional R6 schedule · 2 January 2027.** Independent replay in isolated verified GLP `49b14856172803a30acfc34eaea0d8366de721df`, friends seed 1, 400 steps then settling. Digital Friendship:2 after Befriend. Bob attempted 18 at 378, Alice 9 at 386. Alice withdrew at 387. Supplying the same Willing input temporarily at 387 and 398 enabled zero and two instances respectively, before and after her Cancel. Restored inputs. Alice renewed at 401 and attempted 11 at 407. Bob committed at 427 consuming both projected wills. Alice closed at 430 and cancelled 11 at 431. Wrong-agent withdrawal control rejected. Ten combined --off --stop runs matched trace a7293e15da58dc8703aa897cf283796bd600c5c57fb8eb7dee9f9457af61af89, no Unfriend committed there. Python fixture only. R5 open. Lean via EShapiro2 `1eb3d49b5ca18a1ac72e261ab1d0674e81649696` retains Wound, partial root excludes IVMAT. No Lean, Lake or Dart.
+
+
+## 2 January 2027 · R5/R6 · Equality used by the simulator
+
+From Udi's chat — IVMAT
+
+[Shared referral #426, 8295534833](https://github.com/udi-shapiro/Grassroots-Audit/issues/426#issuecomment-8295534833) follows [#363 joint verdict](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8295489398) at `37afa041f22582bfa0164517d8635155d6164f3c` and #440 `2d507f46d01413531cfbe0c6c22bad9daec65345`. No new paper submitted on #365 `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. Compare IVMAT `32a61295d8162390ec6cc59bb60661be1d7bb92b` §2:14 and §3:57,89 and later `32623e30c4c1cfa831bae71807ba37371cbb28e3` §3:164 on next submission. GCC `0078002cd4a7edd085d322202046b97141c5eac7` lines 54,83. Lean via EShapiro2 `1eb3d49b5ca18a1ac72e261ab1d0674e81649696` Imp.Same finer than parts. Await decision on pair permissions and types. Test voter equality, renewal and consumption against independently expected keys. No change to the Unfriend decision.
+
+GLP `49b14856172803a30acfc34eaea0d8366de721df`, same three verified blobs as above. cvgi_run.py:261–268,575–590,661–677 shares the compiler's projection. All seven source representatives distinct. Sigma.act both orders of Befriend and Unfriend gave equal keys within each, with the required guards and voters. PYTHONHASHSEED=0 friends --seed 41 --runs 10 --show, 15 Befriend, 12 Unfriend, zero failures. Trace SHA-256 865d4228589aca963b997f1c2b90bf2bb918e894fc269dc4ab2a8b754825a595. No collision exercised. No counterexample, Lean build, GLP regeneration, Dart or app execution. R5 open.
