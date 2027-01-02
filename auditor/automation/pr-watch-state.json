@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T01:54:00Z",
-  "active_run": {
-    "run_id": "pr-watch-0ffca082-064f-11f2-9d80-604fefa6d9fb",
-    "started_at": "2027-01-02T01:57:00Z",
-    "lease_expires_at": "2027-01-02T02:12:00Z",
-    "event_id": "0ffca082-064f-11f2-9d80-604fefa6d9fb",
-    "expected_head": "17d2080e4028532e31a606c69bcad76dfef9bfee"
-  },
+  "updated_at": "2027-01-02T02:03:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -9164,14 +9158,14 @@
       "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
       "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
       "state": "open",
-      "updated_at": "2027-01-02T01:47:32Z",
+      "updated_at": "2027-01-02T02:00:00Z",
       "merged_at": null,
       "merge_commit_sha": "0ac100eefc57ffc8d5f788e959c79a7fa2e38410",
       "discussion_version": {
         "head_sha": "37afa041f22582bfa0164517d8635155d6164f3c",
         "base_sha": "161cbf399f8322df626cb669503b769739f9ab47",
         "state": "open",
-        "comments": 32,
+        "comments": 34,
         "comment_ids": [
           8221518244,
           8221555094,
@@ -9204,7 +9198,9 @@
           8295206815,
           8295406777,
           8295489398,
-          8296085070
+          8296085070,
+          8296157400,
+          8296223722
         ],
         "comment_versions": [
           {
@@ -9334,6 +9330,14 @@
           {
             "id": 8296085070,
             "updated_at": "2027-01-02T01:47:32Z"
+          },
+          {
+            "id": 8296157400,
+            "updated_at": "2027-01-02T01:51:43Z"
+          },
+          {
+            "id": 8296223722,
+            "updated_at": "2027-01-02T02:00:00Z"
           }
         ],
         "reviews": 0,
@@ -9341,12 +9345,12 @@
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_comment_updated_at": "2027-01-02T01:47:32Z",
-        "latest_item_at": "2027-01-02T01:47:32Z",
-        "updated_at": "2027-01-02T01:47:32Z",
+        "latest_comment_updated_at": "2027-01-02T02:00:00Z",
+        "latest_item_at": "2027-01-02T02:00:00Z",
+        "updated_at": "2027-01-02T02:00:00Z",
         "review_cursor": null
       },
-      "comment_cursor": 8296085070,
+      "comment_cursor": 8296223722,
       "review_cursor": null,
       "delivery_ids": [
         "248b6f8e-0450-11f2-970e-9f3622ccf1f3",
@@ -9463,7 +9467,7 @@
         "glp_auction": "c2c10db95c417ed497f3706fd1af980cbdb197f2",
         "glp_papers_branch": "ffe8f81050c03c9b3beac4974e6c6d86cbbc57e4",
         "public_calculus_pdf_blob": "98f54b4b0c85f88ca720b2f00913834d376061b0",
-        "evidence": "auditor/evidence/360-pr363-joint-verdict-20270102.json",
+        "evidence": "auditor/evidence/361-pr363-public-followup-20270102.json",
         "specialist_comment_8291686313": 8291686313,
         "own_followup_reply_8291807801": 8291807801,
         "project_response_8295206815": 8295206815,
@@ -9475,10 +9479,16 @@
         "project_verdict_comment": 8295489398,
         "auditor_reply_8296085070": 8296085070,
         "glp_public": "49b14856172803a30acfc34eaea0d8366de721df",
-        "stage": 360
+        "stage": 361,
+        "project_followup_comment": 8296157400,
+        "auditor_reply_8296223722": 8296223722,
+        "glp_public_followup": "0deb408919ef67abe9e9c2df94e2e454d8cfcdad",
+        "glp_syntax_followup_blob": "10ec104b9e831e4617c7482e7c91e326013f7157",
+        "glp_plays_followup_blob": "42f9733e8dd18f422ba2bd3d07fc28a88e2246a4",
+        "glp_rendezvous_test_followup_blob": "d4833263eab05207cf873660ad15c55de9a56fe6"
       },
-      "notes": "New joint specialist verdict preserved under existing PR363 finding history. Public source inspection was refreshed at 49b14856172803a30acfc34eaea0d8366de721df. C3 overlap is corroborated at source-inspection scope, while the broader implication-identity question and points 2–8 remain pending independent verification. Auditor reply 8296085070 records the limitation. Publication PR440 is recorded as the separate main-based report publication.",
-      "evidence": "auditor/evidence/360-pr363-joint-verdict-20270102.json",
+      "notes": "New attributed follow-up preserves corrected Calculus text and public GLP Directory controls. Public inspection at 0deb408919ef67abe9e9c2df94e2e454d8cfcdad corroborates plays.py changes and expiry-boundary fixture inputs. Point 1 remains pending author approval and accessible paper correspondence. Point 7 has public expiry/refusal evidence while same-turn ordering remains open. Auditor reply 8296223722 records the limitation.",
+      "evidence": "auditor/evidence/361-pr363-public-followup-20270102.json",
       "specialist_comment_ids": [
         8227911815
       ],
@@ -63358,6 +63368,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Preserved the new attributed joint specialist verdict, posted auditor reply 8296085070 and recorded public source pins plus PR440. No finding was closed. The C3 overlap example is corroborated only at source-inspection scope, and the broader implication-identity question and points 2–8 remain pending independent verification."
+    },
+    {
+      "event_id": "0ffca082-064f-11f2-9d80-604fefa6d9fb",
+      "delivery_id": "0ffca082-064f-11f2-9d80-604fefa6d9fb",
+      "received_at_utc": "2027-01-02T01:51:43Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "eshapiro2",
+        "comment_id": 8296157400,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 363,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Preserved new attributed follow-up, inspected public GLP commit 0deb408919ef67abe9e9c2df94e2e454d8cfcdad and its syntax, plays and rendezvous fixture blobs, posted auditor reply 8296223722, and kept point 1 and same-turn ordering pending. No finding closed."
     }
   ],
   "source_observed_after_event": {
@@ -66911,22 +66940,22 @@
   "publication_head": "02970e8b01d0dd5124b499317a67f9552973f16c",
   "latest_publication_pr": 438,
   "latest_publication_head": "7df7db9dcab2905c082d2d7d52e4c245615dfe6f",
-  "evidence_latest": "auditor/evidence/360-pr363-joint-verdict-20270102.json",
-  "next_work": "Review PR440 and preserve the joint verdict as attributed discussion. Independently verify the named-act C3 correspondence and the reported points 2–8 only from accessible public GLP and papers-branch material. Do not close findings from private Calculus, Digital or Lean claims alone. Keep the implication-identity question explicitly open.",
+  "evidence_latest": "auditor/evidence/361-pr363-public-followup-20270102.json",
+  "next_work": "Review PR440 and preserve the new PR363 follow-up. Independently verify the corrected implication identity and Directory same-turn ordering only from accessible public GLP and papers-branch material. Point 1 remains pending author approval and accessible paper correspondence. Do not close findings from private Calculus, Digital or Lean claims alone.",
   "last_run_release": {
-    "run_id": "pr-watch-b87e05e4-0649-11f2-8d63-bd7b7680dd9b-correction",
-    "released_at": "2027-01-02T01:54:00Z",
+    "run_id": "pr-watch-0ffca082-064f-11f2-9d80-604fefa6d9fb",
+    "released_at": "2027-01-02T02:03:00Z",
     "processed_prs": [
       363
     ],
     "posted_comments": [
-      8296085070
+      8296223722
     ],
     "publication_pr": 440,
     "publication_head": "2d507f46d01413531cfbe0c6c22bad9daec65345",
-    "outcome": "Released the correction lease after adding auditor reply 8296085070 to own_comment_ids. PR363 remains open with no finding closed."
+    "outcome": "Preserved attributed follow-up 8296157400, recorded public GLP commit 0deb408919ef67abe9e9c2df94e2e454d8cfcdad and posted auditor reply 8296223722. No finding closed."
   },
-  "latest_stage": 360,
+  "latest_stage": 361,
   "pending_publication_pr": 438,
   "pending_publication_head": "7df7db9dcab2905c082d2d7d52e4c245615dfe6f",
   "pending_publication_status": "open_pending_review",
@@ -67221,6 +67250,7 @@
     8295406777,
     8295761429,
     8295961678,
-    8296085070
+    8296085070,
+    8296223722
   ]
 }

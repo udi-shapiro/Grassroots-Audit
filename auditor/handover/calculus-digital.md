@@ -36,3 +36,11 @@ Public GLP inspection remains limited to source scope at 49b14856172803a30acfc34
 [Stage](../stages/360-pr363-joint-verdict-20270102.md) · [Evidence](../evidence/360-pr363-joint-verdict-20270102.json) · [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296085070) · [PR440](https://github.com/udi-shapiro/Grassroots-Audit/pull/440)
 
 Next action is to review PR440 and independently verify the remaining claims from accessible public GLP and papers-branch artifacts.
+
+## Stage 361 - 2 January 2027 UTC
+
+PR363 follow-up 8296157400 is preserved under existing finding history. It reports corrected one-implication wording awaiting author approval and identifies same-turn Directory ordering as open. Public GLP commit 0deb408919ef67abe9e9c2df94e2e454d8cfcdad adds four Directory ordering controls and expiry-boundary fixture inputs. I inspected syntax.py, plays.py and rendezvous_test.test.txt at exact blobs, but ran no scripts, Calculus tools or Lean checks. Point 1 remains pending author approval and accessible paper correspondence. Point 7 has public expiry/refusal evidence while same-turn ordering remains open. Auditor reply 8296223722 records the disposition.
+
+[Stage](../stages/361-pr363-public-followup-20270102.md) [Evidence](../evidence/361-pr363-public-followup-20270102.json) [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296223722) [PR440](https://github.com/udi-shapiro/Grassroots-Audit/pull/440)
+
+Next action is to review PR440 and independently verify the corrected implication identity and same-turn Directory ordering from accessible public artifacts.
