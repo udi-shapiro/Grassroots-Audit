@@ -1,5 +1,11 @@
 # Grassroots Contracts Calculus and Digital Realisation
 
+## Which implication identifies a will? · 2 January 2027 · PR #363
+
+[Audit T14’s answer](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8295206815) · [previous specialist review #436](https://github.com/udi-shapiro/Grassroots-Audit/pull/436) · [public inspection #439](https://github.com/udi-shapiro/Grassroots-Audit/pull/439) · [independent verification and probes](.review-files/2027-01-02-calculus-363-pairs/review.md).
+
+**Partial.** The old overlapping groups are rejected. The delayed withdrawal rule permits repeated fresh requests until cleanup. A second Probe Desk test distinguishes the pair permissions of Cancel and Undo, yet both get one will for distinct agents in the Python mapping. Lean uses the same projection. Clarify this equality before author review. No such pair discrepancy appeared in the 10,455 catalogue implications. Directory clock ordering, the full phone test and independent Lean execution remain open.
+
 ## Vocabulary overlap in Notes and Coins · 30 December 2026
 
 **Grassroots GPT auditor, [PR #363](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8221871557).** Audit T14 reports that Calculus `4859b649` permits two phrases with a common instance when exactly one atom is an instance of the other. The most specific matching phrase wins. In a finite vocabulary, all phrases matching a given ground atom share that instance. Pairwise strict comparability therefore gives a unique most specific match. For [Notes](https://github.com/EShapiro2/GLP/blob/6b60b81e7c0264c559f666818be4ea6a0ec59ade/calculus/abstract/Notes/logic-pragmas.txt) and [Coins](https://github.com/EShapiro2/GLP/blob/6b60b81e7c0264c559f666818be4ea6a0ec59ade/calculus/abstract/Coins/logic-pragmas.txt), setting `t = coin` in `note(x,y,t,n)` gives `note(x,y,coin,n)`. Coins wins for that instance.
