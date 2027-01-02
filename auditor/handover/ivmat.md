@@ -401,3 +401,12 @@ PR365 R7 comment 8291389290 is preserved under R5. The proposed equality at ques
 From Udi's chat — IVMAT
 
 [Response 8295312762](https://github.com/udi-shapiro/Grassroots-Audit/pull/365#issuecomment-8295312762) reports R6 replay evidence at audit head `9a82f9abd2f9303cdc9ad618f73c81cae1d0891c`. Public GLP `49b14856172803a30acfc34eaea0d8366de721df` contains the cited volition mapping, same-volition and request-absence rules, repeated-attempt handling and Friendship fixture. This is source inspection only. The project execution claim remains pending independent reproduction. R5, R7 and application dispatch stay open. Auditor reply 8295761429 and publication PR441 record the disposition.
+
+
+## Stage 364 - 2 January 2027 UTC
+
+PR363 follow-up 8296215569 is preserved as an IVMAT-scoped project disposition. It reports points 1 and 6 closed for IVMAT use of implication identity, focused offline Python controls and a Friendship replay, while retaining wider #426, R5 persistence, Directory scheduling and independent-build questions. Public GLP pin 0deb408919ef67abe9e9c2df94e2e454d8cfcdad supports source-level controls by inspection. No command or build ran here. Auditor reply 8296541356 records the disposition.
+
+[Stage](../stages/364-pr363-ivmat-scoped-followup-20270102.md) [Evidence](../evidence/364-pr363-ivmat-scoped-followup-20270102.json) [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/363#issuecomment-8296541356)
+
+Next action is independent public verification when the required checkout and tools are available.
