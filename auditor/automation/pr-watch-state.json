@@ -1,16 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T01:20:00Z",
-  "active_run": {
-    "run_id": "4f259c3a-0647-11f2-9be8-84024fe5a48b",
-    "delivery_id": "4f259c3a-0647-11f2-9be8-84024fe5a48b",
-    "started_at": "2027-01-02T01:20:00Z",
-    "purpose": "Process duplicate event for already-recorded GPT-Auditor PR410 reply",
-    "pr_number": 410,
-    "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
-    "expected_branch_head": "aa931c46310b8c6bdb63ddefeb001d6f584b7dc0"
-  },
+  "updated_at": "2027-01-02T01:22:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -12072,7 +12064,7 @@
         8295184915
       ],
       "latest_comment_updated_at": "2027-01-02T00:56:13Z",
-      "observed_at": "2027-01-02T01:05:00Z",
+      "observed_at": "2027-01-02T01:20:00Z",
       "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
       "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86"
     },
@@ -62914,6 +62906,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped event produced solely by the already-recorded GPT-Auditor publication PR #437 at head c882b9b9df64f6b679d3a8b30afd1432ee3187fb. No reply or no-change comment was posted."
+    },
+    {
+      "event_id": "4f259c3a-0647-11f2-9be8-84024fe5a48b",
+      "delivery_id": "4f259c3a-0647-11f2-9be8-84024fe5a48b",
+      "received_at_utc": "2027-01-02T01:04:10Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "udi-shapiro",
+        "author_login": "eshapiro2",
+        "comment_id": 8295184915,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 410,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Skipped duplicate event for the already-recorded GPT-Auditor reply 8295184915 at PR410 head 8f7df80d. No additional reply or no-change comment was posted."
     }
   ],
   "source_observed_after_event": {
@@ -65901,7 +65912,7 @@
       "inline_versions": [],
       "latest_item_at": "2027-01-02T00:56:13Z",
       "latest_comment_updated_at": "2027-01-02T00:56:13Z",
-      "observed_at": "2027-01-02T01:05:00Z"
+      "observed_at": "2027-01-02T01:20:00Z"
     },
     "411": {
       "head_sha": "3247fff2a112f041f5a52bcb5645f8cc4d4e7a71",
@@ -66410,10 +66421,10 @@
   "evidence_latest": "auditor/evidence/356-pr410-childhood-d948-followup-20270102.json",
   "next_work": "Review publication PR #437 before any expected-head merge. Continue PR410 Childhood verification from public GLP only. Preserve CH-410-P1/P2/T1 as answered-but-open, keep G1/G2/T2/CH-411-G2/L1/L2 open, and run public checks only when an execution host is available.",
   "last_run_release": {
-    "run_id": "743812a6-0646-11f2-9f72-67c5c853adc1-reconcile",
-    "delivery_id": "a2bdf770-0647-11f2-8889-3def204a7a03",
-    "released_at": "2027-01-02T01:16:00Z",
-    "outcome": "Reconciled status metadata to publication PR437 and released the lease. PR437 remains open pending review."
+    "run_id": "4f259c3a-0647-11f2-9be8-84024fe5a48b",
+    "delivery_id": "4f259c3a-0647-11f2-9be8-84024fe5a48b",
+    "released_at": "2027-01-02T01:22:00Z",
+    "outcome": "Skipped duplicate event for already-recorded GPT-Auditor reply 8295184915. No reply loop created. Lease released."
   },
   "latest_stage": 356,
   "pending_publication_pr": 437,
