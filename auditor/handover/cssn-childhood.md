@@ -13,3 +13,12 @@ Public GLP inspection at `70baa8327b7c95b7481bec6a298d5bcfd05d41a3` and `4a871d3
 ## Stage 359 · 2 January 2027
 
 PR410 response 8295323783 is preserved under the existing Childhood history. Public GLP at `4a871d3b3fa306fdedcfa93b6c098f971be731d8` confirms the test fixture creates Dave and Eve as Bob's children, the picture test opens Carol's Help screen, and the public UI renders Help rows. This is source inspection only. B20 remains open because adult-only recipient filtering and delivery were not independently established. P1/P2/T1 remain answered but open. G1/G2 and CH-411-G2 are partial. T2 and L1 remain open. Auditor reply 8295961678 and publication PR438 record the dated disposition.
+
+
+## Stage 363 - 2 January 2027 UTC
+
+PR410 follow-up 8296295906 is preserved as an attributed Childhood author-review verdict. Public GLP sphere_host.dart and sphere_set_test.dart at 6c2da38d62fa5ec958d2a3a49a999952a69495a7 support the cited app filtering and mismatch assertions by source inspection. No Dart, Flutter, device, Lean or external Children harness ran. B20, W7, kind-entry and GUI results remain project claims. The remaining partial and open items are preserved. Auditor reply 8296469951 records the disposition.
+
+[Stage](../stages/363-pr410-childhood-author-review-20270102.md) [Evidence](../evidence/363-pr410-childhood-author-review-20270102.json) [Reply](https://github.com/udi-shapiro/Grassroots-Audit/pull/410#issuecomment-8296469951) [PR442](https://github.com/udi-shapiro/Grassroots-Audit/pull/442)
+
+Next action is independent execution on an available public checkout.
