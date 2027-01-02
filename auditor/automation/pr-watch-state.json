@@ -1,14 +1,8 @@
 {
   "repository": "udi-shapiro/Grassroots-Audit",
   "source_repository": "EShapiro2/GLP",
-  "updated_at": "2027-01-02T02:34:00Z",
-  "active_run": {
-    "run_id": "pr-watch-fad83fa4-064e-11f2-96fe-b32de3749ad1",
-    "started_at": "2027-01-02T02:37:00Z",
-    "lease_expires_at": "2027-01-02T02:52:00Z",
-    "event_id": "fad83fa4-064e-11f2-96fe-b32de3749ad1",
-    "expected_head": "7115ebc24a996d7f87460ffd1f43031e48c8ff26"
-  },
+  "updated_at": "2027-01-02T02:43:00Z",
+  "active_run": null,
   "pending_events": [],
   "automation": {
     "status": "enabled; event-triggered run observed",
@@ -11974,14 +11968,14 @@
     {
       "number": 410,
       "state": "open",
-      "updated_at": "2027-01-02T02:20:00Z",
+      "updated_at": "2027-01-02T02:37:00Z",
       "merged_at": null,
       "merge_commit_sha": null,
       "discussion_version": {
         "head_sha": "8f7df80d60f947e983a0cc9ddd4e5d5674be05f6",
         "base_sha": "91a8bba78d521c0f3d267f3cf3a7c6d159392e86",
         "state": "open",
-        "comments": 22,
+        "comments": 24,
         "comment_ids": [
           8258236765,
           8258508196,
@@ -12004,7 +11998,9 @@
           8295323783,
           8295961678,
           8296295906,
-          8296469951
+          8296469951,
+          8296147409,
+          8296648333
         ],
         "comment_versions": [
           {
@@ -12094,6 +12090,14 @@
           {
             "id": 8296469951,
             "updated_at": "2027-01-02T02:20:00Z"
+          },
+          {
+            "id": 8296147409,
+            "updated_at": "2027-01-02T01:51:07Z"
+          },
+          {
+            "id": 8296648333,
+            "updated_at": "2027-01-02T02:37:00Z"
           }
         ],
         "reviews": 0,
@@ -12101,12 +12105,12 @@
         "review_versions": [],
         "review_threads": 0,
         "inline_versions": [],
-        "latest_item_at": "2027-01-02T02:20:00Z",
-        "latest_comment_updated_at": "2027-01-02T02:20:00Z",
+        "latest_item_at": "2027-01-02T02:37:00Z",
+        "latest_comment_updated_at": "2027-01-02T02:37:00Z",
         "observed_at": "2027-01-02T01:39:00Z",
-        "updated_at": "2027-01-02T02:20:00Z"
+        "updated_at": "2027-01-02T02:37:00Z"
       },
-      "comment_cursor": 8296469951,
+      "comment_cursor": 8296648333,
       "review_cursor": null,
       "delivery_ids": [
         "335c5318-052f-11f2-8676-e7f50b6e8484",
@@ -12168,11 +12172,14 @@
         "glp_sphere_host_blob": "a057ae56640a34dcb58f3c95b199412e98c94a96",
         "glp_sphere_set_test_blob": "342268d947ae8e75fbc3760edb4172b30a83b6d7",
         "glp_sphere_pages_test_blob": "5fee75db764bed5eda245c28146c62107f9b1e46",
-        "stage": 363,
-        "evidence": "auditor/evidence/363-pr410-childhood-author-review-20270102.json"
+        "stage": 365,
+        "evidence": "auditor/evidence/365-pr410-childhood-answer-20270102.json",
+        "project_answer_8296147409": 8296147409,
+        "auditor_reply_8296648333": 8296648333,
+        "glp_answer_public": "6c2da38d62fa5ec958d2a3a49a999952a69495a7"
       },
-      "notes": "Preserved attributed Childhood author-review follow-up 8296295906. Public GLP app filtering and mismatch assertions inspected at 6c2da38d62fa5ec958d2a3a49a999952a69495a7. No Dart, Flutter, device, Lean or external harness execution. B20, W7, kind-entry and GUI results remain project claims. Remaining partial/open items are preserved.",
-      "evidence": "auditor/evidence/363-pr410-childhood-author-review-20270102.json",
+      "notes": "Preserved attributed Childhood answer 8296147409. Public GLP filtering and simulated-screen test paths were inspected at 6c2da38d62fa5ec958d2a3a49a999952a69495a7. No screen tests, W7, Dart, Flutter or external Children revisions were independently executed. Redraws and test results remain project claims. Meet limitation and T2/L1/L2 stay open.",
+      "evidence": "auditor/evidence/365-pr410-childhood-answer-20270102.json",
       "comments": 20,
       "comment_ids": [
         8258236765,
@@ -63616,6 +63623,25 @@
         "repository_id": 1455123694
       },
       "outcome": "Skipped duplicate event for already-recorded auditor reply 8296469951 at PR410. No additional reply or no-change comment posted."
+    },
+    {
+      "event_id": "fad83fa4-064e-11f2-96fe-b32de3749ad1",
+      "delivery_id": "fad83fa4-064e-11f2-96fe-b32de3749ad1",
+      "received_at_utc": "2027-01-02T01:51:07Z",
+      "family": "github/pull_request",
+      "normalized_event": {
+        "action": "created",
+        "actor_is_bot": false,
+        "actor_login": "EShapiro2",
+        "author_login": "eshapiro2",
+        "comment_id": 8296147409,
+        "event_type": "issue_comment",
+        "merged": false,
+        "pull_request_number": 410,
+        "repository": "udi-shapiro/grassroots-audit",
+        "repository_id": 1455123694
+      },
+      "outcome": "Preserved attributed Childhood answer, inspected public GLP filtering and test paths at 6c2da38d62fa5ec958d2a3a49a999952a69495a7, posted auditor reply 8296648333, and kept findings open or partial."
     }
   ],
   "source_observed_after_event": {
@@ -67169,18 +67195,22 @@
   "publication_head": "02970e8b01d0dd5124b499317a67f9552973f16c",
   "latest_publication_pr": 438,
   "latest_publication_head": "7df7db9dcab2905c082d2d7d52e4c245615dfe6f",
-  "evidence_latest": "auditor/evidence/364-pr363-ivmat-scoped-followup-20270102.json",
-  "next_work": "Review PR440 and preserve the IVMAT-scoped PR363 disposition. Independently execute public GLP named-act and Friendship controls when the required checkout is available. Keep wider #426, R5 persistence, Directory scheduling, Lean, native GLP, Dart and device checks pending.",
+  "evidence_latest": "auditor/evidence/365-pr410-childhood-answer-20270102.json",
+  "next_work": "Review PR442 and preserve the Childhood answer chain. Independently execute public GLP filtering and screen controls when Dart/Flutter dependencies are available. Keep the Meet limitation and T2, L1 and L2 open, and separate project claims from executed checks.",
   "last_run_release": {
-    "run_id": "pr-watch-9b96d2a0-0651-11f2-8d8a-368c4576a40c",
-    "released_at": "2027-01-02T02:34:00Z",
+    "run_id": "pr-watch-fad83fa4-064e-11f2-96fe-b32de3749ad1",
+    "released_at": "2027-01-02T02:43:00Z",
     "processed_prs": [
       410
     ],
-    "posted_comments": [],
-    "outcome": "Skipped duplicate event for already-recorded auditor reply 8296469951 at PR410. No additional reply or no-change comment posted."
+    "posted_comments": [
+      8296648333
+    ],
+    "publication_pr": 442,
+    "publication_head": "ba6f238abe3c56fa7fc186a16c47b095a57c2d17",
+    "outcome": "Preserved attributed Childhood answer 8296147409, inspected public GLP filtering and test paths, posted auditor reply 8296648333, and kept all findings open or partial."
   },
-  "latest_stage": 364,
+  "latest_stage": 365,
   "pending_publication_pr": 438,
   "pending_publication_head": "7df7db9dcab2905c082d2d7d52e4c245615dfe6f",
   "pending_publication_status": "open_pending_review",
@@ -67480,6 +67510,7 @@
     8296348445,
     8296349558,
     8296469951,
-    8296541356
+    8296541356,
+    8296648333
   ]
 }
